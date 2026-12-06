@@ -715,7 +715,7 @@
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-06T18:17:15-03:00"
+                 "lastUpdated":  "2026-12-06T18:57:03-03:00"
              },
     "calendarNews":  [
                          {
@@ -1653,7 +1653,7 @@
                   },
     "liveToday":  {
                       "date":  "2026-12-06",
-                      "generatedAt":  "2026-12-06T18:17:15-03:00",
+                      "generatedAt":  "2026-12-06T18:57:03-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1,
                       "trades":  [
@@ -3096,18 +3096,6 @@
     const dayNamesFull = ['Domingo', 'Segunda-Feira', 'Terça-Feira', 'Quarta-Feira', 'Quinta-Feira', 'Sexta-Feira', 'Sábado'];
     const todayIso = todayBrtStr();
 
-    // Agrupar destaques (High + Holiday) por data/hora/moeda/impacto
-    const hlGroups = [];
-    const hlMap = {};
-    visible.filter(n => n.impact === 'High' || n.impact === 'Holiday').forEach(n => {
-      const k = `${n.brtDate}|${n.impact === 'Holiday' ? 'HOL' : n.brtTime}|${n.country}|${n.impact}`;
-      if (!hlMap[k]) {
-        hlMap[k] = { brtDate: n.brtDate, brtTime: n.brtTime, country: n.country, impact: n.impact, titles: [] };
-        hlGroups.push(hlMap[k]);
-      }
-      if (!hlMap[k].titles.includes(n.title)) hlMap[k].titles.push(n.title);
-    });
-
     el.innerHTML = `
       <div style="margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;">
@@ -3127,24 +3115,9 @@
         </div>
       </div>
 
-      ${hlGroups.length ? `
-        <div class="news-highlights-box">
-          <div class="news-box-label" style="color:var(--amber);">Destaques da Semana</div>
-          <ul class="clean" style="font-size:12.5px;">
-            ${hlGroups.map(h => {
-              const syms = (assetMap[h.country] || []).join(', ');
-              if (h.impact === 'Holiday') {
-                return `<li><b>Dia ${ddmm(h.brtDate)}</b> · feriado bancário <b>${esc(h.country)}</b> (${esc(h.titles.join(', '))}) · volume menor${syms ? ` · <span class="muted">${esc(syms)}</span>` : ''}</li>`;
-              }
-              return `<li><b>Dia ${ddmm(h.brtDate)}, ${esc(h.brtTime)} BRT</b> · <b>${esc(h.country)}</b> ${esc(h.titles.join(' + '))} (alto)${syms ? ` · <span class="muted">${esc(syms)}</span>` : ''}</li>`;
-            }).join('')}
-          </ul>
-        </div>
-      ` : ''}
-
-      <div class="news-holidays-box">
-        <div class="news-box-label" style="color:var(--accent);">Feriados da Semana · Volume Menor</div>
-        ${holidays.length ? `
+      ${holidays.length ? `
+        <div class="news-holidays-box">
+          <div class="news-box-label" style="color:var(--accent);">Feriados da Semana · Volume Menor</div>
           <ul class="clean" style="font-size:12.5px; margin:0;">
             ${holidays.map(h => {
               const syms = (assetMap[h.country] || []).join(', ');
@@ -3152,8 +3125,8 @@
               return `<li><b>${esc(dName)}, ${ddmm(h.brtDate)}</b> · feriado bancário <b>${esc(h.country)}</b> (${esc(h.title)})${syms ? ` · <span class="muted">${esc(syms)}</span>` : ''}</li>`;
             }).join('')}
           </ul>
-        ` : `<div style="font-size:12.5px;">Sem feriados bancários nesta semana — liquidez normal.</div>`}
-      </div>
+        </div>
+      ` : ''}
 
       <div class="news-week-grid">
         ${allDates.map(iso => {
