@@ -481,6 +481,84 @@
     color: var(--text-muted);
   }
 
+  /* Calendario & Noticias (Painel Semanal 5 colunas) */
+  .news-highlights-box {
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(217, 119, 6, 0.45);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+  }
+  .news-holidays-box {
+    background: rgba(37, 99, 235, 0.08);
+    border: 1px solid rgba(37, 99, 235, 0.35);
+    border-radius: 10px;
+    padding: 10px 16px;
+    margin-bottom: 14px;
+  }
+  .news-box-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .news-week-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+  }
+  @media (max-width: 1100px) {
+    .news-week-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .news-week-grid { grid-template-columns: 1fr; }
+  }
+  .news-day-col {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .news-day-col.has-holiday { border-color: rgba(37, 99, 235, 0.55); }
+  .news-day-col.is-today { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .news-day-head {
+    padding: 9px 11px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 12px;
+  }
+  .news-item {
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    gap: 8px;
+    padding: 9px 11px;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+    line-height: 1.35;
+  }
+  .news-item:last-child { border-bottom: none; }
+  .news-item.passed { opacity: 0.45; }
+  .news-time-col { font-family: var(--mono); line-height: 1.25; }
+  .news-sq {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 2px;
+    margin-right: 4px;
+    vertical-align: 1px;
+  }
+  .sq-high { background: var(--red); }
+  .sq-med { background: var(--amber); }
+  .sq-hol { background: var(--accent); }
+
   /* Textarea / Notes */
   textarea.notes-box {
     width: 100%;
@@ -556,7 +634,7 @@
       <div class="brand-logo">TH</div>
       <div>
         <div class="brand-title">TH_Hibrido · Book de Trade Diário</div>
-        <div class="brand-sub" id="subHeaderInfo">The5ers High Stakes 2-Step · 19 Gráficos</div>
+        <div class="brand-sub" id="subHeaderInfo">The5ers High Stakes 2-Step · 17 Gráficos · 0,75% / 0,35%</div>
       </div>
     </div>
 
@@ -637,7 +715,7 @@
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-06T13:20:57-03:00"
+                 "lastUpdated":  "2026-12-06T18:17:15-03:00"
              },
     "calendarNews":  [
                          {
@@ -1575,7 +1653,7 @@
                   },
     "liveToday":  {
                       "date":  "2026-12-06",
-                      "generatedAt":  "2026-12-06T13:20:57-03:00",
+                      "generatedAt":  "2026-12-06T18:17:15-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1,
                       "trades":  [
@@ -1602,29 +1680,27 @@
   'use strict';
 
   const CHARTS = [
-    { id: 1,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
-    { id: 2,  symbol: 'AUDUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
-    { id: 3,  symbol: 'EURUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',          pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
-    { id: 4,  symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
-    { id: 5,  symbol: 'GBPJPY', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
-    { id: 6,  symbol: 'USDJPY', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',       pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
-    { id: 7,  symbol: 'NZDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
-    { id: 8,  symbol: 'EURUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
-    { id: 9,  symbol: 'AUDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
-    { id: 10, symbol: 'US30',   tf: 'M5', start: '04:00', end: '18:00', session: 'Londres + NY',  pp: true,  parcial: '75%', alvo: 'HTF', risco: '0,50% / 0,25%' },
-    { id: 11, symbol: 'SP500',  tf: 'M5', start: '04:00', end: '18:00', session: 'Londres + NY',  pp: true,  parcial: '75%', alvo: '5R',  risco: '0,50% / 0,25%' },
-    { id: 12, symbol: 'EURUSD', tf: 'M5', start: '10:00', end: '18:00', session: 'NY completo',   pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
-    { id: 13, symbol: 'NAS100', tf: 'M1', start: '10:00', end: '18:00', session: 'NY completo',   pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
-    { id: 14, symbol: 'NZDUSD', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
-    { id: 15, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
-    { id: 16, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '75%', alvo: '5R',  risco: '0,50% / 0,25%' },
-    { id: 17, symbol: 'EURUSD', tf: 'M1', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '75%', alvo: '5R',  risco: '0,50% / 0,25%' },
-    { id: 18, symbol: 'XAUUSD', tf: 'M1', start: '10:00', end: '13:00', session: 'NY manhã',      pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
-    { id: 19, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '13:00', session: 'NY manhã',      pp: false, parcial: '75%', alvo: 'HTF', risco: '0,50%' }
+    { id: 1,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
+    { id: 2,  symbol: 'AUDUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
+    { id: 3,  symbol: 'EURUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',          pp: false, parcial: '50%',       alvo: '3R',  risco: '0,75%' },
+    { id: 4,  symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
+    { id: 5,  symbol: 'GBPJPY', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: false, parcial: '50%',       alvo: '3R',  risco: '0,75%' },
+    { id: 6,  symbol: 'USDJPY', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',       pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
+    { id: 7,  symbol: 'NZDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '75%',       alvo: '5R',  risco: '0,75%' },
+    { id: 8,  symbol: 'EURUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '50%',       alvo: '3R',  risco: '0,75%' },
+    { id: 9,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '12:00', session: 'Lon + NY manhã',pp: true,  parcial: '75% (1R)',  alvo: 'HTF', risco: '0,75% / 0,35%' },
+    { id: 10, symbol: 'SP500',  tf: 'M5', start: '06:00', end: '12:00', session: 'Lon + NY manhã',pp: true,  parcial: '75%',       alvo: '5R',  risco: '0,75% / 0,35%' },
+    { id: 11, symbol: 'EURUSD', tf: 'M5', start: '10:00', end: '18:00', session: 'NY completo',   pp: false, parcial: '75% (1,5R)',alvo: '5R',  risco: '0,75%' },
+    { id: 12, symbol: 'NAS100', tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',      pp: false, parcial: '75% (1R)',  alvo: '5R',  risco: '0,75%' },
+    { id: 13, symbol: 'NAS100', tf: 'M1', start: '14:00', end: '18:00', session: 'NY tarde',      pp: false, parcial: '75% (1R)',  alvo: '5R',  risco: '0,75%' },
+    { id: 14, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',      pp: false, parcial: '75% (1R)',  alvo: 'HTF', risco: '0,75%' },
+    { id: 15, symbol: 'NZDUSD', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
+    { id: 16, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
+    { id: 17, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '75%',       alvo: '5R',  risco: '0,75% / 0,35%' }
   ];
 
   let DATA = window.TH_BOOK_DATA || {
-    meta: { accountName: 'The5ers High Stakes 2-Step', initialBalance: 2500, phase: 1, targetF1Pct: 8, targetF2Pct: 5, maxDdPct: 10, dailyStopPct: 1.0, mesaDailyDdPct: 5.0, minProfitDays: 3, minProfitDayPct: 0.5 },
+    meta: { accountName: 'The5ers High Stakes 2-Step', initialBalance: 2500, phase: 1, targetF1Pct: 8, targetF2Pct: 5, maxDdPct: 10, dailyStopPct: 1.5, mesaDailyDdPct: 5.0, minProfitDays: 3, minProfitDayPct: 0.5 },
     calendarNews: [],
     days: {}
   };
@@ -1764,6 +1840,7 @@
 
   let newsFilterMode = 'ALL'; // 'ALL' (High+Medium+Holiday) | 'HIGH' (High+Holiday)
   let showPastNews = false;
+  let newsMyAssetsOnly = true;
 
   function parseNewsBrt() {
     const nowMs = Date.now();
@@ -1771,10 +1848,33 @@
       const dt = new Date(ev.date);
       const ts = dt.getTime();
       const dStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(dt);
-      const tStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hour12: false }).format(dt);
+      const tStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(dt);
+      const nyStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(dt);
       const wStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', weekday: 'short' }).format(dt);
-      return { ...ev, ts, brtDate: dStr, brtTime: tStr, brtWeekday: wStr.replace('.', ''), passed: ts < nowMs };
+      return { ...ev, ts, brtDate: dStr, brtTime: tStr, nyTime: nyStr, brtWeekday: wStr.replace('.', ''), passed: ts < nowMs };
     }).sort((a, b) => a.ts - b.ts);
+  }
+
+  function getCurrencyAssetsMap() {
+    const map = {};
+    const add = (ccy, sym) => {
+      if (!map[ccy]) map[ccy] = new Set();
+      map[ccy].add(sym);
+    };
+    const syms = [...new Set(CHARTS.map(c => c.symbol))].sort();
+    syms.forEach(sym => {
+      if (sym.includes('USD') || sym === 'US30' || sym === 'SP500' || sym === 'NAS100' || sym === 'XAUUSD') add('USD', sym);
+      if (sym.includes('EUR') || sym === 'DAX40') add('EUR', sym);
+      if (sym.includes('GBP')) add('GBP', sym);
+      if (sym.includes('JPY')) add('JPY', sym);
+      if (sym.includes('AUD')) add('AUD', sym);
+      if (sym.includes('NZD')) add('NZD', sym);
+      if (sym.includes('CHF')) add('CHF', sym);
+      if (sym.includes('CAD')) add('CAD', sym);
+    });
+    const out = {};
+    Object.keys(map).forEach(k => { out[k] = [...map[k]].sort(); });
+    return out;
   }
 
   // ===== Dia atual (virada à meia-noite BRT), dados ao vivo e recarga automática =====
@@ -2920,26 +3020,6 @@
       return { symbol: sym, tfs, charts, windows: mergeSymbolWindows(charts) };
     });
 
-    const filtered = CHARTS.filter(c => {
-      if (gradeFilter === 'ACTIVE') return isChartActiveAt(c, minNow, brt);
-      if (gradeFilter === 'M1') return c.tf === 'M1';
-      if (gradeFilter === 'M5') return c.tf === 'M5';
-      if (gradeFilter === 'PP_YES') return c.pp;
-      if (gradeFilter === 'PP_NO') return !c.pp;
-      return true;
-    });
-
-    const grpBySymbol = {};
-    filtered.forEach(c => {
-      if (!grpBySymbol[c.symbol]) grpBySymbol[c.symbol] = [];
-      grpBySymbol[c.symbol].push(c);
-    });
-    const sessionOrder = s => { const m = toMin(s); return m >= 1260 ? m - 1440 : m; };
-    const groupedFiltered = Object.keys(grpBySymbol).sort().map(sym => ({
-      symbol: sym,
-      charts: grpBySymbol[sym].slice().sort((a, b) => a.tf.localeCompare(b.tf) || (sessionOrder(a.start) - sessionOrder(b.start)))
-    }));
-
     function mergedSegHtml(w, isAct) {
       const cls = `tl-seg ${isAct ? 'active-now' : ''}`;
       const tip = esc(w.charts.map(c => `${c.tf} ${c.session} ${c.start}–${c.end} (PP: ${c.pp ? 'Sim' : 'Não'}, ${c.parcial}/${c.alvo})`).join(' | '));
@@ -2984,167 +3064,144 @@
           `;
         }).join('')}
       </div>
-
-      <div class="card">
-        <div class="card-title"><span>Grade Completa · ${groupedFiltered.length} Ativo(s) (${filtered.length} gráficos <code>TH_Hibrido</code>)</span></div>
-        <div class="filter-row">
-          ${[
-            ['ALL', `Todos (${CHARTS.length})`],
-            ['ACTIVE', 'Ativos Agora'],
-            ['M1', 'Apenas M1'],
-            ['M5', 'Apenas M5'],
-            ['PP_YES', 'Ping Pong: Sim'],
-            ['PP_NO', 'Ping Pong: Não']
-          ].map(([k, lbl]) => `<button class="chip ${gradeFilter === k ? 'active' : ''}" data-gf="${k}">${lbl}</button>`).join('')}
-        </div>
-        <div class="table-wrap">
-          <table class="grade-table">
-            <thead>
-              <tr><th style="width:100px;">Ativo</th><th style="width:105px;">Status</th><th>Configurações (TF · Horário BRT · Sessão · PP · Parcial/Alvo · Risco)</th></tr>
-            </thead>
-            <tbody>
-              ${groupedFiltered.length ? groupedFiltered.map(row => {
-                const anyAct = row.charts.some(c => isChartActiveAt(c, minNow, brt));
-                const statusCls = anyAct ? 'badge-green' : 'badge-muted';
-                const statusTxt = weekend ? 'Fim de semana' : (anyAct ? 'ATIVO' : 'Espera');
-                return `
-                  <tr>
-                    <td><b>${row.symbol}</b></td>
-                    <td><span class="badge ${statusCls}">${statusTxt}</span></td>
-                    <td>
-                      <div class="grade-cfg-list">
-                        ${row.charts.map(c => {
-                          const cAct = isChartActiveAt(c, minNow, brt);
-                          return `
-                            <div class="grade-cfg-line">
-                              <span class="badge ${c.tf === 'M1' ? 'badge-purple' : 'badge-blue'}">${c.tf}</span>
-                              <span class="mono" style="${cAct ? 'color:var(--green); font-weight:700;' : ''}"><b>${c.start}–${c.end}</b></span>
-                              <span class="muted">${c.session}</span>
-                              <span class="badge ${c.pp ? 'badge-green' : 'badge-red'}">${c.pp ? 'PP Sim' : 'PP Não'}</span>
-                              <span class="mono">${c.parcial} / ${c.alvo}</span>
-                              <span class="mono muted">${c.risco}</span>
-                            </div>
-                          `;
-                        }).join('')}
-                      </div>
-                    </td>
-                  </tr>
-                `;
-              }).join('') : `<tr><td colspan="3" class="muted" style="text-align:center; padding:16px;">${weekend ? 'Nenhum gráfico ativo no momento (mercado fechado no final de semana).' : 'Nenhum gráfico encontrado para o filtro selecionado.'}</td></tr>`}
-            </tbody>
-          </table>
-        </div>
-      </div>
     `;
-
-    el.querySelectorAll('[data-gf]').forEach(b => {
-      b.addEventListener('click', () => { gradeFilter = b.dataset.gf; renderGrade(); });
-    });
   }
 
   // ==================== ABA 4: CALENDARIO & NOTICIAS ====================
   function renderNoticias() {
     const el = document.getElementById('tab-noticias');
     const all = parseNewsBrt();
+    const assetMap = getCurrencyAssetsMap();
+    const myCurrencies = new Set(Object.keys(assetMap));
+
     const visible = all.filter(n => {
       if (!showPastNews && n.passed) return false;
-      if (newsFilterMode === 'HIGH') return n.impact === 'High' || n.impact === 'Holiday';
+      if (newsFilterMode === 'HIGH' && n.impact !== 'High' && n.impact !== 'Holiday') return false;
+      if (newsMyAssetsOnly && !myCurrencies.has(n.country)) return false;
       return true;
     });
 
     const holidays = visible.filter(n => n.impact === 'Holiday');
 
-    // Agrupar por Dia (BRT) -> Horário (BRT)
-    const byDay = {};
-    visible.forEach(n => {
-      if (!byDay[n.brtDate]) byDay[n.brtDate] = { date: n.brtDate, weekday: n.brtWeekday, slots: {} };
-      if (!byDay[n.brtDate].slots[n.brtTime]) byDay[n.brtDate].slots[n.brtTime] = [];
-      byDay[n.brtDate].slots[n.brtTime].push(n);
+    // Semana Seg-Sex a partir da primeira noticia disponivel (ou currentToday)
+    const refIso = (all.length ? all[0].brtDate : currentToday);
+    const refDow = isoDayOfWeek(refIso);
+    const monOffset = refDow === 0 ? 1 : (refDow === 6 ? 2 : 1 - refDow);
+    const monIso = addDaysIso(refIso, monOffset);
+    const weekDates = [0, 1, 2, 3, 4].map(i => addDaysIso(monIso, i));
+    const extraDates = [...new Set(visible.map(n => n.brtDate))].filter(d => !weekDates.includes(d)).sort();
+    const allDates = weekDates.concat(extraDates).sort();
+
+    const ddmm = iso => `${iso.slice(8, 10)}/${iso.slice(5, 7)}`;
+    const dayNamesFull = ['Domingo', 'Segunda-Feira', 'Terça-Feira', 'Quarta-Feira', 'Quinta-Feira', 'Sexta-Feira', 'Sábado'];
+    const todayIso = todayBrtStr();
+
+    // Agrupar destaques (High + Holiday) por data/hora/moeda/impacto
+    const hlGroups = [];
+    const hlMap = {};
+    visible.filter(n => n.impact === 'High' || n.impact === 'Holiday').forEach(n => {
+      const k = `${n.brtDate}|${n.impact === 'Holiday' ? 'HOL' : n.brtTime}|${n.country}|${n.impact}`;
+      if (!hlMap[k]) {
+        hlMap[k] = { brtDate: n.brtDate, brtTime: n.brtTime, country: n.country, impact: n.impact, titles: [] };
+        hlGroups.push(hlMap[k]);
+      }
+      if (!hlMap[k].titles.includes(n.title)) hlMap[k].titles.push(n.title);
     });
-    const dayGroups = Object.values(byDay).sort((a, b) => a.date.localeCompare(b.date));
 
     el.innerHTML = `
-      ${holidays.length ? `
-        <div class="card" style="border-left:4px solid var(--amber); background:var(--amber-bg); margin-bottom:16px;">
-          <div class="card-title" style="margin-bottom:6px;">
-            <span class="warn">Alerta de Feriado(s) Bancário(s) na Semana</span>
-            <span class="badge badge-amber">Risco de liquidez / fechamento antecipado</span>
-          </div>
-          <p style="margin:0 0 8px 0;">Em dias de feriado nos principais mercados, evite operar fraco ou deixar posição presa aberta perto do fechamento antecipado:</p>
-          <ul class="clean">
-            ${holidays.map(h => `<li><b>${esc(h.brtDate)} (${esc(h.brtWeekday)})</b> · <b>${esc(h.country)}</b> — ${esc(h.title)}</li>`).join('')}
-          </ul>
+      <div style="margin-bottom:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;">
+          <h2 style="margin:0; font-size:17px;">Notícias da semana ${ddmm(weekDates[0])} a ${ddmm(weekDates[4])}</h2>
+          <span class="muted mono" style="font-size:11px;">Fonte Forex Factory (ff_cache.json) · Bloqueio TH_Ordens: ±5 min em High</span>
         </div>
-      ` : `
-        <div class="card" style="padding:12px 16px; border-left:4px solid var(--green); margin-bottom:16px;">
-          <span class="badge badge-green">Sem Feriados</span>
-          <span style="margin-left:8px;">Nenhum feriado bancário listado nas próximas sessões da semana no <code>ff_cache.json</code>.</span>
-        </div>
-      `}
-
-      <div class="card">
-        <div class="card-title">
-          <span>Próximas Notícias da Semana (Horário BRT · Agrupadas)</span>
-          <label style="display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:500; cursor:pointer;">
+        <div class="filter-row" style="margin-top:10px; margin-bottom:0; align-items:center;">
+          <button class="chip ${newsMyAssetsOnly ? 'active' : ''}" id="toggleMyAssets" type="button">
+            ${newsMyAssetsOnly ? 'Mostrando só as moedas dos meus ativos · Ver todas' : 'Mostrando todas as moedas · Só meus ativos'}
+          </button>
+          <button class="chip ${newsFilterMode === 'ALL' ? 'active' : ''}" data-nf="ALL" type="button">High + Medium + Feriados</button>
+          <button class="chip ${newsFilterMode === 'HIGH' ? 'active' : ''}" data-nf="HIGH" type="button">Apenas High + Feriados</button>
+          <label style="display:inline-flex; align-items:center; gap:6px; font-size:12px; color:var(--text-muted); cursor:pointer; margin-left:4px;">
             <input type="checkbox" id="togglePastNews" ${showPastNews ? 'checked' : ''}>
             Mostrar já passadas
           </label>
         </div>
+      </div>
 
-        <div class="filter-row">
-          <button class="chip ${newsFilterMode === 'ALL' ? 'active' : ''}" data-nf="ALL">Próximas (High + Medium + Feriados)</button>
-          <button class="chip ${newsFilterMode === 'HIGH' ? 'active' : ''}" data-nf="HIGH">Apenas High + Feriados</button>
+      ${hlGroups.length ? `
+        <div class="news-highlights-box">
+          <div class="news-box-label" style="color:var(--amber);">Destaques da Semana</div>
+          <ul class="clean" style="font-size:12.5px;">
+            ${hlGroups.map(h => {
+              const syms = (assetMap[h.country] || []).join(', ');
+              if (h.impact === 'Holiday') {
+                return `<li><b>Dia ${ddmm(h.brtDate)}</b> · feriado bancário <b>${esc(h.country)}</b> (${esc(h.titles.join(', '))}) · volume menor${syms ? ` · <span class="muted">${esc(syms)}</span>` : ''}</li>`;
+              }
+              return `<li><b>Dia ${ddmm(h.brtDate)}, ${esc(h.brtTime)} BRT</b> · <b>${esc(h.country)}</b> ${esc(h.titles.join(' + '))} (alto)${syms ? ` · <span class="muted">${esc(syms)}</span>` : ''}</li>`;
+            }).join('')}
+          </ul>
         </div>
+      ` : ''}
 
-        <p class="muted" style="font-size:12px; margin-top:0;">
-          Eventos já encerrados somem automaticamente. O <code>TH_Ordens</code> bloqueia novas entradas <b>5 min antes e 5 min depois</b> de notícias <b>High</b>.
-        </p>
+      <div class="news-holidays-box">
+        <div class="news-box-label" style="color:var(--accent);">Feriados da Semana · Volume Menor</div>
+        ${holidays.length ? `
+          <ul class="clean" style="font-size:12.5px; margin:0;">
+            ${holidays.map(h => {
+              const syms = (assetMap[h.country] || []).join(', ');
+              const dName = dayNamesFull[isoDayOfWeek(h.brtDate)] || h.brtWeekday;
+              return `<li><b>${esc(dName)}, ${ddmm(h.brtDate)}</b> · feriado bancário <b>${esc(h.country)}</b> (${esc(h.title)})${syms ? ` · <span class="muted">${esc(syms)}</span>` : ''}</li>`;
+            }).join('')}
+          </ul>
+        ` : `<div style="font-size:12.5px;">Sem feriados bancários nesta semana — liquidez normal.</div>`}
+      </div>
 
-        ${dayGroups.length ? dayGroups.map(dg => {
-          const times = Object.keys(dg.slots).sort();
+      <div class="news-week-grid">
+        ${allDates.map(iso => {
+          const items = visible.filter(n => n.brtDate === iso);
+          const highCount = items.filter(n => n.impact === 'High').length;
+          const hasHol = items.some(n => n.impact === 'Holiday');
+          const dName = dayNamesFull[isoDayOfWeek(iso)] || iso;
+          const colCls = `news-day-col${hasHol ? ' has-holiday' : ''}${iso === todayIso ? ' is-today' : ''}`;
           return `
-            <div style="margin-top:14px; border:1px solid var(--border); border-radius:10px; overflow:hidden;">
-              <div style="padding:8px 12px; background:var(--surface-2); border-bottom:1px solid var(--border); font-weight:700; display:flex; justify-content:space-between;">
-                <span>${esc(dg.date)} · <span style="text-transform:capitalize;">${esc(dg.weekday)}</span></span>
-                <span class="muted mono" style="font-size:11px;">${times.length} horário(s)</span>
+            <div class="${colCls}">
+              <div class="news-day-head">
+                <strong>${esc(dName)}, ${ddmm(iso)}</strong>
+                <span class="muted" style="font-size:10.5px; white-space:nowrap;">
+                  ${hasHol ? '<span style="color:var(--accent); font-weight:700;">feriado</span> · ' : ''}${items.length} ${items.length === 1 ? 'notícia' : 'notícias'}${highCount ? ` · ${highCount} alto` : ''}
+                </span>
               </div>
-              <div class="table-wrap">
-                <table>
-                  <thead><tr><th style="width:80px;">Hora BRT</th><th style="width:90px;">Moeda(s)</th><th style="width:95px;">Impacto</th><th>Evento(s) no mesmo horário</th></tr></thead>
-                  <tbody>
-                    ${times.map(tm => {
-                      const items = dg.slots[tm];
-                      const countries = [...new Set(items.map(i => i.country))].join(', ');
-                      const hasHol = items.some(i => i.impact === 'Holiday');
-                      const hasHigh = items.some(i => i.impact === 'High');
-                      const impBadge = hasHol ? '<span class="badge badge-amber">Feriado</span>' : (hasHigh ? '<span class="badge badge-red">High</span>' : '<span class="badge badge-amber">Medium</span>');
-                      const allPassed = items.every(i => i.passed);
-                      return `
-                        <tr style="${allPassed ? 'opacity:0.55;' : ''}">
-                          <td class="mono"><b>${esc(tm)}</b></td>
-                          <td><b>${esc(countries)}</b></td>
-                          <td>${impBadge}</td>
-                          <td>
-                            ${items.map(i => `
-                              <div style="margin-bottom:2px;">
-                                <span class="badge ${i.impact === 'High' ? 'badge-red' : 'badge-amber'}" style="font-size:10px; padding:1px 5px;">${esc(i.country)}</span>
-                                <b>${esc(i.title)}</b>
-                                ${i.forecast || i.previous ? `<span class="mono muted" style="font-size:11px;"> (Prev: ${esc(i.forecast || '-')} | Ant: ${esc(i.previous || '-')})</span>` : ''}
-                              </div>
-                            `).join('')}
-                          </td>
-                        </tr>
-                      `;
-                    }).join('')}
-                  </tbody>
-                </table>
-              </div>
+              ${items.length ? items.map(n => {
+                const isHol = n.impact === 'Holiday';
+                const isHigh = n.impact === 'High';
+                const sqCls = isHol ? 'sq-hol' : (isHigh ? 'sq-high' : 'sq-med');
+                const impTxt = isHol ? 'Feriado bancário · volume menor' : (isHigh ? 'Alto impacto' : 'Médio impacto');
+                const syms = (assetMap[n.country] || []).join(', ');
+                const projParts = [];
+                if (n.forecast) projParts.push(`proj. ${n.forecast}`);
+                if (n.previous) projParts.push(`ant. ${n.previous}`);
+                const metaLine = [impTxt, syms, projParts.join(' · ')].filter(Boolean).join(' · ');
+                return `
+                  <div class="news-item${n.passed ? ' passed' : ''}">
+                    <div class="news-time-col">
+                      ${isHol
+                        ? `<div style="font-weight:700; font-size:10.5px; color:var(--accent);">feriado</div><div class="muted" style="font-size:9.5px;">bancário</div>`
+                        : `<div style="font-weight:700;">${esc(n.brtTime)}</div><div class="muted" style="font-size:10px;">${esc(n.nyTime)} NY</div>`}
+                    </div>
+                    <div>
+                      <div><span class="news-sq ${sqCls}"></span><b>${esc(n.country)}</b> ${esc(n.title)}</div>
+                      <div class="muted" style="font-size:10.5px; margin-top:2px;">${esc(metaLine)}</div>
+                    </div>
+                  </div>
+                `;
+              }).join('') : `<div class="muted" style="padding:14px 11px; font-size:12px;">Sem notícias para o filtro.</div>`}
             </div>
           `;
-        }).join('') : '<p class="muted">Nenhuma notícia pendente para o filtro selecionado nesta semana.</p>'}
+        }).join('')}
       </div>
     `;
 
+    const myBtn = document.getElementById('toggleMyAssets');
+    if (myBtn) myBtn.addEventListener('click', () => { newsMyAssetsOnly = !newsMyAssetsOnly; renderNoticias(); });
     el.querySelectorAll('[data-nf]').forEach(b => {
       b.addEventListener('click', () => { newsFilterMode = b.dataset.nf; renderNoticias(); });
     });
