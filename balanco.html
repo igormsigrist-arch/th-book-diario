@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book de Trade · Balanço</title>
+<style>
+  :root { --bg:#f4f6f9; --surface:#fff; --surface-2:#f8fafc; --border:#e2e8f0; --text:#0f172a; --muted:#64748b; --accent:#2563eb; --green:#16a34a; --red:#dc2626; --amber:#d97706;
+          --mono: ui-monospace, Consolas, monospace; --sans: "Segoe UI", Roboto, sans-serif; }
+  [data-theme="dark"] { --bg:#0b1120; --surface:#111827; --surface-2:#1e293b; --border:#1f2937; --text:#f1f5f9; --muted:#94a3b8; --accent:#3b82f6; --green:#22c55e; --red:#ef4444; --amber:#f59e0b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:var(--sans); font-size:14px; }
+  main { max-width:1180px; margin:0 auto; padding:18px 16px 40px; }
+  h1 { font-size:20px; margin:0; }
+  a { color:var(--accent); }
+  .top { display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+  .filtros { display:flex; gap:10px; flex-wrap:wrap; margin:14px 0; }
+  select { background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:6px 10px; font:inherit; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; }
+  .kpi, .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px; }
+  .kpi small { color:var(--muted); display:block; }
+  .kpi b { font-size:20px; font-family:var(--mono); }
+  .card { margin-top:14px; }
+  .card h2 { font-size:15px; margin:0 0 10px; }
+  .wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { padding:6px 8px; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child, td.t, th.t { text-align:left; }
+  th { color:var(--muted); font-weight:600; }
+  td { font-family:var(--mono); }
+  td:first-child, td.t { font-family:var(--sans); }
+  .pos { color:var(--green); } .neg { color:var(--red); }
+  tr.pouco td:first-child::after { content:" *"; color:var(--amber); }
+  .nota { color:var(--muted); font-size:12.5px; margin:8px 0 0; }
+  .aviso { border-left:3px solid var(--amber); padding:8px 12px; background:var(--surface-2); border-radius:6px; margin-top:12px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Balanço por período</h1>
+    <div><a href="index.html">← Voltar ao Book</a> · <a href="registro/operacoes.csv">Planilha (CSV)</a></div>
+  </div>
+  <div class="nota" id="gerado"></div>
+  <div class="filtros">
+    <select id="fPeriodo" aria-label="Período"></select>
+    <select id="fTf" aria-label="Tempo gráfico"><option value="">M1 e M5</option><option value="M1">Só M1</option><option value="M5">Só M5</option></select>
+  </div>
+  <div id="conteudo"></div>
+</main>
+<script src="balanco.js"></script>
+<script>
+(function () {
+  document.documentElement.setAttribute('data-theme', localStorage.getItem('th_book_theme') || 'light');
+  const el = document.getElementById('conteudo');
+  const B = window.TH_BALANCO;
+  if (!B) { el.innerHTML = '<div class="card">Sem dados: rode o sync_book.ps1 para gerar o balanco.js.</div>'; return; }
+  const ops = [].concat(B.ops || []);
+  document.getElementById('gerado').textContent = 'Atualizado em ' + B.geradoEm.slice(0, 16).replace('T', ' ') + ' (BRT). Horários em BRT.';
+
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const num = (v, d = 2) => v == null || !isFinite(v) ? '—' : v.toFixed(d).replace('.', ',');
+  const sinal = (v, suf = '', d = 2) => v == null ? '—' : `<span class="${v > 0.004 ? 'pos' : v < -0.004 ? 'neg' : ''}">${v > 0.004 ? '+' : ''}${num(v, d)}${suf}</span>`;
+  const soma = (a, f) => a.reduce((s, x) => s + (Number(f(x)) || 0), 0);
+  const media = a => a.length ? soma(a, x => x) / a.length : null;
+
+  function partes(m) {
+    if (!m || m === '—') return { tipo: '—', idm: '—', poi: '—' };
+    const [esq, ...dir] = m.split(' · ');
+    const idm = /c\/ IDM/.test(esq) ? 'com IDM' : /s\/ IDM/.test(esq) ? 'sem IDM' : '—';
+    const interna = / int$/.test(esq);
+    const tipo = esq.replace(/\s*[cs]\/ IDM/, '').replace(/ int$/, '').replace(/^\s*→\s*/, '').trim();
+    return { tipo: tipo + (interna ? ' (interna)' : ''), idm, poi: dir.join(' · ') || '—' };
+  }
+  ops.forEach(o => Object.assign(o, partes(o.modelo)));
+
+  const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  const tri = d => d.slice(0, 4) + '-T' + Math.ceil(Number(d.slice(5, 7)) / 3);
+  const listaM = [...new Set(ops.map(o => o.data.slice(0, 7)))].sort().reverse();
+  const listaT = [...new Set(ops.map(o => tri(o.data)))].sort().reverse();
+  ops.forEach(o => { o.modelo = o.modelo || '—'; });
+  const sel = document.getElementById('fPeriodo');
+  sel.innerHTML = '<option value="">Todo o período</option>' +
+    '<optgroup label="Mês">' + listaM.map(m => `<option value="m:${m}">${meses[Number(m.slice(5)) - 1]}/${m.slice(0, 4)}</option>`).join('') + '</optgroup>' +
+    '<optgroup label="Trimestre">' + listaT.map(t => `<option value="t:${t}">${t.slice(6)}º tri ${t.slice(0, 4)}</option>`).join('') + '</optgroup>';
+
+  // custo estimado em R: spread / stop + comissao / risco (so quando o spread foi gravado)
+  const custoR = o => o.spreadPctStop == null ? null : o.spreadPctStop / 100 + (o.riscoUsd > 0 ? Math.abs(o.comUsd || 0) / o.riscoUsd : 0);
+
+  function resumo(a) {
+    const n = a.length, q = s => a.filter(o => o.status === s).length;
+    const ganho = soma(a.filter(o => o.liquidoUsd > 0), o => o.liquidoUsd), perda = -soma(a.filter(o => o.liquidoUsd < 0), o => o.liquidoUsd);
+    const custos = a.map(custoR).filter(v => v != null);
+    return { n, tp: q('TP'), be: q('BE'), stop: q('STOP'), outros: n - q('TP') - q('BE') - q('STOP'),
+      acerto: n ? 100 * q('TP') / n : null, pStop: n ? 100 * q('STOP') / n : null,
+      r: soma(a, o => o.r), rm: n ? soma(a, o => o.r) / n : null, usd: soma(a, o => o.liquidoUsd),
+      pf: perda > 0 ? ganho / perda : (ganho > 0 ? Infinity : null),
+      com: soma(a, o => o.comUsd), custo: media(custos), nCusto: custos.length };
+  }
+  const pf = v => v === Infinity ? '∞' : num(v);
+
+  function tabela(titulo, a, chave, nota) {
+    const g = {};
+    a.forEach(o => (g[chave(o)] = g[chave(o)] || []).push(o));
+    const linhas = Object.entries(g).map(([k, v]) => ({ k, ...resumo(v) })).sort((x, y) => y.r - x.r);
+    return `<div class="card"><h2>${titulo}</h2><div class="wrap"><table><thead><tr><th>Grupo</th><th>Trades</th><th>Alvo</th><th>BE</th><th>Stop</th><th>Outros</th><th>Acerto</th><th>% stops</th><th>R total</th><th>R médio</th><th>US$ líquido</th><th>PF</th><th>Comissão US$</th><th>Custo médio (R)</th></tr></thead><tbody>` +
+      linhas.map(l => `<tr class="${l.n < 20 ? 'pouco' : ''}"><td>${esc(l.k)}</td><td>${l.n}</td><td>${l.tp}</td><td>${l.be}</td><td>${l.stop}</td><td>${l.outros}</td><td>${num(l.acerto, 0)}%</td><td>${num(l.pStop, 0)}%</td><td>${sinal(l.r, 'R')}</td><td>${sinal(l.rm, 'R')}</td><td>${sinal(l.usd)}</td><td>${pf(l.pf)}</td><td>${num(l.com)}</td><td>${l.nCusto ? num(l.custo) + ' <small>(' + l.nCusto + ')</small>' : '—'}</td></tr>`).join('') +
+      `</tbody></table></div>${nota ? `<p class="nota">${nota}</p>` : ''}</div>`;
+  }
+
+  const categoria = o => o.classe === 'sem ordem' ? 'Sem ordem nem recusa' : o.classe === 'retirada' ? 'Limite retirada' :
+    /^custo/i.test(o.motivo || '') ? 'Recusada: custo' : /not[ií]cia/i.test(o.motivo || '') ? 'Recusada: notícia' :
+    /mercado já passou/i.test(o.motivo || '') ? 'Recusada: atraso' : 'Recusada: outro motivo';
+
+  function naoExecutadas(a) {
+    if (!a.length) return '';
+    const g = {};
+    a.forEach(o => (g[categoria(o)] = g[categoria(o)] || []).push(o));
+    return `<div class="card"><h2>Setups não executados (resultado teórico do desenho)</h2><div class="wrap"><table><thead><tr><th>Motivo</th><th>Setups</th><th>Ganhariam</th><th>Perderiam</th><th>Zero a zero</th><th>Sem desfecho</th><th>R teórico</th></tr></thead><tbody>` +
+      Object.entries(g).sort((x, y) => y[1].length - x[1].length).map(([k, v]) => {
+        const c = v.filter(o => o.rTeorico != null);
+        return `<tr><td>${esc(k)}</td><td>${v.length}</td><td>${c.filter(o => o.rTeorico > 0.05).length}</td><td>${c.filter(o => o.rTeorico < -0.05).length}</td><td>${c.filter(o => Math.abs(o.rTeorico) <= 0.05).length}</td><td>${v.length - c.length}</td><td>${c.length ? sinal(soma(c, o => o.rTeorico), 'R') : '—'}</td></tr>`;
+      }).join('') + '</tbody></table></div><p class="nota">O resultado teórico não desconta spread nem comissão e não entra nos totais acima.</p></div>';
+  }
+
+  function lista(a) {
+    return `<div class="card"><h2>Operações do período</h2><div class="wrap"><table><thead><tr><th>Data</th><th class="t">Ativo</th><th class="t">Tipo</th><th class="t">Direção</th><th class="t">Modelo</th><th class="t">Resultado</th><th>R</th><th>US$</th><th>Spread % stop</th></tr></thead><tbody>` +
+      a.slice().reverse().map(o => `<tr><td>${o.data.slice(8)}/${o.data.slice(5, 7)} ${o.hora}</td><td class="t">${esc(o.ativo)} ${esc(o.tf)}</td><td class="t">${esc(o.classe)}</td><td class="t">${esc(o.dir)}</td>` +
+        `<td class="t" title="${esc('Origem do modelo: ' + (o.modeloFonte || '—'))}">${esc(o.modelo)}${o.modeloFonte && o.modeloFonte !== 'robô' && o.modeloFonte !== '—' ? ' <small>(print)</small>' : ''}</td>` +
+        `<td class="t">${esc(o.classe === 'trade' || o.classe === 'pendente' ? o.status : (o.motivo || o.status))}</td><td>${o.classe === 'trade' ? sinal(o.r, 'R') : o.rTeorico != null ? '<small>teór. ' + num(o.rTeorico) + 'R</small>' : '—'}</td><td>${o.classe === 'trade' ? sinal(o.liquidoUsd) : '—'}</td><td>${o.spreadPctStop == null ? '—' : num(o.spreadPctStop, 1) + '%'}</td></tr>`).join('') +
+      '</tbody></table></div></div>';
+  }
+
+  function projecaoFollowup(t, x) {
+    const dias = new Set(t.map(o => o.data)).size;
+    const tradesDia = dias ? t.length / dias : 0;
+    const rDia = dias ? x.r / dias : 0;
+    const usdDia = dias ? x.usd / dias : 0;
+    const proj21R = rDia * 21;
+    const proj21Usd = usdDia * 21;
+    const g = {};
+    t.forEach(o => { const k = `${o.ativo} ${o.tf}`; (g[k] = g[k] || []).push(o); });
+    const grupos = Object.entries(g).map(([k, v]) => ({ k, ...resumo(v) }));
+    const revisar = grupos.filter(l => l.n >= 20 && l.r < 0).sort((a, b) => a.r - b.r);
+    const destaques = grupos.filter(l => l.n >= 10 && l.r > 0).sort((a, b) => b.r - a.r).slice(0, 3);
+    const diag = revisar.length
+      ? `<p class="nota"><b>Revisar / possível desligamento (&ge;20 trades e R negativo):</b> ${revisar.map(l => `${esc(l.k)} (${l.n} trades, ${num(l.r)}R)`).join('; ')}.</p>`
+      : `<p class="nota">Amostra em formação (nenhum ativo/TF atingiu 20 trades negativos neste filtro) — manter monitoramento sem desligar ainda.${destaques.length ? ` <b>Destaques (&ge;10 trades):</b> ${destaques.map(l => `${esc(l.k)} (+${num(l.r)}R)`).join(', ')}.` : ''}</p>`;
+    return `<div class="card"><h2>Projeção &amp; Diagnóstico para Follow-up Mensal</h2>` +
+      `<div class="kpis">` +
+      `<div class="kpi"><small>Pregões com trade</small><b>${dias}</b></div>` +
+      `<div class="kpi"><small>Ritmo (trades/dia)</small><b>${num(tradesDia, 1)}</b></div>` +
+      `<div class="kpi"><small>Projeção 21 pregões (R)</small><b>${sinal(proj21R, 'R')}</b></div>` +
+      `<div class="kpi"><small>Projeção 21 pregões (US$)</small><b>${sinal(proj21Usd)}</b></div>` +
+      `<div class="kpi"><small>Referência P3b</small><b class="pos">+2,95%/mês</b></div>` +
+      `</div>${diag}</div>`;
+  }
+
+  function desenha() {
+    const p = sel.value, tf = document.getElementById('fTf').value;
+    const a = ops.filter(o => (!tf || o.tf === tf) && (!p || (p[0] === 'm' ? o.data.startsWith(p.slice(2)) : tri(o.data) === p.slice(2))));
+    const t = a.filter(o => o.classe === 'trade' && o.status !== 'ABERTA');
+    const x = resumo(t);
+    const semModelo = t.filter(o => o.modelo === '—').length;
+    const kpi = (r, v) => `<div class="kpi"><small>${r}</small><b>${v}</b></div>`;
+    el.innerHTML = '<div class="kpis">' + kpi('Trades fechados', x.n) + kpi('Acerto', num(x.acerto, 0) + '%') + kpi('% de stops', num(x.pStop, 0) + '%') +
+      kpi('R total', sinal(x.r, 'R')) + kpi('R médio', sinal(x.rm, 'R')) + kpi('US$ líquido', sinal(x.usd)) + kpi('Profit factor', pf(x.pf)) + '</div>' +
+      `<div class="aviso">Grupos marcados com * têm menos de 20 trades: ainda não dá para concluir nada sobre eles.${semModelo ? ` ${semModelo} de ${x.n} trades não têm modelo registrado.` : ''}</div>` +
+      projecaoFollowup(t, x) +
+      (t.length ? tabela('Por ativo', t, o => o.ativo) + tabela('Por tempo gráfico', t, o => o.tf) +
+        tabela('Por modelo', t, o => o.tipo) + tabela('Por IDM', t, o => o.idm) + tabela('Por POI', t, o => o.poi) +
+        tabela('Por ativo, tempo gráfico e modelo', t, o => `${o.ativo} ${o.tf} · ${o.tipo}`,
+          'Acerto = alvo ÷ trades. R e US$ já líquidos de comissão (o spread está embutido nos preços). Custo médio (R) = spread no envio ÷ stop + comissão ÷ risco; entre parênteses, quantos trades têm spread gravado.')
+        : '<div class="card">Nenhum trade fechado neste filtro.</div>') +
+      naoExecutadas(a.filter(o => o.classe !== 'trade' && o.classe !== 'pendente')) + lista(a);
+  }
+  sel.addEventListener('change', desenha);
+  document.getElementById('fTf').addEventListener('change', desenha);
+  desenha();
+})();
+</script>
+</body>
+</html>

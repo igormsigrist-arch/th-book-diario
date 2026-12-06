@@ -1,0 +1,972 @@
+// Gerado automaticamente por sync_book.ps1 em 2026-12-06T13:20:57-03:00
+window.TH_BOOK_DATA = {
+    "meta":  {
+                 "accountName":  "The5ers High Stakes 2-Step",
+                 "initialBalance":  2500,
+                 "phase":  1,
+                 "targetF1Pct":  8.0,
+                 "targetF2Pct":  5.0,
+                 "maxDdPct":  10.0,
+                 "dailyStopPct":  1.0,
+                 "mesaDailyDdPct":  5.0,
+                 "minProfitDays":  3,
+                 "minProfitDayPct":  0.5,
+                 "lastUpdated":  "2026-12-06T13:20:57-03:00"
+             },
+    "calendarNews":  [
+                         {
+                             "title":  "BOE Gov Bailey Speaks",
+                             "country":  "GBP",
+                             "date":  "2026-12-07T04:15:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "ECB President-Designate Hernandez de Cos Speaks",
+                             "country":  "EUR",
+                             "date":  "2026-12-07T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Cash Rate",
+                             "country":  "AUD",
+                             "date":  "2026-12-07T22:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "4.85%",
+                             "previous":  "4.85%"
+                         },
+                         {
+                             "title":  "RBA Rate Statement",
+                             "country":  "AUD",
+                             "date":  "2026-12-07T22:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "RBA Press Conference",
+                             "country":  "AUD",
+                             "date":  "2026-12-07T23:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Italian Bank Holiday",
+                             "country":  "EUR",
+                             "date":  "2026-12-08T02:03:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Official Cash Rate",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T20:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "3.00%",
+                             "previous":  "2.75%"
+                         },
+                         {
+                             "title":  "RBNZ Monetary Policy Statement",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T20:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "RBNZ Rate Statement",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T20:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "RBNZ Press Conference",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T21:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "ECB President Lagarde Speaks",
+                             "country":  "EUR",
+                             "date":  "2026-12-09T04:10:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "BOC Rate Statement",
+                             "country":  "CAD",
+                             "date":  "2026-12-09T09:45:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Overnight Rate",
+                             "country":  "CAD",
+                             "date":  "2026-12-09T09:45:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "2.75%",
+                             "previous":  "2.50%"
+                         },
+                         {
+                             "title":  "BOC Press Conference",
+                             "country":  "CAD",
+                             "date":  "2026-12-09T10:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Federal Funds Rate",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "4.25%",
+                             "previous":  "4.00%"
+                         },
+                         {
+                             "title":  "FOMC Economic Projections",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "FOMC Statement",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "FOMC Press Conference",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "SNB Monetary Policy Assessment",
+                             "country":  "CHF",
+                             "date":  "2026-12-10T03:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "SNB Policy Rate",
+                             "country":  "CHF",
+                             "date":  "2026-12-10T03:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.00%",
+                             "previous":  "0.00%"
+                         },
+                         {
+                             "title":  "SNB Press Conference",
+                             "country":  "CHF",
+                             "date":  "2026-12-10T04:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Core CPI m/m",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.2%",
+                             "previous":  "0.3%"
+                         },
+                         {
+                             "title":  "Core CPI y/y",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "2.9%",
+                             "previous":  "2.6%"
+                         },
+                         {
+                             "title":  "CPI m/m",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "-0.1%",
+                             "previous":  "0.4%"
+                         },
+                         {
+                             "title":  "CPI y/y",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "3.7%",
+                             "previous":  "3.7%"
+                         },
+                         {
+                             "title":  "GDP m/m",
+                             "country":  "GBP",
+                             "date":  "2026-12-11T02:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.1%",
+                             "previous":  "0.2%"
+                         },
+                         {
+                             "title":  "FOMC Member Waller Speaks",
+                             "country":  "USD",
+                             "date":  "2026-12-11T14:00:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         }
+                     ],
+    "days":  {
+                 "2026-12-02":  {
+                                    "date":  "2026-12-02",
+                                    "balance":  2440.13,
+                                    "pnlUsd":  -18.68,
+                                    "pnlPct":  -0.76,
+                                    "pnlR":  -2.11,
+                                    "stopDiaHit":  false,
+                                    "stopDiaLimitPct":  2.0,
+                                    "blockedCost":  2,
+                                    "blockedNews":  0,
+                                    "noteStopLimit":  "Stop diário de -1,0% aplicado no perfil TH_Hibrido após o fechamento do pregão de 02/12.",
+                                    "macroSummary":  [
+                                                         "DXY (Índice Dólar): Manteve força perto das máximas de ~21 meses (região de 104,70), sustentado por dados americanos firmes e rendimento dos Treasuries de 10 anos acima de 5,07%.",
+                                                         "US30 (+0,59% no MT5): Liderou os ganhos entre os índices americanos (~51.295), puxado por rotação para blue chips defensivas (saúde/industriais).",
+                                                         "SP500 (-0,06%): Sessão praticamente lateral/mista (~7.401).",
+                                                         "NAS100 (-0,32% no MT5): Pressionado por realização no setor de tecnologia e semicondutores (Nvidia recuou ~3% com notícias regulatórias), gerando comportamento mais errático e pavios agressivos no M1.",
+                                                         "XAUUSD (+1,03%): Forte volatilidade intradiária — testou abaixo de US$ 3.600 na Ásia/Europa antes de recuperar forte acima de 3.642 com busca por proteção.",
+                                                         "EURUSD (-0,20%): Pressionado pela força do DXY e divergência macro EUA × Zona do Euro, trabalhando em tendência de baixa até a região de 1.0835."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "AUD — GDP q/q (High Impact, noite anterior 19:30 EST)",
+                                                       "CHF — CPI m/m (High Impact, 02:30 EST / 04:30 BRT, prev. -0,2% vs ant. 0,2%)",
+                                                       "EUR — Discursos de Christine Lagarde (03:40 EST / 05:40 BRT) e Taxa de Desemprego Zona do Euro (6,5%)",
+                                                       "USD — ADP Non-Farm Employment Change (08:15 EST / 10:15 BRT, prev. 80K vs ant. 86K) e Crude Oil Inventories (10:30 EST / 12:30 BRT)"
+                                                   ],
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-02-01",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "HTF",
+                                                       "openTime":  "16:35:00",
+                                                       "closeTime":  "16:35:10",
+                                                       "duration":  "10s",
+                                                       "lots":  0.47,
+                                                       "riskUsd":  12.13,
+                                                       "entryPlan":  "27.349,99",
+                                                       "slPlan":  "27.326,46",
+                                                       "tpPlan":  "27.467,63",
+                                                       "entryReal":  "27.351,26",
+                                                       "exitReal":  "27.325,39",
+                                                       "slippage":  "+1,27 pts",
+                                                       "pnlUsd":  -12.16,
+                                                       "pnlR":  -1.00,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Violino rápido de 10 segundos logo após a abertura, típico da volatilidade de NAS100 M1 em dia de pressão negativa no setor tech (pré-ajuste para InpPingPong=false).",
+                                                       "prints":  [
+
+                                                                  ]
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-02-02",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "HTF",
+                                                       "openTime":  "18:04:00",
+                                                       "closeTime":  "18:10:14",
+                                                       "duration":  "6m 14s",
+                                                       "lots":  0.13,
+                                                       "riskUsd":  5.87,
+                                                       "entryPlan":  "27.342,11",
+                                                       "slPlan":  "27.386,85",
+                                                       "tpPlan":  "27.118,39",
+                                                       "entryReal":  "27.339,11",
+                                                       "exitReal":  "27.389,29",
+                                                       "slippage":  "-3,00 pts",
+                                                       "pnlUsd":  -6.52,
+                                                       "pnlR":  -1.11,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Stop curto no desenho com diferença entre execução (27.339,11) e saída a mercado pelo desenho (27.389,29), elevando a perda efetiva para -1,11R sobre o risco planejado.",
+                                                       "prints":  [
+
+                                                                  ]
+                                                   }
+                                               ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "16:30:00",
+                                                               "symbol":  "NAS100",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Custo 13,4% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "Alvo (+5,01R)",
+                                                               "verdict":  "missed"
+                                                           },
+                                                           {
+                                                               "time":  "13:31 / 13:35",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra limite",
+                                                               "reason":  "Custo 15,7%–17,6% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved"
+                                                           }
+                                                       ],
+                                    "positives":  [
+                                                      "Proteção de custo (InpCustoMaxBloq = 10%) evitou entrada ruim em NZDUSD M1 (-1,00R poupado).",
+                                                      "Gestão de risco preservada: dia fechou em -0,76% (-US$ 18,68), abaixo do limite diário.",
+                                                      "Perfil TH_Hibrido atualizado no fechamento com Stop Diário -1,0%, US30 M5 restaurado e InpPingPong=false em EURUSD M5, NAS100 M1 e NZDUSD M1."
+                                                  ],
+                                    "negatives":  [
+                                                      "NAS100 M1 ainda operou em modo bidirecional antes da troca de perfil no fim do dia.",
+                                                      "Slippage/custo de saída no Trade 2 custou ~0,11R extras (-US$ 6,52 para risco de US$ 5,87).",
+                                                      "Prints automáticos (TH_Ordens v2.13) implantados após os trades do dia — passam a valer a partir de 03/12."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Confirmar botão \u0027Automático: LIGADO\u0027 nos gráficos do MT5 antes da próxima sessão.",
+                                                      "Acompanhar NAS100 M1 com InpPingPong=false nos próximos pregões.",
+                                                      "Atenção ao NFP + Taxa de Desemprego USD na sexta-feira (04/12, 10:30 BRT)."
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-03",
+                                                           "holidayAlert":  "Sem feriados bancários nos principais mercados (USD, EUR, GBP, JPY, AUD, NZD) em 03/12 e 04/12 — liquidez normal.",
+                                                           "summary":  [
+                                                                           "Sessão de quinta-feira (03/12) sem eventos Tier-1 (High) diretos nos EUA, mas com ISM Services PMI (12:00 BRT, Medium) e discurso de Christine Lagarde (06:00 BRT, Medium).",
+                                                                           "Volatilidade esperada: mercado tende a ficar mais contido/seletivo à tarde em preparação para o NFP de sexta-feira (04/12, 10:30 BRT). Atenção especial a EURUSD/EURJPY/DAX40 às 06:00 BRT e US30/NAS100/SP500/XAUUSD às 12:00 BRT.",
+                                                                           "Alerta para sexta (04/12): combo de alto impacto USD (NFP + Taxa de Desemprego + Salários) às 10:30 BRT — filtro de notícias do TH_Ordens atuará ±5 min."
+                                                                       ]
+                                                       }
+                                },
+                 "2026-12-03":  {
+                                    "date":  "2026-12-03",
+                                    "stopDiaLimitPct":  1.0,
+                                    "noteStopLimit":  "Dia montado em 03/12 por volta das 21h BRT a partir dos CSVs do TH_Ordens, do diário do MT5 e dos prints. Horários em BRT.",
+                                    "macroSummary":  [
+                                                         "Valores aproximados, de busca na web: S\u0026P 500 perto de 7.406 (+0,3%) depois de mínima perto de 7.306; Dow 51.156,87 (-0,20%); Nasdaq Composite 24.773,02 (+0,34%).",
+                                                         "Dólar mais forte: DXY perto de 105,05 (+0,2%); EURUSD perto de 1,082 (mínima de 20 meses); USDJPY estável perto de 160,9.",
+                                                         "Ouro subiu cerca de 2% a 3% (as fontes divergem, perto de US$ 3.740 a 3.756), em meio a uma notícia de segurança de criptografia que derrubou as criptomoedas."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "EUR — Discurso de Christine Lagarde (BCE), 06:00 BRT (Medium)",
+                                                       "USD — ISM Services PMI, 12:00 BRT (Medium, prev. 54,6 vs ant. 54,5)"
+                                                   ],
+                                    "positives":  [
+                                                      "Dia positivo: +US$ 20,07 (+0,82%, +1,11R), acima do mínimo de 0,5% para contar como dia lucrativo.",
+                                                      "O resultado fechado do dia não ficou negativo em nenhum momento; o stop diário de -1,0% ficou longe.",
+                                                      "NAS100 M1: parcial, BE e alvo executados em sequência (+1,89R).",
+                                                      "Filtro de custo evitou um stop em AUDUSD M1."
+                                                  ],
+                                    "negatives":  [
+                                                      "EURUSD M5 operou com alvo menor que o stop (+0,33R para 1R de risco).",
+                                                      "EURJPY M5: único stop, -1,12R (saída 1 pip além do desenho, mais comissão).",
+                                                      "NAS100 M1 das 12:06 não entrou por atraso (+0,71R no desenho).",
+                                                      "O download do Forex Factory falhou com HTTP 429 (10:21, 10:25 e 12:36); o TH_Ordens usou o calendário do MT5.",
+                                                      "Às 11:57 o painel mostrava \u0027sem o Visual atualizado: só stop e alvo da corretora\u0027 em NAS100 e EURUSD."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Sexta 04/12: NFP às 10:30 BRT. Conferir o botão de notícias vermelhas ligado em todos os gráficos antes disso.",
+                                                      "Conferir nos gráficos se o Visual 1.11 e o Ordens 2.16 estão carregados."
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-04",
+                                                           "holidayAlert":  "Sem feriado no calendário de 04/12; atenção ao NFP e ao fim de semana.",
+                                                           "summary":  [
+                                                                           "10:30 BRT, alto impacto USD: Non-Farm Payrolls (prev. 92K vs ant. 165K), desemprego (4,1% vs 4,1%) e salário médio (0,3% vs 0,4%).",
+                                                                           "10:30 BRT, alto impacto CAD: variação de emprego (19,2K vs -4,7K) e desemprego (6,7% vs 6,7%).",
+                                                                           "12:00 BRT, médio impacto USD: confiança e expectativas de inflação de Michigan (53,4 vs 51,0; ant. 4,3%).",
+                                                                           "Volatilidade esperada alta em todos os pares de USD, índices e ouro a partir das 10:30; sexta-feira, evitar carregar posição para o fim de semana."
+                                                                       ]
+                                                       },
+                                    "balance":  2460.2,
+                                    "pnlUsd":  20.07,
+                                    "pnlPct":  0.82,
+                                    "pnlR":  1.11,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  4,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-03-01",
+                                                       "symbol":  "EURUSD",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "Limite (curto/PP)",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "10:20:04",
+                                                       "closeTime":  "10:45:24",
+                                                       "duration":  "25m 20s",
+                                                       "lots":  0.09,
+                                                       "riskUsd":  5.94,
+                                                       "entryPlan":  "1.08168",
+                                                       "slPlan":  "1.08106",
+                                                       "tpPlan":  "1.08355",
+                                                       "entryReal":  "1.08167",
+                                                       "exitReal":  "1.08172",
+                                                       "slippage":  "-0,1 pip (a favor)",
+                                                       "pnlUsd":  0.09,
+                                                       "pnlR":  0.02,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Ordem limite enviada às 10:01 e executada às 10:20. Stop levado ao BE às 10:26; o preço voltou e saiu no BE (bruto +0,45, comissão -0,36).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/102004_EURUSD_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-03/102601_EURUSD_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/104525_EURUSD_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "comUsd":  -0.36,
+                                                       "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "reproduzido no Strategy Tester da The5ers (05/12)",
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-02",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "Cont c/ IDM · M15 IFC (fundo)",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:26:00",
+                                                       "closeTime":  "11:57:14",
+                                                       "duration":  "31m 14s",
+                                                       "lots":  0.26,
+                                                       "riskUsd":  12.05,
+                                                       "entryPlan":  "27.254,77",
+                                                       "slPlan":  "27.210,38",
+                                                       "tpPlan":  "27.476,70",
+                                                       "entryReal":  "27.258,97",
+                                                       "exitReal":  "27.476,82",
+                                                       "slippage":  "+4,20 pts (contra)",
+                                                       "pnlUsd":  22.75,
+                                                       "pnlR":  1.89,
+                                                       "status":  "TP",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "analysis":  "Entrada a mercado a favor do M15. Parcial de 0,19 lote em 27.298,42 (+7,50) às 11:30, BE às 11:38 e os 0,07 restantes no alvo (+15,25). Melhor trade do dia.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/112601_NAS100_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "PARCIAL",
+                                                                          "path":  "prints/2026-12-03/113002_NAS100_M1_PARCIAL.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-03/113838_NAS100_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/115714_NAS100_M1_SAIDA_TP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · M15 IFC (fundo)",
+                                                       "modeloFonte":  "print 115714_NAS100_M1_SAIDA_TP (tirado na saída)",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-03",
+                                                       "symbol":  "EURUSD",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Cont c/ IDM · H1 IDM",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:55:01",
+                                                       "closeTime":  "11:57:45",
+                                                       "duration":  "2m 44s",
+                                                       "lots":  0.15,
+                                                       "riskUsd":  12.15,
+                                                       "entryPlan":  "1.08135",
+                                                       "slPlan":  "1.08213",
+                                                       "tpPlan":  "1.08110",
+                                                       "entryReal":  "1.08138",
+                                                       "exitReal":  "1.08107",
+                                                       "slippage":  "+0,3 pip (a favor)",
+                                                       "pnlUsd":  4.05,
+                                                       "pnlR":  0.33,
+                                                       "status":  "TP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Bateu o alvo em menos de 3 minutos, mas o alvo era bem mais curto que o stop (cerca de 3 pips contra 8): ganhou só 0,33R com risco de 1R. A regra \u0027só arma com alvo mais longe que o stop\u0027 foi gravada no repositório às 15:57 de hoje.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/115501_EURUSD_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/115747_EURUSD_M5_SAIDA_TP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · H1 IDM",
+                                                       "modeloFonte":  "print 115747_EURUSD_M5_SAIDA_TP (tirado na saída)",
+                                                       "comUsd":  -0.6,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-04",
+                                                       "symbol":  "EURJPY",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "PP CHoCH c/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:47:20",
+                                                       "closeTime":  "12:58:39",
+                                                       "duration":  "11m 19s",
+                                                       "lots":  0.12,
+                                                       "riskUsd":  6.01,
+                                                       "entryPlan":  "173.874",
+                                                       "slPlan":  "173.948",
+                                                       "tpPlan":  "173.652",
+                                                       "entryReal":  "173.874",
+                                                       "exitReal":  "173.958",
+                                                       "slippage":  "0 na entrada; saída 1 pip além do stop do desenho",
+                                                       "pnlUsd":  -6.75,
+                                                       "pnlR":  -1.12,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Venda de Ping Pong contra a alta forte desde o fundo; o preço seguiu subindo e passou o stop. Bruto -6,27 e comissão -0,48.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/124720_EURJPY_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/125840_EURJPY_M5_SAIDA_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "print 124720_EURJPY_M5_ABERTA_VENDA",
+                                                       "comUsd":  -0.48,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-05",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "CHoCH → SCOB c/ IDM · Ásia H",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "17:45:01",
+                                                       "closeTime":  "17:52:07",
+                                                       "duration":  "7m 06s",
+                                                       "lots":  1.86,
+                                                       "riskUsd":  12.24,
+                                                       "entryPlan":  "7398.27",
+                                                       "slPlan":  "7405.10",
+                                                       "tpPlan":  "7364.14",
+                                                       "entryReal":  "7398.27",
+                                                       "exitReal":  "7398.31",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  -0.07,
+                                                       "pnlR":  -0.01,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Venda depois do CHoCH na máxima da Ásia. BE às 17:50 e saída no zero a zero dois minutos depois.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/174501_SP500_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-03/175001_SP500_M5_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/175208_SP500_M5_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "CHoCH → SCOB c/ IDM · Ásia H",
+                                                       "modeloFonte":  "print 175001_SP500_M5_BE",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   }
+                                               ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "00:56",
+                                                               "symbol":  "AUDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Custo acima do máx 10,0% (12% a 26%)",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "04:45",
+                                                               "symbol":  "USDJPY",
+                                                               "tf":  "M5",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Custo 13,4% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "BE (0,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "07:58",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "Custo 27% a 32% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "BE (0,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "12:06",
+                                                               "symbol":  "NAS100",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Entrada a mercado já tinha passado (candle fechado há mais de 60 s)",
+                                                               "theoreticalOutcome":  "BE após a parcial (+0,71R)",
+                                                               "verdict":  "missed",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "22:01",
+                                                               "symbol":  "AUDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 19.0% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Em andamento",
+                                                               "verdict":  "pending",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           }
+                                                       ]
+                                },
+                 "2026-12-04":  {
+                                    "date":  "2026-12-04",
+                                    "stopDiaLimitPct":  1.0,
+                                    "noteStopLimit":  "Fechamento completo de 04/12 (BRT). Todas as 4 operações ocorreram em SP500 M1 entre 12:26 e 13:09 BRT (gráfico alternado temporariamente de M5 para M1 às 12:13 e devolvido a M5 às 13:00).",
+                                    "macroSummary":  [
+                                                         "NFP (10:30 BRT) surpreendeu com contração de -6K vagas (vs +90K/+92K esperado; out. revisado de 165K para 144K) e desemprego em 4,0% (vs 4,1%).",
+                                                         "Índices EUA fecharam em forte queda: SP500 -1,50% (7.297,07), Nasdaq Composite -2,37% (24.186,78, pressão em IA/OpenAI) e Dow/US30 -0,77% (50.760,79).",
+                                                         "XAUUSD reverteu a queda da manhã (-2,2%/-2,6%) após o payroll fraco e avançou ~1,4% para a região de US$ 3.766,92/oz em NY.",
+                                                         "USDJPY seguiu consolidado acima de 160,00 sob risco de intervenção; EURUSD e GBPUSD aliviaram das mínimas intradiárias com a acomodação do DXY."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "USD — Non-Farm Employment Change (10:30 BRT, High): -6K real vs prev. 92K (ant. rev. 144K)",
+                                                       "USD — Unemployment Rate (10:30 BRT, High): 4,0% real vs prev. 4,1% · Average Hourly Earnings m/m (prev. 0,3%)",
+                                                       "CAD — Employment Change (10:30 BRT, High, prev. 19,2K) e Unemployment Rate (prev. 6,7%)",
+                                                       "USD — Prelim UoM Consumer Sentiment (12:00 BRT, Medium, prev. 53,4 vs ant. 51,0)"
+                                                   ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-07",
+                                                           "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados na segunda-feira 07/12 em USD, EUR, GBP, JPY, AUD e NZD — liquidez normal. (Nota: terça 08/12 tem feriado bancário da Imaculada Conceição em parte da Europa, com bolsas abertas).",
+                                                           "summary":  [
+                                                                           "DXY abre a semana perto de 105,00 (yields ~5% e +25 bps precificado no Fed em 09/12), com possível acomodação pós-NFP entre 104,50 e 105,30.",
+                                                                           "Gatilhos de segunda (Forex Factory): discurso de Andrew Bailey (BoE, GBP High), German Factory Orders + PIB Q3 final/Emprego Zona do Euro + Sentix (EUR Medium) e dados do Japão (Earnings, Household Spending, Final Q3 GDP).",
+                                                                           "Trades da sessão Ásia de domingo (\u003e= 21:00 BRT) já contabilizam no pregão de segunda-feira (2026-12-07)."
+                                                                       ]
+                                                       },
+                                    "positives":  [
+                                                      "Conta 100% protegida durante o NFP das 10:30 BRT, com retirada preventiva da compra limite em USDJPY M5 às 09:59 BRT.",
+                                                      "Gestão de breakeven eficiente nos 3 primeiros trades em SP500 M1 contra o viés baixista (M15/D), encerrando o dia positivo (+US$ 0,21)."
+                                                  ],
+                                    "negatives":  [
+                                                      "SP500 operado em M1 fora da grade padrão (M5) entre 12:13 e 13:00 BRT, com devolução a M5 às 13:00 causando saída fora do programa no Trade #4.",
+                                                      "Slippage consistente de +0,86 a +1,11 pts nas entradas a mercado do SP500 M1.",
+                                                      "Avisos recorrentes de CTrade::OrderSend: cancel [invalid request] após entradas a mercado e objetos não liberados no OnDeinit do TH_SMC_Visual."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Evitar alterar timeframe com posição aberta (manter SP500 fixo no M5 da grade ou aguardar encerramento).",
+                                                      "Monitorar abertura da Ásia no domingo (21:00 BRT), já contabilizada na segunda-feira 07/12, com foco em USDJPY (zona 160+) e DXY.",
+                                                      "Acompanhar discurso de Andrew Bailey (BoE) na segunda e preparar gestão para semana de RBA (terça), FOMC (quarta) e CPI EUA (quinta)."
+                                                  ],
+                                    "expectationCheck":  "Parcialmente confirmado: a cautela pré-NFP e a pressão vendedora em tecnologia/índices EUA se intensificaram após o NFP negativo (-6K vs +92K), derrubando SP500 (-1,5%) e NAS100 (-2,37%). Já o DXY e o XAUUSD inverteram a leitura matinal — o dólar devolveu ganhos para 104,78–105,16 e o ouro reverteu em alta para ~US$ 3.767/oz.",
+                                    "dxySummary":  [
+                                                       "DXY renovou máxima matinal em 105,25–105,28 pré-NFP, mas perdeu força após o payroll negativo (-6K) e recuou para a faixa de 104,78–105,16.",
+                                                       "A precificação de +25 bps no FOMC de 08–09/12 seguiu elevada, mas o mercado reduziu apostas de aperto adicional em 2027 (de 3 para 2 altas), aliviando parcialmente EURUSD/GBPUSD e impulsionando a reversão do XAUUSD."
+                                                   ],
+                                    "balance":  2460.41,
+                                    "pnlUsd":  0.21,
+                                    "pnlPct":  0.01,
+                                    "pnlR":  0.02,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  0,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-122600",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:26:00",
+                                                       "closeTime":  "12:32:51",
+                                                       "duration":  "6m 51s",
+                                                       "lots":  0.97,
+                                                       "riskUsd":  6.15,
+                                                       "entryPlan":  "7309.95",
+                                                       "slPlan":  "7304.47",
+                                                       "tpPlan":  "7337.34",
+                                                       "entryReal":  "7311.06",
+                                                       "exitReal":  "7310.95",
+                                                       "slippage":  "+1,11 pts",
+                                                       "pnlUsd":  -0.11,
+                                                       "pnlR":  -0.02,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Compra a mercado em SP500 M1 (12:26:00) após captura de fundo e BoS local, contra viés M15/D de Baixa; entrada com slippage +1,11 pts (7311,06). Acionou BE às 12:31 e encerrou na volta em 7310,95 (-US$ 0,11 / -0,02R).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/122601_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-04/123101_SP500_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_BE",
+                                                                          "path":  "prints/2026-12-04/123253_SP500_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "print 123101_SP500_M1_BE",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-123300",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:33:00",
+                                                       "closeTime":  "12:47:02",
+                                                       "duration":  "14m 02s",
+                                                       "lots":  0.79,
+                                                       "riskUsd":  6.09,
+                                                       "entryPlan":  "7310.20",
+                                                       "slPlan":  "7302.99",
+                                                       "tpPlan":  "7346.23",
+                                                       "entryReal":  "7311.06",
+                                                       "exitReal":  "7311.33",
+                                                       "slippage":  "+0,86 pts",
+                                                       "pnlUsd":  0.21,
+                                                       "pnlR":  0.03,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Nova compra a mercado na mesma zona de demanda (12:33:00) em 7311,06 (+0,86 pts slip). Superou 7320,60 acionando BE às 12:42; mesmo com recarga rápida do Visual às 12:45, o stop da corretora fechou no BE em 7311,33 (+US$ 0,21 / +0,03R).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/123301_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-04/124201_SP500_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_BE",
+                                                                          "path":  "prints/2026-12-04/124703_SP500_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "print 124201_SP500_M1_BE",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-125400",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:54:00",
+                                                       "closeTime":  "12:58:13",
+                                                       "duration":  "4m 13s",
+                                                       "lots":  0.38,
+                                                       "riskUsd":  6.14,
+                                                       "entryPlan":  "7320.20",
+                                                       "slPlan":  "7304.91",
+                                                       "tpPlan":  "7396.63",
+                                                       "entryReal":  "7321.06",
+                                                       "exitReal":  "7321.46",
+                                                       "slippage":  "+0,86 pts",
+                                                       "pnlUsd":  0.15,
+                                                       "pnlR":  0.02,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Compra em rompimento de topo local (12:54:00) em 7321,06 (+0,86 pts slip, spread 0,61). Protegeu rápido no BE às 12:55 (7321,67) e devolveu na rejeição de EQH às 12:58:13 em 7321,46 (+US$ 0,15 / +0,02R).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/125402_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-04/125501_SP500_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_BE",
+                                                                          "path":  "prints/2026-12-04/125815_SP500_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  0.61,
+                                                       "spreadPctStop":  3.8
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-125900",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:59:00",
+                                                       "closeTime":  "13:09:50",
+                                                       "duration":  "10m 50s",
+                                                       "lots":  0.49,
+                                                       "riskUsd":  6.08,
+                                                       "entryPlan":  "7316.83",
+                                                       "slPlan":  "7304.94",
+                                                       "tpPlan":  "7376.27",
+                                                       "entryReal":  "7317.81",
+                                                       "exitReal":  "7317.73",
+                                                       "slippage":  "+0,98 pts",
+                                                       "pnlUsd":  -0.04,
+                                                       "pnlR":  -0.01,
+                                                       "status":  "TROCA TF",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Compra na retração de 50% (12:59:00) em 7317,81 (+0,98 pts slip, spread 0,61). Às 13:00:07 o gráfico voltou de M1 para M5 com a posição aberta e a saída foi registrada no M5 às 13:09:50 em 7317,73 (-US$ 0,04 / -0,01R, fora do programa).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/125901_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_fora_do_programa",
+                                                                          "path":  "prints/2026-12-04/130952_SP500_M5_SAIDA_fora_do_programa.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  0.61,
+                                                       "spreadPctStop":  4.7
+                                                   }
+                                               ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "09:59",
+                                                               "symbol":  "USDJPY",
+                                                               "tf":  "M5",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Ordem limite retirada: fim do horário ou do mercado",
+                                                               "theoreticalOutcome":  "Cancelada pré-NFP (setup saiu às 10:00)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           }
+                                                       ]
+                                }
+             },
+    "preMarket":  {
+                      "2026-12-07":  {
+                                         "date":  "2026-12-07",
+                                         "updatedAt":  "Pré-Pregão · 06/12 12:45 BRT",
+                                         "holidayAlert":  "Sem feriados bancários na segunda 07/12 (USD, EUR, GBP, JPY, AUD, NZD) — liquidez normal. (Terça 08/12: Imaculada Conceição em parte da Europa, bolsas abertas).",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Altista com cautela pré-FOMC",
+                                                             "summary":  [
+                                                                             "DXY abre a semana perto de 105,00 (104,78–105,16 no fechamento de sexta), sustentado por yields de 10 anos ~5% e +25 bps precificado no Fed (09/12).",
+                                                                             "NFP negativo (-6K) reduziu apostas de aperto em 2027 (de 3 para 2 altas), abrindo espaço para lateralização/realização entre suporte 104,50–104,70 e resistência 105,25–105,30.",
+                                                                             "Pares vinculados: EURUSD vulnerável abaixo de 1,0870 (sup 1,0733); USDJPY acima de 160 sob risco de intervenção (res 161,30); XAUUSD entre sup US$ 3.650–3.660 e res US$ 3.780–3.800."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "Segunda-feira de volatilidade leve a moderada na abertura, digerindo o NFP (-6K) e preparando posicionamento para RBA (terça), FOMC (quarta) e CPI EUA (quinta).",
+                                                              "Índices EUA (SP500 -1,5%, NAS100 -2,37% na sexta): observar se há continuidade vendedora em NY (10:00+ BRT) ou repique técnico.",
+                                                              "Trades da Ásia de domingo (a partir das 21:00 BRT) já contabilizam neste pregão de segunda-feira (2026-12-07)."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "JPY (Ásia/madrugada): Average Cash Earnings, Household Spending, Final Q3 GDP e Leading/Coincident Index.",
+                                                           "EUR (Medium): German Factory Orders, Eurozone Final Q3 GDP \u0026 Employment, Sentix Investor Confidence e falas do BCE.",
+                                                           "GBP (High): Discurso de Andrew Bailey (Presidente do BoE) — atenção a sinais sobre política monetária.",
+                                                           "USD (Low/Medium): Agenda leve (Consumer Credit e leilão de 3-Year Note), com foco nos yields antes do FOMC."
+                                                       ]
+                                     }
+                  },
+    "liveToday":  {
+                      "date":  "2026-12-06",
+                      "generatedAt":  "2026-12-06T13:20:57-03:00",
+                      "startBalance":  2460.41,
+                      "stopDiaLimitPct":  1,
+                      "trades":  [
+
+                                 ],
+                      "filteredSetups":  [
+
+                                         ],
+                      "prints":  [
+
+                                 ],
+                      "balance":  2460.41,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
+                      "stopDiaHit":  false,
+                      "blockedCost":  0,
+                      "blockedNews":  0
+                  }
+};

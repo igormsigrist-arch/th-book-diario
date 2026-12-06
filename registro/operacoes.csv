@@ -1,0 +1,25 @@
+﻿id;classe;data;hora;horaSaida;ativo;tf;dir;status;modelo;modeloFonte;lote;riscoUsd;entrada;stop;alvo;parcial;entradaReal;saidaReal;comUsd;liquidoUsd;r;spread;spreadPctStop;motivo;rTeorico
+NZDUSD|M1|2026.12.02 13:31;recusada;2026-12-02;08:35;;NZDUSD;M1;Compra;stop;—;—;;;0,54308;0,54257;0,54562;0,5441;;;;;;;;custo 17.6% > máx 10.0%;-1
+NAS100|M1|2026.12.02 16:29;recusada;2026-12-02;11:30;;NAS100;M1;Compra;alvo;—;—;;;27341,57;27328,4;27407,41;0;;;;;;;;custo 13.4% > máx 10.0%;5,01
+NAS100|M1|2026.12.02 16:34;trade;2026-12-02;11:35;11:35;NAS100;M1;Compra;STOP;Cont c/ IDM · M15 IDM;reproduzido no Strategy Tester da The5ers (05/12);0,47;12,13;27349,99;27326,46;27467,63;0;27351,26;27325,39;0;-12,16;-1;;;;-1,01
+NAS100|M1|2026.12.02 18:03;trade;2026-12-02;13:04;13:10;NAS100;M1;Venda;STOP;PP SCOB s/ IDM · Rev Ásia H;reproduzido no Strategy Tester da The5ers (05/12);0,13;5,87;27342,11;27386,85;27118,39;0;27339,11;27389,29;0;-6,52;-1,11;;;;-1,01
+NZDUSD|M1|2026.12.01 11:07;sem ordem;2026-12-02;14:00;;NZDUSD;M1;Venda;stop;—;—;;;0,5441;0,54427;0,54325;0;;;;;;;;Sem ordem nem recusa;-1
+AUDUSD|M1|2026.12.03 03:10;recusada;2026-12-02;22:15;;AUDUSD;M1;Compra;;—;—;;;0,66258;0,66238;0,66319;0,66299;;;;;;;;custo 25.0% > máx 10.0%;
+AUDUSD|M1|2026.12.03 03:40;recusada;2026-12-02;22:41;;AUDUSD;M1;Compra;stop;—;—;;;0,66289;0,66277;0,66325;0,66313;;;;;;;;custo 36.4% > máx 10.0%;-0,92
+AUDUSD|M1|2026.12.03 04:34;recusada;2026-12-02;23:55;;AUDUSD;M1;Compra;;—;—;;;0,66247;0,66214;0,66346;0,66313;;;;;;;;custo 12.1% > máx 10.0%;
+AUDUSD|M1|2026.12.03 05:35;recusada;2026-12-03;00:56;;AUDUSD;M1;Compra;stop;—;—;;;0,66257;0,66224;0,66356;0,66323;;;;;;;;custo 23.8% > máx 10.0%;-1
+USDJPY|M5|2026.12.03 09:40;recusada;2026-12-03;04:45;;USDJPY;M5;Compra;BE;—;—;;;160,879;160,829;161,028;160,978;;;;;;;;custo 13.4% > máx 10.0%;0
+NZDUSD|M1|2026.12.03 12:16;recusada;2026-12-03;07:58;;NZDUSD;M1;Venda;BE;—;—;;;0,54089;0,54126;0,53929;0,54016;;;;;;;;custo 27.6% > máx 10.0%;0
+EURUSD|M1|2026.12.03 12:00;trade;2026-12-03;10:01;10:45;EURUSD;M1;Compra;BE;PP CHoCH s/ IDM · PP Extremo HTF;reproduzido no Strategy Tester da The5ers (05/12);0,09;5,94;1,08168;1,08106;1,08355;0;1,08167;1,08172;-0,36;0,09;0,02;;;;0
+NAS100|M1|2026.12.03 16:25;trade;2026-12-03;11:26;11:57;NAS100;M1;Compra;TP;Cont c/ IDM · M15 IFC (fundo);print 115714_NAS100_M1_SAIDA_TP (tirado na saída);0,26;12,05;27254,77;27210,38;27476,7;27287,26;27258,97;27476,82;0;22,75;1,89;;;;1,8
+EURJPY|M5|2026.12.03 15:15;trade;2026-12-03;11:40;12:58;EURJPY;M5;Venda;STOP;PP CHoCH s/ IDM · PP Extremo HTF;print 124720_EURJPY_M5_ABERTA_VENDA;0,12;6,01;173,874;173,948;173,652;0;173,874;173,958;-0,48;-6,75;-1,12;;;;-1
+EURUSD|M5|2026.12.03 16:50;trade;2026-12-03;11:55;11:57;EURUSD;M5;Venda;TP;Cont c/ IDM · H1 IDM;print 115747_EURUSD_M5_SAIDA_TP (tirado na saída);0,15;12,15;1,08135;1,08213;1,0811;0;1,08138;1,08107;-0,6;4,05;0,33;;;;0,32
+NAS100|M1|2026.12.03 17:04;recusada;2026-12-03;12:06;;NAS100;M1;Compra;BE após a parcial;—;—;;;27423,52;27357,96;27571,69;27486,21;;;;;;;;a entrada a mercado já passou (candle fechado há mais de 60 s);0,71
+SP500|M5|2026.12.03 22:40;trade;2026-12-03;17:45;17:52;SP500;M5;Venda;BE;CHoCH → SCOB c/ IDM · Ásia H;print 175001_SP500_M5_BE;1,86;12,24;7398,27;7405,1;7364,14;0;7398,27;7398,31;0;-0,07;-0,01;;;;0
+AUDUSD|M1|2026.12.04 02:16;recusada;2026-12-03;22:01;;AUDUSD;M1;Venda;;—;—;;;0,66286;0,66307;0,66224;0;;;;;;;;custo 19.0% > máx 10.0%;
+USDJPY|M5|2026.12.04 13:10;retirada;2026-12-04;09:59;;USDJPY;M5;Compra;;—;—;;;160,292;160,175;160,642;160,525;;;;;;;;Ordem limite retirada: fim do horário ou do mercado;
+SP500|M1|2026.12.04 17:25;trade;2026-12-04;12:26;12:32;SP500;M1;Compra;BE;PP SCOB s/ IDM · PP Extremo HTF;print 123101_SP500_M1_BE;0,97;6,15;7309,95;7304,47;7337,34;0;7311,06;7310,95;0;-0,11;-0,02;;;;0
+SP500|M1|2026.12.04 17:32;trade;2026-12-04;12:33;12:47;SP500;M1;Compra;BE;PP SCOB s/ IDM · PP Extremo HTF;print 124201_SP500_M1_BE;0,79;6,09;7310,2;7302,99;7346,23;0;7311,06;7311,33;0;0,21;0,03;;;;0
+SP500|M1|2026.12.04 17:53;trade;2026-12-04;12:54;12:58;SP500;M1;Compra;BE;PP SCOB s/ IDM · PP Extremo HTF;robô;0,38;6,14;7320,2;7304,91;7396,63;0;7321,06;7321,46;0;0,15;0,02;0,61;3,8;;0
+SP500|M1|2026.12.04 17:58;trade;2026-12-04;12:59;13:09;SP500;M1;Compra;TROCA TF;PP SCOB s/ IDM · PP Extremo HTF;robô;0,49;6,08;7316,83;7304,94;7376,27;0;7317,81;7317,73;0;-0,04;-0,01;0,61;4,7;Troca de TF: saída registrada no M5, fechada fora do programa;
+SP500|M1|2026.12.04 18:40;sem ordem;2026-12-04;18:54;;SP500;M1;Compra;BE;—;—;;;7328,71;7305,3;7427,51;0;;;;;;;;Sem ordem nem recusa;0

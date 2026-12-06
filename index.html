@@ -1,0 +1,3178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Book TH">
+<link rel="manifest" href="manifest.json">
+<title>TH_Hibrido · Book de Trade Diário</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-muted: #64748b;
+    --text-soft: #94a3b8;
+    --accent: #2563eb;
+    --accent-bg: #eff6ff;
+    --green: #16a34a;
+    --green-bg: #dcfce7;
+    --green-border: #86efac;
+    --red: #dc2626;
+    --red-bg: #fee2e2;
+    --red-border: #fca5a5;
+    --amber: #d97706;
+    --amber-bg: #fef3c7;
+    --amber-border: #fcd34d;
+    --purple: #7c3aed;
+    --purple-bg: #f3e8ff;
+    --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    --radius: 12px;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --text-soft: #64748b;
+    --accent: #3b82f6;
+    --accent-bg: rgba(59, 130, 246, 0.14);
+    --green: #22c55e;
+    --green-bg: rgba(34, 197, 94, 0.14);
+    --green-border: rgba(34, 197, 94, 0.35);
+    --red: #ef4444;
+    --red-bg: rgba(239, 68, 68, 0.14);
+    --red-border: rgba(239, 68, 68, 0.35);
+    --amber: #f59e0b;
+    --amber-bg: rgba(245, 158, 11, 0.14);
+    --amber-border: rgba(245, 158, 11, 0.35);
+    --purple: #a78bfa;
+    --purple-bg: rgba(167, 139, 250, 0.15);
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.5;
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+
+  /* Header */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+  .topbar-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #fff;
+    font-weight: 800;
+    font-family: var(--mono);
+    display: grid;
+    place-items: center;
+    font-size: 13px;
+    letter-spacing: -0.5px;
+  }
+  .brand-title { font-weight: 700; font-size: 15px; line-height: 1.2; }
+  .brand-sub { font-size: 12px; color: var(--text-muted); }
+
+  .header-widgets {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    font-size: 12px;
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .pill.clickable { cursor: pointer; }
+  .pill.clickable:hover { border-color: var(--accent); }
+  .pill-mono { font-family: var(--mono); font-weight: 600; }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  .dot-green { background: var(--green); box-shadow: 0 0 0 3px var(--green-bg); }
+  .dot-amber { background: var(--amber); }
+  .dot-red { background: var(--red); }
+  .dot-muted { background: var(--text-soft); }
+
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn:hover { border-color: var(--border-strong); }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .btn-primary:hover { opacity: 0.92; }
+
+  /* Tabs */
+  .nav-bar {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    border-top: 1px solid var(--border);
+  }
+  .nav-tab {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--text-muted);
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .nav-tab:hover { color: var(--text); }
+  .nav-tab.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  /* Main Container */
+  .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .diario-layout { display: grid; grid-template-columns: 310px minmax(0, 1fr); gap: 18px; align-items: start; }
+
+  @media (max-width: 1024px) {
+    .diario-layout { grid-template-columns: 1fr; }
+    .grid-5, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .grid-2, .grid-4, .grid-5 { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: var(--shadow);
+  }
+  .card + .card { margin-top: 16px; }
+  .card-title {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .muted { color: var(--text-muted); }
+  .mono { font-family: var(--mono); }
+
+  /* KPI Cards */
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 13px 15px;
+    box-shadow: var(--shadow);
+  }
+  .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); font-weight: 600; }
+  .kpi-val { font-size: 20px; font-weight: 800; font-family: var(--mono); margin-top: 4px; }
+  .kpi-sub { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
+  .pos { color: var(--green); }
+  .neg { color: var(--red); }
+  .warn { color: var(--amber); }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    border: 1px solid transparent;
+  }
+  .badge-green { background: var(--green-bg); color: var(--green); border-color: var(--green-border); }
+  .badge-red { background: var(--red-bg); color: var(--red); border-color: var(--red-border); }
+  .badge-amber { background: var(--amber-bg); color: var(--amber); border-color: var(--amber-border); }
+  .badge-blue { background: var(--accent-bg); color: var(--accent); }
+  .badge-purple { background: var(--purple-bg); color: var(--purple); }
+  .badge-muted { background: var(--surface-2); color: var(--text-muted); border-color: var(--border); }
+
+  /* Progress bars */
+  .progress-track {
+    width: 100%;
+    height: 8px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 8px;
+  }
+  .progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.25s ease;
+  }
+
+  /* Calendar */
+  .cal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    text-align: center;
+  }
+  .cal-dow {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--text-muted);
+    padding: 4px 0;
+  }
+  .cal-day {
+    min-height: 44px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    padding: 4px 2px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    cursor: default;
+  }
+  .cal-day.empty { border-color: transparent; background: transparent; }
+  .cal-day.has-data { cursor: pointer; font-weight: 700; }
+  .cal-day.has-data:hover { border-color: var(--accent); }
+  .cal-day.win { background: var(--green-bg); border-color: var(--green-border); color: var(--green); }
+  .cal-day.loss { background: var(--red-bg); border-color: var(--red-border); color: var(--red); }
+  .cal-day.flat { background: var(--amber-bg); border-color: var(--amber-border); color: var(--amber); }
+  .cal-day.selected { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .cal-day.is-today { border: 2px solid var(--accent); }
+  .live-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; padding:10px 14px; border-left:4px solid var(--green); }
+  .cal-pct { font-family: var(--mono); font-size: 9.5px; line-height: 1.1; margin-top: 2px; }
+
+  /* Trade Card */
+  .trade-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    background: var(--surface-2);
+    margin-bottom: 12px;
+  }
+  .trade-card:last-child { margin-bottom: 0; }
+  .trade-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .trade-specs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    font-size: 12px;
+    padding: 10px;
+    border-radius: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  @media (max-width: 700px) {
+    .trade-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tl-row, .tl-hours { grid-template-columns: 115px 1fr 110px; }
+    .tl-win-col { white-space: normal; }
+    .grade-cfg-line { display: flex; flex-wrap: wrap; gap: 6px; }
+  }
+  .spec-label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; }
+  .spec-val { font-family: var(--mono); font-weight: 600; font-size: 12px; }
+
+  /* Prints Gallery */
+  .prints-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .print-thumb {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--surface);
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.12s ease;
+  }
+  .print-thumb:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .print-thumb img { width: 100%; height: 110px; object-fit: cover; display: block; }
+  .print-cap { padding: 5px 8px; font-size: 11px; font-family: var(--mono); color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); font-weight: 700; background: var(--surface-2); }
+  tr:hover td { background: var(--surface-2); }
+
+  /* Timeline 24h */
+  .tl-row {
+    display: grid;
+    grid-template-columns: 138px 1fr 165px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+    font-size: 12px;
+  }
+  .tl-bar-wrap {
+    position: relative;
+    height: 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .tl-seg {
+    position: absolute;
+    top: 2px;
+    bottom: 2px;
+    border-radius: 4px;
+    background: rgba(37, 99, 235, 0.35);
+    border: 1px solid rgba(37, 99, 235, 0.65);
+  }
+  .tl-seg.active-now {
+    background: rgba(22, 163, 74, 0.45);
+    border-color: var(--green);
+  }
+  .tl-now-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--red);
+    z-index: 5;
+  }
+  .tl-hours {
+    display: grid;
+    grid-template-columns: 138px 1fr 165px;
+    gap: 10px;
+    font-size: 10px;
+    font-family: var(--mono);
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+  .tl-hours > div:last-child { text-align: right; }
+  .tl-win-col { font-size: 11px; white-space: nowrap; text-align: right; }
+  .tl-ticks {
+    display: flex;
+    justify-content: space-between;
+  }
+  .grade-table td { padding: 6px 10px; vertical-align: middle; }
+  .grade-cfg-list { display: flex; flex-direction: column; gap: 3px; }
+  .grade-cfg-line {
+    display: grid;
+    grid-template-columns: 36px 94px 102px 58px 70px 1fr;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .dxy-box {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    margin-bottom: 12px;
+  }
+  .expect-box {
+    padding: 9px 12px;
+    border-radius: 8px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--green);
+    margin-bottom: 12px;
+    font-size: 13px;
+  }
+  details.pm-details {
+    margin-top: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+  }
+  details.pm-details summary {
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  /* Textarea / Notes */
+  textarea.notes-box {
+    width: 100%;
+    min-height: 92px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 13px;
+    padding: 10px;
+    resize: vertical;
+  }
+  textarea.notes-box:focus { outline: 2px solid var(--accent); border-color: transparent; }
+
+  /* Lists */
+  ul.clean { margin: 0; padding-left: 18px; }
+  ul.clean li { margin-bottom: 6px; }
+
+  /* Filter Pills */
+  .filter-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chip {
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  /* Modal / Lightbox */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.72);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    max-width: 820px;
+    width: 100%;
+    max-height: 88vh;
+    overflow: auto;
+    padding: 18px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  }
+  .lightbox-img {
+    max-width: 100%;
+    max-height: 76vh;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-logo">TH</div>
+      <div>
+        <div class="brand-title">TH_Hibrido · Book de Trade Diário</div>
+        <div class="brand-sub" id="subHeaderInfo">The5ers High Stakes 2-Step · 19 Gráficos</div>
+      </div>
+    </div>
+
+    <div class="header-widgets">
+      <div class="pill" title="Horário de Brasília (GMT-3) e Nova York">
+        <span class="muted">BRT</span>
+        <span class="pill-mono" id="clockBrt">--:--:--</span>
+        <span class="muted">·</span>
+        <span class="muted">NY</span>
+        <span class="pill-mono" id="clockNy">--:--:--</span>
+      </div>
+      <div class="pill clickable" id="radarPill" title="Clique para ver os ativos ativos agora">
+        <span class="dot dot-green" id="radarDot"></span>
+        <span id="radarText">Carregando sessões...</span>
+      </div>
+      <div class="pill clickable" id="newsPill" title="Clique para abrir a aba Calendário &amp; Notícias">
+        <span class="dot dot-amber" id="newsDot"></span>
+        <span id="newsText">Notícias...</span>
+      </div>
+      <button class="btn" id="themeBtn" type="button">Tema escuro</button>
+    </div>
+  </div>
+
+  <nav class="nav-bar" id="navBar">
+    <button class="nav-tab active" data-tab="diario">Diário</button>
+    <button class="nav-tab" data-tab="desempenho">Desempenho</button>
+    <button class="nav-tab" data-tab="grade">Grade &amp; Horários</button>
+    <button class="nav-tab" data-tab="noticias">Calendário &amp; Notícias</button>
+    <a href="balanco.html" style="align-self:center; padding:0 14px; color:var(--text-muted); text-decoration:none; font-weight:600; font-size:13.5px;">Balanço →</a>
+  </nav>
+</header>
+
+<main class="container">
+  <!-- ABA 1: DIARIO -->
+  <section id="tab-diario"></section>
+
+  <!-- ABA 2: DESEMPENHO -->
+  <section id="tab-desempenho" class="hidden"></section>
+
+  <!-- ABA 3: GRADE & HORARIOS -->
+  <section id="tab-grade" class="hidden"></section>
+
+  <!-- ABA 4: CALENDARIO & NOTICIAS -->
+  <section id="tab-noticias" class="hidden"></section>
+</main>
+
+<!-- Modal Notícias / Radar -->
+<div class="modal-backdrop" id="infoModal">
+  <div class="modal-box">
+    <div class="card-title">
+      <span id="infoModalTitle">Detalhes</span>
+      <button class="btn" id="closeInfoModal" type="button">Fechar</button>
+    </div>
+    <div id="infoModalBody"></div>
+  </div>
+</div>
+
+<!-- Lightbox Prints -->
+<div class="modal-backdrop" id="lightboxModal">
+  <div class="modal-box" style="max-width: 1180px;">
+    <div class="card-title">
+      <span class="mono" id="lightboxTitle">Print</span>
+      <button class="btn" id="closeLightbox" type="button">Fechar (Esc)</button>
+    </div>
+    <img id="lightboxImg" class="lightbox-img" src="" alt="Print do trade">
+  </div>
+</div>
+
+<script id="th-inline-data">/*TH_INLINE_DATA_START*/window.TH_BOOK_DATA = {
+    "meta":  {
+                 "accountName":  "The5ers High Stakes 2-Step",
+                 "initialBalance":  2500,
+                 "phase":  1,
+                 "targetF1Pct":  8.0,
+                 "targetF2Pct":  5.0,
+                 "maxDdPct":  10.0,
+                 "dailyStopPct":  1.0,
+                 "mesaDailyDdPct":  5.0,
+                 "minProfitDays":  3,
+                 "minProfitDayPct":  0.5,
+                 "lastUpdated":  "2026-12-06T13:20:57-03:00"
+             },
+    "calendarNews":  [
+                         {
+                             "title":  "BOE Gov Bailey Speaks",
+                             "country":  "GBP",
+                             "date":  "2026-12-07T04:15:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "ECB President-Designate Hernandez de Cos Speaks",
+                             "country":  "EUR",
+                             "date":  "2026-12-07T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Cash Rate",
+                             "country":  "AUD",
+                             "date":  "2026-12-07T22:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "4.85%",
+                             "previous":  "4.85%"
+                         },
+                         {
+                             "title":  "RBA Rate Statement",
+                             "country":  "AUD",
+                             "date":  "2026-12-07T22:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "RBA Press Conference",
+                             "country":  "AUD",
+                             "date":  "2026-12-07T23:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Italian Bank Holiday",
+                             "country":  "EUR",
+                             "date":  "2026-12-08T02:03:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Official Cash Rate",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T20:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "3.00%",
+                             "previous":  "2.75%"
+                         },
+                         {
+                             "title":  "RBNZ Monetary Policy Statement",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T20:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "RBNZ Rate Statement",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T20:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "RBNZ Press Conference",
+                             "country":  "NZD",
+                             "date":  "2026-12-08T21:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "ECB President Lagarde Speaks",
+                             "country":  "EUR",
+                             "date":  "2026-12-09T04:10:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "BOC Rate Statement",
+                             "country":  "CAD",
+                             "date":  "2026-12-09T09:45:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Overnight Rate",
+                             "country":  "CAD",
+                             "date":  "2026-12-09T09:45:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "2.75%",
+                             "previous":  "2.50%"
+                         },
+                         {
+                             "title":  "BOC Press Conference",
+                             "country":  "CAD",
+                             "date":  "2026-12-09T10:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Federal Funds Rate",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "4.25%",
+                             "previous":  "4.00%"
+                         },
+                         {
+                             "title":  "FOMC Economic Projections",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "FOMC Statement",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "FOMC Press Conference",
+                             "country":  "USD",
+                             "date":  "2026-12-09T14:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "SNB Monetary Policy Assessment",
+                             "country":  "CHF",
+                             "date":  "2026-12-10T03:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "SNB Policy Rate",
+                             "country":  "CHF",
+                             "date":  "2026-12-10T03:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.00%",
+                             "previous":  "0.00%"
+                         },
+                         {
+                             "title":  "SNB Press Conference",
+                             "country":  "CHF",
+                             "date":  "2026-12-10T04:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Core CPI m/m",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.2%",
+                             "previous":  "0.3%"
+                         },
+                         {
+                             "title":  "Core CPI y/y",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "2.9%",
+                             "previous":  "2.6%"
+                         },
+                         {
+                             "title":  "CPI m/m",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "-0.1%",
+                             "previous":  "0.4%"
+                         },
+                         {
+                             "title":  "CPI y/y",
+                             "country":  "USD",
+                             "date":  "2026-12-10T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "3.7%",
+                             "previous":  "3.7%"
+                         },
+                         {
+                             "title":  "GDP m/m",
+                             "country":  "GBP",
+                             "date":  "2026-12-11T02:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.1%",
+                             "previous":  "0.2%"
+                         },
+                         {
+                             "title":  "FOMC Member Waller Speaks",
+                             "country":  "USD",
+                             "date":  "2026-12-11T14:00:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         }
+                     ],
+    "days":  {
+                 "2026-12-02":  {
+                                    "date":  "2026-12-02",
+                                    "balance":  2440.13,
+                                    "pnlUsd":  -18.68,
+                                    "pnlPct":  -0.76,
+                                    "pnlR":  -2.11,
+                                    "stopDiaHit":  false,
+                                    "stopDiaLimitPct":  2.0,
+                                    "blockedCost":  2,
+                                    "blockedNews":  0,
+                                    "noteStopLimit":  "Stop diário de -1,0% aplicado no perfil TH_Hibrido após o fechamento do pregão de 02/12.",
+                                    "macroSummary":  [
+                                                         "DXY (Índice Dólar): Manteve força perto das máximas de ~21 meses (região de 104,70), sustentado por dados americanos firmes e rendimento dos Treasuries de 10 anos acima de 5,07%.",
+                                                         "US30 (+0,59% no MT5): Liderou os ganhos entre os índices americanos (~51.295), puxado por rotação para blue chips defensivas (saúde/industriais).",
+                                                         "SP500 (-0,06%): Sessão praticamente lateral/mista (~7.401).",
+                                                         "NAS100 (-0,32% no MT5): Pressionado por realização no setor de tecnologia e semicondutores (Nvidia recuou ~3% com notícias regulatórias), gerando comportamento mais errático e pavios agressivos no M1.",
+                                                         "XAUUSD (+1,03%): Forte volatilidade intradiária — testou abaixo de US$ 3.600 na Ásia/Europa antes de recuperar forte acima de 3.642 com busca por proteção.",
+                                                         "EURUSD (-0,20%): Pressionado pela força do DXY e divergência macro EUA × Zona do Euro, trabalhando em tendência de baixa até a região de 1.0835."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "AUD — GDP q/q (High Impact, noite anterior 19:30 EST)",
+                                                       "CHF — CPI m/m (High Impact, 02:30 EST / 04:30 BRT, prev. -0,2% vs ant. 0,2%)",
+                                                       "EUR — Discursos de Christine Lagarde (03:40 EST / 05:40 BRT) e Taxa de Desemprego Zona do Euro (6,5%)",
+                                                       "USD — ADP Non-Farm Employment Change (08:15 EST / 10:15 BRT, prev. 80K vs ant. 86K) e Crude Oil Inventories (10:30 EST / 12:30 BRT)"
+                                                   ],
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-02-01",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "HTF",
+                                                       "openTime":  "16:35:00",
+                                                       "closeTime":  "16:35:10",
+                                                       "duration":  "10s",
+                                                       "lots":  0.47,
+                                                       "riskUsd":  12.13,
+                                                       "entryPlan":  "27.349,99",
+                                                       "slPlan":  "27.326,46",
+                                                       "tpPlan":  "27.467,63",
+                                                       "entryReal":  "27.351,26",
+                                                       "exitReal":  "27.325,39",
+                                                       "slippage":  "+1,27 pts",
+                                                       "pnlUsd":  -12.16,
+                                                       "pnlR":  -1.00,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Violino rápido de 10 segundos logo após a abertura, típico da volatilidade de NAS100 M1 em dia de pressão negativa no setor tech (pré-ajuste para InpPingPong=false).",
+                                                       "prints":  [
+
+                                                                  ]
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-02-02",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "HTF",
+                                                       "openTime":  "18:04:00",
+                                                       "closeTime":  "18:10:14",
+                                                       "duration":  "6m 14s",
+                                                       "lots":  0.13,
+                                                       "riskUsd":  5.87,
+                                                       "entryPlan":  "27.342,11",
+                                                       "slPlan":  "27.386,85",
+                                                       "tpPlan":  "27.118,39",
+                                                       "entryReal":  "27.339,11",
+                                                       "exitReal":  "27.389,29",
+                                                       "slippage":  "-3,00 pts",
+                                                       "pnlUsd":  -6.52,
+                                                       "pnlR":  -1.11,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Stop curto no desenho com diferença entre execução (27.339,11) e saída a mercado pelo desenho (27.389,29), elevando a perda efetiva para -1,11R sobre o risco planejado.",
+                                                       "prints":  [
+
+                                                                  ]
+                                                   }
+                                               ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "16:30:00",
+                                                               "symbol":  "NAS100",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Custo 13,4% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "Alvo (+5,01R)",
+                                                               "verdict":  "missed"
+                                                           },
+                                                           {
+                                                               "time":  "13:31 / 13:35",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra limite",
+                                                               "reason":  "Custo 15,7%–17,6% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved"
+                                                           }
+                                                       ],
+                                    "positives":  [
+                                                      "Proteção de custo (InpCustoMaxBloq = 10%) evitou entrada ruim em NZDUSD M1 (-1,00R poupado).",
+                                                      "Gestão de risco preservada: dia fechou em -0,76% (-US$ 18,68), abaixo do limite diário.",
+                                                      "Perfil TH_Hibrido atualizado no fechamento com Stop Diário -1,0%, US30 M5 restaurado e InpPingPong=false em EURUSD M5, NAS100 M1 e NZDUSD M1."
+                                                  ],
+                                    "negatives":  [
+                                                      "NAS100 M1 ainda operou em modo bidirecional antes da troca de perfil no fim do dia.",
+                                                      "Slippage/custo de saída no Trade 2 custou ~0,11R extras (-US$ 6,52 para risco de US$ 5,87).",
+                                                      "Prints automáticos (TH_Ordens v2.13) implantados após os trades do dia — passam a valer a partir de 03/12."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Confirmar botão \u0027Automático: LIGADO\u0027 nos gráficos do MT5 antes da próxima sessão.",
+                                                      "Acompanhar NAS100 M1 com InpPingPong=false nos próximos pregões.",
+                                                      "Atenção ao NFP + Taxa de Desemprego USD na sexta-feira (04/12, 10:30 BRT)."
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-03",
+                                                           "holidayAlert":  "Sem feriados bancários nos principais mercados (USD, EUR, GBP, JPY, AUD, NZD) em 03/12 e 04/12 — liquidez normal.",
+                                                           "summary":  [
+                                                                           "Sessão de quinta-feira (03/12) sem eventos Tier-1 (High) diretos nos EUA, mas com ISM Services PMI (12:00 BRT, Medium) e discurso de Christine Lagarde (06:00 BRT, Medium).",
+                                                                           "Volatilidade esperada: mercado tende a ficar mais contido/seletivo à tarde em preparação para o NFP de sexta-feira (04/12, 10:30 BRT). Atenção especial a EURUSD/EURJPY/DAX40 às 06:00 BRT e US30/NAS100/SP500/XAUUSD às 12:00 BRT.",
+                                                                           "Alerta para sexta (04/12): combo de alto impacto USD (NFP + Taxa de Desemprego + Salários) às 10:30 BRT — filtro de notícias do TH_Ordens atuará ±5 min."
+                                                                       ]
+                                                       }
+                                },
+                 "2026-12-03":  {
+                                    "date":  "2026-12-03",
+                                    "stopDiaLimitPct":  1.0,
+                                    "noteStopLimit":  "Dia montado em 03/12 por volta das 21h BRT a partir dos CSVs do TH_Ordens, do diário do MT5 e dos prints. Horários em BRT.",
+                                    "macroSummary":  [
+                                                         "Valores aproximados, de busca na web: S\u0026P 500 perto de 7.406 (+0,3%) depois de mínima perto de 7.306; Dow 51.156,87 (-0,20%); Nasdaq Composite 24.773,02 (+0,34%).",
+                                                         "Dólar mais forte: DXY perto de 105,05 (+0,2%); EURUSD perto de 1,082 (mínima de 20 meses); USDJPY estável perto de 160,9.",
+                                                         "Ouro subiu cerca de 2% a 3% (as fontes divergem, perto de US$ 3.740 a 3.756), em meio a uma notícia de segurança de criptografia que derrubou as criptomoedas."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "EUR — Discurso de Christine Lagarde (BCE), 06:00 BRT (Medium)",
+                                                       "USD — ISM Services PMI, 12:00 BRT (Medium, prev. 54,6 vs ant. 54,5)"
+                                                   ],
+                                    "positives":  [
+                                                      "Dia positivo: +US$ 20,07 (+0,82%, +1,11R), acima do mínimo de 0,5% para contar como dia lucrativo.",
+                                                      "O resultado fechado do dia não ficou negativo em nenhum momento; o stop diário de -1,0% ficou longe.",
+                                                      "NAS100 M1: parcial, BE e alvo executados em sequência (+1,89R).",
+                                                      "Filtro de custo evitou um stop em AUDUSD M1."
+                                                  ],
+                                    "negatives":  [
+                                                      "EURUSD M5 operou com alvo menor que o stop (+0,33R para 1R de risco).",
+                                                      "EURJPY M5: único stop, -1,12R (saída 1 pip além do desenho, mais comissão).",
+                                                      "NAS100 M1 das 12:06 não entrou por atraso (+0,71R no desenho).",
+                                                      "O download do Forex Factory falhou com HTTP 429 (10:21, 10:25 e 12:36); o TH_Ordens usou o calendário do MT5.",
+                                                      "Às 11:57 o painel mostrava \u0027sem o Visual atualizado: só stop e alvo da corretora\u0027 em NAS100 e EURUSD."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Sexta 04/12: NFP às 10:30 BRT. Conferir o botão de notícias vermelhas ligado em todos os gráficos antes disso.",
+                                                      "Conferir nos gráficos se o Visual 1.11 e o Ordens 2.16 estão carregados."
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-04",
+                                                           "holidayAlert":  "Sem feriado no calendário de 04/12; atenção ao NFP e ao fim de semana.",
+                                                           "summary":  [
+                                                                           "10:30 BRT, alto impacto USD: Non-Farm Payrolls (prev. 92K vs ant. 165K), desemprego (4,1% vs 4,1%) e salário médio (0,3% vs 0,4%).",
+                                                                           "10:30 BRT, alto impacto CAD: variação de emprego (19,2K vs -4,7K) e desemprego (6,7% vs 6,7%).",
+                                                                           "12:00 BRT, médio impacto USD: confiança e expectativas de inflação de Michigan (53,4 vs 51,0; ant. 4,3%).",
+                                                                           "Volatilidade esperada alta em todos os pares de USD, índices e ouro a partir das 10:30; sexta-feira, evitar carregar posição para o fim de semana."
+                                                                       ]
+                                                       },
+                                    "balance":  2460.2,
+                                    "pnlUsd":  20.07,
+                                    "pnlPct":  0.82,
+                                    "pnlR":  1.11,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  4,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-03-01",
+                                                       "symbol":  "EURUSD",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "Limite (curto/PP)",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "10:20:04",
+                                                       "closeTime":  "10:45:24",
+                                                       "duration":  "25m 20s",
+                                                       "lots":  0.09,
+                                                       "riskUsd":  5.94,
+                                                       "entryPlan":  "1.08168",
+                                                       "slPlan":  "1.08106",
+                                                       "tpPlan":  "1.08355",
+                                                       "entryReal":  "1.08167",
+                                                       "exitReal":  "1.08172",
+                                                       "slippage":  "-0,1 pip (a favor)",
+                                                       "pnlUsd":  0.09,
+                                                       "pnlR":  0.02,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Ordem limite enviada às 10:01 e executada às 10:20. Stop levado ao BE às 10:26; o preço voltou e saiu no BE (bruto +0,45, comissão -0,36).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/102004_EURUSD_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-03/102601_EURUSD_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/104525_EURUSD_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "comUsd":  -0.36,
+                                                       "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "reproduzido no Strategy Tester da The5ers (05/12)",
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-02",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "Cont c/ IDM · M15 IFC (fundo)",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:26:00",
+                                                       "closeTime":  "11:57:14",
+                                                       "duration":  "31m 14s",
+                                                       "lots":  0.26,
+                                                       "riskUsd":  12.05,
+                                                       "entryPlan":  "27.254,77",
+                                                       "slPlan":  "27.210,38",
+                                                       "tpPlan":  "27.476,70",
+                                                       "entryReal":  "27.258,97",
+                                                       "exitReal":  "27.476,82",
+                                                       "slippage":  "+4,20 pts (contra)",
+                                                       "pnlUsd":  22.75,
+                                                       "pnlR":  1.89,
+                                                       "status":  "TP",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "analysis":  "Entrada a mercado a favor do M15. Parcial de 0,19 lote em 27.298,42 (+7,50) às 11:30, BE às 11:38 e os 0,07 restantes no alvo (+15,25). Melhor trade do dia.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/112601_NAS100_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "PARCIAL",
+                                                                          "path":  "prints/2026-12-03/113002_NAS100_M1_PARCIAL.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-03/113838_NAS100_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/115714_NAS100_M1_SAIDA_TP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · M15 IFC (fundo)",
+                                                       "modeloFonte":  "print 115714_NAS100_M1_SAIDA_TP (tirado na saída)",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-03",
+                                                       "symbol":  "EURUSD",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Cont c/ IDM · H1 IDM",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:55:01",
+                                                       "closeTime":  "11:57:45",
+                                                       "duration":  "2m 44s",
+                                                       "lots":  0.15,
+                                                       "riskUsd":  12.15,
+                                                       "entryPlan":  "1.08135",
+                                                       "slPlan":  "1.08213",
+                                                       "tpPlan":  "1.08110",
+                                                       "entryReal":  "1.08138",
+                                                       "exitReal":  "1.08107",
+                                                       "slippage":  "+0,3 pip (a favor)",
+                                                       "pnlUsd":  4.05,
+                                                       "pnlR":  0.33,
+                                                       "status":  "TP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Bateu o alvo em menos de 3 minutos, mas o alvo era bem mais curto que o stop (cerca de 3 pips contra 8): ganhou só 0,33R com risco de 1R. A regra \u0027só arma com alvo mais longe que o stop\u0027 foi gravada no repositório às 15:57 de hoje.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/115501_EURUSD_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/115747_EURUSD_M5_SAIDA_TP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · H1 IDM",
+                                                       "modeloFonte":  "print 115747_EURUSD_M5_SAIDA_TP (tirado na saída)",
+                                                       "comUsd":  -0.6,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-04",
+                                                       "symbol":  "EURJPY",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "PP CHoCH c/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:47:20",
+                                                       "closeTime":  "12:58:39",
+                                                       "duration":  "11m 19s",
+                                                       "lots":  0.12,
+                                                       "riskUsd":  6.01,
+                                                       "entryPlan":  "173.874",
+                                                       "slPlan":  "173.948",
+                                                       "tpPlan":  "173.652",
+                                                       "entryReal":  "173.874",
+                                                       "exitReal":  "173.958",
+                                                       "slippage":  "0 na entrada; saída 1 pip além do stop do desenho",
+                                                       "pnlUsd":  -6.75,
+                                                       "pnlR":  -1.12,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Venda de Ping Pong contra a alta forte desde o fundo; o preço seguiu subindo e passou o stop. Bruto -6,27 e comissão -0,48.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/124720_EURJPY_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/125840_EURJPY_M5_SAIDA_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "print 124720_EURJPY_M5_ABERTA_VENDA",
+                                                       "comUsd":  -0.48,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-03-05",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "CHoCH → SCOB c/ IDM · Ásia H",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "17:45:01",
+                                                       "closeTime":  "17:52:07",
+                                                       "duration":  "7m 06s",
+                                                       "lots":  1.86,
+                                                       "riskUsd":  12.24,
+                                                       "entryPlan":  "7398.27",
+                                                       "slPlan":  "7405.10",
+                                                       "tpPlan":  "7364.14",
+                                                       "entryReal":  "7398.27",
+                                                       "exitReal":  "7398.31",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  -0.07,
+                                                       "pnlR":  -0.01,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Venda depois do CHoCH na máxima da Ásia. BE às 17:50 e saída no zero a zero dois minutos depois.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA",
+                                                                          "path":  "prints/2026-12-03/174501_SP500_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-03/175001_SP500_M5_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA",
+                                                                          "path":  "prints/2026-12-03/175208_SP500_M5_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "CHoCH → SCOB c/ IDM · Ásia H",
+                                                       "modeloFonte":  "print 175001_SP500_M5_BE",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   }
+                                               ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "00:56",
+                                                               "symbol":  "AUDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Custo acima do máx 10,0% (12% a 26%)",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "04:45",
+                                                               "symbol":  "USDJPY",
+                                                               "tf":  "M5",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Custo 13,4% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "BE (0,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "07:58",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "Custo 27% a 32% \u003e máx 10,0%",
+                                                               "theoreticalOutcome":  "BE (0,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "12:06",
+                                                               "symbol":  "NAS100",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Entrada a mercado já tinha passado (candle fechado há mais de 60 s)",
+                                                               "theoreticalOutcome":  "BE após a parcial (+0,71R)",
+                                                               "verdict":  "missed",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           },
+                                                           {
+                                                               "time":  "22:01",
+                                                               "symbol":  "AUDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 19.0% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Em andamento",
+                                                               "verdict":  "pending",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           }
+                                                       ]
+                                },
+                 "2026-12-04":  {
+                                    "date":  "2026-12-04",
+                                    "stopDiaLimitPct":  1.0,
+                                    "noteStopLimit":  "Fechamento completo de 04/12 (BRT). Todas as 4 operações ocorreram em SP500 M1 entre 12:26 e 13:09 BRT (gráfico alternado temporariamente de M5 para M1 às 12:13 e devolvido a M5 às 13:00).",
+                                    "macroSummary":  [
+                                                         "NFP (10:30 BRT) surpreendeu com contração de -6K vagas (vs +90K/+92K esperado; out. revisado de 165K para 144K) e desemprego em 4,0% (vs 4,1%).",
+                                                         "Índices EUA fecharam em forte queda: SP500 -1,50% (7.297,07), Nasdaq Composite -2,37% (24.186,78, pressão em IA/OpenAI) e Dow/US30 -0,77% (50.760,79).",
+                                                         "XAUUSD reverteu a queda da manhã (-2,2%/-2,6%) após o payroll fraco e avançou ~1,4% para a região de US$ 3.766,92/oz em NY.",
+                                                         "USDJPY seguiu consolidado acima de 160,00 sob risco de intervenção; EURUSD e GBPUSD aliviaram das mínimas intradiárias com a acomodação do DXY."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "USD — Non-Farm Employment Change (10:30 BRT, High): -6K real vs prev. 92K (ant. rev. 144K)",
+                                                       "USD — Unemployment Rate (10:30 BRT, High): 4,0% real vs prev. 4,1% · Average Hourly Earnings m/m (prev. 0,3%)",
+                                                       "CAD — Employment Change (10:30 BRT, High, prev. 19,2K) e Unemployment Rate (prev. 6,7%)",
+                                                       "USD — Prelim UoM Consumer Sentiment (12:00 BRT, Medium, prev. 53,4 vs ant. 51,0)"
+                                                   ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-07",
+                                                           "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados na segunda-feira 07/12 em USD, EUR, GBP, JPY, AUD e NZD — liquidez normal. (Nota: terça 08/12 tem feriado bancário da Imaculada Conceição em parte da Europa, com bolsas abertas).",
+                                                           "summary":  [
+                                                                           "DXY abre a semana perto de 105,00 (yields ~5% e +25 bps precificado no Fed em 09/12), com possível acomodação pós-NFP entre 104,50 e 105,30.",
+                                                                           "Gatilhos de segunda (Forex Factory): discurso de Andrew Bailey (BoE, GBP High), German Factory Orders + PIB Q3 final/Emprego Zona do Euro + Sentix (EUR Medium) e dados do Japão (Earnings, Household Spending, Final Q3 GDP).",
+                                                                           "Trades da sessão Ásia de domingo (\u003e= 21:00 BRT) já contabilizam no pregão de segunda-feira (2026-12-07)."
+                                                                       ]
+                                                       },
+                                    "positives":  [
+                                                      "Conta 100% protegida durante o NFP das 10:30 BRT, com retirada preventiva da compra limite em USDJPY M5 às 09:59 BRT.",
+                                                      "Gestão de breakeven eficiente nos 3 primeiros trades em SP500 M1 contra o viés baixista (M15/D), encerrando o dia positivo (+US$ 0,21)."
+                                                  ],
+                                    "negatives":  [
+                                                      "SP500 operado em M1 fora da grade padrão (M5) entre 12:13 e 13:00 BRT, com devolução a M5 às 13:00 causando saída fora do programa no Trade #4.",
+                                                      "Slippage consistente de +0,86 a +1,11 pts nas entradas a mercado do SP500 M1.",
+                                                      "Avisos recorrentes de CTrade::OrderSend: cancel [invalid request] após entradas a mercado e objetos não liberados no OnDeinit do TH_SMC_Visual."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Evitar alterar timeframe com posição aberta (manter SP500 fixo no M5 da grade ou aguardar encerramento).",
+                                                      "Monitorar abertura da Ásia no domingo (21:00 BRT), já contabilizada na segunda-feira 07/12, com foco em USDJPY (zona 160+) e DXY.",
+                                                      "Acompanhar discurso de Andrew Bailey (BoE) na segunda e preparar gestão para semana de RBA (terça), FOMC (quarta) e CPI EUA (quinta)."
+                                                  ],
+                                    "expectationCheck":  "Parcialmente confirmado: a cautela pré-NFP e a pressão vendedora em tecnologia/índices EUA se intensificaram após o NFP negativo (-6K vs +92K), derrubando SP500 (-1,5%) e NAS100 (-2,37%). Já o DXY e o XAUUSD inverteram a leitura matinal — o dólar devolveu ganhos para 104,78–105,16 e o ouro reverteu em alta para ~US$ 3.767/oz.",
+                                    "dxySummary":  [
+                                                       "DXY renovou máxima matinal em 105,25–105,28 pré-NFP, mas perdeu força após o payroll negativo (-6K) e recuou para a faixa de 104,78–105,16.",
+                                                       "A precificação de +25 bps no FOMC de 08–09/12 seguiu elevada, mas o mercado reduziu apostas de aperto adicional em 2027 (de 3 para 2 altas), aliviando parcialmente EURUSD/GBPUSD e impulsionando a reversão do XAUUSD."
+                                                   ],
+                                    "balance":  2460.41,
+                                    "pnlUsd":  0.21,
+                                    "pnlPct":  0.01,
+                                    "pnlR":  0.02,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  0,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-122600",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:26:00",
+                                                       "closeTime":  "12:32:51",
+                                                       "duration":  "6m 51s",
+                                                       "lots":  0.97,
+                                                       "riskUsd":  6.15,
+                                                       "entryPlan":  "7309.95",
+                                                       "slPlan":  "7304.47",
+                                                       "tpPlan":  "7337.34",
+                                                       "entryReal":  "7311.06",
+                                                       "exitReal":  "7310.95",
+                                                       "slippage":  "+1,11 pts",
+                                                       "pnlUsd":  -0.11,
+                                                       "pnlR":  -0.02,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Compra a mercado em SP500 M1 (12:26:00) após captura de fundo e BoS local, contra viés M15/D de Baixa; entrada com slippage +1,11 pts (7311,06). Acionou BE às 12:31 e encerrou na volta em 7310,95 (-US$ 0,11 / -0,02R).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/122601_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-04/123101_SP500_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_BE",
+                                                                          "path":  "prints/2026-12-04/123253_SP500_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "print 123101_SP500_M1_BE",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-123300",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:33:00",
+                                                       "closeTime":  "12:47:02",
+                                                       "duration":  "14m 02s",
+                                                       "lots":  0.79,
+                                                       "riskUsd":  6.09,
+                                                       "entryPlan":  "7310.20",
+                                                       "slPlan":  "7302.99",
+                                                       "tpPlan":  "7346.23",
+                                                       "entryReal":  "7311.06",
+                                                       "exitReal":  "7311.33",
+                                                       "slippage":  "+0,86 pts",
+                                                       "pnlUsd":  0.21,
+                                                       "pnlR":  0.03,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Nova compra a mercado na mesma zona de demanda (12:33:00) em 7311,06 (+0,86 pts slip). Superou 7320,60 acionando BE às 12:42; mesmo com recarga rápida do Visual às 12:45, o stop da corretora fechou no BE em 7311,33 (+US$ 0,21 / +0,03R).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/123301_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-04/124201_SP500_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_BE",
+                                                                          "path":  "prints/2026-12-04/124703_SP500_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "print 124201_SP500_M1_BE",
+                                                       "comUsd":  0,
+                                                       "spread":  null,
+                                                       "spreadPctStop":  null
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-125400",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:54:00",
+                                                       "closeTime":  "12:58:13",
+                                                       "duration":  "4m 13s",
+                                                       "lots":  0.38,
+                                                       "riskUsd":  6.14,
+                                                       "entryPlan":  "7320.20",
+                                                       "slPlan":  "7304.91",
+                                                       "tpPlan":  "7396.63",
+                                                       "entryReal":  "7321.06",
+                                                       "exitReal":  "7321.46",
+                                                       "slippage":  "+0,86 pts",
+                                                       "pnlUsd":  0.15,
+                                                       "pnlR":  0.02,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Compra em rompimento de topo local (12:54:00) em 7321,06 (+0,86 pts slip, spread 0,61). Protegeu rápido no BE às 12:55 (7321,67) e devolveu na rejeição de EQH às 12:58:13 em 7321,46 (+US$ 0,15 / +0,02R).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/125402_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-04/125501_SP500_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_BE",
+                                                                          "path":  "prints/2026-12-04/125815_SP500_M1_SAIDA_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  0.61,
+                                                       "spreadPctStop":  3.8
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-04-SP500-M1-125900",
+                                                       "symbol":  "SP500",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:59:00",
+                                                       "closeTime":  "13:09:50",
+                                                       "duration":  "10m 50s",
+                                                       "lots":  0.49,
+                                                       "riskUsd":  6.08,
+                                                       "entryPlan":  "7316.83",
+                                                       "slPlan":  "7304.94",
+                                                       "tpPlan":  "7376.27",
+                                                       "entryReal":  "7317.81",
+                                                       "exitReal":  "7317.73",
+                                                       "slippage":  "+0,98 pts",
+                                                       "pnlUsd":  -0.04,
+                                                       "pnlR":  -0.01,
+                                                       "status":  "TROCA TF",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Compra na retração de 50% (12:59:00) em 7317,81 (+0,98 pts slip, spread 0,61). Às 13:00:07 o gráfico voltou de M1 para M5 com a posição aberta e a saída foi registrada no M5 às 13:09:50 em 7317,73 (-US$ 0,04 / -0,01R, fora do programa).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-04/125901_SP500_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_fora_do_programa",
+                                                                          "path":  "prints/2026-12-04/130952_SP500_M5_SAIDA_fora_do_programa.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP SCOB s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  0.61,
+                                                       "spreadPctStop":  4.7
+                                                   }
+                                               ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "09:59",
+                                                               "symbol":  "USDJPY",
+                                                               "tf":  "M5",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Ordem limite retirada: fim do horário ou do mercado",
+                                                               "theoreticalOutcome":  "Cancelada pré-NFP (setup saiu às 10:00)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "—",
+                                                               "modeloFonte":  "—"
+                                                           }
+                                                       ]
+                                }
+             },
+    "preMarket":  {
+                      "2026-12-07":  {
+                                         "date":  "2026-12-07",
+                                         "updatedAt":  "Pré-Pregão · 06/12 12:45 BRT",
+                                         "holidayAlert":  "Sem feriados bancários na segunda 07/12 (USD, EUR, GBP, JPY, AUD, NZD) — liquidez normal. (Terça 08/12: Imaculada Conceição em parte da Europa, bolsas abertas).",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Altista com cautela pré-FOMC",
+                                                             "summary":  [
+                                                                             "DXY abre a semana perto de 105,00 (104,78–105,16 no fechamento de sexta), sustentado por yields de 10 anos ~5% e +25 bps precificado no Fed (09/12).",
+                                                                             "NFP negativo (-6K) reduziu apostas de aperto em 2027 (de 3 para 2 altas), abrindo espaço para lateralização/realização entre suporte 104,50–104,70 e resistência 105,25–105,30.",
+                                                                             "Pares vinculados: EURUSD vulnerável abaixo de 1,0870 (sup 1,0733); USDJPY acima de 160 sob risco de intervenção (res 161,30); XAUUSD entre sup US$ 3.650–3.660 e res US$ 3.780–3.800."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "Segunda-feira de volatilidade leve a moderada na abertura, digerindo o NFP (-6K) e preparando posicionamento para RBA (terça), FOMC (quarta) e CPI EUA (quinta).",
+                                                              "Índices EUA (SP500 -1,5%, NAS100 -2,37% na sexta): observar se há continuidade vendedora em NY (10:00+ BRT) ou repique técnico.",
+                                                              "Trades da Ásia de domingo (a partir das 21:00 BRT) já contabilizam neste pregão de segunda-feira (2026-12-07)."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "JPY (Ásia/madrugada): Average Cash Earnings, Household Spending, Final Q3 GDP e Leading/Coincident Index.",
+                                                           "EUR (Medium): German Factory Orders, Eurozone Final Q3 GDP \u0026 Employment, Sentix Investor Confidence e falas do BCE.",
+                                                           "GBP (High): Discurso de Andrew Bailey (Presidente do BoE) — atenção a sinais sobre política monetária.",
+                                                           "USD (Low/Medium): Agenda leve (Consumer Credit e leilão de 3-Year Note), com foco nos yields antes do FOMC."
+                                                       ]
+                                     }
+                  },
+    "liveToday":  {
+                      "date":  "2026-12-06",
+                      "generatedAt":  "2026-12-06T13:20:57-03:00",
+                      "startBalance":  2460.41,
+                      "stopDiaLimitPct":  1,
+                      "trades":  [
+
+                                 ],
+                      "filteredSetups":  [
+
+                                         ],
+                      "prints":  [
+
+                                 ],
+                      "balance":  2460.41,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
+                      "stopDiaHit":  false,
+                      "blockedCost":  0,
+                      "blockedNews":  0
+                  }
+};/*TH_INLINE_DATA_END*/</script>
+<script src="./data.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  const CHARTS = [
+    { id: 1,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
+    { id: 2,  symbol: 'AUDUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
+    { id: 3,  symbol: 'EURUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',          pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
+    { id: 4,  symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
+    { id: 5,  symbol: 'GBPJPY', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',          pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
+    { id: 6,  symbol: 'USDJPY', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',       pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
+    { id: 7,  symbol: 'NZDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
+    { id: 8,  symbol: 'EURUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
+    { id: 9,  symbol: 'AUDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',       pp: false, parcial: '50%', alvo: '3R',  risco: '0,50%' },
+    { id: 10, symbol: 'US30',   tf: 'M5', start: '04:00', end: '18:00', session: 'Londres + NY',  pp: true,  parcial: '75%', alvo: 'HTF', risco: '0,50% / 0,25%' },
+    { id: 11, symbol: 'SP500',  tf: 'M5', start: '04:00', end: '18:00', session: 'Londres + NY',  pp: true,  parcial: '75%', alvo: '5R',  risco: '0,50% / 0,25%' },
+    { id: 12, symbol: 'EURUSD', tf: 'M5', start: '10:00', end: '18:00', session: 'NY completo',   pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
+    { id: 13, symbol: 'NAS100', tf: 'M1', start: '10:00', end: '18:00', session: 'NY completo',   pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
+    { id: 14, symbol: 'NZDUSD', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
+    { id: 15, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%', alvo: '3R',  risco: '0,50% / 0,25%' },
+    { id: 16, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '75%', alvo: '5R',  risco: '0,50% / 0,25%' },
+    { id: 17, symbol: 'EURUSD', tf: 'M1', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '75%', alvo: '5R',  risco: '0,50% / 0,25%' },
+    { id: 18, symbol: 'XAUUSD', tf: 'M1', start: '10:00', end: '13:00', session: 'NY manhã',      pp: false, parcial: '75%', alvo: '5R',  risco: '0,50%' },
+    { id: 19, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '13:00', session: 'NY manhã',      pp: false, parcial: '75%', alvo: 'HTF', risco: '0,50%' }
+  ];
+
+  let DATA = window.TH_BOOK_DATA || {
+    meta: { accountName: 'The5ers High Stakes 2-Step', initialBalance: 2500, phase: 1, targetF1Pct: 8, targetF2Pct: 5, maxDdPct: 10, dailyStopPct: 1.0, mesaDailyDdPct: 5.0, minProfitDays: 3, minProfitDayPct: 0.5 },
+    calendarNews: [],
+    days: {}
+  };
+
+  let dayKeys = Object.keys(DATA.days || {}).sort();
+  let currentToday = tradingDayBrtStr();
+  let selectedDate = defaultTradingDate();
+  let calYear = Number(selectedDate.slice(0, 4));
+  let calMonth = Number(selectedDate.slice(5, 7)) - 1;
+  let gradeFilter = 'ALL';
+
+  function todayBrtStr() {
+    const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+    const map = {};
+    parts.forEach(p => { map[p.type] = p.value; });
+    return `${map.year}-${map.month}-${map.day}`;
+  }
+
+  function tradingDayBrtStr(state) {
+    const calDay = todayBrtStr();
+    const st = state || nowBrtState();
+    if (st.dow === 0 && st.min >= 21 * 60) return addDaysIso(calDay, 1);
+    return calDay;
+  }
+
+  function isoDayOfWeek(iso) {
+    const [y, m, d] = String(iso).split('-').map(Number);
+    return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+  }
+
+  function addDaysIso(iso, delta) {
+    const [y, m, d] = String(iso).split('-').map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d + delta));
+    return `${dt.getUTCFullYear()}-${String(dt.getUTCMonth() + 1).padStart(2, '0')}-${String(dt.getUTCDate()).padStart(2, '0')}`;
+  }
+
+  function nowBrtState() {
+    const parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Sao_Paulo', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    }).formatToParts(new Date());
+    const map = {};
+    parts.forEach(p => { map[p.type] = p.value; });
+    const dowMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    return { dow: dowMap[map.weekday] ?? 0, min: (Number(map.hour) % 24) * 60 + Number(map.minute) };
+  }
+
+  function nowBrtMinutes() {
+    return nowBrtState().min;
+  }
+
+  function isWeekendClosed(state) {
+    const { dow, min } = state || nowBrtState();
+    if (dow === 6) return true; // Sábado inteiro
+    if (dow === 5 && min >= 18 * 60) return true; // Sexta a partir das 18:00 BRT
+    if (dow === 0 && min < 21 * 60) return true; // Domingo antes das 21:00 BRT
+    return false;
+  }
+
+  function isNonTradingToday(state) {
+    const { dow, min } = state || nowBrtState();
+    return dow === 6 || (dow === 0 && min < 21 * 60);
+  }
+
+  function defaultTradingDate(state) {
+    if (DATA.days && DATA.days[currentToday]) return currentToday;
+    if (!isNonTradingToday(state)) return currentToday;
+    return dayKeys.length ? dayKeys[dayKeys.length - 1] : currentToday;
+  }
+
+  function weekendReopenInfo(state) {
+    const { dow, min } = state || nowBrtState();
+    let diffMin = 0;
+    if (dow === 5) diffMin = (1440 - min) + 1440 + 1260;
+    else if (dow === 6) diffMin = (1440 - min) + 1260;
+    else if (dow === 0) diffMin = Math.max(0, 1260 - min);
+    const h = Math.floor(diffMin / 60);
+    const m = diffMin % 60;
+    return { label: 'Dom 21:00', diffText: `${h}h${String(m).padStart(2, '0')}` };
+  }
+
+  function toMin(hhmm) {
+    const [h, m] = hhmm.split(':').map(Number);
+    return h * 60 + m;
+  }
+
+  function isChartActiveAt(chart, minNow, state) {
+    const st = state || nowBrtState();
+    if (isWeekendClosed(st)) return false;
+    const s = toMin(chart.start);
+    const e = toMin(chart.end);
+    if (s < e) return minNow >= s && minNow < e;
+    return minNow >= s || minNow < e; // wraps midnight (21:00-03:00)
+  }
+
+  function nextTransitionInfo(minNow) {
+    const marks = [180, 240, 600, 780, 1080, 1260]; // 03:00, 04:00, 10:00, 13:00, 18:00, 21:00
+    let next = marks.find(m => m > minNow);
+    let diff = next !== undefined ? next - minNow : (1440 - minNow + marks[0]);
+    if (next === undefined) next = marks[0];
+    const h = Math.floor(diff / 60);
+    const m = diff % 60;
+    const hh = String(Math.floor(next / 60)).padStart(2, '0') + ':' + String(next % 60).padStart(2, '0');
+    return { nextLabel: hh, diffText: `${h}h${String(m).padStart(2, '0')}` };
+  }
+
+  function fmtUsd(v) {
+    const n = Number(v || 0);
+    const sign = n > 0 ? '+' : (n < 0 ? '-' : '');
+    return `${sign}US$ ${Math.abs(n).toFixed(2).replace('.', ',')}`;
+  }
+  function fmtPct(v) {
+    const n = Number(v || 0);
+    const sign = n > 0 ? '+' : (n < 0 ? '-' : '');
+    return `${sign}${Math.abs(n).toFixed(2).replace('.', ',')}%`;
+  }
+  function fmtR(v) {
+    const n = Number(v || 0);
+    const sign = n > 0 ? '+' : (n < 0 ? '-' : '');
+    return `${sign}${Math.abs(n).toFixed(2).replace('.', ',')}R`;
+  }
+  function esc(str) {
+    return String(str ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  // Theme
+  const savedTheme = localStorage.getItem('th_book_theme') || 'light';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  const themeBtn = document.getElementById('themeBtn');
+  themeBtn.textContent = savedTheme === 'dark' ? 'Tema claro' : 'Tema escuro';
+  themeBtn.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('th_book_theme', next);
+    themeBtn.textContent = next === 'dark' ? 'Tema claro' : 'Tema escuro';
+  });
+
+  let newsFilterMode = 'ALL'; // 'ALL' (High+Medium+Holiday) | 'HIGH' (High+Holiday)
+  let showPastNews = false;
+
+  function parseNewsBrt() {
+    const nowMs = Date.now();
+    return (DATA.calendarNews || []).map(ev => {
+      const dt = new Date(ev.date);
+      const ts = dt.getTime();
+      const dStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(dt);
+      const tStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hour12: false }).format(dt);
+      const wStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', weekday: 'short' }).format(dt);
+      return { ...ev, ts, brtDate: dStr, brtTime: tStr, brtWeekday: wStr.replace('.', ''), passed: ts < nowMs };
+    }).sort((a, b) => a.ts - b.ts);
+  }
+
+  // ===== Dia atual (virada à meia-noite BRT), dados ao vivo e recarga automática =====
+  let pendingRender = false;
+  let lastSeenUpdate = (DATA.meta && DATA.meta.lastUpdated) || '';
+
+  function optionKeys() {
+    return (dayKeys.includes(currentToday) || isNonTradingToday()) ? dayKeys : dayKeys.concat([currentToday]);
+  }
+  function refreshKeys() {
+    dayKeys = Object.keys(DATA.days || {}).sort();
+  }
+  function lastClosedBalance() {
+    const ks = dayKeys.filter(k => k < currentToday);
+    if (ks.length) return Number(DATA.days[ks[ks.length - 1]].balance || 0);
+    return Number((DATA.meta && DATA.meta.initialBalance) || 0);
+  }
+  function getExpectationsForDate(iso) {
+    const keys = Object.keys(DATA.days || {}).sort();
+    for (let i = keys.length - 1; i >= 0; i--) {
+      const o = DATA.days[keys[i]].outlookNextDay;
+      if (o && o.targetDate === iso) return o;
+    }
+    for (let i = keys.length - 1; i >= 0; i--) {
+      const o = DATA.days[keys[i]].outlookNextDay;
+      if (o) return Object.assign({ stale: true }, o);
+    }
+    return null;
+  }
+  function getPreMarketForDate(iso) {
+    return (DATA.preMarket && DATA.preMarket[iso]) ? DATA.preMarket[iso] : null;
+  }
+  function renderPreMarketContent(pm, fallbackSummary) {
+    if (!pm) {
+      return fallbackSummary ? `<ul class="clean">${fallbackSummary.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    }
+    const dxy = pm.dxyAnalysis;
+    const biasTxt = dxy && dxy.bias ? dxy.bias : '';
+    const biasCls = /alta|altista|bull/i.test(biasTxt) ? 'badge-green' : (/baixa|baixista|bear/i.test(biasTxt) ? 'badge-red' : 'badge-blue');
+    const trends = (pm.marketTrends && pm.marketTrends.length) ? pm.marketTrends : (fallbackSummary || []);
+    return `
+      ${dxy ? `
+        <div class="dxy-box">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
+            <strong style="font-size:12px;">Mercado do Dólar (DXY)</strong>
+            ${biasTxt ? `<span class="badge ${biasCls}">${esc(biasTxt)}</span>` : ''}
+          </div>
+          ${Array.isArray(dxy.summary) ? `<ul class="clean">${dxy.summary.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p style="margin:0;">${esc(dxy.summary || '')}</p>`}
+        </div>
+      ` : ''}
+      ${trends.length ? `
+        <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase; margin-bottom:6px;">Tendências &amp; Expectativas do Pregão</div>
+        <ul class="clean">${trends.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      ` : ''}
+      ${(pm.keyEvents && pm.keyEvents.length) ? `
+        <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase; margin:10px 0 6px 0;">Principais Gatilhos (Forex Factory / Macro)</div>
+        <ul class="clean">${pm.keyEvents.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      ` : ''}
+    `;
+  }
+  function buildLiveDay() {
+    const lt = (DATA.liveToday && DATA.liveToday.date === currentToday) ? DATA.liveToday : null;
+    const bal = lastClosedBalance();
+    return {
+      date: currentToday,
+      isLive: true,
+      balance: lt ? lt.balance : bal,
+      pnlUsd: lt ? lt.pnlUsd : 0,
+      pnlPct: lt ? lt.pnlPct : 0,
+      pnlR: lt ? lt.pnlR : 0,
+      stopDiaHit: lt ? !!lt.stopDiaHit : false,
+      stopDiaLimitPct: (DATA.meta && DATA.meta.dailyStopPct) || 1.0,
+      blockedCost: lt ? (lt.blockedCost || 0) : 0,
+      blockedNews: lt ? (lt.blockedNews || 0) : 0,
+      trades: lt ? (lt.trades || []) : [],
+      filteredSetups: lt ? (lt.filteredSetups || []) : [],
+      generatedAt: lt ? lt.generatedAt : '',
+      macroSummary: [], newsEvents: [], positives: [], negatives: [], nextSteps: []
+    };
+  }
+  function liveCardsHtml(day) {
+    const brt = nowBrtState();
+    const weekend = isWeekendClosed(brt);
+    const reopen = weekend ? weekendReopenInfo(brt) : null;
+    const isSunAsiaLive = brt.dow === 0 && brt.min >= 21 * 60 && day.date === currentToday;
+    const dayDow = isoDayOfWeek(day.date);
+    const isAfterFriClose = dayDow === 5 && day.date === currentToday && brt.dow === 5 && brt.min >= 18 * 60;
+    const expectMonday = isSunAsiaLive || dayDow === 6 || dayDow === 0 || isAfterFriClose;
+    const targetIso = isSunAsiaLive ? day.date : (expectMonday ? addDaysIso(day.date, dayDow === 5 ? 3 : (dayDow === 6 ? 2 : 1)) : day.date);
+
+    const pm = getPreMarketForDate(targetIso);
+    const exp = getExpectationsForDate(targetIso);
+    const items = parseNewsBrt().filter(n => n.brtDate === targetIso);
+    const slots = {};
+    items.forEach(n => { (slots[n.brtTime] = slots[n.brtTime] || []).push(n); });
+    const times = Object.keys(slots).sort();
+    const holidays = items.filter(n => n.impact === 'Holiday');
+    const holAlert = (pm && pm.holidayAlert) || (exp && exp.holidayAlert) || '';
+    const holWarn = holidays.length > 0 || (/feriado|holiday|fechamento|reduzida/i.test(holAlert) && !/sem feriado/i.test(holAlert));
+
+    const topBarTitle = weekend
+      ? `<strong>Final de semana (${esc(day.date)}) · Mercado fechado</strong>`
+      : (isSunAsiaLive
+        ? `<strong>Pregão de segunda-feira (${esc(day.date)}) · Sessão Ásia aberta</strong>`
+        : `<strong>Pregão de hoje (${esc(day.date)}) · Em andamento</strong>`);
+    const topBarSub = weekend
+      ? `Nenhum gráfico ativo agora · A grade reabre ${reopen.label} BRT (em ${reopen.diffText}) para a sessão Ásia de segunda-feira (${esc(targetIso)})`
+      : (isSunAsiaLive
+        ? `Trades da Ásia de domingo a partir das 21:00 BRT contabilizados na segunda-feira (${esc(day.date)})`
+        : `Virada automática à 00:00 BRT · trades, prints e análise completa atualizados no fechamento (18:15 BRT)`);
+
+    const expTitle = (expectMonday || isSunAsiaLive)
+      ? `Análise Pré-Pregão · Segunda-feira (${esc(targetIso)})`
+      : `Análise Pré-Pregão (${esc(day.date)})`;
+    const expStaleMsg = expectMonday
+      ? `Projeção mais recente disponível (a projeção para segunda-feira ${esc(targetIso)} é gerada na sexta às 18:15 BRT).`
+      : `Projeção mais recente disponível (a de hoje será gerada às 18:15 de ontem pela automação).`;
+    const expEmptyMsg = expectMonday
+      ? `Ainda não há análise pré-pregão cadastrada para segunda-feira (${esc(targetIso)}).`
+      : `Ainda não há análise pré-pregão para hoje. Ela é gerada após o fechamento do dia anterior.`;
+
+    const newsTitle = (expectMonday || isSunAsiaLive)
+      ? `Agenda de notícias de segunda-feira (${esc(targetIso)} · BRT)`
+      : `Agenda de notícias de hoje (BRT)`;
+    const newsEmptyLabel = (expectMonday || isSunAsiaLive)
+      ? `Sem notícias High/Medium para segunda-feira`
+      : `Sem notícias High/Medium hoje`;
+
+    return `
+      ${!weekend ? `
+        <div class="card live-bar" style="margin-bottom:16px;">
+          <div>
+            ${topBarTitle}
+            <div class="muted" style="font-size:12px;">${topBarSub}</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <span class="muted mono" style="font-size:11px;">Dados: ${esc(day.generatedAt || (DATA.meta && DATA.meta.lastUpdated) || '-')}</span>
+            <button class="btn btn-primary" type="button" onclick="thReload()">Atualizar agora</button>
+          </div>
+        </div>
+      ` : ''}
+
+      <div class="card">
+        <div class="card-title">
+          <span>${expTitle}</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+            ${(pm && pm.updatedAt) ? `<span class="badge badge-muted">${esc(pm.updatedAt)}</span>` : ''}
+            ${holAlert ? `<span class="badge ${holWarn ? 'badge-amber' : 'badge-green'}">${esc(holAlert)}</span>` : ''}
+          </div>
+        </div>
+        ${(pm || exp) ? `
+          ${(!pm && exp && exp.stale) ? `<p class="muted" style="font-size:12px; margin-top:0;">${expStaleMsg}</p>` : ''}
+          ${renderPreMarketContent(pm, exp ? exp.summary : null)}
+        ` : `<p class="muted">${expEmptyMsg}</p>`}
+        ${holidays.length ? `<div style="margin-top:8px;">${holidays.map(h => `<span class="badge badge-amber">Feriado ${esc(h.country)}: ${esc(h.title)}</span>`).join(' ')}</div>` : ''}
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>${newsTitle}</span>
+          <span class="badge badge-muted">${items.length} evento(s) · eventos passados ficam esmaecidos</span>
+        </div>
+        ${times.length ? `
+          <div class="table-wrap"><table>
+            <thead><tr><th style="width:80px;">Hora</th><th style="width:90px;">Moeda(s)</th><th style="width:90px;">Impacto</th><th>Evento(s)</th></tr></thead>
+            <tbody>
+              ${times.map(tm => {
+                const its = slots[tm];
+                const hasHol = its.some(i => i.impact === 'Holiday');
+                const hasHigh = its.some(i => i.impact === 'High');
+                const allPassed = its.every(i => i.passed);
+                const badge = hasHol ? '<span class="badge badge-amber">Feriado</span>' : (hasHigh ? '<span class="badge badge-red">High</span>' : '<span class="badge badge-amber">Medium</span>');
+                return `<tr style="${allPassed ? 'opacity:0.5;' : ''}">
+                  <td class="mono"><b>${esc(tm)}</b></td>
+                  <td><b>${esc([...new Set(its.map(i => i.country))].join(', '))}</b></td>
+                  <td>${badge}</td>
+                  <td>${its.map(i => `<div><b>${esc(i.title)}</b>${(i.forecast || i.previous) ? `<span class="mono muted" style="font-size:11px;"> (Prev: ${esc(i.forecast || '-')} | Ant: ${esc(i.previous || '-')})</span>` : ''}</div>`).join('')}</td>
+                </tr>`;
+              }).join('')}
+            </tbody>
+          </table></div>
+        ` : `<div style="padding:4px 0;"><span class="badge badge-green">${newsEmptyLabel}</span></div>`}
+      </div>
+    `;
+  }
+  function rerenderActive() {
+    const act = document.querySelector('.nav-tab.active');
+    const t = act ? act.dataset.tab : 'diario';
+    if (t === 'diario') renderDiario();
+    else if (t === 'desempenho') renderDesempenho();
+    else if (t === 'grade') renderGrade();
+    else if (t === 'noticias') renderNoticias();
+  }
+  function checkDayRollover() {
+    const nowDay = tradingDayBrtStr();
+    if (nowDay !== currentToday) {
+      const prevDefault = defaultTradingDate();
+      const followToday = (selectedDate === currentToday || selectedDate === prevDefault);
+      currentToday = nowDay;
+      if (followToday) {
+        selectedDate = defaultTradingDate();
+        calYear = Number(selectedDate.slice(0, 4));
+        calMonth = Number(selectedDate.slice(5, 7)) - 1;
+      }
+      rerenderActive();
+      reloadBookData();
+    }
+  }
+  function reloadBookData() {
+    return new Promise(resolve => {
+      const s = document.createElement('script');
+      s.src = './data.js?t=' + Date.now();
+      s.onload = () => {
+        const nd = window.TH_BOOK_DATA;
+        s.remove();
+        if (nd && nd.meta) {
+          const changed = nd.meta.lastUpdated !== lastSeenUpdate;
+          DATA = nd;
+          lastSeenUpdate = nd.meta.lastUpdated;
+          refreshKeys();
+          if (changed) pendingRender = true;
+        }
+        resolve();
+      };
+      s.onerror = () => { s.remove(); resolve(); };
+      document.head.appendChild(s);
+    });
+  }
+
+  // Clocks & Header Pills
+  function updateHeaderLive() {
+    const now = new Date();
+    document.getElementById('clockBrt').textContent = new Intl.DateTimeFormat('pt-BR', {
+      timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+    }).format(now);
+    document.getElementById('clockNy').textContent = new Intl.DateTimeFormat('pt-BR', {
+      timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+    }).format(now);
+
+    const brt = nowBrtState();
+    const minNow = brt.min;
+    const weekend = isWeekendClosed(brt);
+    const active = CHARTS.filter(c => isChartActiveAt(c, minNow, brt));
+    const trans = nextTransitionInfo(minNow);
+    const radarDot = document.getElementById('radarDot');
+    const radarText = document.getElementById('radarText');
+    if (weekend) {
+      const reopen = weekendReopenInfo(brt);
+      radarDot.className = 'dot dot-muted';
+      radarText.textContent = `Final de semana · 0/${CHARTS.length} gráficos ativos · reabre ${reopen.label} (${reopen.diffText})`;
+    } else if (active.length > 0) {
+      radarDot.className = 'dot dot-green';
+      radarText.textContent = `${active.length}/${CHARTS.length} gráficos ativos agora · próx. virada ${trans.nextLabel} (${trans.diffText})`;
+    } else {
+      radarDot.className = 'dot dot-muted';
+      radarText.textContent = `0/${CHARTS.length} ativos agora · abre às ${trans.nextLabel} (em ${trans.diffText})`;
+    }
+
+    const today = todayBrtStr();
+    const newsList = parseNewsBrt();
+    const holidaysToday = newsList.filter(n => n.brtDate === today && n.impact === 'Holiday');
+    const nextHighToday = newsList.find(n => !n.passed && n.brtDate === today && n.impact === 'High');
+    const nextHighWeek = newsList.find(n => !n.passed && n.impact === 'High');
+    const newsDot = document.getElementById('newsDot');
+    const newsText = document.getElementById('newsText');
+
+    if (holidaysToday.length > 0) {
+      newsDot.className = 'dot dot-amber';
+      const countries = [...new Set(holidaysToday.map(h => h.country))].join('/');
+      newsText.textContent = `FERIADO hoje (${countries}) · ${nextHighToday ? `Próx. High: ${nextHighToday.brtTime} ${nextHighToday.country}` : 'atenção à liquidez'}`;
+    } else if (nextHighToday) {
+      newsDot.className = 'dot dot-red';
+      newsText.textContent = `Próx. High hoje: ${nextHighToday.brtTime} ${nextHighToday.country} (${nextHighToday.title})`;
+    } else if (nextHighWeek) {
+      newsDot.className = 'dot dot-green';
+      newsText.textContent = `Sem High hoje · Próx: ${nextHighWeek.brtWeekday} ${nextHighWeek.brtTime} ${nextHighWeek.country}`;
+    } else {
+      newsDot.className = 'dot dot-green';
+      newsText.textContent = `Sem High restante na semana`;
+    }
+  }
+
+  // Modals
+  const infoModal = document.getElementById('infoModal');
+  document.getElementById('closeInfoModal').addEventListener('click', () => infoModal.classList.remove('open'));
+  infoModal.addEventListener('click', e => { if (e.target === infoModal) infoModal.classList.remove('open'); });
+
+  const lightboxModal = document.getElementById('lightboxModal');
+  document.getElementById('closeLightbox').addEventListener('click', () => lightboxModal.classList.remove('open'));
+  lightboxModal.addEventListener('click', e => { if (e.target === lightboxModal) lightboxModal.classList.remove('open'); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      infoModal.classList.remove('open');
+      lightboxModal.classList.remove('open');
+    }
+  });
+
+  window.openPrintLightbox = function (src, label) {
+    document.getElementById('lightboxImg').src = src;
+    document.getElementById('lightboxTitle').textContent = label;
+    lightboxModal.classList.add('open');
+  };
+
+  document.getElementById('radarPill').addEventListener('click', () => {
+    const brt = nowBrtState();
+    const minNow = brt.min;
+    const weekend = isWeekendClosed(brt);
+    const reopen = weekend ? weekendReopenInfo(brt) : null;
+    const active = CHARTS.filter(c => isChartActiveAt(c, minNow, brt));
+    const inactive = CHARTS.filter(c => !isChartActiveAt(c, minNow, brt));
+    document.getElementById('infoModalTitle').textContent = weekend
+      ? `Radar de Sessões Agora (Final de semana · 0/${CHARTS.length} ativos)`
+      : `Radar de Sessões Agora (${active.length}/${CHARTS.length} ativos)`;
+    document.getElementById('infoModalBody').innerHTML = `
+      <p class="muted" style="margin-top:0">${weekend
+        ? `Mercado fechado (final de semana). Nenhum gráfico está ativo agora — a grade reabre em ${reopen.label} BRT (em ${reopen.diffText}).`
+        : 'Horário atual em Brasília (GMT-3). Gráficos fora da janela continuam gerenciando posições abertas, mas não disparam novas entradas.'}</p>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title"><span class="pos">Ativos Agora (${active.length})</span></div>
+          ${active.length ? `<ul class="clean">${active.map(c => `<li><b>${c.symbol} ${c.tf}</b> <span class="mono muted">(${c.start}–${c.end})</span> · ${c.session} · PP: ${c.pp ? 'Sim' : 'Não'}</li>`).join('')}</ul>` : `<p class="muted">${weekend ? 'Nenhum gráfico ativo (final de semana).' : 'Nenhum gráfico na janela neste minuto.'}</p>`}
+        </div>
+        <div class="card">
+          <div class="card-title"><span class="muted">Em Espera (${inactive.length})</span></div>
+          <ul class="clean">${inactive.map(c => `<li><b>${c.symbol} ${c.tf}</b> <span class="mono muted">(${c.start}–${c.end})</span> · ${c.session}</li>`).join('')}</ul>
+        </div>
+      </div>
+    `;
+    infoModal.classList.add('open');
+  });
+
+  function switchTab(target) {
+    document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === target));
+    ['diario', 'desempenho', 'grade', 'noticias'].forEach(t => {
+      document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== target);
+    });
+    if (target === 'grade') renderGrade();
+    if (target === 'desempenho') renderDesempenho();
+    if (target === 'noticias') renderNoticias();
+  }
+
+  document.getElementById('newsPill').addEventListener('click', () => switchTab('noticias'));
+
+  // Tab Navigation
+  document.querySelectorAll('.nav-tab').forEach(btn => {
+    btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+  });
+
+  // Notes Helpers (localStorage + GitHub Cloud Sync na branch 'notes')
+  function b64EncodeUtf8(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+  function b64DecodeUtf8(b64) {
+    const bin = atob(String(b64 || '').replace(/\s+/g, ''));
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+  function getCloudCfg() {
+    try { return JSON.parse(localStorage.getItem('th_book_cloud_cfg') || 'null'); } catch (e) { return null; }
+  }
+  function setCloudCfg(cfg) {
+    if (!cfg) localStorage.removeItem('th_book_cloud_cfg');
+    else localStorage.setItem('th_book_cloud_cfg', JSON.stringify(cfg));
+  }
+  function getNotesMeta() {
+    try { return JSON.parse(localStorage.getItem('th_book_notes_meta') || '{}') || {}; } catch (e) { return {}; }
+  }
+  function setNotesMeta(meta) {
+    localStorage.setItem('th_book_notes_meta', JSON.stringify(meta));
+  }
+  function collectLocalNotes() {
+    const meta = getNotesMeta();
+    const out = {};
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith('th_book_note_')) {
+        const key = k.slice('th_book_note_'.length);
+        out[key] = { text: localStorage.getItem(k) || '', updatedAt: Number(meta[key] || 0) };
+      }
+    }
+    return out;
+  }
+  function getNote(key) {
+    return localStorage.getItem(`th_book_note_${key}`) || '';
+  }
+  let cloudSyncState = { status: getCloudCfg() ? 'idle' : 'local', msg: '' };
+  let cloudPushTimer = null;
+  function updateCloudBadge() {
+    const b = document.getElementById('cloudStatusBadge');
+    if (!b) return;
+    const cfg = getCloudCfg();
+    if (!cfg || !cfg.token) {
+      b.className = 'badge badge-muted';
+      b.textContent = 'Só local';
+      return;
+    }
+    if (cloudSyncState.status === 'syncing') {
+      b.className = 'badge badge-amber';
+      b.textContent = 'Sincronizando...';
+    } else if (cloudSyncState.status === 'ok') {
+      b.className = 'badge badge-green';
+      b.textContent = cloudSyncState.msg || 'Nuvem sincronizada';
+    } else if (cloudSyncState.status === 'error') {
+      b.className = 'badge badge-red';
+      b.textContent = cloudSyncState.msg || 'Erro de sync';
+    } else {
+      b.className = 'badge badge-blue';
+      b.textContent = 'Nuvem ativa';
+    }
+  }
+  function setNote(key, val) {
+    localStorage.setItem(`th_book_note_${key}`, val);
+    const meta = getNotesMeta();
+    meta[key] = Date.now();
+    setNotesMeta(meta);
+    if (getCloudCfg()) {
+      clearTimeout(cloudPushTimer);
+      cloudPushTimer = setTimeout(() => syncNotesCloud('push'), 1500);
+    }
+  }
+  function applyMergedNotes(merged) {
+    const meta = getNotesMeta();
+    Object.keys(merged).forEach(key => {
+      const rec = merged[key];
+      if (!rec) return;
+      const cur = localStorage.getItem(`th_book_note_${key}`) || '';
+      const curTs = Number(meta[key] || 0);
+      if (Number(rec.updatedAt || 0) >= curTs) {
+        if (rec.text !== cur) localStorage.setItem(`th_book_note_${key}`, rec.text || '');
+        meta[key] = Number(rec.updatedAt || curTs);
+        document.querySelectorAll(`textarea[data-note-key="${CSS.escape(key)}"]`).forEach(ta => {
+          if (document.activeElement !== ta && ta.value !== (rec.text || '')) ta.value = rec.text || '';
+        });
+      }
+    });
+    setNotesMeta(meta);
+  }
+  async function syncNotesCloud(mode = 'pull', retry = 0) {
+    const cfg = getCloudCfg();
+    if (!cfg || !cfg.owner || !cfg.repo || !cfg.token) {
+      cloudSyncState = { status: 'local', msg: '' };
+      updateCloudBadge();
+      return;
+    }
+    const branch = cfg.branch || 'notes';
+    const url = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/notes.json`;
+    cloudSyncState = { status: 'syncing', msg: '' };
+    updateCloudBadge();
+    try {
+      const res = await fetch(`${url}?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, {
+        headers: { 'Authorization': `Bearer ${cfg.token}`, 'Accept': 'application/vnd.github+json' },
+        cache: 'no-store'
+      });
+      let sha = null;
+      let remoteNotes = {};
+      if (res.status === 200) {
+        const j = await res.json();
+        sha = j.sha;
+        const parsed = JSON.parse(b64DecodeUtf8(j.content || ''));
+        remoteNotes = parsed.notes || {};
+      } else if (res.status !== 404) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+      const localNotes = collectLocalNotes();
+      const merged = {};
+      const keys = new Set([...Object.keys(remoteNotes), ...Object.keys(localNotes)]);
+      let needPush = (mode === 'push');
+      keys.forEach(k => {
+        const r = remoteNotes[k];
+        const l = localNotes[k];
+        if (r && l) {
+          if ((l.updatedAt || 0) > (r.updatedAt || 0) && l.text !== r.text) { merged[k] = l; needPush = true; }
+          else merged[k] = r;
+        } else if (l) {
+          merged[k] = l;
+          if (l.text) needPush = true;
+        } else if (r) {
+          merged[k] = r;
+        }
+      });
+      applyMergedNotes(merged);
+      if (needPush) {
+        const payload = { version: 1, updatedAt: new Date().toISOString(), notes: merged };
+        const body = {
+          message: `Sync notas ${todayBrtStr()}`,
+          content: b64EncodeUtf8(JSON.stringify(payload, null, 2)),
+          branch
+        };
+        if (sha) body.sha = sha;
+        const putRes = await fetch(url, {
+          method: 'PUT',
+          headers: {
+            'Authorization': `Bearer ${cfg.token}`,
+            'Accept': 'application/vnd.github+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(body)
+        });
+        if (putRes.status === 409 && retry < 1) return syncNotesCloud('push', retry + 1);
+        if (!putRes.ok) throw new Error(`PUT ${putRes.status}`);
+      }
+      const hhmm = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit' }).format(new Date());
+      cloudSyncState = { status: 'ok', msg: `Sincronizado ${hhmm}` };
+    } catch (err) {
+      cloudSyncState = { status: 'error', msg: `Erro (${err.message || 'rede'})` };
+    }
+    updateCloudBadge();
+  }
+  function openNotesCloudModal() {
+    const cfg = getCloudCfg() || { owner: '', repo: 'th-book-diario', branch: 'notes', token: '' };
+    document.getElementById('infoModalTitle').textContent = 'Sincronizar Anotações (Notebook ↔ Celular)';
+    document.getElementById('infoModalBody').innerHTML = `
+      <p class="muted" style="margin-top:0">As anotações pessoais são salvas na branch privada <code>notes</code> (arquivo <code>notes.json</code>) do seu repositório no GitHub. Nada é enviado para servidores de terceiros.</p>
+      <div style="display:grid; gap:10px; max-width:520px;">
+        <label style="font-size:12px; font-weight:600;">Usuário GitHub
+          <input id="cfgOwner" type="text" value="${esc(cfg.owner || '')}" placeholder="ex: igormsigrist" style="width:100%; margin-top:4px; padding:8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text);">
+        </label>
+        <label style="font-size:12px; font-weight:600;">Repositório privado
+          <input id="cfgRepo" type="text" value="${esc(cfg.repo || 'th-book-diario')}" style="width:100%; margin-top:4px; padding:8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text);">
+        </label>
+        <label style="font-size:12px; font-weight:600;">Token GitHub (Fine-Grained · só Contents Read &amp; Write neste repo)
+          <input id="cfgToken" type="password" value="${esc(cfg.token || '')}" placeholder="github_pat_..." style="width:100%; margin-top:4px; padding:8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text);">
+        </label>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:4px;">
+          <button class="btn btn-primary" id="saveCloudCfgBtn" type="button">Salvar e Sincronizar</button>
+          ${cfg.token ? `<button class="btn" id="copyPairLinkBtn" type="button">Copiar link de pareamento para o celular</button>` : ''}
+          ${cfg.token ? `<button class="btn" id="clearCloudCfgBtn" type="button">Desconectar</button>` : ''}
+        </div>
+        <div id="cloudCfgFeedback" class="muted" style="font-size:12px;"></div>
+      </div>
+    `;
+    document.getElementById('saveCloudCfgBtn').addEventListener('click', async () => {
+      const owner = document.getElementById('cfgOwner').value.trim();
+      const repo = document.getElementById('cfgRepo').value.trim() || 'th-book-diario';
+      const token = document.getElementById('cfgToken').value.trim();
+      if (!owner || !token) { document.getElementById('cloudCfgFeedback').textContent = 'Preencha usuário e token.'; return; }
+      setCloudCfg({ owner, repo, branch: 'notes', token });
+      await syncNotesCloud('push');
+      renderDiario();
+      openNotesCloudModal();
+    });
+    const cp = document.getElementById('copyPairLinkBtn');
+    if (cp) cp.addEventListener('click', async () => {
+      const cur = getCloudCfg();
+      const pairUrl = `${location.origin}${location.pathname}#pair=${b64EncodeUtf8(JSON.stringify(cur))}`;
+      try {
+        await navigator.clipboard.writeText(pairUrl);
+        document.getElementById('cloudCfgFeedback').textContent = 'Link copiado! Abra 1 vez no navegador do celular para parear e depois apague a mensagem onde enviou o link.';
+      } catch (e) {
+        prompt('Copie o link abaixo, abra 1 vez no celular e depois apague a mensagem:', pairUrl);
+      }
+    });
+    const cl = document.getElementById('clearCloudCfgBtn');
+    if (cl) cl.addEventListener('click', () => {
+      setCloudCfg(null);
+      cloudSyncState = { status: 'local', msg: '' };
+      infoModal.classList.remove('open');
+      renderDiario();
+    });
+    infoModal.classList.add('open');
+  }
+  (function checkPairHash() {
+    if (location.hash && location.hash.startsWith('#pair=')) {
+      try {
+        const raw = b64DecodeUtf8(location.hash.slice(6));
+        const cfg = JSON.parse(raw);
+        if (cfg && cfg.owner && cfg.repo && cfg.token) setCloudCfg({ owner: cfg.owner, repo: cfg.repo, branch: cfg.branch || 'notes', token: cfg.token });
+      } catch (e) {}
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+  })();
+
+  // ==================== ABA 1: DIARIO ====================
+  function renderDiario() {
+    const el = document.getElementById('tab-diario');
+    const brt = nowBrtState();
+    const nonTradingNow = isNonTradingToday(brt);
+    const day = DATA.days[selectedDate] || (selectedDate === currentToday ? buildLiveDay() : null);
+    const monthNames = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+    const firstDow = new Date(calYear, calMonth, 1).getDay();
+    const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+
+    let calCells = '';
+    for (let i = 0; i < firstDow; i++) calCells += `<div class="cal-day empty"></div>`;
+    for (let d = 1; d <= daysInMonth; d++) {
+      const iso = `${calYear}-${String(calMonth + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+      const rec = DATA.days[iso];
+      let cls = 'cal-day';
+      let sub = '';
+      if (rec) {
+        cls += ' has-data';
+        if (rec.pnlPct > 0.01) cls += ' win';
+        else if (rec.pnlPct < -0.01) cls += ' loss';
+        else cls += ' flat';
+        sub = `<div class="cal-pct">${rec.pnlPct > 0 ? '+' : ''}${rec.pnlPct.toFixed(2)}%</div>`;
+      }
+      if (iso === currentToday && (rec || !nonTradingNow)) { cls += ' is-today'; if (!rec) { cls += ' has-data'; sub = '<div class="cal-pct">Hoje</div>'; } }
+      if (iso === selectedDate) cls += ' selected';
+      calCells += `<div class="${cls}" data-date="${iso}"><span>${d}</span>${sub}</div>`;
+    }
+
+    const trades = day ? (day.trades || []) : [];
+    const wins = trades.filter(t => t.pnlUsd > 0 && t.status !== 'BE' && t.status !== 'TROCA TF').length;
+    const bes = trades.filter(t => t.status !== 'ABERTA' && (Math.abs(t.pnlUsd) < 0.01 || t.status === 'BE')).length;
+    const losses = trades.filter(t => t.pnlUsd < 0 && t.status !== 'BE' && t.status !== 'TROCA TF').length;
+    const stopLimit = day ? (day.stopDiaLimitPct || DATA.meta.dailyStopPct || 1.0) : 1.0;
+    const ddUsed = day && day.pnlPct < 0 ? Math.min(100, (Math.abs(day.pnlPct) / stopLimit) * 100) : 0;
+
+    el.innerHTML = `
+      <div class="diario-layout">
+        <aside>
+          <div class="card">
+            <div class="cal-head">
+              <button class="btn" id="calPrev" type="button">&lsaquo;</button>
+              <strong>${monthNames[calMonth]} ${calYear}</strong>
+              <button class="btn" id="calNext" type="button">&rsaquo;</button>
+            </div>
+            <div class="cal-grid">
+              <div class="cal-dow">D</div><div class="cal-dow">S</div><div class="cal-dow">T</div>
+              <div class="cal-dow">Q</div><div class="cal-dow">Q</div><div class="cal-dow">S</div><div class="cal-dow">S</div>
+              ${calCells}
+            </div>
+            <div style="margin-top:12px; display:flex; gap:6px; align-items:center;">
+              <select id="daySelect" style="flex:1; padding:6px 8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text); font-family:var(--mono); font-size:12px;">
+                ${optionKeys().slice().reverse().map(k => `<option value="${k}" ${k === selectedDate ? 'selected' : ''}>${k} ${DATA.days[k] ? '(' + fmtPct(DATA.days[k].pnlPct) + ')' : (brt.dow === 0 && brt.min >= 21 * 60 ? '(Hoje · Ásia aberta)' : '(Hoje · Em andamento)')}</option>`).join('')}
+              </select>
+              <button class="btn" id="todayBtn" type="button">Hoje</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">
+              <span>Anotações &amp; Nuvem</span>
+              <span class="badge badge-muted" id="cloudStatusBadge">Só local</span>
+            </div>
+            <p class="muted" style="font-size:12px; margin-top:0">Notas salvas neste navegador e sincronizadas entre notebook e celular via repositório privado.</p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-primary" id="openCloudCfgBtn" type="button">Configurar / Parear</button>
+              ${getCloudCfg() ? `<button class="btn" id="syncNowBtn" type="button">Sincronizar agora</button>` : ''}
+              <button class="btn" id="exportNotesBtn" type="button">Exportar JSON</button>
+              <label class="btn" style="cursor:pointer;">
+                Importar
+                <input type="file" id="importNotesInput" accept=".json" style="display:none;">
+              </label>
+            </div>
+            <div class="muted mono" style="font-size:11px; margin-top:10px;">Última sincronização do Book:<br>${esc(DATA.meta.lastUpdated || '-')}</div>
+          </div>
+        </aside>
+
+        <div>
+          ${day ? `
+            <div class="grid-5" style="margin-bottom:16px;">
+              <div class="kpi">
+                <div class="kpi-label">Resultado do Dia</div>
+                <div class="kpi-val ${day.pnlUsd >= 0 ? 'pos' : 'neg'}">${fmtUsd(day.pnlUsd)}</div>
+                <div class="kpi-sub mono">${fmtPct(day.pnlPct)} · Saldo ${fmtUsd(day.balance).replace('+', '')}</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-label">Resultado em R</div>
+                <div class="kpi-val ${day.pnlR >= 0 ? 'pos' : 'neg'}">${fmtR(day.pnlR)}</div>
+                <div class="kpi-sub">${trades.length} trade(s) real(is)</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-label">Placar (W / BE / L)</div>
+                <div class="kpi-val">${wins} / ${bes} / ${losses}</div>
+                <div class="kpi-sub">Win rate: ${trades.length ? Math.round((wins / trades.length) * 100) : 0}%</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-label">Stop Diário (-${stopLimit.toFixed(1).replace('.', ',')}%)</div>
+                <div class="kpi-val ${day.stopDiaHit ? 'neg' : ''}">${day.stopDiaHit ? 'ATINGIDO' : 'OK'}</div>
+                <div class="progress-track"><div class="progress-fill" style="width:${ddUsed.toFixed(0)}%; background:${ddUsed >= 85 ? 'var(--red)' : 'var(--amber)'};"></div></div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-label">Bloqueios do Robô</div>
+                <div class="kpi-val">${(day.blockedCost || 0) + (day.blockedNews || 0)}</div>
+                <div class="kpi-sub">Custo: ${day.blockedCost || 0} · Notícia: ${day.blockedNews || 0}</div>
+              </div>
+            </div>
+
+            ${day.noteStopLimit ? `<div class="card" style="padding:10px 14px; border-left:4px solid var(--accent); margin-bottom:16px;"><span class="badge badge-blue">Nota de configuração</span> <span style="margin-left:6px;">${esc(day.noteStopLimit)}</span></div>` : ''}
+
+            ${day.isLive ? liveCardsHtml(day) : ''}
+            <div class="card" ${day.isLive ? 'style="display:none"' : ''}>
+              <div class="card-title">
+                <span>Pós-Pregão · Panorama Macro, Dólar &amp; Notícias (${esc(day.date)})</span>
+                <span class="badge badge-muted">Fechamento 18:15 BRT</span>
+              </div>
+              ${day.expectationCheck ? `<div class="expect-box"><strong>Aderência ao Pré-Pregão:</strong> ${esc(day.expectationCheck)}</div>` : ''}
+              ${day.dxySummary ? `
+                <div class="dxy-box">
+                  <strong style="font-size:12px; display:block; margin-bottom:4px;">Mercado do Dólar (DXY)</strong>
+                  ${Array.isArray(day.dxySummary) ? `<ul class="clean">${day.dxySummary.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p style="margin:0;">${esc(day.dxySummary)}</p>`}
+                </div>
+              ` : ''}
+              <div class="grid-2">
+                <div>
+                  <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase; margin-bottom:6px;">Mercado &amp; Volatilidade</div>
+                  <ul class="clean">${(day.macroSummary || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+                </div>
+                <div>
+                  <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase; margin-bottom:6px;">Principais Eventos Econômicos</div>
+                  <ul class="clean">${(day.newsEvents || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+                </div>
+              </div>
+              ${(() => {
+                const pmDay = day.preMarket || getPreMarketForDate(day.date);
+                return pmDay ? `<details class="pm-details"><summary>Ver Análise Pré-Pregão registrada (${esc(day.date)})</summary><div style="margin-top:8px;">${renderPreMarketContent(pmDay)}</div></details>` : '';
+              })()}
+              ${day.outlookNextDay ? (() => {
+                const nextPm = day.outlookNextDay.targetDate ? getPreMarketForDate(day.outlookNextDay.targetDate) : null;
+                const isMon = day.outlookNextDay.targetDate && isoDayOfWeek(day.outlookNextDay.targetDate) === 1;
+                return `
+                  <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border);">
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+                      <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase;">${isMon ? `Pré-Pregão · O que esperar para segunda-feira (${esc(day.outlookNextDay.targetDate)})` : `Pré-Pregão · O que esperar para o próximo pregão (${esc(day.outlookNextDay.targetDate || '')})`}</div>
+                      <span class="badge ${/feriado|holiday|fechamento|reduzida/i.test((nextPm && nextPm.holidayAlert) || day.outlookNextDay.holidayAlert || '') && !/sem feriado/i.test((nextPm && nextPm.holidayAlert) || day.outlookNextDay.holidayAlert || '') ? 'badge-amber' : 'badge-green'}">
+                        ${esc((nextPm && nextPm.holidayAlert) || day.outlookNextDay.holidayAlert || 'Liquidez normal')}
+                      </span>
+                    </div>
+                    ${nextPm ? renderPreMarketContent(nextPm, day.outlookNextDay.summary) : `<ul class="clean">${(day.outlookNextDay.summary || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`}
+                  </div>
+                `;
+              })() : ''}
+            </div>
+
+            <div class="card">
+              <div class="card-title">
+                <span>Trades Reais do Dia (${trades.length})</span>
+                <span class="muted" style="font-size:12px;">Clique em qualquer print para ampliar</span>
+              </div>
+              ${trades.length ? trades.map((t, idx) => `
+                <div class="trade-card">
+                  <div class="trade-header">
+                    <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                      <strong style="font-size:15px;">#${idx + 1} · ${esc(t.symbol)} ${esc(t.tf)}</strong>
+                      <span class="badge ${t.dir === 'Compra' ? 'badge-green' : 'badge-red'}">${esc(t.dir)}</span>
+                      <span class="badge badge-blue">${esc(t.type || 'HTF')}</span>
+                      ${t.partialHit ? '<span class="badge badge-purple">Parcial</span>' : ''}
+                      ${t.beHit ? '<span class="badge badge-amber">BE</span>' : ''}
+                      <span class="badge ${t.status === 'TROCA TF' ? 'badge-muted' : t.pnlUsd >= 0 ? 'badge-green' : 'badge-red'}">${esc(t.status)}</span>
+                    </div>
+                    <div class="mono" style="font-weight:800; font-size:15px;" class="${t.pnlUsd >= 0 ? 'pos' : 'neg'}">
+                      <span class="${t.pnlUsd >= 0 ? 'pos' : 'neg'}">${fmtUsd(t.pnlUsd)} (${fmtR(t.pnlR)})</span>
+                    </div>
+                  </div>
+
+                  <div class="trade-specs">
+                    <div><div class="spec-label">Horário (${esc(t.tzLabel || 'Srv')})</div><div class="spec-val">${esc(t.openTime)} → ${esc(t.closeTime)} (${esc(t.duration)})</div></div>
+                    <div><div class="spec-label">Lote / Risco</div><div class="spec-val">${esc(t.lots)} · US$ ${Number(t.riskUsd || 0).toFixed(2).replace('.', ',')}</div></div>
+                    <div><div class="spec-label">Desenho (E / SL / TP)</div><div class="spec-val">${esc(t.entryPlan)} | ${esc(t.slPlan)} | ${esc(t.tpPlan)}</div></div>
+                    <div><div class="spec-label">Execução Real / Slip</div><div class="spec-val">${esc(t.entryReal)} → ${esc(t.exitReal)} (${esc(t.slippage || '0')})</div></div>
+                  </div>
+
+                  <p style="margin:6px 0 8px 0;"><strong>Leitura técnica:</strong> ${esc(t.analysis)}</p>
+
+                  ${(t.prints && t.prints.length) ? `
+                    <div class="prints-grid">
+                      ${t.prints.map(p => `
+                        <div class="print-thumb" onclick="openPrintLightbox('${esc(p.path)}', '${esc(t.symbol)} ${esc(t.tf)} · ${esc(p.tag)}')">
+                          <img src="${esc(p.path)}" alt="${esc(p.tag)}">
+                          <div class="print-cap">${esc(p.tag)}</div>
+                        </div>
+                      `).join('')}
+                    </div>
+                  ` : `<div class="muted" style="font-size:12px;">Sem prints PNG vinculados a este trade (captura automática ativa na <code>TH_Ordens v2.13</code> a partir de 03/12).</div>`}
+
+                  <div style="margin-top:10px;">
+                    <div class="muted" style="font-size:11px; font-weight:700; margin-bottom:4px;">Anotação pessoal deste trade (salva automático):</div>
+                    <textarea class="notes-box" data-note-key="trade_${esc(t.id)}" placeholder="Escreva sua observação sobre entrada, contexto, emoção ou execução...">${esc(getNote('trade_' + t.id))}</textarea>
+                  </div>
+                </div>
+              `).join('') : '<p class="muted">Nenhum trade executado neste dia.</p>'}
+            </div>
+
+            <div class="card">
+              <div class="card-title">Setups Filtrados pelo Robô (${(day.filteredSetups || []).length})</div>
+              ${(day.filteredSetups && day.filteredSetups.length) ? `
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>Hora</th><th>Ativo</th><th>Direção</th><th>Motivo do Bloqueio</th><th>Desfecho Teórico</th></tr></thead>
+                    <tbody>
+                      ${day.filteredSetups.map(f => `
+                        <tr>
+                          <td class="mono">${esc(f.time)}</td>
+                          <td><b>${esc(f.symbol)} ${esc(f.tf)}</b></td>
+                          <td>${esc(f.dir)}</td>
+                          <td>${esc(f.reason)}</td>
+                          <td><span class="badge ${f.verdict === 'saved' ? 'badge-green' : 'badge-amber'}">${esc(f.theoreticalOutcome)}</span></td>
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              ` : '<p class="muted">Nenhum bloqueio registrado.</p>'}
+            </div>
+
+            <div class="grid-3" ${day.isLive ? 'style="display:none"' : ''}>
+              <div class="card">
+                <div class="card-title"><span class="pos">Pontos Positivos</span></div>
+                <ul class="clean">${(day.positives || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+              </div>
+              <div class="card">
+                <div class="card-title"><span class="neg">Pontos Negativos</span></div>
+                <ul class="clean">${(day.negatives || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+              </div>
+              <div class="card">
+                <div class="card-title"><span class="badge badge-blue">Próximos Passos</span></div>
+                <ul class="clean">${(day.nextSteps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+              </div>
+            </div>
+
+            <div class="card" style="margin-top:16px;">
+              <div class="card-title">Observações Gerais do Pregão (${esc(day.date)})</div>
+              <textarea class="notes-box" data-note-key="day_${esc(day.date)}" placeholder="Resumo pessoal do dia, disciplina, condições do mercado...">${esc(getNote('day_' + day.date))}</textarea>
+            </div>
+          ` : '<div class="card"><p class="muted">Sem dados registrados para esta data.</p></div>'}
+        </div>
+      </div>
+    `;
+
+    // Bind events
+    const tb = document.getElementById('todayBtn');
+    if (tb) tb.addEventListener('click', () => {
+      selectedDate = defaultTradingDate();
+      calYear = Number(selectedDate.slice(0, 4));
+      calMonth = Number(selectedDate.slice(5, 7)) - 1;
+      renderDiario();
+    });
+    document.getElementById('calPrev').addEventListener('click', () => {
+      calMonth--; if (calMonth < 0) { calMonth = 11; calYear--; } renderDiario();
+    });
+    document.getElementById('calNext').addEventListener('click', () => {
+      calMonth++; if (calMonth > 11) { calMonth = 0; calYear++; } renderDiario();
+    });
+    document.querySelectorAll('.cal-day.has-data').forEach(cell => {
+      cell.addEventListener('click', () => { selectedDate = cell.dataset.date; renderDiario(); });
+    });
+    document.getElementById('daySelect').addEventListener('change', e => {
+      selectedDate = e.target.value;
+      calYear = Number(selectedDate.slice(0, 4));
+      calMonth = Number(selectedDate.slice(5, 7)) - 1;
+      renderDiario();
+    });
+    document.querySelectorAll('textarea[data-note-key]').forEach(ta => {
+      ta.addEventListener('input', () => setNote(ta.dataset.noteKey, ta.value));
+    });
+    updateCloudBadge();
+    const ocb = document.getElementById('openCloudCfgBtn');
+    if (ocb) ocb.addEventListener('click', openNotesCloudModal);
+    const snb = document.getElementById('syncNowBtn');
+    if (snb) snb.addEventListener('click', () => syncNotesCloud('pull'));
+    document.getElementById('exportNotesBtn').addEventListener('click', () => {
+      const notes = {};
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith('th_book_note_')) notes[k] = localStorage.getItem(k);
+      }
+      const blob = new Blob([JSON.stringify(notes, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `th_book_notas_${todayBrtStr()}.json`;
+      a.click();
+    });
+    document.getElementById('importNotesInput').addEventListener('change', e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const obj = JSON.parse(reader.result);
+          Object.keys(obj).forEach(k => { if (k.startsWith('th_book_note_')) localStorage.setItem(k, obj[k]); });
+          renderDiario();
+        } catch (err) { alert('Arquivo JSON inválido.'); }
+      };
+      reader.readAsText(file);
+    });
+  }
+
+  // ==================== ABA 2: DESEMPENHO ====================
+  function renderDesempenho() {
+    const el = document.getElementById('tab-desempenho');
+    const phase = Number(localStorage.getItem('th_book_phase') || DATA.meta.phase || 1);
+    const targetPct = phase === 1 ? (DATA.meta.targetF1Pct || 8) : (phase === 2 ? (DATA.meta.targetF2Pct || 5) : 10);
+
+    const allDays = dayKeys.map(k => DATA.days[k]);
+    const allTrades = allDays.flatMap(d => (d.trades || []).map(t => ({ ...t, date: d.date })));
+    const totalUsd = allDays.reduce((s, d) => s + Number(d.pnlUsd || 0), 0);
+    const totalPct = allDays.reduce((s, d) => s + Number(d.pnlPct || 0), 0);
+    const totalR = allDays.reduce((s, d) => s + Number(d.pnlR || 0), 0);
+    const profitDays = allDays.filter(d => Number(d.pnlPct || 0) >= (DATA.meta.minProfitDayPct || 0.5)).length;
+    const wins = allTrades.filter(t => t.pnlUsd > 0);
+    const losses = allTrades.filter(t => t.pnlUsd < 0);
+    const winRate = allTrades.length ? (wins.filter(t => t.status !== 'BE').length / allTrades.length) * 100 : 0;
+    const grossWin = wins.reduce((s, t) => s + t.pnlUsd, 0);
+    const grossLoss = Math.abs(losses.reduce((s, t) => s + t.pnlUsd, 0));
+    const pf = grossLoss > 0 ? (grossWin / grossLoss) : (grossWin > 0 ? 99 : 0);
+    const expR = allTrades.length ? (totalR / allTrades.length) : 0;
+
+    // Progress towards target & DD safety
+    const targetProgress = Math.max(0, Math.min(100, (totalPct / targetPct) * 100));
+    const ddUsedPct = totalPct < 0 ? Math.min(100, (Math.abs(totalPct) / (DATA.meta.maxDdPct || 10)) * 100) : 0;
+
+    // Breakdown by Symbol + TF
+    const byAsset = {};
+    allTrades.forEach(t => {
+      const k = `${t.symbol} ${t.tf}`;
+      if (!byAsset[k]) byAsset[k] = { key: k, n: 0, wins: 0, usd: 0, r: 0 };
+      byAsset[k].n++;
+      if (t.pnlUsd > 0 && t.status !== 'BE') byAsset[k].wins++;
+      byAsset[k].usd += Number(t.pnlUsd || 0);
+      byAsset[k].r += Number(t.pnlR || 0);
+    });
+    const assetRows = Object.values(byAsset).sort((a, b) => b.r - a.r);
+
+    // Projeções Mensais (21 pregões úteis/mês) & Resumo Mensal
+    const nDias = allDays.length;
+    const mediaPctDia = nDias ? totalPct / nDias : 0;
+    const mediaUsdDia = nDias ? totalUsd / nDias : 0;
+    const curBal = nDias ? Number(allDays[nDias - 1].balance || DATA.meta.initialBalance || 2500) : Number(DATA.meta.initialBalance || 2500);
+    const faltaPct = Math.max(0, targetPct - totalPct);
+    const realMesPct = mediaPctDia * 21;
+    const realMesUsd = mediaUsdDia * 21;
+    const diasRestReal = mediaPctDia > 0.005 ? Math.ceil(faltaPct / mediaPctDia) : null;
+    const consMesPct = 1.85;
+    const consMesUsd = curBal * (consMesPct / 100);
+    const baseMesPct = 2.95;
+    const baseMesUsd = curBal * (baseMesPct / 100);
+
+    const byMonth = {};
+    allDays.forEach(d => {
+      const m = d.date.slice(0, 7);
+      if (!byMonth[m]) byMonth[m] = { mes: m, dias: 0, trades: 0, wins: 0, profitDays: 0, blocked: 0, r: 0, pct: 0, usd: 0 };
+      const bm = byMonth[m];
+      bm.dias++;
+      const dt = d.trades || [];
+      bm.trades += dt.length;
+      bm.wins += dt.filter(t => t.pnlUsd > 0 && t.status !== 'BE' && t.status !== 'TROCA TF').length;
+      if (Number(d.pnlPct || 0) >= (DATA.meta.minProfitDayPct || 0.5)) bm.profitDays++;
+      bm.blocked += (d.blockedCost || 0) + (d.blockedNews || 0);
+      bm.r += Number(d.pnlR || 0);
+      bm.pct += Number(d.pnlPct || 0);
+      bm.usd += Number(d.pnlUsd || 0);
+    });
+    const monthRows = Object.values(byMonth).sort((a, b) => b.mes.localeCompare(a.mes));
+
+    // SVG Equity Curve
+    let cumPct = 0;
+    const pts = [{ label: 'Início', pct: 0 }];
+    allDays.forEach(d => { cumPct += Number(d.pnlPct || 0); pts.push({ label: d.date, pct: cumPct }); });
+    const minY = Math.min(-2, ...pts.map(p => p.pct));
+    const maxY = Math.max(2, ...pts.map(p => p.pct));
+    const W = 760, H = 200, pad = 28;
+    const mapX = i => pts.length <= 1 ? pad : pad + (i / (pts.length - 1)) * (W - pad * 2);
+    const mapY = v => H - pad - ((v - minY) / (maxY - minY || 1)) * (H - pad * 2);
+    const polyPts = pts.map((p, i) => `${mapX(i).toFixed(1)},${mapY(p.pct).toFixed(1)}`).join(' ');
+
+    el.innerHTML = `
+      <div class="card">
+        <div class="card-title">
+          <span>Termômetro The5ers High Stakes 2-Step</span>
+          <div style="display:flex; gap:6px;">
+            <button class="chip ${phase === 1 ? 'active' : ''}" data-phase="1">Fase 1 (+8%)</button>
+            <button class="chip ${phase === 2 ? 'active' : ''}" data-phase="2">Fase 2 (+5%)</button>
+            <button class="chip ${phase === 3 ? 'active' : ''}" data-phase="3">Funded</button>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div>
+            <div class="kpi-label">Meta da Fase (${phase === 3 ? 'Referência +10%' : '+' + targetPct + '%'})</div>
+            <div class="kpi-val ${totalPct >= 0 ? 'pos' : 'neg'}">${fmtPct(totalPct)} <span class="muted" style="font-size:13px;">(${fmtUsd(totalUsd)})</span></div>
+            <div class="progress-track"><div class="progress-fill" style="width:${targetProgress.toFixed(1)}%; background:var(--green);"></div></div>
+          </div>
+          <div>
+            <div class="kpi-label">Margem até Drawdown Máximo (-10%)</div>
+            <div class="kpi-val">${(10 + Math.min(0, totalPct)).toFixed(2).replace('.', ',')}% livres</div>
+            <div class="progress-track"><div class="progress-fill" style="width:${ddUsedPct.toFixed(1)}%; background:var(--red);"></div></div>
+          </div>
+          <div>
+            <div class="kpi-label">Dias Lucrativos (&ge; +0,5%)</div>
+            <div class="kpi-val">${profitDays} / ${DATA.meta.minProfitDays || 3} dias</div>
+            <div class="kpi-sub">Total de pregões no Book: ${allDays.length}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-4" style="margin-top:16px; margin-bottom:16px;">
+        <div class="kpi"><div class="kpi-label">Trades Reais</div><div class="kpi-val">${allTrades.length}</div><div class="kpi-sub">${wins.filter(t => t.status !== 'BE' && t.status !== 'TROCA TF').length}W / ${losses.filter(t => t.status !== 'BE' && t.status !== 'TROCA TF').length}L</div></div>
+        <div class="kpi"><div class="kpi-label">Win Rate</div><div class="kpi-val">${winRate.toFixed(1).replace('.', ',')}%</div><div class="kpi-sub">Média backtest: ~40–45%</div></div>
+        <div class="kpi"><div class="kpi-label">Expectativa</div><div class="kpi-val ${expR >= 0 ? 'pos' : 'neg'}">${fmtR(expR)}</div><div class="kpi-sub">Total acumulado: ${fmtR(totalR)}</div></div>
+        <div class="kpi"><div class="kpi-label">Profit Factor</div><div class="kpi-val">${pf === 99 ? '∞' : pf.toFixed(2).replace('.', ',')}</div><div class="kpi-sub">Bruto: +${grossWin.toFixed(2)} / -${grossLoss.toFixed(2)}</div></div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <div class="card-title">
+          <span>Projeções Mensais &amp; Ritmo para a Meta The5ers</span>
+          ${nDias < 10 ? `<span class="badge badge-amber">Amostra inicial (${nDias} pregões)</span>` : `<span class="badge badge-blue">${nDias} pregões analisados</span>`}
+        </div>
+        <div class="grid-3">
+          <div style="padding:10px; border:1px solid var(--border); border-radius:10px; background:var(--surface-2);">
+            <div class="kpi-label">Ritmo Real Atual (21 pregões)</div>
+            <div class="kpi-val ${realMesPct >= 0 ? 'pos' : 'neg'}" style="font-size:18px;">${fmtPct(realMesPct)}/mês</div>
+            <div class="kpi-sub mono">${fmtUsd(realMesUsd)}/mês · ${diasRestReal ? `~${diasRestReal} pregões p/ meta` : 'amostra insuficiente p/ prazo'}</div>
+          </div>
+          <div style="padding:10px; border:1px solid var(--border); border-radius:10px; background:var(--surface-2);">
+            <div class="kpi-label">Conservador (65% do P3b)</div>
+            <div class="kpi-val pos" style="font-size:18px;">+${consMesPct.toFixed(2).replace('.', ',')}%/mês</div>
+            <div class="kpi-sub mono">${fmtUsd(consMesUsd)}/mês · ~${Math.max(1, Math.ceil(faltaPct / consMesPct))} mes(es) p/ +${targetPct}%</div>
+          </div>
+          <div style="padding:10px; border:1px solid var(--border); border-radius:10px; background:var(--surface-2);">
+            <div class="kpi-label">Base Backtest P3b (19 gráficos)</div>
+            <div class="kpi-val pos" style="font-size:18px;">+${baseMesPct.toFixed(2).replace('.', ',')}%/mês</div>
+            <div class="kpi-sub mono">${fmtUsd(baseMesUsd)}/mês · mediana 2-Step ~54d (DD 9,7%)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Curva de Capital Acumulada (%)</div>
+        <svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; display:block;">
+          <line x1="${pad}" y1="${mapY(0)}" x2="${W - pad}" y2="${mapY(0)}" stroke="var(--border-strong)" stroke-dasharray="4 4" />
+          <polyline fill="none" stroke="var(--accent)" stroke-width="2.5" points="${polyPts}" />
+          ${pts.map((p, i) => `
+            <circle cx="${mapX(i)}" cy="${mapY(p.pct)}" r="4.5" fill="${p.pct >= 0 ? 'var(--green)' : 'var(--red)'}">
+              <title>${p.label}: ${fmtPct(p.pct)}</title>
+            </circle>
+          `).join('')}
+        </svg>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Ranking por Ativo / Timeframe (Trades Reais)</div>
+        ${assetRows.length ? `
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ativo / TF</th><th>Trades</th><th>Win Rate</th><th>Resultado (R)</th><th>Resultado (US$)</th></tr></thead>
+              <tbody>
+                ${assetRows.map(r => `
+                  <tr>
+                    <td><b>${esc(r.key)}</b></td>
+                    <td class="mono">${r.n}</td>
+                    <td class="mono">${Math.round((r.wins / r.n) * 100)}%</td>
+                    <td class="mono ${r.r >= 0 ? 'pos' : 'neg'}"><b>${fmtR(r.r)}</b></td>
+                    <td class="mono ${r.usd >= 0 ? 'pos' : 'neg'}">${fmtUsd(r.usd)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        ` : '<p class="muted">Nenhum trade registrado ainda.</p>'}
+      </div>
+
+      <div class="card">
+        <div class="card-title">Resumo Mensal (Follow-up)</div>
+        ${monthRows.length ? `
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Mês</th><th>Pregões</th><th>Trades</th><th>Win Rate</th><th>Dias &ge; +0,5%</th><th>Bloqueios</th><th>R Total</th><th>Resultado %</th><th>Resultado US$</th></tr></thead>
+              <tbody>
+                ${monthRows.map(m => `
+                  <tr>
+                    <td class="mono"><b>${esc(m.mes)}</b></td>
+                    <td class="mono">${m.dias}</td>
+                    <td class="mono">${m.trades}</td>
+                    <td class="mono">${m.trades ? Math.round((m.wins / m.trades) * 100) : 0}%</td>
+                    <td class="mono">${m.profitDays}</td>
+                    <td class="mono">${m.blocked}</td>
+                    <td class="mono ${m.r >= 0 ? 'pos' : 'neg'}"><b>${fmtR(m.r)}</b></td>
+                    <td class="mono ${m.pct >= 0 ? 'pos' : 'neg'}">${fmtPct(m.pct)}</td>
+                    <td class="mono ${m.usd >= 0 ? 'pos' : 'neg'}">${fmtUsd(m.usd)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        ` : '<p class="muted">Nenhum mês fechado ainda.</p>'}
+      </div>
+    `;
+
+    el.querySelectorAll('[data-phase]').forEach(b => {
+      b.addEventListener('click', () => {
+        localStorage.setItem('th_book_phase', b.dataset.phase);
+        renderDesempenho();
+      });
+    });
+  }
+
+  // ==================== ABA 3: GRADE & HORARIOS ====================
+  function minToHHMM(m) {
+    return `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+  }
+
+  function mergeSymbolWindows(charts) {
+    const wraps = [];
+    const daytime = [];
+    charts.forEach(c => {
+      const s = toMin(c.start);
+      const e = toMin(c.end);
+      if (s >= e) wraps.push({ s, e, wraps: true, charts: [c] });
+      else daytime.push({ s, e, wraps: false, charts: [c] });
+    });
+
+    const out = [];
+    if (wraps.length) {
+      out.push({
+        s: Math.min(...wraps.map(w => w.s)),
+        e: Math.max(...wraps.map(w => w.e)),
+        wraps: true,
+        charts: wraps.flatMap(w => w.charts)
+      });
+    }
+    daytime.sort((a, b) => a.s - b.s || a.e - b.e);
+    daytime.forEach(w => {
+      const prev = out.find(x => !x.wraps && w.s <= x.e);
+      if (prev) {
+        prev.e = Math.max(prev.e, w.e);
+        prev.charts = prev.charts.concat(w.charts);
+      } else {
+        out.push({ s: w.s, e: w.e, wraps: false, charts: w.charts.slice() });
+      }
+    });
+    return out;
+  }
+
+  function renderGrade() {
+    const el = document.getElementById('tab-grade');
+    const brt = nowBrtState();
+    const minNow = brt.min;
+    const weekend = isWeekendClosed(brt);
+    const nowPct = (minNow / 1440) * 100;
+
+    const tlBySymbol = {};
+    CHARTS.forEach(c => {
+      if (!tlBySymbol[c.symbol]) tlBySymbol[c.symbol] = { symbol: c.symbol, charts: [] };
+      tlBySymbol[c.symbol].charts.push(c);
+    });
+    const timelineRows = Object.keys(tlBySymbol).sort().map(sym => {
+      const charts = tlBySymbol[sym].charts;
+      const tfs = [...new Set(charts.map(c => c.tf))].sort();
+      return { symbol: sym, tfs, charts, windows: mergeSymbolWindows(charts) };
+    });
+
+    const filtered = CHARTS.filter(c => {
+      if (gradeFilter === 'ACTIVE') return isChartActiveAt(c, minNow, brt);
+      if (gradeFilter === 'M1') return c.tf === 'M1';
+      if (gradeFilter === 'M5') return c.tf === 'M5';
+      if (gradeFilter === 'PP_YES') return c.pp;
+      if (gradeFilter === 'PP_NO') return !c.pp;
+      return true;
+    });
+
+    const grpBySymbol = {};
+    filtered.forEach(c => {
+      if (!grpBySymbol[c.symbol]) grpBySymbol[c.symbol] = [];
+      grpBySymbol[c.symbol].push(c);
+    });
+    const sessionOrder = s => { const m = toMin(s); return m >= 1260 ? m - 1440 : m; };
+    const groupedFiltered = Object.keys(grpBySymbol).sort().map(sym => ({
+      symbol: sym,
+      charts: grpBySymbol[sym].slice().sort((a, b) => a.tf.localeCompare(b.tf) || (sessionOrder(a.start) - sessionOrder(b.start)))
+    }));
+
+    function mergedSegHtml(w, isAct) {
+      const cls = `tl-seg ${isAct ? 'active-now' : ''}`;
+      const tip = esc(w.charts.map(c => `${c.tf} ${c.session} ${c.start}–${c.end} (PP: ${c.pp ? 'Sim' : 'Não'}, ${c.parcial}/${c.alvo})`).join(' | '));
+      if (!w.wraps) {
+        return `<div class="${cls}" title="${tip}" style="left:${(w.s / 1440 * 100).toFixed(2)}%; width:${((w.e - w.s) / 1440 * 100).toFixed(2)}%;"></div>`;
+      }
+      return `
+        <div class="${cls}" title="${tip}" style="left:${(w.s / 1440 * 100).toFixed(2)}%; width:${((1440 - w.s) / 1440 * 100).toFixed(2)}%;"></div>
+        <div class="${cls}" title="${tip}" style="left:0%; width:${(w.e / 1440 * 100).toFixed(2)}%;"></div>
+      `;
+    }
+
+    el.innerHTML = `
+      <div class="card">
+        <div class="card-title">
+          <span>Linha do Tempo 24h · ${timelineRows.length} Ativos (Brasília · GMT-3)</span>
+          ${weekend
+            ? `<div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;"><span class="badge badge-amber">Final de semana · Mercado fechado (0 ativos)</span><span class="badge badge-red">Linha vermelha = Agora</span></div>`
+            : `<span class="badge badge-red">Linha vermelha = Agora</span>`}
+        </div>
+        <div class="tl-hours">
+          <div>Ativo / TF</div>
+          <div class="tl-ticks"><span>00h</span><span>03h</span><span>06h</span><span>09h</span><span>12h</span><span>15h</span><span>18h</span><span>21h</span><span>24h</span></div>
+          <div>Janela(s)</div>
+        </div>
+        ${timelineRows.map(row => {
+          const segs = row.windows.map(w => mergedSegHtml(w, w.charts.some(c => isChartActiveAt(c, minNow, brt)))).join('');
+          const winsHtml = row.windows.map(w => {
+            const act = w.charts.some(c => isChartActiveAt(c, minNow, brt));
+            return `<span style="${act ? 'color:var(--green); font-weight:700;' : 'color:var(--text-muted);'}">${minToHHMM(w.s)}–${minToHHMM(w.e)}</span>`;
+          }).join('<span style="color:var(--text-soft);"> · </span>');
+          const tfBadges = row.tfs.map(tf => `<span class="badge ${tf === 'M1' ? 'badge-purple' : 'badge-blue'}">${tf}</span>`).join(' ');
+          return `
+            <div class="tl-row">
+              <div><b>${row.symbol}</b> ${tfBadges}</div>
+              <div class="tl-bar-wrap">
+                ${segs}
+                <div class="tl-now-line" style="left:${nowPct.toFixed(2)}%;"></div>
+              </div>
+              <div class="mono tl-win-col">${winsHtml}</div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>Grade Completa · ${groupedFiltered.length} Ativo(s) (${filtered.length} gráficos <code>TH_Hibrido</code>)</span></div>
+        <div class="filter-row">
+          ${[
+            ['ALL', `Todos (${CHARTS.length})`],
+            ['ACTIVE', 'Ativos Agora'],
+            ['M1', 'Apenas M1'],
+            ['M5', 'Apenas M5'],
+            ['PP_YES', 'Ping Pong: Sim'],
+            ['PP_NO', 'Ping Pong: Não']
+          ].map(([k, lbl]) => `<button class="chip ${gradeFilter === k ? 'active' : ''}" data-gf="${k}">${lbl}</button>`).join('')}
+        </div>
+        <div class="table-wrap">
+          <table class="grade-table">
+            <thead>
+              <tr><th style="width:100px;">Ativo</th><th style="width:105px;">Status</th><th>Configurações (TF · Horário BRT · Sessão · PP · Parcial/Alvo · Risco)</th></tr>
+            </thead>
+            <tbody>
+              ${groupedFiltered.length ? groupedFiltered.map(row => {
+                const anyAct = row.charts.some(c => isChartActiveAt(c, minNow, brt));
+                const statusCls = anyAct ? 'badge-green' : 'badge-muted';
+                const statusTxt = weekend ? 'Fim de semana' : (anyAct ? 'ATIVO' : 'Espera');
+                return `
+                  <tr>
+                    <td><b>${row.symbol}</b></td>
+                    <td><span class="badge ${statusCls}">${statusTxt}</span></td>
+                    <td>
+                      <div class="grade-cfg-list">
+                        ${row.charts.map(c => {
+                          const cAct = isChartActiveAt(c, minNow, brt);
+                          return `
+                            <div class="grade-cfg-line">
+                              <span class="badge ${c.tf === 'M1' ? 'badge-purple' : 'badge-blue'}">${c.tf}</span>
+                              <span class="mono" style="${cAct ? 'color:var(--green); font-weight:700;' : ''}"><b>${c.start}–${c.end}</b></span>
+                              <span class="muted">${c.session}</span>
+                              <span class="badge ${c.pp ? 'badge-green' : 'badge-red'}">${c.pp ? 'PP Sim' : 'PP Não'}</span>
+                              <span class="mono">${c.parcial} / ${c.alvo}</span>
+                              <span class="mono muted">${c.risco}</span>
+                            </div>
+                          `;
+                        }).join('')}
+                      </div>
+                    </td>
+                  </tr>
+                `;
+              }).join('') : `<tr><td colspan="3" class="muted" style="text-align:center; padding:16px;">${weekend ? 'Nenhum gráfico ativo no momento (mercado fechado no final de semana).' : 'Nenhum gráfico encontrado para o filtro selecionado.'}</td></tr>`}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+
+    el.querySelectorAll('[data-gf]').forEach(b => {
+      b.addEventListener('click', () => { gradeFilter = b.dataset.gf; renderGrade(); });
+    });
+  }
+
+  // ==================== ABA 4: CALENDARIO & NOTICIAS ====================
+  function renderNoticias() {
+    const el = document.getElementById('tab-noticias');
+    const all = parseNewsBrt();
+    const visible = all.filter(n => {
+      if (!showPastNews && n.passed) return false;
+      if (newsFilterMode === 'HIGH') return n.impact === 'High' || n.impact === 'Holiday';
+      return true;
+    });
+
+    const holidays = visible.filter(n => n.impact === 'Holiday');
+
+    // Agrupar por Dia (BRT) -> Horário (BRT)
+    const byDay = {};
+    visible.forEach(n => {
+      if (!byDay[n.brtDate]) byDay[n.brtDate] = { date: n.brtDate, weekday: n.brtWeekday, slots: {} };
+      if (!byDay[n.brtDate].slots[n.brtTime]) byDay[n.brtDate].slots[n.brtTime] = [];
+      byDay[n.brtDate].slots[n.brtTime].push(n);
+    });
+    const dayGroups = Object.values(byDay).sort((a, b) => a.date.localeCompare(b.date));
+
+    el.innerHTML = `
+      ${holidays.length ? `
+        <div class="card" style="border-left:4px solid var(--amber); background:var(--amber-bg); margin-bottom:16px;">
+          <div class="card-title" style="margin-bottom:6px;">
+            <span class="warn">Alerta de Feriado(s) Bancário(s) na Semana</span>
+            <span class="badge badge-amber">Risco de liquidez / fechamento antecipado</span>
+          </div>
+          <p style="margin:0 0 8px 0;">Em dias de feriado nos principais mercados, evite operar fraco ou deixar posição presa aberta perto do fechamento antecipado:</p>
+          <ul class="clean">
+            ${holidays.map(h => `<li><b>${esc(h.brtDate)} (${esc(h.brtWeekday)})</b> · <b>${esc(h.country)}</b> — ${esc(h.title)}</li>`).join('')}
+          </ul>
+        </div>
+      ` : `
+        <div class="card" style="padding:12px 16px; border-left:4px solid var(--green); margin-bottom:16px;">
+          <span class="badge badge-green">Sem Feriados</span>
+          <span style="margin-left:8px;">Nenhum feriado bancário listado nas próximas sessões da semana no <code>ff_cache.json</code>.</span>
+        </div>
+      `}
+
+      <div class="card">
+        <div class="card-title">
+          <span>Próximas Notícias da Semana (Horário BRT · Agrupadas)</span>
+          <label style="display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:500; cursor:pointer;">
+            <input type="checkbox" id="togglePastNews" ${showPastNews ? 'checked' : ''}>
+            Mostrar já passadas
+          </label>
+        </div>
+
+        <div class="filter-row">
+          <button class="chip ${newsFilterMode === 'ALL' ? 'active' : ''}" data-nf="ALL">Próximas (High + Medium + Feriados)</button>
+          <button class="chip ${newsFilterMode === 'HIGH' ? 'active' : ''}" data-nf="HIGH">Apenas High + Feriados</button>
+        </div>
+
+        <p class="muted" style="font-size:12px; margin-top:0;">
+          Eventos já encerrados somem automaticamente. O <code>TH_Ordens</code> bloqueia novas entradas <b>5 min antes e 5 min depois</b> de notícias <b>High</b>.
+        </p>
+
+        ${dayGroups.length ? dayGroups.map(dg => {
+          const times = Object.keys(dg.slots).sort();
+          return `
+            <div style="margin-top:14px; border:1px solid var(--border); border-radius:10px; overflow:hidden;">
+              <div style="padding:8px 12px; background:var(--surface-2); border-bottom:1px solid var(--border); font-weight:700; display:flex; justify-content:space-between;">
+                <span>${esc(dg.date)} · <span style="text-transform:capitalize;">${esc(dg.weekday)}</span></span>
+                <span class="muted mono" style="font-size:11px;">${times.length} horário(s)</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th style="width:80px;">Hora BRT</th><th style="width:90px;">Moeda(s)</th><th style="width:95px;">Impacto</th><th>Evento(s) no mesmo horário</th></tr></thead>
+                  <tbody>
+                    ${times.map(tm => {
+                      const items = dg.slots[tm];
+                      const countries = [...new Set(items.map(i => i.country))].join(', ');
+                      const hasHol = items.some(i => i.impact === 'Holiday');
+                      const hasHigh = items.some(i => i.impact === 'High');
+                      const impBadge = hasHol ? '<span class="badge badge-amber">Feriado</span>' : (hasHigh ? '<span class="badge badge-red">High</span>' : '<span class="badge badge-amber">Medium</span>');
+                      const allPassed = items.every(i => i.passed);
+                      return `
+                        <tr style="${allPassed ? 'opacity:0.55;' : ''}">
+                          <td class="mono"><b>${esc(tm)}</b></td>
+                          <td><b>${esc(countries)}</b></td>
+                          <td>${impBadge}</td>
+                          <td>
+                            ${items.map(i => `
+                              <div style="margin-bottom:2px;">
+                                <span class="badge ${i.impact === 'High' ? 'badge-red' : 'badge-amber'}" style="font-size:10px; padding:1px 5px;">${esc(i.country)}</span>
+                                <b>${esc(i.title)}</b>
+                                ${i.forecast || i.previous ? `<span class="mono muted" style="font-size:11px;"> (Prev: ${esc(i.forecast || '-')} | Ant: ${esc(i.previous || '-')})</span>` : ''}
+                              </div>
+                            `).join('')}
+                          </td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          `;
+        }).join('') : '<p class="muted">Nenhuma notícia pendente para o filtro selecionado nesta semana.</p>'}
+      </div>
+    `;
+
+    el.querySelectorAll('[data-nf]').forEach(b => {
+      b.addEventListener('click', () => { newsFilterMode = b.dataset.nf; renderNoticias(); });
+    });
+    const cb = document.getElementById('togglePastNews');
+    if (cb) cb.addEventListener('change', () => { showPastNews = cb.checked; renderNoticias(); });
+  }
+
+  // Init
+  updateHeaderLive();
+  setInterval(() => { updateHeaderLive(); checkDayRollover(); }, 1000);
+  setInterval(() => {
+    if (!document.getElementById('tab-noticias').classList.contains('hidden')) {
+      renderNoticias();
+    }
+  }, 10000);
+  setInterval(() => {
+    if (pendingRender && !(document.activeElement && document.activeElement.tagName === 'TEXTAREA')) {
+      pendingRender = false;
+      rerenderActive();
+    }
+  }, 3000);
+  window.thReload = reloadBookData;
+  if (getCloudCfg()) syncNotesCloud('pull');
+  setInterval(() => {
+    if (getCloudCfg() && document.visibilityState === 'visible') syncNotesCloud('pull');
+  }, 60000);
+  renderDiario();
+})();
+</script>
+</body>
+</html>
