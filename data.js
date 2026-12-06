@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-06T18:57:03-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-06T20:48:11-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-06T18:57:03-03:00"
+                 "lastUpdated":  "2026-12-06T20:48:11-03:00"
              },
     "calendarNews":  [
                          {
@@ -924,32 +924,33 @@ window.TH_BOOK_DATA = {
     "preMarket":  {
                       "2026-12-07":  {
                                          "date":  "2026-12-07",
-                                         "updatedAt":  "Pré-Pregão · 06/12 12:45 BRT",
-                                         "holidayAlert":  "Sem feriados bancários na segunda 07/12 (USD, EUR, GBP, JPY, AUD, NZD) — liquidez normal. (Terça 08/12: Imaculada Conceição em parte da Europa, bolsas abertas).",
+                                         "updatedAt":  "Pré-Pregão · 06/12 20:45 BRT",
+                                         "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados na segunda-feira 07/12 (USD, EUR, GBP, JPY, AUD, NZD) — liquidez normal em todas as sessões. (Aviso: terça 08/12 tem Italian Bank Holiday / Imaculada Conceição em parte da Europa, com bolsas abertas).",
                                          "dxyAnalysis":  {
-                                                             "bias":  "Altista com cautela pré-FOMC",
+                                                             "bias":  "Altista com cautela pré-FOMC (consolidação pós-NFP)",
                                                              "summary":  [
-                                                                             "DXY abre a semana perto de 105,00 (104,78–105,16 no fechamento de sexta), sustentado por yields de 10 anos ~5% e +25 bps precificado no Fed (09/12).",
-                                                                             "NFP negativo (-6K) reduziu apostas de aperto em 2027 (de 3 para 2 altas), abrindo espaço para lateralização/realização entre suporte 104,50–104,70 e resistência 105,25–105,30.",
-                                                                             "Pares vinculados: EURUSD vulnerável abaixo de 1,0870 (sup 1,0733); USDJPY acima de 160 sob risco de intervenção (res 161,30); XAUUSD entre sup US$ 3.650–3.660 e res US$ 3.780–3.800."
+                                                                             "DXY abre a semana próximo das máximas de vários meses (104,80–105,20), sustentado por yields dos Treasuries de 10 anos acima de 5,00% (~5,07%) e pela precificação de alta de +25 bps no FOMC de quarta (09/12, para 4,25%).",
+                                                                             "Payroll negativo de sexta (-6K vs +92K) reduziu apostas de aperto adicional em 2027 (de 3 para 2 altas), abrindo espaço para lateralização/realização entre suportes 104,70 / 104,50 e resistências 105,25–105,30 / 105,60.",
+                                                                             "Pares vinculados: EURUSD (~1,0800–1,0820) vulnerável abaixo de 1,0870 (sup 1,0733); GBPUSD (~1,2970–1,3000) testa sup 1,2917–1,2970; USDJPY (\u003e160,00) sob risco de intervenção (res 161,30); AUDUSD (~0,6600–0,6640) e NZDUSD (~0,5380–0,5420) pressionados pré-RBA/RBNZ; USDCHF (~0,8460–0,8520) altista; XAUUSD (~US$ 3.767–3.794/oz) entre sup US$ 3.720 / 3.650–3.660 e res US$ 3.800–3.820."
                                                                          ]
                                                          },
                                          "marketTrends":  [
-                                                              "Segunda-feira de volatilidade leve a moderada na abertura, digerindo o NFP (-6K) e preparando posicionamento para RBA (terça), FOMC (quarta) e CPI EUA (quinta).",
-                                                              "Índices EUA (SP500 -1,5%, NAS100 -2,37% na sexta): observar se há continuidade vendedora em NY (10:00+ BRT) ou repique técnico.",
-                                                              "Trades da Ásia de domingo (a partir das 21:00 BRT) já contabilizam neste pregão de segunda-feira (2026-12-07)."
+                                                              "Índices EUA após liquidação de sexta (SP500 -1,47% a 7.297,07; NAS100 -2,59% a 26.895,39; US30 -0,77% a 50.760,79): observar em NY (10:00+ BRT) se há continuidade vendedora ou repique técnico pré-FOMC. Manter SP500 fixo no M5.",
+                                                              "DAX40 (25.917,05, +0,40% na sexta): segue resiliente perto das máximas de 52 semanas; monitorar dados alemães/europeus (04:00–07:00 BRT) e fala do BCE (10:30 BRT).",
+                                                              "Ouro (XAUUSD ~US$ 3.767–3.794/oz): alta volatilidade intradiária após forte reversão pós-NFP; zona de US$ 3.800/oz é divisor técnico frente aos yields \u003e5%.",
+                                                              "FX \u0026 Agenda Semanal: segunda-feira com fluxo mais técnico nos EUA funcionando como preparação para RBA (08/12), RBNZ (08/12 noite), BoC e FOMC (09/12), SNB e CPI EUA (10/12). Trades da Ásia de domingo (\u003e= 21:00 BRT) já contam em 2026-12-07."
                                                           ],
                                          "keyEvents":  [
-                                                           "JPY (Ásia/madrugada): Average Cash Earnings, Household Spending, Final Q3 GDP e Leading/Coincident Index.",
-                                                           "EUR (Medium): German Factory Orders, Eurozone Final Q3 GDP \u0026 Employment, Sentix Investor Confidence e falas do BCE.",
-                                                           "GBP (High): Discurso de Andrew Bailey (Presidente do BoE) — atenção a sinais sobre política monetária.",
-                                                           "USD (Low/Medium): Agenda leve (Consumer Credit e leilão de 3-Year Note), com foco nos yields antes do FOMC."
+                                                           "06:15 BRT · GBP (Medium): BOE Gov Bailey Speaks — atenção a sinais sobre política monetária em GBPUSD e GBPJPY.",
+                                                           "10:30 BRT · EUR (High): ECB President-Designate Hernandez de Cos Speaks — principal gatilho de volatilidade do dia (EURUSD, EURJPY, DAX40; filtro TH_Ordens ativo).",
+                                                           "Low Impact relevantes (07/12 BRT): 02:00 JPY Leading Indicators; 04:00 EUR German Factory Orders \u0026 GBP Lloyds HPI; 05:00 CHF Unemployment; 06:30 EUR Sentix; 07:00 EUR Revised GDP; 17:00 USD Consumer Credit; 18:45 NZD Mfg Sales; 20:30–20:50 JPY Earnings/Spending/Final GDP.",
+                                                           "Madrugada seguinte (08/12 BRT) · AUD (High): 00:30 RBA Cash Rate (prev. 4,85% vs ant. 4,85%) e Rate Statement; 01:30 RBA Press Conference — atenção a posicionamento noturno em AUD."
                                                        ]
                                      }
                   },
     "liveToday":  {
                       "date":  "2026-12-06",
-                      "generatedAt":  "2026-12-06T18:57:03-03:00",
+                      "generatedAt":  "2026-12-06T20:48:11-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1,
                       "trades":  [
