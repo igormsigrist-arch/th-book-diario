@@ -23,3 +23,12 @@ SP500|M1|2026.12.04 17:32;trade;2026-12-04;12:33;12:47;SP500;M1;Compra;BE;PP SCO
 SP500|M1|2026.12.04 17:53;trade;2026-12-04;12:54;12:58;SP500;M1;Compra;BE;PP SCOB s/ IDM · PP Extremo HTF;robô;0,38;6,14;7320,2;7304,91;7396,63;0;7321,06;7321,46;0;0,15;0,02;0,61;3,8;;0
 SP500|M1|2026.12.04 17:58;trade;2026-12-04;12:59;13:09;SP500;M1;Compra;TROCA TF;PP SCOB s/ IDM · PP Extremo HTF;robô;0,49;6,08;7316,83;7304,94;7376,27;0;7317,81;7317,73;0;-0,04;-0,01;0,61;4,7;Troca de TF: saída registrada no M5, fechada fora do programa;
 SP500|M1|2026.12.04 18:40;sem ordem;2026-12-04;18:54;;SP500;M1;Compra;BE;—;—;;;7328,71;7305,3;7427,51;0;;;;;;;;Sem ordem nem recusa;0
+AUDUSD|M1|2026.12.07 07:48;sem ordem;2026-12-07;03:06;;AUDUSD;M1;Venda;fim do horário;—;—;;;0,65823;0,65856;0,65733;0;;;;;;;;Sem ordem nem recusa;-0,1
+USDJPY|M5|2026.12.07 13:45;trade;2026-12-07;08:50;09:44;USDJPY;M5;Compra;BE;Cont c/ IDM · NY L;robô;0,13;17,76;160,4;160,179;161,064;160,842;160,39;160,397;-0,52;0,05;0;0;0;;0
+SP500|M5|2026.12.07 13:00;sem ordem;2026-12-07;08:52;;SP500;M5;Compra;BE;—;—;;;7290,75;7281,19;7337,4;0;;;;;;;;Sem ordem nem recusa;0
+USDJPY|M5|2026.12.07 14:45;recusada;2026-12-07;09:53;;USDJPY;M5;Compra;fim do horário;Cont c/ IDM · NY L;robô;;;160,381;160,178;160,989;160,786;;;;;;0;0;a entrada a mercado já passou (candle fechado há mais de 60 s);0,22
+EURJPY|M5|1970.01.01 00:00;sem ordem;2026-12-07;10:07;;EURJPY;M5;Venda;?;—;—;;;0;0;0;0;;;;;;;;Sem ordem nem recusa;0
+DAX40|M1|2026.12.07 15:09;recusada;2026-12-07;10:10;;DAX40;M1;Compra;BE;Cont c/ IDM · OB-EXT;robô;;;25798,78;25778,84;25998,69;25818,72;;;;;;2,19;11;custo 10.5% > máx 10.0%;0
+DAX40|M1|2026.12.07 15:15;trade;2026-12-07;10:16;10:21;DAX40;M1;Compra;BE;Cont c/ IDM · OB-EXT;robô;0,17;13,5;25803,69;25778,78;25998,69;25828,6;25804,65;25804,28;0;-0,2;-0,01;1,63;6,3;;0
+DAX40|M1|2026.12.07 15:21;trade;2026-12-07;10:22;10:24;DAX40;M1;Compra;NOTICIA;Cont c/ IDM · OB-EXT;robô;0,17;4,76;25803,78;25778,85;25998,69;25828,71;25805,91;25806,89;0;0,18;0,04;1,63;6,3;;
+GBPJPY|M1|2026.12.04 18:15;retirada;2026-12-07;22:07;;GBPJPY;M1;Compra;;CHoCH c/ IDM · Ásia L;robô;;;208,196;207,823;209,316;208,942;;;;;;0,023;6,2;Ordem limite retirada: o setup saiu do desenho;

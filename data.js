@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-06T20:48:11-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T10:31:54-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -7,11 +7,11 @@ window.TH_BOOK_DATA = {
                  "targetF1Pct":  8.0,
                  "targetF2Pct":  5.0,
                  "maxDdPct":  10.0,
-                 "dailyStopPct":  1.0,
+                 "dailyStopPct":  1.5,
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-06T20:48:11-03:00"
+                 "lastUpdated":  "2026-12-07T10:31:54-03:00"
              },
     "calendarNews":  [
                          {
@@ -949,25 +949,273 @@ window.TH_BOOK_DATA = {
                                      }
                   },
     "liveToday":  {
-                      "date":  "2026-12-06",
-                      "generatedAt":  "2026-12-06T20:48:11-03:00",
+                      "date":  "2026-12-07",
+                      "generatedAt":  "2026-12-07T10:31:54-03:00",
                       "startBalance":  2460.41,
-                      "stopDiaLimitPct":  1,
+                      "stopDiaLimitPct":  1.5,
                       "trades":  [
-
+                                     {
+                                         "id":  "2026-12-07-USDJPY-M5-085014",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "dir":  "Compra",
+                                         "type":  "Cont c/ IDM · NY L",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "08:50:14",
+                                         "closeTime":  "09:44:51",
+                                         "duration":  "54m 37s",
+                                         "lots":  0.13,
+                                         "riskUsd":  17.76,
+                                         "entryPlan":  "160.400",
+                                         "slPlan":  "160.179",
+                                         "tpPlan":  "161.064",
+                                         "entryReal":  "160.390",
+                                         "exitReal":  "160.397",
+                                         "slippage":  "-0,010 pts",
+                                         "pnlUsd":  0.05,
+                                         "pnlR":  0,
+                                         "status":  "BE",
+                                         "beHit":  true,
+                                         "partialHit":  false,
+                                         "analysis":  "Compra no modelo Cont c/ IDM · NY L (H1 Alta / D Baixa) após forte queda desde Londres varrer a mínima anterior (PDL) e reagir sobre a zona de OB-EXT com captura de i-IDM; entrada executada em 160.390 (slippage favorável de -0,010 pts frente ao plano 160.400, stop em 160.179 e alvo em 161.064). O preço consolidou por ~45 min acima do fundo até romper o gatilho de BE em 160.404 (chegando a ~160.443 às 09:37), protegendo a operação no zero a zero; sem força para buscar a parcial em 160.842, devolveu o movimento e encerrou no BE em 160.397 (+US$ 0,05 / 0R).",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-07/085022_USDJPY_M5_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-07/093717_USDJPY_M5_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_BE",
+                                                            "path":  "prints/2026-12-07/094453_USDJPY_M5_SAIDA_BE.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · NY L",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  -0.52,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
+                                     },
+                                     {
+                                         "id":  "2026-12-07-DAX40-M1-101600",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "dir":  "Compra",
+                                         "type":  "Cont c/ IDM · OB-EXT",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "10:16:00",
+                                         "closeTime":  "10:21:01",
+                                         "duration":  "5m 01s",
+                                         "lots":  0.17,
+                                         "riskUsd":  13.5,
+                                         "entryPlan":  "25803.69",
+                                         "slPlan":  "25778.78",
+                                         "tpPlan":  "25998.69",
+                                         "entryReal":  "25804.65",
+                                         "exitReal":  "25804.28",
+                                         "slippage":  "+0,96 pts",
+                                         "pnlUsd":  -0.2,
+                                         "pnlR":  -0.01,
+                                         "status":  "BE",
+                                         "beHit":  true,
+                                         "partialHit":  true,
+                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) após perna vendedora no M1 testar demanda extrema e formar rejeição em 25803; execução a 25804.65 (+0,96 pts sobre o plano 25803.69, stop em 25778.78, parcial em 25828.60 e alvo em 25998.69) faltando ~13 min para a notícia vermelha do EUR. Em dois minutos o preço subiu até ~25818, rompendo o gatilho de BE em 25811.89 e travando o stop no zero a zero; porém perdeu tração antes de alcançar o i-IDM e a parcial, devolvendo a alta e encerrando P1 e P2 no BE em 25804.28 (-US$ 0,20 / -0,01R).",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-07/101601_DAX40_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-07/101802_DAX40_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-07/102103_DAX40_M1_SAIDA_P2_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_BE",
+                                                            "path":  "prints/2026-12-07/102103_DAX40_M1_SAIDA_P1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-07/102202_DAX40_M1_ABERTA_COMPRA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · OB-EXT",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.63,
+                                         "spreadPctStop":  6.3
+                                     },
+                                     {
+                                         "id":  "2026-12-07-DAX40-M1-102200",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "dir":  "Compra",
+                                         "type":  "Cont c/ IDM · OB-EXT",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "10:22:00",
+                                         "closeTime":  "10:24:59",
+                                         "duration":  "2m 59s",
+                                         "lots":  0.17,
+                                         "riskUsd":  4.76,
+                                         "entryPlan":  "25803.78",
+                                         "slPlan":  "25778.85",
+                                         "tpPlan":  "25998.69",
+                                         "entryReal":  "25805.91",
+                                         "exitReal":  "25806.89",
+                                         "slippage":  "+2,13 pts",
+                                         "pnlUsd":  0.18,
+                                         "pnlR":  0.04,
+                                         "status":  "NOTICIA",
+                                         "beHit":  false,
+                                         "partialHit":  true,
+                                         "analysis":  "Reentrada de compra no mesmo modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) logo após o BE anterior, reagindo novamente na faixa de suporte em 25803 com execução em 25805.91 (+2,13 pts de slippage sobre o plano 25803.78, stop em 25778.85, parcial em 25828.71 e alvo em 25998.69). O preço permaneceu lateralizado logo acima da entrada sem atingir o gatilho de BE (25820.99); exatamente 5 minutos antes do discurso de Hernandez de Cos (BCE — EUR High às 10:30 BRT), o filtro de notícia vermelha do TH_Ordens zerou preventivamente P1 e P2 em 25806.89 (+US$ 0,18 / +0,04R).",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-07/102103_DAX40_M1_SAIDA_P2_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_BE",
+                                                            "path":  "prints/2026-12-07/102103_DAX40_M1_SAIDA_P1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-07/102202_DAX40_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_notícia_vermelha__EUR_ECB_President-Desi",
+                                                            "path":  "prints/2026-12-07/102500_DAX40_M1_SAIDA_P2_notícia_vermelha__EUR_ECB_President-Desi.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_notícia_vermelha__EUR_ECB_President-Desi",
+                                                            "path":  "prints/2026-12-07/102500_DAX40_M1_SAIDA_P1_notícia_vermelha__EUR_ECB_President-Desi.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · OB-EXT",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.63,
+                                         "spreadPctStop":  6.3
+                                     }
                                  ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "09:53",
+                                                 "symbol":  "USDJPY",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "a entrada a mercado já passou (candle fechado há mais de 60 s)",
+                                                 "theoreticalOutcome":  "fim do horário (+0,22R)",
+                                                 "verdict":  "missed",
+                                                 "modelo":  "Cont c/ IDM · NY L",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "10:10",
+                                                 "symbol":  "DAX40",
+                                                 "tf":  "M1",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 10.5% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "BE (0,00R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · OB-EXT",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "22:07",
+                                                 "symbol":  "GBPJPY",
+                                                 "tf":  "M1",
+                                                 "dir":  "Compra",
+                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · Ásia L",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
-
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-07/085022_USDJPY_M5_ABERTA_COMPRA.png",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "time":  "08:50:22"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-07/093717_USDJPY_M5_BE.png",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "time":  "09:37:17"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_BE",
+                                         "path":  "prints/2026-12-07/094453_USDJPY_M5_SAIDA_BE.png",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "time":  "09:44:53"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-07/101601_DAX40_M1_ABERTA_COMPRA.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:16:01"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-07/101802_DAX40_M1_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:18:02"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-07/102103_DAX40_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:21:03"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_BE",
+                                         "path":  "prints/2026-12-07/102103_DAX40_M1_SAIDA_P1_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:21:03"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-07/102202_DAX40_M1_ABERTA_COMPRA.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:22:02"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_notícia_vermelha__EUR_ECB_President-Desi",
+                                         "path":  "prints/2026-12-07/102500_DAX40_M1_SAIDA_P2_notícia_vermelha__EUR_ECB_President-Desi.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:25:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_notícia_vermelha__EUR_ECB_President-Desi",
+                                         "path":  "prints/2026-12-07/102500_DAX40_M1_SAIDA_P1_notícia_vermelha__EUR_ECB_President-Desi.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:25:00"
+                                     }
                                  ],
-                      "balance":  2460.41,
-                      "pnlUsd":  0,
+                      "balance":  2460.44,
+                      "pnlUsd":  0.03,
                       "pnlPct":  0,
-                      "pnlR":  0,
+                      "pnlR":  0.03,
                       "stopDiaHit":  false,
-                      "blockedCost":  0,
+                      "blockedCost":  1,
                       "blockedNews":  0
                   }
 };
