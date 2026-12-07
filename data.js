@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T16:19:47-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T17:01:04-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T16:19:47-03:00"
+                 "lastUpdated":  "2026-12-07T17:01:04-03:00"
              },
     "calendarNews":  [
                          {
@@ -950,7 +950,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T16:19:47-03:00",
+                      "generatedAt":  "2026-12-07T17:01:04-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1334,31 +1334,39 @@ window.TH_BOOK_DATA = {
                                          "type":  "Auto",
                                          "tzLabel":  "BRT",
                                          "openTime":  "15:33:34",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "16:59:51",
+                                         "duration":  "1h 26m",
                                          "lots":  0.1,
-                                         "riskUsd":  4.76,
+                                         "riskUsd":  13.33,
                                          "entryPlan":  "26447.32",
                                          "slPlan":  "26493.07",
                                          "tpPlan":  "26343.81",
-                                         "entryReal":  "26445.71",
-                                         "exitReal":  "-",
-                                         "slippage":  "-1,61 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "entryReal":  "26445.31",
+                                         "exitReal":  "26350.38",
+                                         "slippage":  "-2,01 pts",
+                                         "pnlUsd":  26.58,
+                                         "pnlR":  1.99,
+                                         "status":  "TP",
+                                         "beHit":  true,
+                                         "partialHit":  true,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
                                                             "path":  "prints/2026-12-07/153336_NAS100_M1_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-07/162436_NAS100_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_PARCIAL",
+                                                            "path":  "prints/2026-12-07/165953_NAS100_M1_SAIDA_P1_PARCIAL.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · M15 IDM",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  0,
                                          "spread":  1.97,
                                          "spreadPctStop":  2.8
                                      }
@@ -1577,12 +1585,26 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "15:33:36"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-07/162436_NAS100_M1_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "16:24:36"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_PARCIAL",
+                                         "path":  "prints/2026-12-07/165953_NAS100_M1_SAIDA_P1_PARCIAL.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "16:59:53"
                                      }
                                  ],
-                      "balance":  2459.61,
-                      "pnlUsd":  -0.8,
-                      "pnlPct":  -0.03,
-                      "pnlR":  -0.07,
+                      "balance":  2486.19,
+                      "pnlUsd":  25.78,
+                      "pnlPct":  1.05,
+                      "pnlR":  1.92,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
                       "blockedNews":  0
