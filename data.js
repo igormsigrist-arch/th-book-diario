@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T15:29:58-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T16:19:47-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T15:29:58-03:00"
+                 "lastUpdated":  "2026-12-07T16:19:47-03:00"
              },
     "calendarNews":  [
                          {
@@ -950,7 +950,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T15:29:58-03:00",
+                      "generatedAt":  "2026-12-07T16:19:47-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1325,6 +1325,42 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  1.63,
                                          "spreadPctStop":  1.6
+                                     },
+                                     {
+                                         "id":  "2026-12-07-NAS100-M1-153334",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "dir":  "Venda",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "15:33:34",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.1,
+                                         "riskUsd":  4.76,
+                                         "entryPlan":  "26447.32",
+                                         "slPlan":  "26493.07",
+                                         "tpPlan":  "26343.81",
+                                         "entryReal":  "26445.71",
+                                         "exitReal":  "-",
+                                         "slippage":  "-1,61 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-07/153336_NAS100_M1_ABERTA_VENDA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · M15 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  1.97,
+                                         "spreadPctStop":  2.8
                                      }
                                  ],
                       "filteredSetups":  [
@@ -1534,6 +1570,13 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "time":  "11:59:02"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-07/153336_NAS100_M1_ABERTA_VENDA.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "15:33:36"
                                      }
                                  ],
                       "balance":  2459.61,

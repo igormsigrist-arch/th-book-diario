@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-07T15:29:58-03:00",
+    "geradoEm":  "2026-12-07T16:19:47-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1036,6 +1036,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  1.6,
                     "motivo":  null,
                     "rTeorico":  -0.02
+                },
+                {
+                    "id":  "NAS100|M1|2026.12.07 20:32",
+                    "classe":  "trade",
+                    "data":  "2026-12-07",
+                    "hora":  "15:33",
+                    "horaSaida":  null,
+                    "ativo":  "NAS100",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  "ABERTA",
+                    "modelo":  "Cont c/ IDM · M15 IDM",
+                    "modeloFonte":  "robô",
+                    "lote":  0.1,
+                    "riscoUsd":  4.76,
+                    "entrada":  26447.32,
+                    "stop":  26493.07,
+                    "alvo":  26343.81,
+                    "parcial":  26401.57,
+                    "entradaReal":  26445.71,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  1.97,
+                    "spreadPctStop":  2.8,
+                    "motivo":  null,
+                    "rTeorico":  null
                 },
                 {
                     "id":  "GBPJPY|M1|2026.12.04 18:15",
