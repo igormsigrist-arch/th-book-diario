@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-07T18:18:08-03:00",
+    "geradoEm":  "2026-12-07T18:21:07-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1074,7 +1074,7 @@ window.TH_BALANCO = {
                     "ativo":  "NAS100",
                     "tf":  "M1",
                     "dir":  "Venda",
-                    "status":  "TP",
+                    "status":  "FORA DO ROBO",
                     "modelo":  "Cont c/ IDM · M15 IDM",
                     "modeloFonte":  "robô",
                     "lote":  0.37,

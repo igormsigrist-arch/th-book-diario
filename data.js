@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T18:18:08-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T18:21:07-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T18:18:08-03:00"
+                 "lastUpdated":  "2026-12-07T18:21:07-03:00"
              },
     "calendarNews":  [
                          {
@@ -1161,7 +1161,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "25804.99",
                                                        "slPlan":  "25778.83",
                                                        "tpPlan":  "25998.69",
-                                                       "analysis":  "Terceira compra seguida no mesmo modelo (M15 Alta / D Baixa), na faixa de demanda em torno de 25805: P1 0,44 e P2 0,15 a 25807.62 (plano 25804.99, stop 25778.83, parcial 25831.15, alvo 25998.69). O preço subiu até ~25818 e o BE foi acionado às 10:42, com o stop em 25807.62. A saída não foi registrada pelo robô, que estava sendo reiniciado: o print das 10:45 mostra a seta de saída no candle das 10:43, na altura do stop. Lançada como BE de US$ 0,00; o valor exato não foi confirmado.",
+                                                       "analysis":  "Terceira compra seguida no mesmo modelo (M15 Alta / D Baixa), na faixa de demanda em torno de 25805: P1 0,44 e P2 0,15 a 25807.62 (plano 25804.99, stop 25778.83, parcial 25831.15, alvo 25998.69). O preço subiu até ~25818 e o BE foi acionado às 10:42, com o stop em 25807.62. O CSV registra, às 10:42, o stop das duas partes movido para 25807.62, o preço de entrada, o que sustenta a saída no BE, perto de zero. A saída não foi registrada pelo robô, que estava sendo reiniciado: o print das 10:45 mostra a seta de saída no candle das 10:43, na altura do stop. Lançada como BE de US$ 0,00; o preço exato da saída não está no log.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -1402,7 +1402,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "26442.71",
                                                        "slPlan":  "26492.23",
                                                        "tpPlan":  "26343.81",
-                                                       "analysis":  "Nova venda no mesmo modelo, dois minutos depois da saída da P2 anterior, com o repique no i-ChoCh/EQH (~26455): P1 0,27 a 26441.27 e P2 0,10 a 26442.12 (stop 26492.23, parcial 26393.19, alvo 26343.81). Às 17:44:03 as duas foram recompradas a 26440.45 por ordens que o robô não enviou (motivo no CSV: fora do programa; o diário do terminal mostra só os negócios). P1 +US$ 0,22 (CSV) e P2 +US$ 0,17 (negócios 452574202 e 452574564 do diário do terminal). Total +US$ 0,39 (+0,02R). O status TP vem do sinal do resultado: o alvo não foi atingido.",
+                                                       "analysis":  "Nova venda no mesmo modelo, dois minutos depois da saída da P2 anterior, com o repique no i-ChoCh/EQH (~26455): P1 0,27 a 26441.27 e P2 0,10 a 26442.12 (stop 26492.23, parcial 26393.19, alvo 26343.81). Às 17:44:03 as duas foram recompradas a 26440.45 por ordens que o robô não enviou (motivo no CSV: fora do programa; o diário do terminal mostra só os negócios). P1 +US$ 0,22 (CSV) e P2 +US$ 0,17 (negócios 452574202 e 452574564 do diário do terminal). Total +US$ 0,39 (+0,02R). Nenhum alvo foi atingido (P1 26393.19, P2 26343.81): status FORA DO ROBO.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -1425,7 +1425,7 @@ window.TH_BOOK_DATA = {
                                                        "slippage":  "-1,21 pts",
                                                        "pnlUsd":  0.39,
                                                        "pnlR":  0.02,
-                                                       "status":  "TP",
+                                                       "status":  "FORA DO ROBO",
                                                        "closeTime":  "17:44:01",
                                                        "duration":  "2m 01s",
                                                        "beHit":  false,
@@ -1510,7 +1510,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T18:18:08-03:00",
+                      "generatedAt":  "2026-12-07T18:21:07-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1689,7 +1689,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "BE",
                                          "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Terceira compra seguida no mesmo modelo (M15 Alta / D Baixa), na faixa de demanda em torno de 25805: P1 0,44 e P2 0,15 a 25807.62 (plano 25804.99, stop 25778.83, parcial 25831.15, alvo 25998.69). O preço subiu até ~25818 e o BE foi acionado às 10:42, com o stop em 25807.62. A saída não foi registrada pelo robô, que estava sendo reiniciado: o print das 10:45 mostra a seta de saída no candle das 10:43, na altura do stop. Lançada como BE de US$ 0,00; o valor exato não foi confirmado.",
+                                         "analysis":  "Terceira compra seguida no mesmo modelo (M15 Alta / D Baixa), na faixa de demanda em torno de 25805: P1 0,44 e P2 0,15 a 25807.62 (plano 25804.99, stop 25778.83, parcial 25831.15, alvo 25998.69). O preço subiu até ~25818 e o BE foi acionado às 10:42, com o stop em 25807.62. O CSV registra, às 10:42, o stop das duas partes movido para 25807.62, o preço de entrada, o que sustenta a saída no BE, perto de zero. A saída não foi registrada pelo robô, que estava sendo reiniciado: o print das 10:45 mostra a seta de saída no candle das 10:43, na altura do stop. Lançada como BE de US$ 0,00; o preço exato da saída não está no log.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -1927,10 +1927,10 @@ window.TH_BOOK_DATA = {
                                          "slippage":  "-1,21 pts",
                                          "pnlUsd":  0.39,
                                          "pnlR":  0.02,
-                                         "status":  "TP",
+                                         "status":  "FORA DO ROBO",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Nova venda no mesmo modelo, dois minutos depois da saída da P2 anterior, com o repique no i-ChoCh/EQH (~26455): P1 0,27 a 26441.27 e P2 0,10 a 26442.12 (stop 26492.23, parcial 26393.19, alvo 26343.81). Às 17:44:03 as duas foram recompradas a 26440.45 por ordens que o robô não enviou (motivo no CSV: fora do programa; o diário do terminal mostra só os negócios). P1 +US$ 0,22 (CSV) e P2 +US$ 0,17 (negócios 452574202 e 452574564 do diário do terminal). Total +US$ 0,39 (+0,02R). O status TP vem do sinal do resultado: o alvo não foi atingido.",
+                                         "analysis":  "Nova venda no mesmo modelo, dois minutos depois da saída da P2 anterior, com o repique no i-ChoCh/EQH (~26455): P1 0,27 a 26441.27 e P2 0,10 a 26442.12 (stop 26492.23, parcial 26393.19, alvo 26343.81). Às 17:44:03 as duas foram recompradas a 26440.45 por ordens que o robô não enviou (motivo no CSV: fora do programa; o diário do terminal mostra só os negócios). P1 +US$ 0,22 (CSV) e P2 +US$ 0,17 (negócios 452574202 e 452574564 do diário do terminal). Total +US$ 0,39 (+0,02R). Nenhum alvo foi atingido (P1 26393.19, P2 26343.81): status FORA DO ROBO.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
