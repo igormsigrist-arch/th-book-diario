@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T17:40:49-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T17:44:44-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T17:40:49-03:00"
+                 "lastUpdated":  "2026-12-07T17:44:44-03:00"
              },
     "calendarNews":  [
                          {
@@ -950,7 +950,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T17:40:49-03:00",
+                      "generatedAt":  "2026-12-07T17:44:44-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1366,6 +1366,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P2_BE",
                                                             "path":  "prints/2026-12-07/174011_NAS100_M1_SAIDA_P2_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-07/174202_NAS100_M1_ABERTA_VENDA.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · M15 IDM",
@@ -1373,6 +1377,46 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  1.97,
                                          "spreadPctStop":  2.8
+                                     },
+                                     {
+                                         "id":  "2026-12-07-NAS100-M1-174200",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "dir":  "Venda",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "17:42:00",
+                                         "closeTime":  "17:44:01",
+                                         "duration":  "2m 01s",
+                                         "lots":  0.1,
+                                         "riskUsd":  13.51,
+                                         "entryPlan":  "26442.71",
+                                         "slPlan":  "26492.23",
+                                         "tpPlan":  "26343.81",
+                                         "entryReal":  "26441.27",
+                                         "exitReal":  "26440.45",
+                                         "slippage":  "-1,44 pts",
+                                         "pnlUsd":  0.22,
+                                         "pnlR":  0.02,
+                                         "status":  "TP",
+                                         "beHit":  false,
+                                         "partialHit":  true,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-07/174202_NAS100_M1_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_fora_do_programa",
+                                                            "path":  "prints/2026-12-07/174403_NAS100_M1_SAIDA_P1_fora_do_programa.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · M15 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.98,
+                                         "spreadPctStop":  3.7
                                      }
                                  ],
                       "filteredSetups":  [
@@ -1610,12 +1654,26 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "17:40:11"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-07/174202_NAS100_M1_ABERTA_VENDA.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "17:42:02"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_fora_do_programa",
+                                         "path":  "prints/2026-12-07/174403_NAS100_M1_SAIDA_P1_fora_do_programa.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "17:44:03"
                                      }
                                  ],
-                      "balance":  2459.78,
-                      "pnlUsd":  -0.63,
-                      "pnlPct":  -0.03,
-                      "pnlR":  -0.03,
+                      "balance":  2460,
+                      "pnlUsd":  -0.41,
+                      "pnlPct":  -0.02,
+                      "pnlR":  -0.01,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
                       "blockedNews":  0
