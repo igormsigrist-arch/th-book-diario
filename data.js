@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T18:21:07-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T20:53:48-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T18:21:07-03:00"
+                 "lastUpdated":  "2026-12-07T20:53:48-03:00"
              },
     "calendarNews":  [
                          {
@@ -1506,11 +1506,38 @@ window.TH_BOOK_DATA = {
                                                            "Low Impact relevantes (07/12 BRT): 02:00 JPY Leading Indicators; 04:00 EUR German Factory Orders \u0026 GBP Lloyds HPI; 05:00 CHF Unemployment; 06:30 EUR Sentix; 07:00 EUR Revised GDP; 17:00 USD Consumer Credit; 18:45 NZD Mfg Sales; 20:30–20:50 JPY Earnings/Spending/Final GDP.",
                                                            "Madrugada seguinte (08/12 BRT) · AUD (High): 00:30 RBA Cash Rate (prev. 4,85% vs ant. 4,85%) e Rate Statement; 01:30 RBA Press Conference — atenção a posicionamento noturno em AUD."
                                                        ]
+                                     },
+                      "2026-12-08":  {
+                                         "date":  "2026-12-08",
+                                         "updatedAt":  "Pré-Pregão · 07/12 20:55 BRT",
+                                         "holidayAlert":  "Italian Bank Holiday (EUR) na terça 08/12, dia todo; Frankfurt/DAX40 e demais praças normais. Sem feriados ou fechamentos antecipados listados em USD, GBP, JPY, AUD e NZD.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Neutro-altista em consolidação pré-FOMC",
+                                                             "summary":  [
+                                                                             "DXY ~104,65 após máxima de 21 meses (105,31) na sexta; Treasury de 10 anos ~5,00%. FOMC decide quarta 09/12 às 16:00 BRT, com alta de +25 bps precificada.",
+                                                                             "DXY: suportes 104,56–104,68 / 103,95–104,26; resistências 105,22–105,30 / 105,58–105,88 / 106,00.",
+                                                                             "Pares: EURUSD sup 1,0850 / 1,0733 e res 1,0928; GBPUSD sup 1,2950 / 1,2888 e res 1,3009; USDJPY sup 160,03 e res 161,31 (risco de intervenção); AUDUSD ~0,6580–0,6600 (RBA); NZDUSD ~0,5380–0,5400 (RBNZ); XAUUSD sup US$ 3.720 e res US$ 3.800.",
+                                                                             "Preços de FX e ouro com fontes divergentes (EURUSD 1,0822 a 1,0866; USDJPY 160,30 a 161,00; XAUUSD US$ 3.757 a 3.782): confira no gráfico."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "Índices EUA após queda de segunda (SP500 7.222,54, -1,0%; US30 50.420,61, -0,7%; Nasdaq Composite -1,5%): sem dado americano de alto impacto, fluxo técnico pré-FOMC.",
+                                                              "DAX40 fechou em 25.799,36 (-0,45%, Xetra): suportes 25.700 / 25.470; resistências 26.050 / 26.400.",
+                                                              "Ouro abaixo de US$ 3.800/oz, pressionado por yields perto de 5%.",
+                                                              "FX: agenda nos extremos do dia (RBA de madrugada, RBNZ à noite)."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "00:30 BRT · AUD (High): RBA Cash Rate (prev. 4,85% / ant. 4,85%) e Rate Statement.",
+                                                           "01:30 BRT · AUD (High): RBA Press Conference.",
+                                                           "22:00 BRT · NZD (High): RBNZ Official Cash Rate (prev. 3,00% / ant. 2,75%), Monetary Policy Statement e Rate Statement.",
+                                                           "23:00 BRT · NZD (High): RBNZ Press Conference.",
+                                                           "Sem eventos Medium em 08/12. Quarta 09/12: BoC 11:45 e FOMC 16:00 (coletiva 16:30)."
+                                                       ]
                                      }
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T18:21:07-03:00",
+                      "generatedAt":  "2026-12-07T20:53:48-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
