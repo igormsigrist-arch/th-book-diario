@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-07T11:59:41-03:00",
+    "geradoEm":  "2026-12-07T12:02:37-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1035,7 +1035,7 @@ window.TH_BALANCO = {
                     "spread":  1.63,
                     "spreadPctStop":  1.6,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -0.02
                 },
                 {
                     "id":  "GBPJPY|M1|2026.12.04 18:15",

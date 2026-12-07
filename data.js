@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T11:59:41-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T12:02:37-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T11:59:41-03:00"
+                 "lastUpdated":  "2026-12-07T12:02:37-03:00"
              },
     "calendarNews":  [
                          {
@@ -950,7 +950,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T11:59:41-03:00",
+                      "generatedAt":  "2026-12-07T12:02:37-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1287,7 +1287,7 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "dir":  "Compra",
-                                         "type":  "Auto",
+                                         "type":  "Cont c/ IDM · OB-EXT",
                                          "tzLabel":  "BRT",
                                          "openTime":  "11:58:00",
                                          "closeTime":  "11:59:00",
@@ -1305,7 +1305,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "FIM",
                                          "beHit":  false,
                                          "partialHit":  true,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) executada nos minutos finais da janela operacional do índice (11:58 BRT), após forte perna altista romper o ponto médio (50%) e o i-ChoCh superior (~25880) em direção à máxima de NY (~25892) e realizar pullback rápido sobre a região rompida; entrada executada em 25884.42 (+5,62 pts de slippage frente ao plano 25878.80, stop estrutural abaixo do ChoCh em 25777.70, parcial projetada em 25979.90 e alvo no M15 BoS em 25998.69). Sem tempo hábil para evolução do movimento até o breakeven ou parcial, o TH_Ordens zerou compulsoriamente P1 e P2 por fim do horário apenas 1 minuto depois (11:59 BRT) em 25877.04, encerrando com leve prejuízo de -US$ 0,33 (-0,07R), impactado principalmente pelo slippage na entrada.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
