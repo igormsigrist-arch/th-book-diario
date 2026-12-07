@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T10:54:19-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T11:37:40-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T10:54:19-03:00"
+                 "lastUpdated":  "2026-12-07T11:37:40-03:00"
              },
     "calendarNews":  [
                          {
@@ -950,7 +950,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T10:54:19-03:00",
+                      "generatedAt":  "2026-12-07T11:37:40-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1150,6 +1150,22 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_BE",
                                                             "path":  "prints/2026-12-07/105135_DAX40_M1_SAIDA_P1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-07/110602_DAX40_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-07/113602_DAX40_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-07/113703_DAX40_M1_SAIDA_P2_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_BE",
+                                                            "path":  "prints/2026-12-07/113703_DAX40_M1_SAIDA_P1_BE.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · OB-EXT",
@@ -1157,39 +1173,6 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  null,
                                          "spread":  1.63,
                                          "spreadPctStop":  5.7
-                                     },
-                                     {
-                                         "id":  "2026-12-07-NZDUSD-M5-104000",
-                                         "symbol":  "NZDUSD",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "Auto",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "10:40:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
-                                         "lots":  0.28,
-                                         "riskUsd":  8.4,
-                                         "entryPlan":  "0.54061",
-                                         "slPlan":  "0.54087",
-                                         "tpPlan":  "0.53984",
-                                         "entryReal":  "0.54061",
-                                         "exitReal":  "-",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
-                                         "prints":  [
-
-                                                    ],
-                                         "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  null,
-                                         "spread":  4E-05,
-                                         "spreadPctStop":  10.3
                                      },
                                      {
                                          "id":  "2026-12-07-DAX40-M1-104502",
@@ -1238,6 +1221,54 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  1.63,
                                          "spreadPctStop":  6.4
+                                     },
+                                     {
+                                         "id":  "2026-12-07-DAX40-M1-110600",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "dir":  "Compra",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "11:06:00",
+                                         "closeTime":  "11:37:02",
+                                         "duration":  "31m 02s",
+                                         "lots":  0.11,
+                                         "riskUsd":  13.45,
+                                         "entryPlan":  "25814.89",
+                                         "slPlan":  "25778.98",
+                                         "tpPlan":  "25998.69",
+                                         "entryReal":  "25817.52",
+                                         "exitReal":  "25816.65",
+                                         "slippage":  "+2,63 pts",
+                                         "pnlUsd":  -0.3,
+                                         "pnlR":  -0.02,
+                                         "status":  "BE",
+                                         "beHit":  true,
+                                         "partialHit":  true,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-07/110602_DAX40_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-07/113602_DAX40_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-07/113703_DAX40_M1_SAIDA_P2_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_BE",
+                                                            "path":  "prints/2026-12-07/113703_DAX40_M1_SAIDA_P1_BE.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · OB-EXT",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.63,
+                                         "spreadPctStop":  4.2
                                      }
                                  ],
                       "filteredSetups":  [
@@ -1261,6 +1292,17 @@ window.TH_BOOK_DATA = {
                                                  "theoreticalOutcome":  "BE (0,00R)",
                                                  "verdict":  "saved",
                                                  "modelo":  "Cont c/ IDM · OB-EXT",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "11:05",
+                                                 "symbol":  "NZDUSD",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                                  "modeloFonte":  "robô"
                                              },
                                              {
@@ -1387,12 +1429,40 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "time":  "10:51:35"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-07/110602_DAX40_M1_ABERTA_COMPRA.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:06:02"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-07/113602_DAX40_M1_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:36:02"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-07/113703_DAX40_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:37:03"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_BE",
+                                         "path":  "prints/2026-12-07/113703_DAX40_M1_SAIDA_P1_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:37:03"
                                      }
                                  ],
-                      "balance":  2460.24,
-                      "pnlUsd":  -0.17,
-                      "pnlPct":  -0.01,
-                      "pnlR":  0.02,
+                      "balance":  2459.94,
+                      "pnlUsd":  -0.47,
+                      "pnlPct":  -0.02,
+                      "pnlR":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
                       "blockedNews":  0
