@@ -715,7 +715,7 @@
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T12:02:37-03:00"
+                 "lastUpdated":  "2026-12-07T15:29:58-03:00"
              },
     "calendarNews":  [
                          {
@@ -1654,7 +1654,7 @@
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T12:02:37-03:00",
+                      "generatedAt":  "2026-12-07T15:29:58-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -3184,11 +3184,11 @@
                 <span>Trades Reais do Dia (${trades.length})</span>
                 <span class="muted" style="font-size:12px;">Clique em qualquer print para ampliar</span>
               </div>
-              ${trades.length ? trades.map((t, idx) => `
+              ${trades.length ? [...trades].reverse().map((t, idx) => `
                 <div class="trade-card">
                   <div class="trade-header">
                     <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-                      <strong style="font-size:15px;">#${idx + 1} · ${esc(t.symbol)} ${esc(t.tf)}</strong>
+                      <strong style="font-size:15px;">#${trades.length - idx} · ${esc(t.symbol)} ${esc(t.tf)}</strong>
                       <span class="badge ${t.dir === 'Compra' ? 'badge-green' : 'badge-red'}">${esc(t.dir)}</span>
                       <span class="badge badge-blue">${esc(t.type || 'HTF')}</span>
                       ${t.partialHit ? '<span class="badge badge-purple">Parcial</span>' : ''}
