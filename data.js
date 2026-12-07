@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T10:52:20-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T10:54:19-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T10:52:20-03:00"
+                 "lastUpdated":  "2026-12-07T10:54:19-03:00"
              },
     "calendarNews":  [
                          {
@@ -950,7 +950,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T10:52:20-03:00",
+                      "generatedAt":  "2026-12-07T10:54:19-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1196,7 +1196,7 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "dir":  "Compra",
-                                         "type":  "Auto",
+                                         "type":  "Cont c/ IDM · OB-EXT",
                                          "tzLabel":  "BRT",
                                          "openTime":  "10:45:02",
                                          "closeTime":  "10:51:34",
@@ -1214,7 +1214,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "BE",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) na faixa de demanda extrema em torno de 25804, durante a consolidação pós-notícia do BCE abaixo do i-IDM (~25822); entrada executada em 25804.02 (slippage favorável de -0,59 pts frente ao plano 25804.61, stop em 25778.97, parcial projetada em 25830.25 e alvo em 25998.69). Nos minutos seguintes o índice avançou até a região de EQH/i-IDM (~25821), acionando a proteção de breakeven às 10:50, mas encontrou resistência antes de alcançar a parcial e devolveu o movimento, encerrando P2 e P1 no BE em 25803.66 (-US$ 0,20 / -0,01R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
