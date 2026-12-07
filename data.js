@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T18:15:02-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T18:18:08-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T18:15:02-03:00"
+                 "lastUpdated":  "2026-12-07T18:18:08-03:00"
              },
     "calendarNews":  [
                          {
@@ -923,36 +923,6 @@ window.TH_BOOK_DATA = {
                  "2026-12-07":  {
                                     "date":  "2026-12-07",
                                     "stopDiaLimitPct":  1.5,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
-                                    "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
-                                                     ],
-                                    "newsEvents":  [
-                                                       "06:15 BRT · GBP (Medium): BOE Gov Bailey Speaks",
-                                                       "10:30 BRT · EUR (High): ECB President-Designate Hernandez de Cos Speaks"
-                                                   ],
-                                    "positives":  [
-
-                                                  ],
-                                    "negatives":  [
-
-                                                  ],
-                                    "nextSteps":  [
-
-                                                  ],
-                                    "outlookNextDay":  {
-                                                           "targetDate":  "2026-12-08",
-                                                           "holidayAlert":  "Feriado: EUR Italian Bank Holiday",
-                                                           "summary":  [
-                                                                           "00:30 BRT · AUD (High): RBA Rate Statement",
-                                                                           "00:30 BRT · AUD (High): Cash Rate (prev. 4.85% · ant. 4.85%)",
-                                                                           "01:30 BRT · AUD (High): RBA Press Conference",
-                                                                           "22:00 BRT · NZD (High): RBNZ Rate Statement",
-                                                                           "22:00 BRT · NZD (High): RBNZ Monetary Policy Statement",
-                                                                           "22:00 BRT · NZD (High): Official Cash Rate (prev. 3.00% · ant. 2.75%)",
-                                                                           "23:00 BRT · NZD (High): RBNZ Press Conference"
-                                                                       ]
-                                                       },
                                     "preMarket":  {
                                                       "date":  "2026-12-07",
                                                       "updatedAt":  "Pré-Pregão · 06/12 20:45 BRT",
@@ -978,6 +948,50 @@ window.TH_BOOK_DATA = {
                                                                         "Madrugada seguinte (08/12 BRT) · AUD (High): 00:30 RBA Cash Rate (prev. 4,85% vs ant. 4,85%) e Rate Statement; 01:30 RBA Press Conference — atenção a posicionamento noturno em AUD."
                                                                     ]
                                                   },
+                                    "noteStopLimit":  "Fechamento de 07/12 (BRT, Ásia de domingo incluída): 9 operações do TH Ordens, +US$ 25,51 (+1,04% / +1,42R); sem posição aberta no fim; stop diário de -1,5% não atingido. A saída do DAX40 M1 das 10:35 não foi registrada pelo robô e entra como US$ 0,00 (valor não confirmado). Há 4 negócios na conta fora do TH Ordens (SP500, XAUUSD, DAX40, NZDUSD) que não entram nestes números.",
+                                    "expectationCheck":  "Parcialmente confirmado. Confirmou: continuidade vendedora nos índices dos EUA (SP500 -1,02%, Nasdaq -1,49%, Dow -0,67%), realização no DXY (104,66, -0,27%) e USDJPY acima de 160. Não confirmou: resiliência do DAX40 (-0,45%), EURUSD vulnerável (subiu 0,4% para 1,0869) e viés baixista no NZDUSD (+0,3%).",
+                                    "dxySummary":  [
+                                                       "DXY em 104,66 (-0,27%) segundo a Reuters (horário não informado; fechamento não encontrado), abaixo do suporte de 104,70 citado no pré-pregão.",
+                                                       "Treasury de 10 anos em 5,00%; o mercado segue à espera do FOMC de quarta (09/12).",
+                                                       "Pares (Reuters, horário não informado): EURUSD 1,0869 (+0,4%), USDJPY 160,31 (-0,24%), AUDUSD 0,6583, NZDUSD 0,5397 (+0,3%). GBPUSD, USDCHF, EURJPY e GBPJPY: não encontrados."
+                                                   ],
+                                    "macroSummary":  [
+                                                         "Índices EUA em queda: SP500 7.222,54 (-1,02%), Dow 50.420,61 (-0,67%), Nasdaq Composite 23.826,04 (-1,49%). Fechamento do Nasdaq 100 não encontrado.",
+                                                         "Pressão em tecnologia: Nvidia adiou o 10-Q e Tesla caiu 10,7% após o fim das conversas com a SpaceX; mercado à espera do Fed de quarta.",
+                                                         "DAX40 fechou em 25.799,36 (-0,45%), após quatro altas seguidas.",
+                                                         "Ouro: fontes divergem (US$ 3.758–3.781 à vista em horários diferentes; 3.804,70 no ticker do Yahoo, +0,57%). Fechamento à vista não encontrado."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "06:15 BRT · GBP (Medium): discurso de Andrew Bailey (BoE) — conteúdo não encontrado.",
+                                                       "10:30 BRT · EUR (High): discurso de Hernandez de Cos (BCE) — conteúdo não encontrado. O filtro do robô fechou a compra do DAX40 M1 às 10:25 (+US$ 0,38)."
+                                                   ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-08",
+                                                           "holidayAlert":  "Feriado bancário na Itália (EUR) em 08/12. Nenhum outro feriado no calendário.",
+                                                           "summary":  [
+                                                                           "00:30 BRT · AUD (High): decisão do RBA (prev. 4,85% · ant. 4,85%) e comunicado; coletiva às 01:30.",
+                                                                           "22:00 BRT · NZD (High): decisão do RBNZ (prev. 3,00% · ant. 2,75%) e relatório; coletiva às 23:00.",
+                                                                           "Sem evento USD High/Medium em 08/12. A análise completa sai no pré-pregão das 20:30."
+                                                                       ]
+                                                       },
+                                    "positives":  [
+                                                      "A venda do NAS100 M1 das 15:33, a favor de M15 e D em baixa, pagou o dia: +US$ 26,75 (+1,48R).",
+                                                      "BE protegeu as compras do DAX40 M1 que não andaram: as quatro saídas no BE somaram entre -US$ 0,41 e US$ 0,00 cada.",
+                                                      "O filtro de notícia fechou o DAX40 cinco minutos antes do discurso do BCE e o filtro de custo recusou a entrada das 10:10 (10,5% \u003e 10%)."
+                                                  ],
+                                    "negatives":  [
+                                                      "O terminal ao vivo foi iniciado 98 vezes no dia, com 82 rodadas de teste automático, inclusive com posições abertas (30 inícios entre 10:35 e 10:51; 24 entre 15:33 e 17:40).",
+                                                      "A saída do DAX40 M1 das 10:35 não foi registrada pelo robô; o valor não pôde ser confirmado.",
+                                                      "Seis compras seguidas do DAX40 M1 pela manhã, contra o viés D em baixa: só a fechada pela notícia ficou positiva (+US$ 0,38); soma de -US$ 1,68.",
+                                                      "Slippage na entrada do DAX40 das 11:58 (P1 +4,52 e P2 +5,62 pontos), um minuto antes do fim do horário: -US$ 1,16.",
+                                                      "Venda do NAS100 M1 das 17:42 fechada dois minutos depois por ordens que o robô não enviou."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Conferir no Histórico do MT5 o valor da saída do DAX40 das 10:35 e a origem dos 4 negócios fora do TH Ordens.",
+                                                      "Rodar os testes automáticos em uma instalação separada do MT5, ou fora do horário de operação.",
+                                                      "Avaliar uma trava contra entrada a mercado nos últimos minutos da janela (caso do DAX40 das 11:58).",
+                                                      "08/12: conferir o filtro de notícias antes do RBA (00:30) e do RBNZ (22:00) nos pares de AUD e NZD."
+                                                  ],
                                     "balance":  2485.92,
                                     "pnlUsd":  25.51,
                                     "pnlPct":  1.04,
@@ -1041,7 +1055,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "25803.69",
                                                        "slPlan":  "25778.78",
                                                        "tpPlan":  "25998.69",
-                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) após perna vendedora no M1 testar demanda extrema e formar rejeição em 25803; execução a 25804.65 (+0,96 pts sobre o plano 25803.69, stop em 25778.78, parcial em 25828.60 e alvo em 25998.69) faltando ~13 min para a notícia vermelha do EUR. Em dois minutos o preço subiu até ~25818, rompendo o gatilho de BE em 25811.89 e travando o stop no zero a zero; porém perdeu tração antes de alcançar o i-IDM e a parcial, devolvendo a alta e encerrando P1 e P2 no BE em 25804.28 (-US$ 0,20 / -0,01R).",
+                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) após perna vendedora no M1 testar demanda extrema e formar rejeição em 25803; execução a 25804.65 (+0,96 pts sobre o plano 25803.69, stop em 25778.78, parcial em 25828.60 e alvo em 25998.69) faltando ~13 min para a notícia vermelha do EUR. Em dois minutos o preço subiu até ~25818, rompendo o gatilho de BE em 25811.89 e travando o stop no zero a zero; porém perdeu tração antes de alcançar o i-IDM e a parcial, devolvendo a alta e encerrando P1 e P2 no BE em 25804.28 (P1 -US$ 0,20 e P2 -US$ 0,07: total -US$ 0,27 / -0,01R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -1094,7 +1108,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "25803.78",
                                                        "slPlan":  "25778.85",
                                                        "tpPlan":  "25998.69",
-                                                       "analysis":  "Reentrada de compra no mesmo modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) logo após o BE anterior, reagindo novamente na faixa de suporte em 25803 com execução em 25805.91 (+2,13 pts de slippage sobre o plano 25803.78, stop em 25778.85, parcial em 25828.71 e alvo em 25998.69). O preço permaneceu lateralizado logo acima da entrada sem atingir o gatilho de BE (25820.99); exatamente 5 minutos antes do discurso de Hernandez de Cos (BCE — EUR High às 10:30 BRT), o filtro de notícia vermelha do TH_Ordens zerou preventivamente P1 e P2 em 25806.89 (+US$ 0,18 / +0,04R).",
+                                                       "analysis":  "Reentrada de compra no mesmo modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) logo após o BE anterior, reagindo novamente na faixa de suporte em 25803 com execução em 25806.41 (P1) e 25805.91 (P2), +2,63 e +2,13 pts sobre o plano 25803.78 ( stop em 25778.85, parcial em 25828.71 e alvo em 25998.69). O preço permaneceu lateralizado logo acima da entrada sem atingir o gatilho de BE (25820.99); exatamente 5 minutos antes do discurso de Hernandez de Cos (BCE — EUR High às 10:30 BRT), o filtro de notícia vermelha do TH_Ordens zerou preventivamente a P1 em 25806.78 e a P2 em 25806.89 (+US$ 0,20 e +US$ 0,18: total +US$ 0,38 / +0,02R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "SAIDA_P2_BE",
@@ -1141,26 +1155,13 @@ window.TH_BOOK_DATA = {
                                                        "symbol":  "DAX40",
                                                        "tf":  "M1",
                                                        "dir":  "Compra",
-                                                       "type":  "Auto",
+                                                       "type":  "Cont c/ IDM · OB-EXT",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "10:35:00",
-                                                       "closeTime":  "10:43:00",
-                                                       "duration":  "8m 00s",
-                                                       "lots":  0.59,
-                                                       "pernas":  2,
-                                                       "riskUsd":  18.28,
                                                        "entryPlan":  "25804.99",
                                                        "slPlan":  "25778.83",
                                                        "tpPlan":  "25998.69",
-                                                       "entryReal":  "25807.62",
-                                                       "exitReal":  "-",
-                                                       "slippage":  "+2,63 pts",
-                                                       "pnlUsd":  0,
-                                                       "pnlR":  0,
-                                                       "status":  "BE",
-                                                       "beHit":  true,
-                                                       "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Terceira compra seguida no mesmo modelo (M15 Alta / D Baixa), na faixa de demanda em torno de 25805: P1 0,44 e P2 0,15 a 25807.62 (plano 25804.99, stop 25778.83, parcial 25831.15, alvo 25998.69). O preço subiu até ~25818 e o BE foi acionado às 10:42, com o stop em 25807.62. A saída não foi registrada pelo robô, que estava sendo reiniciado: o print das 10:45 mostra a seta de saída no candle das 10:43, na altura do stop. Lançada como BE de US$ 0,00; o valor exato não foi confirmado.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -1177,9 +1178,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · OB-EXT",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  1.63,
-                                                       "spreadPctStop":  5.7
+                                                       "spreadPctStop":  5.7,
+                                                       "lots":  0.59,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.28,
+                                                       "entryReal":  "25807.62",
+                                                       "exitReal":  "-",
+                                                       "slippage":  "+2,63 pts",
+                                                       "pnlUsd":  0,
+                                                       "pnlR":  0,
+                                                       "status":  "BE",
+                                                       "closeTime":  "10:43:00",
+                                                       "duration":  "8m 00s",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    },
                                                    {
                                                        "id":  "2026-12-07-DAX40-M1-104502",
@@ -1192,7 +1206,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "25804.61",
                                                        "slPlan":  "25778.97",
                                                        "tpPlan":  "25998.69",
-                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) na faixa de demanda extrema em torno de 25804, durante a consolidação pós-notícia do BCE abaixo do i-IDM (~25822); entrada executada em 25804.02 (slippage favorável de -0,59 pts frente ao plano 25804.61, stop em 25778.97, parcial projetada em 25830.25 e alvo em 25998.69). Nos minutos seguintes o índice avançou até a região de EQH/i-IDM (~25821), acionando a proteção de breakeven às 10:50, mas encontrou resistência antes de alcançar a parcial e devolveu o movimento, encerrando P2 e P1 no BE em 25803.66 (-US$ 0,20 / -0,01R).",
+                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) na faixa de demanda extrema em torno de 25804, durante a consolidação pós-notícia do BCE abaixo do i-IDM (~25822); entrada executada em 25804.02 (slippage favorável de -0,59 pts frente ao plano 25804.61, stop em 25778.97, parcial projetada em 25830.25 e alvo em 25998.69). Nos minutos seguintes o índice avançou até a região de EQH/i-IDM (~25821), acionando a proteção de breakeven às 10:50, mas encontrou resistência antes de alcançar a parcial e devolveu o movimento, encerrando a P2 no BE em 25804.39 e a P1 em 25803.66 (-US$ 0,02 e -US$ 0,20: total -US$ 0,22 / -0,01R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -1241,7 +1255,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "25814.89",
                                                        "slPlan":  "25778.98",
                                                        "tpPlan":  "25998.69",
-                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) logo na abertura da janela de NY (11:06 BRT), após o preço romper a zona de EQH / i-IDM (~25822) e realizar pullback sobre 25815, com execução em 25817.52 (+2,63 pts de slippage frente ao plano 25814.89, stop em 25778.98, parcial desenhada em 25850.80 e alvo em 25998.69). Durante a condução (~30 min), o índice chegou a recuar até a região do i-BoS (~25786) sem ameaçar o stop estrutural (ChoCh) e, às 11:36, disparou com forte candle comprador até ~25846 — ficando a poucos pontos da parcial — rompendo o gatilho de breakeven (25824.30) e travando o stop no zero a zero. No minuto seguinte (11:37), devolveu integralmente o impulso comprador e encerrou P2 e P1 no BE em 25816.65 (-US$ 0,30 / -0,02R).",
+                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) logo na abertura da janela de NY (11:06 BRT), após o preço romper a zona de EQH / i-IDM (~25822) e realizar pullback sobre 25815, com execução em 25817.52 (+2,63 pts de slippage frente ao plano 25814.89, stop em 25778.98, parcial desenhada em 25850.80 e alvo em 25998.69). Durante a condução (~30 min), o índice chegou a recuar até a região do i-BoS (~25786) sem ameaçar o stop estrutural (ChoCh) e, às 11:36, disparou com forte candle comprador até ~25846 — ficando a poucos pontos da parcial — rompendo o gatilho de breakeven (25824.30) e travando o stop no zero a zero. No minuto seguinte (11:37), devolveu integralmente o impulso comprador e encerrou P2 e P1 no BE em 25816.65 (P1 -US$ 0,30 e P2 -US$ 0,11: total -US$ 0,41 / -0,02R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -1290,7 +1304,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "25878.80",
                                                        "slPlan":  "25777.70",
                                                        "tpPlan":  "25998.69",
-                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) executada nos minutos finais da janela operacional do índice (11:58 BRT), após forte perna altista romper o ponto médio (50%) e o i-ChoCh superior (~25880) em direção à máxima de NY (~25892) e realizar pullback rápido sobre a região rompida; entrada executada em 25884.42 (+5,62 pts de slippage frente ao plano 25878.80, stop estrutural abaixo do ChoCh em 25777.70, parcial projetada em 25979.90 e alvo no M15 BoS em 25998.69). Sem tempo hábil para evolução do movimento até o breakeven ou parcial, o TH_Ordens zerou compulsoriamente P1 e P2 por fim do horário apenas 1 minuto depois (11:59 BRT) em 25877.04, encerrando com leve prejuízo de -US$ 0,33 (-0,07R), impactado principalmente pelo slippage na entrada.",
+                                                       "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) executada nos minutos finais da janela operacional do índice (11:58 BRT), após forte perna altista romper o ponto médio (50%) e o i-ChoCh superior (~25880) em direção à máxima de NY (~25892) e realizar pullback rápido sobre a região rompida; entrada executada em 25883.32 (P1) e 25884.42 (P2), +4,52 e +5,62 pts sobre o plano 25878.80 ( stop estrutural abaixo do ChoCh em 25777.70, parcial projetada em 25979.90 e alvo no M15 BoS em 25998.69). Sem tempo hábil para evolução do movimento até o breakeven ou parcial, o TH_Ordens zerou compulsoriamente P1 e P2 por fim do horário apenas 1 minuto depois (11:59 BRT) em 25876.99 (P1) e 25877.04 (P2), encerrando com -US$ 1,16 (P1 -US$ 0,83 e P2 -US$ 0,33; -0,06R), impactado principalmente pelo slippage na entrada.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -1329,26 +1343,13 @@ window.TH_BOOK_DATA = {
                                                        "symbol":  "NAS100",
                                                        "tf":  "M1",
                                                        "dir":  "Venda",
-                                                       "type":  "Auto",
+                                                       "type":  "Cont c/ IDM · M15 IDM",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "15:33:34",
-                                                       "closeTime":  "17:40:09",
-                                                       "duration":  "2h 06m",
-                                                       "lots":  0.38,
-                                                       "pernas":  2,
-                                                       "riskUsd":  18.09,
                                                        "entryPlan":  "26447.32",
                                                        "slPlan":  "26493.07",
                                                        "tpPlan":  "26343.81",
-                                                       "entryReal":  "26445.42",
-                                                       "exitReal":  "26375.01",
-                                                       "slippage":  "-1,90 pts",
-                                                       "pnlUsd":  26.75,
-                                                       "pnlR":  1.48,
-                                                       "status":  "TP",
-                                                       "beHit":  true,
-                                                       "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Venda no modelo Cont c/ IDM · M15 IDM (M15 e D em baixa), após o repique capturar o IDM/i-IDM abaixo do OB-EXT e dos 50%: P1 0,28 a 26445.31 e P2 0,10 a 26445.71 (plano 26447.32, stop 26493.07, parcial 26401.57, alvo 26343.81). O preço testou ~26486 sem chegar ao stop e virou, rompendo i-ChoCh e i-BoS. O TP da P1 foi alterado às 15:45 de 26401.57 para 26349.69 (diário do terminal; o CSV do robô não registra). BE acionado às 16:24. A P1 saiu na parcial às 16:59 a 26350.38 (+US$ 26,58). A P2 buscava o alvo, o preço voltou e ela saiu no BE às 17:40 a 26443.99 (+US$ 0,17). Total +US$ 26,75 (+1,48R sobre o risco das duas partes, US$ 18,09). Os preços de entrada e saída do book são a média das partes pelo lote.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -1373,35 +1374,35 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · M15 IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  1.97,
-                                                       "spreadPctStop":  2.8
+                                                       "spreadPctStop":  2.8,
+                                                       "lots":  0.38,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.09,
+                                                       "entryReal":  "26445.42",
+                                                       "exitReal":  "26375.01",
+                                                       "slippage":  "-1,90 pts",
+                                                       "pnlUsd":  26.75,
+                                                       "pnlR":  1.48,
+                                                       "status":  "TP",
+                                                       "closeTime":  "17:40:09",
+                                                       "duration":  "2h 06m",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "comUsd":  0
                                                    },
                                                    {
                                                        "id":  "2026-12-07-NAS100-M1-174200",
                                                        "symbol":  "NAS100",
                                                        "tf":  "M1",
                                                        "dir":  "Venda",
-                                                       "type":  "Auto",
+                                                       "type":  "Cont c/ IDM · M15 IDM",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "17:42:00",
-                                                       "closeTime":  "17:44:01",
-                                                       "duration":  "2m 01s",
-                                                       "lots":  0.37,
-                                                       "pernas":  2,
-                                                       "riskUsd":  18.51,
                                                        "entryPlan":  "26442.71",
                                                        "slPlan":  "26492.23",
                                                        "tpPlan":  "26343.81",
-                                                       "entryReal":  "26441.50",
-                                                       "exitReal":  "26440.45",
-                                                       "slippage":  "-1,21 pts",
-                                                       "pnlUsd":  0.39,
-                                                       "pnlR":  0.02,
-                                                       "status":  "TP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Nova venda no mesmo modelo, dois minutos depois da saída da P2 anterior, com o repique no i-ChoCh/EQH (~26455): P1 0,27 a 26441.27 e P2 0,10 a 26442.12 (stop 26492.23, parcial 26393.19, alvo 26343.81). Às 17:44:03 as duas foram recompradas a 26440.45 por ordens que o robô não enviou (motivo no CSV: fora do programa; o diário do terminal mostra só os negócios). P1 +US$ 0,22 (CSV) e P2 +US$ 0,17 (negócios 452574202 e 452574564 do diário do terminal). Total +US$ 0,39 (+0,02R). O status TP vem do sinal do resultado: o alvo não foi atingido.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -1414,9 +1415,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · M15 IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  1.98,
-                                                       "spreadPctStop":  3.6
+                                                       "spreadPctStop":  3.6,
+                                                       "lots":  0.37,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.51,
+                                                       "entryReal":  "26441.50",
+                                                       "exitReal":  "26440.45",
+                                                       "slippage":  "-1,21 pts",
+                                                       "pnlUsd":  0.39,
+                                                       "pnlR":  0.02,
+                                                       "status":  "TP",
+                                                       "closeTime":  "17:44:01",
+                                                       "duration":  "2m 01s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    }
                                                ],
                                     "filteredSetups":  [
@@ -1496,7 +1510,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T18:15:02-03:00",
+                      "generatedAt":  "2026-12-07T18:18:08-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1569,7 +1583,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "BE",
                                          "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) após perna vendedora no M1 testar demanda extrema e formar rejeição em 25803; execução a 25804.65 (+0,96 pts sobre o plano 25803.69, stop em 25778.78, parcial em 25828.60 e alvo em 25998.69) faltando ~13 min para a notícia vermelha do EUR. Em dois minutos o preço subiu até ~25818, rompendo o gatilho de BE em 25811.89 e travando o stop no zero a zero; porém perdeu tração antes de alcançar o i-IDM e a parcial, devolvendo a alta e encerrando P1 e P2 no BE em 25804.28 (-US$ 0,20 / -0,01R).",
+                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) após perna vendedora no M1 testar demanda extrema e formar rejeição em 25803; execução a 25804.65 (+0,96 pts sobre o plano 25803.69, stop em 25778.78, parcial em 25828.60 e alvo em 25998.69) faltando ~13 min para a notícia vermelha do EUR. Em dois minutos o preço subiu até ~25818, rompendo o gatilho de BE em 25811.89 e travando o stop no zero a zero; porém perdeu tração antes de alcançar o i-IDM e a parcial, devolvendo a alta e encerrando P1 e P2 no BE em 25804.28 (P1 -US$ 0,20 e P2 -US$ 0,07: total -US$ 0,27 / -0,01R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -1622,7 +1636,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "NOTICIA",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Reentrada de compra no mesmo modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) logo após o BE anterior, reagindo novamente na faixa de suporte em 25803 com execução em 25805.91 (+2,13 pts de slippage sobre o plano 25803.78, stop em 25778.85, parcial em 25828.71 e alvo em 25998.69). O preço permaneceu lateralizado logo acima da entrada sem atingir o gatilho de BE (25820.99); exatamente 5 minutos antes do discurso de Hernandez de Cos (BCE — EUR High às 10:30 BRT), o filtro de notícia vermelha do TH_Ordens zerou preventivamente P1 e P2 em 25806.89 (+US$ 0,18 / +0,04R).",
+                                         "analysis":  "Reentrada de compra no mesmo modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) logo após o BE anterior, reagindo novamente na faixa de suporte em 25803 com execução em 25806.41 (P1) e 25805.91 (P2), +2,63 e +2,13 pts sobre o plano 25803.78 ( stop em 25778.85, parcial em 25828.71 e alvo em 25998.69). O preço permaneceu lateralizado logo acima da entrada sem atingir o gatilho de BE (25820.99); exatamente 5 minutos antes do discurso de Hernandez de Cos (BCE — EUR High às 10:30 BRT), o filtro de notícia vermelha do TH_Ordens zerou preventivamente a P1 em 25806.78 e a P2 em 25806.89 (+US$ 0,20 e +US$ 0,18: total +US$ 0,38 / +0,02R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "SAIDA_P2_BE",
@@ -1656,7 +1670,7 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "dir":  "Compra",
-                                         "type":  "Auto",
+                                         "type":  "Cont c/ IDM · OB-EXT",
                                          "tzLabel":  "BRT",
                                          "openTime":  "10:35:00",
                                          "closeTime":  "10:43:00",
@@ -1675,7 +1689,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "BE",
                                          "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Terceira compra seguida no mesmo modelo (M15 Alta / D Baixa), na faixa de demanda em torno de 25805: P1 0,44 e P2 0,15 a 25807.62 (plano 25804.99, stop 25778.83, parcial 25831.15, alvo 25998.69). O preço subiu até ~25818 e o BE foi acionado às 10:42, com o stop em 25807.62. A saída não foi registrada pelo robô, que estava sendo reiniciado: o print das 10:45 mostra a seta de saída no candle das 10:43, na altura do stop. Lançada como BE de US$ 0,00; o valor exato não foi confirmado.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -1720,7 +1734,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "BE",
                                          "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) na faixa de demanda extrema em torno de 25804, durante a consolidação pós-notícia do BCE abaixo do i-IDM (~25822); entrada executada em 25804.02 (slippage favorável de -0,59 pts frente ao plano 25804.61, stop em 25778.97, parcial projetada em 25830.25 e alvo em 25998.69). Nos minutos seguintes o índice avançou até a região de EQH/i-IDM (~25821), acionando a proteção de breakeven às 10:50, mas encontrou resistência antes de alcançar a parcial e devolveu o movimento, encerrando P2 e P1 no BE em 25803.66 (-US$ 0,20 / -0,01R).",
+                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (M15 Alta / D Baixa) na faixa de demanda extrema em torno de 25804, durante a consolidação pós-notícia do BCE abaixo do i-IDM (~25822); entrada executada em 25804.02 (slippage favorável de -0,59 pts frente ao plano 25804.61, stop em 25778.97, parcial projetada em 25830.25 e alvo em 25998.69). Nos minutos seguintes o índice avançou até a região de EQH/i-IDM (~25821), acionando a proteção de breakeven às 10:50, mas encontrou resistência antes de alcançar a parcial e devolveu o movimento, encerrando a P2 no BE em 25804.39 e a P1 em 25803.66 (-US$ 0,02 e -US$ 0,20: total -US$ 0,22 / -0,01R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -1769,7 +1783,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "BE",
                                          "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) logo na abertura da janela de NY (11:06 BRT), após o preço romper a zona de EQH / i-IDM (~25822) e realizar pullback sobre 25815, com execução em 25817.52 (+2,63 pts de slippage frente ao plano 25814.89, stop em 25778.98, parcial desenhada em 25850.80 e alvo em 25998.69). Durante a condução (~30 min), o índice chegou a recuar até a região do i-BoS (~25786) sem ameaçar o stop estrutural (ChoCh) e, às 11:36, disparou com forte candle comprador até ~25846 — ficando a poucos pontos da parcial — rompendo o gatilho de breakeven (25824.30) e travando o stop no zero a zero. No minuto seguinte (11:37), devolveu integralmente o impulso comprador e encerrou P2 e P1 no BE em 25816.65 (-US$ 0,30 / -0,02R).",
+                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) logo na abertura da janela de NY (11:06 BRT), após o preço romper a zona de EQH / i-IDM (~25822) e realizar pullback sobre 25815, com execução em 25817.52 (+2,63 pts de slippage frente ao plano 25814.89, stop em 25778.98, parcial desenhada em 25850.80 e alvo em 25998.69). Durante a condução (~30 min), o índice chegou a recuar até a região do i-BoS (~25786) sem ameaçar o stop estrutural (ChoCh) e, às 11:36, disparou com forte candle comprador até ~25846 — ficando a poucos pontos da parcial — rompendo o gatilho de breakeven (25824.30) e travando o stop no zero a zero. No minuto seguinte (11:37), devolveu integralmente o impulso comprador e encerrou P2 e P1 no BE em 25816.65 (P1 -US$ 0,30 e P2 -US$ 0,11: total -US$ 0,41 / -0,02R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -1818,7 +1832,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "FIM",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) executada nos minutos finais da janela operacional do índice (11:58 BRT), após forte perna altista romper o ponto médio (50%) e o i-ChoCh superior (~25880) em direção à máxima de NY (~25892) e realizar pullback rápido sobre a região rompida; entrada executada em 25884.42 (+5,62 pts de slippage frente ao plano 25878.80, stop estrutural abaixo do ChoCh em 25777.70, parcial projetada em 25979.90 e alvo no M15 BoS em 25998.69). Sem tempo hábil para evolução do movimento até o breakeven ou parcial, o TH_Ordens zerou compulsoriamente P1 e P2 por fim do horário apenas 1 minuto depois (11:59 BRT) em 25877.04, encerrando com leve prejuízo de -US$ 0,33 (-0,07R), impactado principalmente pelo slippage na entrada.",
+                                         "analysis":  "Compra no modelo Cont c/ IDM · OB-EXT (viés M15 Alta / D Baixa) executada nos minutos finais da janela operacional do índice (11:58 BRT), após forte perna altista romper o ponto médio (50%) e o i-ChoCh superior (~25880) em direção à máxima de NY (~25892) e realizar pullback rápido sobre a região rompida; entrada executada em 25883.32 (P1) e 25884.42 (P2), +4,52 e +5,62 pts sobre o plano 25878.80 ( stop estrutural abaixo do ChoCh em 25777.70, parcial projetada em 25979.90 e alvo no M15 BoS em 25998.69). Sem tempo hábil para evolução do movimento até o breakeven ou parcial, o TH_Ordens zerou compulsoriamente P1 e P2 por fim do horário apenas 1 minuto depois (11:59 BRT) em 25876.99 (P1) e 25877.04 (P2), encerrando com -US$ 1,16 (P1 -US$ 0,83 e P2 -US$ 0,33; -0,06R), impactado principalmente pelo slippage na entrada.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -1844,7 +1858,7 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "dir":  "Venda",
-                                         "type":  "Auto",
+                                         "type":  "Cont c/ IDM · M15 IDM",
                                          "tzLabel":  "BRT",
                                          "openTime":  "15:33:34",
                                          "closeTime":  "17:40:09",
@@ -1863,7 +1877,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Venda no modelo Cont c/ IDM · M15 IDM (M15 e D em baixa), após o repique capturar o IDM/i-IDM abaixo do OB-EXT e dos 50%: P1 0,28 a 26445.31 e P2 0,10 a 26445.71 (plano 26447.32, stop 26493.07, parcial 26401.57, alvo 26343.81). O preço testou ~26486 sem chegar ao stop e virou, rompendo i-ChoCh e i-BoS. O TP da P1 foi alterado às 15:45 de 26401.57 para 26349.69 (diário do terminal; o CSV do robô não registra). BE acionado às 16:24. A P1 saiu na parcial às 16:59 a 26350.38 (+US$ 26,58). A P2 buscava o alvo, o preço voltou e ela saiu no BE às 17:40 a 26443.99 (+US$ 0,17). Total +US$ 26,75 (+1,48R sobre o risco das duas partes, US$ 18,09). Os preços de entrada e saída do book são a média das partes pelo lote.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -1897,7 +1911,7 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "dir":  "Venda",
-                                         "type":  "Auto",
+                                         "type":  "Cont c/ IDM · M15 IDM",
                                          "tzLabel":  "BRT",
                                          "openTime":  "17:42:00",
                                          "closeTime":  "17:44:01",
@@ -1916,7 +1930,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "TP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Nova venda no mesmo modelo, dois minutos depois da saída da P2 anterior, com o repique no i-ChoCh/EQH (~26455): P1 0,27 a 26441.27 e P2 0,10 a 26442.12 (stop 26492.23, parcial 26393.19, alvo 26343.81). Às 17:44:03 as duas foram recompradas a 26440.45 por ordens que o robô não enviou (motivo no CSV: fora do programa; o diário do terminal mostra só os negócios). P1 +US$ 0,22 (CSV) e P2 +US$ 0,17 (negócios 452574202 e 452574564 do diário do terminal). Total +US$ 0,39 (+0,02R). O status TP vem do sinal do resultado: o alvo não foi atingido.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
