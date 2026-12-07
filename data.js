@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T17:05:44-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T17:40:49-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T17:05:44-03:00"
+                 "lastUpdated":  "2026-12-07T17:40:49-03:00"
              },
     "calendarNews":  [
                          {
@@ -950,7 +950,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T17:05:44-03:00",
+                      "generatedAt":  "2026-12-07T17:40:49-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1331,25 +1331,25 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · M15 IDM",
+                                         "type":  "Auto",
                                          "tzLabel":  "BRT",
                                          "openTime":  "15:33:34",
-                                         "closeTime":  "16:59:51",
-                                         "duration":  "1h 26m",
+                                         "closeTime":  "17:40:09",
+                                         "duration":  "2h 06m",
                                          "lots":  0.1,
-                                         "riskUsd":  13.33,
+                                         "riskUsd":  4.76,
                                          "entryPlan":  "26447.32",
                                          "slPlan":  "26493.07",
                                          "tpPlan":  "26343.81",
-                                         "entryReal":  "26445.31",
-                                         "exitReal":  "26350.38",
-                                         "slippage":  "-2,01 pts",
-                                         "pnlUsd":  26.58,
-                                         "pnlR":  1.99,
-                                         "status":  "TP",
+                                         "entryReal":  "26445.71",
+                                         "exitReal":  "26443.99",
+                                         "slippage":  "-1,61 pts",
+                                         "pnlUsd":  0.17,
+                                         "pnlR":  0.04,
+                                         "status":  "BE",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Venda no modelo Cont c/ IDM · M15 IDM (viés alinhado M15 Baixa / D Baixa) após forte perna vendedora no M1 romper o BoS (~26380) e o repique corretivo capturar o IDM/i-IDM na região abaixo do OB-EXT e dos 50%, com entrada executada em 26445.31 (-2,01 pts de slippage frente ao plano 26447.32, stop em 26493.07 e alvo no M15 BoS em 26343.81). Logo após a abertura, o índice ainda testou a região superior do OB-EXT/Resistência (~26486) sem ameaçar o stop estrutural, virou para baixo rompendo i-ChoCh e i-BoS (~26379), segurou um pullback próximo à entrada e retomou a queda, acionando a proteção de breakeven às 16:24 BRT (~26407). A partir daí, manteve fluxo vendedor limpo com novos i-BoS e captura de EQL até encerrar no TP em 26350.38 após 1h 26m de condução, entregando +US$ 26,58 (+1,99R) e virando o pregão para o positivo.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -1362,6 +1362,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_PARCIAL",
                                                             "path":  "prints/2026-12-07/165953_NAS100_M1_SAIDA_P1_PARCIAL.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-07/174011_NAS100_M1_SAIDA_P2_BE.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · M15 IDM",
@@ -1599,12 +1603,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "16:59:53"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-07/174011_NAS100_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "17:40:11"
                                      }
                                  ],
-                      "balance":  2486.19,
-                      "pnlUsd":  25.78,
-                      "pnlPct":  1.05,
-                      "pnlR":  1.92,
+                      "balance":  2459.78,
+                      "pnlUsd":  -0.63,
+                      "pnlPct":  -0.03,
+                      "pnlR":  -0.03,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
                       "blockedNews":  0
