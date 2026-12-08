@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T23:19:28-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T23:24:28-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T23:19:28-03:00"
+                 "lastUpdated":  "2026-12-07T23:24:28-03:00"
              },
     "calendarNews":  [
                          {
@@ -1604,7 +1604,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T23:19:28-03:00",
+                      "generatedAt":  "2026-12-07T23:24:28-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
