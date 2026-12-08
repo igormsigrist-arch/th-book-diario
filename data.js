@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T06:20:42-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T06:55:37-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T06:20:42-03:00"
+                 "lastUpdated":  "2026-12-08T06:55:37-03:00"
              },
     "calendarNews":  [
                          {
@@ -1559,7 +1559,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T06:20:42-03:00",
+                      "generatedAt":  "2026-12-08T06:55:37-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1656,6 +1656,84 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  3.22,
                                          "spreadPctStop":  8.8
+                                     },
+                                     {
+                                         "id":  "2026-12-08-USDJPY-M5-062500",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "dir":  "Compra",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "06:25:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.12,
+                                         "pernas":  2,
+                                         "riskUsd":  17.5,
+                                         "entryPlan":  "160.580",
+                                         "slPlan":  "160.352",
+                                         "tpPlan":  "161.263",
+                                         "entryReal":  "160.579",
+                                         "exitReal":  "-",
+                                         "slippage":  "-0,001 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-08/062502_USDJPY_M5_ABERTA_COMPRA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · PDL",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
+                                     },
+                                     {
+                                         "id":  "2026-12-08-US30-M5-063500",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "06:35:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.18,
+                                         "pernas":  2,
+                                         "riskUsd":  8.45,
+                                         "entryPlan":  "50536.28",
+                                         "slPlan":  "50582.78",
+                                         "tpPlan":  "47986.71",
+                                         "entryReal":  "50535.06",
+                                         "exitReal":  "-",
+                                         "slippage":  "-1,22 pts",
+                                         "pnlUsd":  5.43,
+                                         "pnlR":  0.64,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  true,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-08/063503_US30_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_PARCIAL",
+                                                            "path":  "prints/2026-12-08/065503_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "CHoCH → SCOB s/ IDM · Ásia H (rompida)",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  3.41,
+                                         "spreadPctStop":  6.4
                                      }
                                  ],
                       "filteredSetups":  [
@@ -1710,12 +1788,33 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "06:20:03"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-08/062502_USDJPY_M5_ABERTA_COMPRA.png",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "time":  "06:25:02"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-08/063503_US30_M5_ABERTA_VENDA.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "06:35:03"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_PARCIAL",
+                                         "path":  "prints/2026-12-08/065503_US30_M5_SAIDA_P1_PARCIAL.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "06:55:03"
                                      }
                                  ],
-                      "balance":  2513.37,
-                      "pnlUsd":  27.45,
-                      "pnlPct":  1.1,
-                      "pnlR":  1.52,
+                      "balance":  2518.8,
+                      "pnlUsd":  32.88,
+                      "pnlPct":  1.32,
+                      "pnlR":  2.16,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
                       "blockedNews":  0
