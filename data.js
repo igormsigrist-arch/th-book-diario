@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T22:49:29-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T23:02:21-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T22:49:29-03:00"
+                 "lastUpdated":  "2026-12-07T23:02:21-03:00"
              },
     "calendarNews":  [
                          {
@@ -992,10 +992,10 @@ window.TH_BOOK_DATA = {
                                                       "Avaliar uma trava contra entrada a mercado nos últimos minutos da janela (caso do DAX40 das 11:58).",
                                                       "08/12: conferir o filtro de notícias antes do RBA (00:30) e do RBNZ (22:00) nos pares de AUD e NZD."
                                                   ],
-                                    "balance":  2485.92,
-                                    "pnlUsd":  25.51,
-                                    "pnlPct":  1.04,
-                                    "pnlR":  1.42,
+                                    "balance":  2504.32,
+                                    "pnlUsd":  43.91,
+                                    "pnlPct":  1.78,
+                                    "pnlR":  2.43,
                                     "stopDiaHit":  false,
                                     "blockedCost":  2,
                                     "blockedNews":  0,
@@ -1451,11 +1451,11 @@ window.TH_BOOK_DATA = {
                                                        "entryReal":  "0.65717",
                                                        "exitReal":  "-",
                                                        "slippage":  "+0,00003 pts",
-                                                       "pnlUsd":  0,
-                                                       "pnlR":  0,
+                                                       "pnlUsd":  18.4,
+                                                       "pnlR":  1.01,
                                                        "status":  "ABERTA",
                                                        "beHit":  true,
-                                                       "partialHit":  false,
+                                                       "partialHit":  true,
                                                        "analysis":  "Operação em andamento.",
                                                        "prints":  [
                                                                       {
@@ -1465,11 +1465,15 @@ window.TH_BOOK_DATA = {
                                                                       {
                                                                           "tag":  "BE",
                                                                           "path":  "prints/2026-12-07/224408_AUDUSD_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_PARCIAL",
+                                                                          "path":  "prints/2026-12-07/230146_AUDUSD_M1_SAIDA_P1_PARCIAL.png"
                                                                       }
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · OB-IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  null,
+                                                       "comUsd":  -0.64,
                                                        "spread":  0,
                                                        "spreadPctStop":  0
                                                    }
@@ -1589,7 +1593,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T22:49:29-03:00",
+                      "generatedAt":  "2026-12-07T23:02:21-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -2045,11 +2049,11 @@ window.TH_BOOK_DATA = {
                                          "entryReal":  "0.65717",
                                          "exitReal":  "-",
                                          "slippage":  "+0,00003 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
+                                         "pnlUsd":  18.4,
+                                         "pnlR":  1.01,
                                          "status":  "ABERTA",
                                          "beHit":  true,
-                                         "partialHit":  false,
+                                         "partialHit":  true,
                                          "analysis":  "Operação em andamento.",
                                          "prints":  [
                                                         {
@@ -2059,11 +2063,15 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "BE",
                                                             "path":  "prints/2026-12-07/224408_AUDUSD_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_PARCIAL",
+                                                            "path":  "prints/2026-12-07/230146_AUDUSD_M1_SAIDA_P1_PARCIAL.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · OB-IDM",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.64,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      }
@@ -2342,12 +2350,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "AUDUSD",
                                          "tf":  "M1",
                                          "time":  "22:44:08"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_PARCIAL",
+                                         "path":  "prints/2026-12-07/230146_AUDUSD_M1_SAIDA_P1_PARCIAL.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "time":  "23:01:46"
                                      }
                                  ],
-                      "balance":  2485.92,
-                      "pnlUsd":  25.51,
-                      "pnlPct":  1.04,
-                      "pnlR":  1.42,
+                      "balance":  2504.32,
+                      "pnlUsd":  43.91,
+                      "pnlPct":  1.78,
+                      "pnlR":  2.43,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
                       "blockedNews":  0
