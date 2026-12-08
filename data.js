@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T16:00:34-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T17:58:39-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T16:00:34-03:00"
+                 "lastUpdated":  "2026-12-08T17:58:39-03:00"
              },
     "calendarNews":  [
                          {
@@ -1567,7 +1567,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T16:00:34-03:00",
+                      "generatedAt":  "2026-12-08T17:58:39-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1816,8 +1816,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Auto",
                                          "tzLabel":  "BRT",
                                          "openTime":  "10:05:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "17:57:57",
+                                         "duration":  "7h 52m",
                                          "lots":  0.12,
                                          "pernas":  2,
                                          "riskUsd":  17.8,
@@ -1825,14 +1825,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "174.040",
                                          "tpPlan":  "174.916",
                                          "entryReal":  "174.270",
-                                         "exitReal":  "-",
+                                         "exitReal":  "174.690",
                                          "slippage":  "+0,011 pts",
-                                         "pnlUsd":  14.88,
-                                         "pnlR":  0.84,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  30.84,
+                                         "pnlR":  1.73,
+                                         "status":  "FORA DO ROBO",
                                          "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -1841,11 +1841,15 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_fora_do_programa",
                                                             "path":  "prints/2026-12-08/125808_EURJPY_M5_SAIDA_P1_fora_do_programa.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_fora_do_programa",
+                                                            "path":  "prints/2026-12-08/175757_EURJPY_M5_SAIDA_P2_fora_do_programa.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Ásia L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  -0.24,
+                                         "comUsd":  -0.48,
                                          "spread":  0.011,
                                          "spreadPctStop":  4.7
                                      },
@@ -1920,6 +1924,17 @@ window.TH_BOOK_DATA = {
                                                  "theoreticalOutcome":  "Stop (-1,00R)",
                                                  "verdict":  "saved",
                                                  "modelo":  "Cont c/ IDM · NY L",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "16:01",
+                                                 "symbol":  "NAS100",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 14.7% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Stop (-1,01R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · SCOB",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
@@ -2070,14 +2085,21 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "16:00:01"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_fora_do_programa",
+                                         "path":  "prints/2026-12-08/175757_EURJPY_M5_SAIDA_P2_fora_do_programa.png",
+                                         "symbol":  "EURJPY",
+                                         "tf":  "M5",
+                                         "time":  "17:57:57"
                                      }
                                  ],
-                      "balance":  2547.7,
-                      "pnlUsd":  61.78,
-                      "pnlPct":  2.49,
-                      "pnlR":  3.77,
+                      "balance":  2563.66,
+                      "pnlUsd":  77.74,
+                      "pnlPct":  3.13,
+                      "pnlR":  4.66,
                       "stopDiaHit":  false,
-                      "blockedCost":  2,
+                      "blockedCost":  3,
                       "blockedNews":  0
                   }
 };
