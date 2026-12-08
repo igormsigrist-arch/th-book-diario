@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T20:04:24-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T20:04:52-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T20:04:24-03:00"
+                 "lastUpdated":  "2026-12-08T20:04:52-03:00"
              },
     "calendarNews":  [
                          {
@@ -1000,8 +1000,8 @@ window.TH_BOOK_DATA = {
                                                       "Avaliar uma trava contra entrada a mercado nos últimos minutos da janela (caso do DAX40 das 11:58).",
                                                       "08/12: conferir o filtro de notícias antes do RBA (00:30) e do RBNZ (22:00) nos pares de AUD e NZD."
                                                   ],
-                                    "balance":  2486.85,
-                                    "pnlUsd":  26.44,
+                                    "balance":  2486.84,
+                                    "pnlUsd":  26.43,
                                     "pnlPct":  1.07,
                                     "pnlR":  1.42,
                                     "stopDiaHit":  false,
@@ -1262,7 +1262,7 @@ window.TH_BOOK_DATA = {
                                                        "entryReal":  "25807.62",
                                                        "exitReal":  "-",
                                                        "slippage":  "+2,63 pts",
-                                                       "pnlUsd":  0,
+                                                       "pnlUsd":  -0.01,
                                                        "pnlR":  0,
                                                        "status":  "BE",
                                                        "closeTime":  "10:43:00",
@@ -1726,7 +1726,7 @@ window.TH_BOOK_DATA = {
                                                       "Antes de quarta, lembrar do FOMC às 16:00 BRT e conferir se o filtro de notícias carregou (houve erro 429 do Forex Factory, com uso do calendário do MT5).",
                                                       "Decidir a regra de bloqueio de entradas perto do fechamento do mercado (hoje o mercado fecha às 19:00 BRT e o EA fecha as posições às 18:55)."
                                                   ],
-                                    "balance":  2568.61,
+                                    "balance":  2568.6,
                                     "pnlUsd":  81.76,
                                     "pnlPct":  3.29,
                                     "pnlR":  4.66,
@@ -2261,8 +2261,8 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T20:04:24-03:00",
-                      "startBalance":  2486.85,
+                      "generatedAt":  "2026-12-08T20:04:52-03:00",
+                      "startBalance":  2486.84,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
                                      {
@@ -2890,7 +2890,7 @@ window.TH_BOOK_DATA = {
                                          "time":  "17:57:57"
                                      }
                                  ],
-                      "balance":  2568.61,
+                      "balance":  2568.6,
                       "pnlUsd":  81.76,
                       "pnlPct":  3.29,
                       "pnlR":  4.66,
