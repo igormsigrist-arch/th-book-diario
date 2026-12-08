@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T06:55:37-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T07:16:39-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T06:55:37-03:00"
+                 "lastUpdated":  "2026-12-08T07:16:39-03:00"
              },
     "calendarNews":  [
                          {
@@ -1559,7 +1559,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T06:55:37-03:00",
+                      "generatedAt":  "2026-12-08T07:16:39-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1702,23 +1702,23 @@ window.TH_BOOK_DATA = {
                                          "type":  "Auto",
                                          "tzLabel":  "BRT",
                                          "openTime":  "06:35:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "07:15:48",
+                                         "duration":  "40m 48s",
                                          "lots":  0.18,
                                          "pernas":  2,
                                          "riskUsd":  8.45,
                                          "entryPlan":  "50536.28",
                                          "slPlan":  "50582.78",
                                          "tpPlan":  "47986.71",
-                                         "entryReal":  "50535.06",
-                                         "exitReal":  "-",
-                                         "slippage":  "-1,22 pts",
-                                         "pnlUsd":  5.43,
-                                         "pnlR":  0.64,
-                                         "status":  "ABERTA",
-                                         "beHit":  false,
+                                         "entryReal":  "50534.98",
+                                         "exitReal":  "50503.97",
+                                         "slippage":  "-1,30 pts",
+                                         "pnlUsd":  5.58,
+                                         "pnlR":  0.66,
+                                         "status":  "TP",
+                                         "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -1727,6 +1727,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_PARCIAL",
                                                             "path":  "prints/2026-12-08/065503_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-08/071549_US30_M5_SAIDA_P2_BE.png"
                                                         }
                                                     ],
                                          "modelo":  "CHoCH → SCOB s/ IDM · Ásia H (rompida)",
@@ -1809,12 +1813,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "06:55:03"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-08/071549_US30_M5_SAIDA_P2_BE.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "07:15:49"
                                      }
                                  ],
-                      "balance":  2518.8,
-                      "pnlUsd":  32.88,
-                      "pnlPct":  1.32,
-                      "pnlR":  2.16,
+                      "balance":  2518.95,
+                      "pnlUsd":  33.03,
+                      "pnlPct":  1.33,
+                      "pnlR":  2.18,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
                       "blockedNews":  0
