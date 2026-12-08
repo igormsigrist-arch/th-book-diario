@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T17:58:39-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T18:15:02-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T17:58:39-03:00"
+                 "lastUpdated":  "2026-12-08T18:15:02-03:00"
              },
     "calendarNews":  [
                          {
@@ -1509,6 +1509,450 @@ window.TH_BOOK_DATA = {
                                                                "modeloFonte":  "robô"
                                                            }
                                                        ]
+                                },
+                 "2026-12-08":  {
+                                    "date":  "2026-12-08",
+                                    "stopDiaLimitPct":  1.5,
+                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "macroSummary":  [
+                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "00:30 BRT · AUD (High): RBA Rate Statement",
+                                                       "00:30 BRT · AUD (High): Cash Rate (prev. 4.85% · ant. 4.85%)",
+                                                       "01:30 BRT · AUD (High): RBA Press Conference",
+                                                       "04:03 BRT · EUR (Holiday): Italian Bank Holiday",
+                                                       "11:30 BRT · USD (Medium): Treasury Sec Bessent Speaks",
+                                                       "22:00 BRT · NZD (High): RBNZ Rate Statement",
+                                                       "22:00 BRT · NZD (High): RBNZ Monetary Policy Statement",
+                                                       "22:00 BRT · NZD (High): Official Cash Rate (prev. 3.00% · ant. 2.75%)",
+                                                       "23:00 BRT · NZD (High): RBNZ Press Conference"
+                                                   ],
+                                    "positives":  [
+
+                                                  ],
+                                    "negatives":  [
+
+                                                  ],
+                                    "nextSteps":  [
+
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-09",
+                                                           "holidayAlert":  "Sem feriado no calendário de 09/12.",
+                                                           "summary":  [
+                                                                           "06:10 BRT · EUR (Medium): ECB President Lagarde Speaks",
+                                                                           "11:45 BRT · CAD (High): Overnight Rate (prev. 2.75% · ant. 2.50%)",
+                                                                           "11:45 BRT · CAD (High): BOC Rate Statement",
+                                                                           "12:30 BRT · CAD (High): BOC Press Conference",
+                                                                           "16:00 BRT · USD (High): FOMC Statement",
+                                                                           "16:00 BRT · USD (High): FOMC Economic Projections",
+                                                                           "16:00 BRT · USD (High): Federal Funds Rate (prev. 4.25% · ant. 4.00%)",
+                                                                           "16:30 BRT · USD (High): FOMC Press Conference"
+                                                                       ]
+                                                       },
+                                    "preMarket":  {
+                                                      "date":  "2026-12-08",
+                                                      "updatedAt":  "Pré-Pregão · 07/12 20:55 BRT",
+                                                      "holidayAlert":  "Italian Bank Holiday (EUR) na terça 08/12, dia todo; Frankfurt/DAX40 e demais praças normais. Sem feriados ou fechamentos antecipados listados em USD, GBP, JPY, AUD e NZD.",
+                                                      "dxyAnalysis":  {
+                                                                          "bias":  "Neutro-altista em consolidação pré-FOMC",
+                                                                          "summary":  [
+                                                                                          "DXY ~104,65 após máxima de 21 meses (105,31) na sexta; Treasury de 10 anos ~5,00%. FOMC decide quarta 09/12 às 16:00 BRT, com alta de +25 bps precificada.",
+                                                                                          "DXY: suportes 104,56–104,68 / 103,95–104,26; resistências 105,22–105,30 / 105,58–105,88 / 106,00.",
+                                                                                          "Pares: EURUSD sup 1,0850 / 1,0733 e res 1,0928; GBPUSD sup 1,2950 / 1,2888 e res 1,3009; USDJPY sup 160,03 e res 161,31 (risco de intervenção); AUDUSD ~0,6580–0,6600 (RBA); NZDUSD ~0,5380–0,5400 (RBNZ); XAUUSD sup US$ 3.720 e res US$ 3.800.",
+                                                                                          "Preços de FX e ouro com fontes divergentes (EURUSD 1,0822 a 1,0866; USDJPY 160,30 a 161,00; XAUUSD US$ 3.757 a 3.782): confira no gráfico."
+                                                                                      ]
+                                                                      },
+                                                      "marketTrends":  [
+                                                                           "Índices EUA após queda de segunda (SP500 7.222,54, -1,0%; US30 50.420,61, -0,7%; Nasdaq Composite -1,5%): sem dado americano de alto impacto, fluxo técnico pré-FOMC.",
+                                                                           "DAX40 fechou em 25.799,36 (-0,45%, Xetra): suportes 25.700 / 25.470; resistências 26.050 / 26.400.",
+                                                                           "Ouro abaixo de US$ 3.800/oz, pressionado por yields perto de 5%.",
+                                                                           "FX: agenda nos extremos do dia (RBA de madrugada, RBNZ à noite)."
+                                                                       ],
+                                                      "keyEvents":  [
+                                                                        "00:30 BRT · AUD (High): RBA Cash Rate (prev. 4,85% / ant. 4,85%) e Rate Statement.",
+                                                                        "01:30 BRT · AUD (High): RBA Press Conference.",
+                                                                        "22:00 BRT · NZD (High): RBNZ Official Cash Rate (prev. 3,00% / ant. 2,75%), Monetary Policy Statement e Rate Statement.",
+                                                                        "23:00 BRT · NZD (High): RBNZ Press Conference.",
+                                                                        "Sem eventos Medium em 08/12. Quarta 09/12: BoC 11:45 e FOMC 16:00 (coletiva 16:30)."
+                                                                    ]
+                                                  },
+                                    "balance":  2563.66,
+                                    "pnlUsd":  77.74,
+                                    "pnlPct":  3.13,
+                                    "pnlR":  4.66,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  3,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-08-US30-M5-060500",
+                                                       "symbol":  "US30",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "06:05:00",
+                                                       "closeTime":  "06:20:00",
+                                                       "duration":  "15m 00s",
+                                                       "lots":  0.59,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.76,
+                                                       "entryPlan":  "50547.92",
+                                                       "slPlan":  "50579.71",
+                                                       "tpPlan":  "47986.71",
+                                                       "entryReal":  "50548.53",
+                                                       "exitReal":  "50550.77",
+                                                       "slippage":  "+0,61 pts",
+                                                       "pnlUsd":  -1.32,
+                                                       "pnlR":  -0.07,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-08/060502_US30_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_BE",
+                                                                          "path":  "prints/2026-12-08/062002_US30_M5_SAIDA_P2_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_BE",
+                                                                          "path":  "prints/2026-12-08/062003_US30_M5_SAIDA_P1_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "CHoCH → SCOB c/ IDM · Ásia H (rompida)",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  3.22,
+                                                       "spreadPctStop":  8.8
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-08-USDJPY-M5-062500",
+                                                       "symbol":  "USDJPY",
+                                                       "tf":  "M5",
+                                                       "dir":  "Compra",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "06:25:00",
+                                                       "closeTime":  "13:00:41",
+                                                       "duration":  "6h 35m",
+                                                       "lots":  0.12,
+                                                       "pernas":  2,
+                                                       "riskUsd":  17.5,
+                                                       "entryPlan":  "160.580",
+                                                       "slPlan":  "160.352",
+                                                       "tpPlan":  "161.263",
+                                                       "entryReal":  "160.579",
+                                                       "exitReal":  "160.589",
+                                                       "slippage":  "-0,001 pts",
+                                                       "pnlUsd":  0.26,
+                                                       "pnlR":  0.01,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-08/062502_USDJPY_M5_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-08/085000_USDJPY_M5_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_BE",
+                                                                          "path":  "prints/2026-12-08/110225_USDJPY_M5_SAIDA_P2_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_BE",
+                                                                          "path":  "prints/2026-12-08/130041_USDJPY_M5_SAIDA_P1_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · PDL",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  -0.48,
+                                                       "spread":  0,
+                                                       "spreadPctStop":  0
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-08-US30-M5-063500",
+                                                       "symbol":  "US30",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "06:35:00",
+                                                       "closeTime":  "07:15:48",
+                                                       "duration":  "40m 48s",
+                                                       "lots":  0.18,
+                                                       "pernas":  2,
+                                                       "riskUsd":  8.45,
+                                                       "entryPlan":  "50536.28",
+                                                       "slPlan":  "50582.78",
+                                                       "tpPlan":  "47986.71",
+                                                       "entryReal":  "50534.98",
+                                                       "exitReal":  "50503.97",
+                                                       "slippage":  "-1,30 pts",
+                                                       "pnlUsd":  5.58,
+                                                       "pnlR":  0.66,
+                                                       "status":  "TP",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-08/063503_US30_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_PARCIAL",
+                                                                          "path":  "prints/2026-12-08/065503_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_BE",
+                                                                          "path":  "prints/2026-12-08/071549_US30_M5_SAIDA_P2_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "CHoCH → SCOB s/ IDM · Ásia H (rompida)",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  3.41,
+                                                       "spreadPctStop":  6.4
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-08-NAS100-M1-100400",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "10:04:00",
+                                                       "closeTime":  "11:34:25",
+                                                       "duration":  "1h 30m",
+                                                       "lots":  0.29,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.37,
+                                                       "entryPlan":  "26626.50",
+                                                       "slPlan":  "26689.98",
+                                                       "tpPlan":  "26343.81",
+                                                       "entryReal":  "26625.98",
+                                                       "exitReal":  "26581.30",
+                                                       "slippage":  "-0,52 pts",
+                                                       "pnlUsd":  12.96,
+                                                       "pnlR":  0.71,
+                                                       "status":  "TP",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-08/100400_NAS100_M1_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-08/103101_NAS100_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_PARCIAL",
+                                                                          "path":  "prints/2026-12-08/103253_NAS100_M1_SAIDA_P1_PARCIAL.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_BE",
+                                                                          "path":  "prints/2026-12-08/113425_NAS100_M1_SAIDA_P2_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · M15 IDM",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  1.97,
+                                                       "spreadPctStop":  2.9
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-08-EURJPY-M5-100500",
+                                                       "symbol":  "EURJPY",
+                                                       "tf":  "M5",
+                                                       "dir":  "Compra",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "10:05:00",
+                                                       "closeTime":  "17:57:57",
+                                                       "duration":  "7h 52m",
+                                                       "lots":  0.12,
+                                                       "pernas":  2,
+                                                       "riskUsd":  17.8,
+                                                       "entryPlan":  "174.259",
+                                                       "slPlan":  "174.040",
+                                                       "tpPlan":  "174.916",
+                                                       "entryReal":  "174.270",
+                                                       "exitReal":  "174.690",
+                                                       "slippage":  "+0,011 pts",
+                                                       "pnlUsd":  30.84,
+                                                       "pnlR":  1.73,
+                                                       "status":  "FORA DO ROBO",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-08/100501_EURJPY_M5_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_fora_do_programa",
+                                                                          "path":  "prints/2026-12-08/125808_EURJPY_M5_SAIDA_P1_fora_do_programa.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_fora_do_programa",
+                                                                          "path":  "prints/2026-12-08/175757_EURJPY_M5_SAIDA_P2_fora_do_programa.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · Ásia L",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  -0.48,
+                                                       "spread":  0.011,
+                                                       "spreadPctStop":  4.7
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-08-NAS100-M1-155700",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "15:57:00",
+                                                       "closeTime":  "16:00:01",
+                                                       "duration":  "3m 01s",
+                                                       "lots":  0.75,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.87,
+                                                       "entryPlan":  "26646.21",
+                                                       "slPlan":  "26671.57",
+                                                       "tpPlan":  "26519.42",
+                                                       "entryReal":  "26646.46",
+                                                       "exitReal":  "26645.59",
+                                                       "slippage":  "+0,25 pts",
+                                                       "pnlUsd":  0.65,
+                                                       "pnlR":  0.03,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-08/155659_NAS100_M1_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-08/160000_NAS100_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_BE",
+                                                                          "path":  "prints/2026-12-08/160001_NAS100_M1_SAIDA_P2_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_BE",
+                                                                          "path":  "prints/2026-12-08/160001_NAS100_M1_SAIDA_P1_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · SCOB",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  1.97,
+                                                       "spreadPctStop":  6.8
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-07-AUDUSD-M1-223900",
+                                                       "symbol":  "AUDUSD",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "22:39:00",
+                                                       "closeTime":  "00:24:58",
+                                                       "duration":  "1h 45m",
+                                                       "lots":  0.33,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.15,
+                                                       "entryPlan":  "0.65714",
+                                                       "slPlan":  "0.65772",
+                                                       "tpPlan":  "0.65541",
+                                                       "entryReal":  "0.65717",
+                                                       "exitReal":  "0.65626",
+                                                       "slippage":  "+0,00003 pts",
+                                                       "pnlUsd":  28.77,
+                                                       "pnlR":  1.59,
+                                                       "status":  "TP",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-07/223903_AUDUSD_M1_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-07/224408_AUDUSD_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_PARCIAL",
+                                                                          "path":  "prints/2026-12-07/230146_AUDUSD_M1_SAIDA_P1_PARCIAL.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_notícia_vermelha__AUD_Cash_Rate",
+                                                                          "path":  "prints/2026-12-08/002500_AUDUSD_M1_SAIDA_P2_notícia_vermelha__AUD_Cash_Rate.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · OB-IDM",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  -1.32,
+                                                       "spread":  0,
+                                                       "spreadPctStop":  0
+                                                   }
+                                               ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "01:33",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 22.9% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "BE (0,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "Cont c/ IDM · NY L",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "01:37",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 23.5% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "Cont c/ IDM · NY L",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "16:01",
+                                                               "symbol":  "NAS100",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 14.7% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Stop (-1,01R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "Cont c/ IDM · SCOB",
+                                                               "modeloFonte":  "robô"
+                                                           }
+                                                       ]
                                 }
              },
     "preMarket":  {
@@ -1567,7 +2011,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T17:58:39-03:00",
+                      "generatedAt":  "2026-12-08T18:15:02-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
