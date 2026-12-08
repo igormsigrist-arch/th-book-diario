@@ -715,7 +715,7 @@
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T18:31:55-03:00"
+                 "lastUpdated":  "2026-12-08T19:05:23-03:00"
              },
     "calendarNews":  [
                          {
@@ -2269,7 +2269,7 @@
                                                                     ]
                                                   },
                                     "date":  "2026-12-08",
-                                    "noteStopLimit":  "Stop diário de -1,5% não foi atingido. Os números do dia são só do TH_Ordens (7 operações, +US$ 77,74). O log do terminal mostra ainda três operações fora do robô (NAS100, USDJPY e JPN225), com soma estimada em +US$ 3.",
+                                    "noteStopLimit":  "Stop diário de -1,5% não foi atingido. Resultado do dia na conta: +US$ 81,76 (saldo US$ 2.567,68): robô +US$ 77,74 em 7 operações e +US$ 4,02 em 3 operações manuais (NAS100, USDJPY e JPN225), que aparecem no book com o tipo Manual e sem R.",
                                     "expectationCheck":  "Dólar em faixa antes do FOMC, como previsto. USDJPY seguiu acima de 160. AUDUSD caiu depois do RBA (manteve 4,85%). Os índices dos EUA não confirmaram a pressão vendedora: o CNBC mostra alta no dia.",
                                     "dxySummary":  "DXY perto de 104,70 a 104,88 (fontes capturadas em horários diferentes); Treasury de 10 anos perto de 5,00%.",
                                     "macroSummary":  [
@@ -2286,17 +2286,17 @@
                                                   ],
                                     "negatives":  [
                                                       "O MT5 real foi reiniciado dezenas de vezes entre 07:46 e 09:50, no meio do pregão, com a compra de USDJPY aberta. Não dá para saber se algum sinal se perdeu.",
-                                                      "Houve operações manuais na mesma conta (NAS100, USDJPY, JPN225), que não entram no book. A do JPN225 perdeu cerca de US$ 10.",
-                                                      "As duas partes do EURJPY foram fechadas fora do programa."
+                                                      "Três operações manuais na mesma conta renderam +US$ 4,02 no total, mas o JPN225 (20 unidades, 12 minutos) perdeu US$ 9,06: fora do robô não há stop nem alvo do desenho.",
+                                                      "As duas partes do EURJPY foram fechadas manualmente (12:58 e 17:57), antes do alvo."
                                                   ],
                                     "nextSteps":  [
                                                       "Rodar testes só depois do pregão ou fora do terminal que está operando.",
-                                                      "Conferir no histórico do MT5 as operações manuais e o saldo final.",
-                                                      "Antes de quarta, lembrar do FOMC às 16:00 BRT e conferir se o filtro de notícias carregou (houve erro 429 do Forex Factory, com uso do calendário do MT5)."
+                                                      "Antes de quarta, lembrar do FOMC às 16:00 BRT e conferir se o filtro de notícias carregou (houve erro 429 do Forex Factory, com uso do calendário do MT5).",
+                                                      "Decidir a regra de bloqueio de entradas perto do fechamento do mercado (hoje o mercado fecha às 19:00 BRT e o EA fecha as posições às 18:55)."
                                                   ],
-                                    "balance":  2563.66,
-                                    "pnlUsd":  77.74,
-                                    "pnlPct":  3.13,
+                                    "balance":  2567.68,
+                                    "pnlUsd":  81.76,
+                                    "pnlPct":  3.29,
                                     "pnlR":  4.66,
                                     "stopDiaHit":  false,
                                     "blockedCost":  3,
@@ -2536,6 +2536,108 @@
                                                        "comUsd":  -0.48
                                                    },
                                                    {
+                                                       "id":  "2026-12-08-NAS100-MANUAL-123138",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "-",
+                                                       "dir":  "Venda",
+                                                       "type":  "Manual",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "12:31:38",
+                                                       "entryPlan":  "26578.89",
+                                                       "slPlan":  "",
+                                                       "tpPlan":  "",
+                                                       "analysis":  "Operação manual (fora do robô), conferida no log de negociações do terminal: venda de 0,11 a 26578,89, fechada a 26576,59 depois de ajustar stop e alvo às 12:40. Resultado calculado pelos preços: +US$ 0,25. Não entra na estatística em R do robô.",
+                                                       "prints":  [
+
+                                                                  ],
+                                                       "modelo":  "Manual",
+                                                       "modeloFonte":  "manual",
+                                                       "spread":  0,
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.11,
+                                                       "pernas":  1,
+                                                       "riskUsd":  0,
+                                                       "entryReal":  "26578.89",
+                                                       "exitReal":  "26576.59",
+                                                       "slippage":  "",
+                                                       "pnlUsd":  0.25,
+                                                       "pnlR":  0,
+                                                       "status":  "MANUAL",
+                                                       "closeTime":  "12:53:42",
+                                                       "duration":  "22m",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-08-USDJPY-MANUAL-133649",
+                                                       "symbol":  "USDJPY",
+                                                       "tf":  "-",
+                                                       "dir":  "Compra",
+                                                       "type":  "Manual",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "13:36:49",
+                                                       "entryPlan":  "160.640",
+                                                       "slPlan":  "",
+                                                       "tpPlan":  "",
+                                                       "analysis":  "Operação manual (fora do robô): compra de 0,15 a 160,640, com stop 160,646 e alvo 160,979 ajustados às 14:53, fechada a mercado a 160,784 às 17:57. Resultado: +US$ 13,43 brutos, -US$ 0,60 de comissão = +US$ 12,83. Não entra na estatística em R do robô.",
+                                                       "prints":  [
+
+                                                                  ],
+                                                       "modelo":  "Manual",
+                                                       "modeloFonte":  "manual",
+                                                       "spread":  0,
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.15,
+                                                       "pernas":  1,
+                                                       "riskUsd":  0,
+                                                       "entryReal":  "160.640",
+                                                       "exitReal":  "160.784",
+                                                       "slippage":  "",
+                                                       "pnlUsd":  12.83,
+                                                       "pnlR":  0,
+                                                       "status":  "MANUAL",
+                                                       "closeTime":  "17:57:57",
+                                                       "duration":  "4h 21m",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  "-0.60"
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-08-JPN225-MANUAL-145924",
+                                                       "symbol":  "JPN225",
+                                                       "tf":  "-",
+                                                       "dir":  "Venda",
+                                                       "type":  "Manual",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "14:59:24",
+                                                       "entryPlan":  "59486.08",
+                                                       "slPlan":  "",
+                                                       "tpPlan":  "",
+                                                       "analysis":  "Operação manual (fora do robô): venda de 20 a 59486,08, fechada a 59558,93 (72,85 pontos contra), perda de 1.457 ienes = -US$ 9,06. Não entra na estatística em R do robô.",
+                                                       "prints":  [
+
+                                                                  ],
+                                                       "modelo":  "Manual",
+                                                       "modeloFonte":  "manual",
+                                                       "spread":  0,
+                                                       "spreadPctStop":  0,
+                                                       "lots":  20,
+                                                       "pernas":  1,
+                                                       "riskUsd":  0,
+                                                       "entryReal":  "59486.08",
+                                                       "exitReal":  "59558.93",
+                                                       "slippage":  "",
+                                                       "pnlUsd":  "-9.06",
+                                                       "pnlR":  0,
+                                                       "status":  "MANUAL",
+                                                       "closeTime":  "15:11:30",
+                                                       "duration":  "12m",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
+                                                   },
+                                                   {
                                                        "id":  "2026-12-08-NAS100-M1-155700",
                                                        "symbol":  "NAS100",
                                                        "tf":  "M1",
@@ -2727,7 +2829,7 @@
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T18:31:55-03:00",
+                      "generatedAt":  "2026-12-08T19:05:23-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
