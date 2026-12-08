@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T11:03:19-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T12:44:42-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T11:03:19-03:00"
+                 "lastUpdated":  "2026-12-08T12:44:42-03:00"
              },
     "calendarNews":  [
                          {
@@ -59,6 +59,14 @@ window.TH_BOOK_DATA = {
                              "country":  "EUR",
                              "date":  "2026-12-08T02:03:00-05:00",
                              "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Treasury Sec Bessent Speaks",
+                             "country":  "USD",
+                             "date":  "2026-12-08T09:30:00-05:00",
+                             "impact":  "Medium",
                              "forecast":  "",
                              "previous":  ""
                          },
@@ -1559,7 +1567,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T11:03:19-03:00",
+                      "generatedAt":  "2026-12-08T12:44:42-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1755,23 +1763,23 @@ window.TH_BOOK_DATA = {
                                          "type":  "Auto",
                                          "tzLabel":  "BRT",
                                          "openTime":  "10:04:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "11:34:25",
+                                         "duration":  "1h 30m",
                                          "lots":  0.29,
                                          "pernas":  2,
                                          "riskUsd":  18.37,
                                          "entryPlan":  "26626.50",
                                          "slPlan":  "26689.98",
                                          "tpPlan":  "26343.81",
-                                         "entryReal":  "26626.25",
-                                         "exitReal":  "-",
-                                         "slippage":  "-0,25 pts",
-                                         "pnlUsd":  12.89,
-                                         "pnlR":  0.7,
-                                         "status":  "ABERTA",
+                                         "entryReal":  "26625.98",
+                                         "exitReal":  "26581.30",
+                                         "slippage":  "-0,52 pts",
+                                         "pnlUsd":  12.96,
+                                         "pnlR":  0.71,
+                                         "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -1784,6 +1792,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_PARCIAL",
                                                             "path":  "prints/2026-12-08/103253_NAS100_M1_SAIDA_P1_PARCIAL.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-08/113425_NAS100_M1_SAIDA_P2_BE.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · M15 IDM",
@@ -1952,12 +1964,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "USDJPY",
                                          "tf":  "M5",
                                          "time":  "11:02:25"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-08/113425_NAS100_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "11:34:25"
                                      }
                                  ],
-                      "balance":  2531.97,
-                      "pnlUsd":  46.05,
-                      "pnlPct":  1.85,
-                      "pnlR":  2.89,
+                      "balance":  2532.04,
+                      "pnlUsd":  46.12,
+                      "pnlPct":  1.86,
+                      "pnlR":  2.9,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
                       "blockedNews":  0
