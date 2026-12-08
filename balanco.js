@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-07T23:02:21-03:00",
+    "geradoEm":  "2026-12-07T23:19:28-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1175,6 +1175,34 @@ window.TH_BALANCO = {
                     "spread":  0,
                     "spreadPctStop":  0,
                     "motivo":  null,
+                    "rTeorico":  null
+                },
+                {
+                    "id":  "NZDUSD|M1|2026.12.08 04:01",
+                    "classe":  "recusada",
+                    "data":  "2026-12-07",
+                    "hora":  "23:18",
+                    "horaSaida":  null,
+                    "ativo":  "NZDUSD",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  null,
+                    "modelo":  "PP CHoCH s/ IDM int · Rev NY H",
+                    "modeloFonte":  "robô",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  0.54012,
+                    "stop":  0.54061,
+                    "alvo":  0.53865,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  4E-05,
+                    "spreadPctStop":  8.2,
+                    "motivo":  "custo 16.3% \u003e máx 10.0%",
                     "rTeorico":  null
                 }
             ]
