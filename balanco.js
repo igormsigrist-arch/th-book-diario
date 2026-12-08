@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-07T21:54:47-03:00",
+    "geradoEm":  "2026-12-07T22:14:37-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1102,7 +1102,7 @@ window.TH_BALANCO = {
                     "ativo":  "NZDUSD",
                     "tf":  "M1",
                     "dir":  "Venda",
-                    "status":  null,
+                    "status":  "stop",
                     "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                     "modeloFonte":  "robô",
                     "lote":  null,
@@ -1118,8 +1118,8 @@ window.TH_BALANCO = {
                     "r":  null,
                     "spread":  4E-05,
                     "spreadPctStop":  30.8,
-                    "motivo":  "custo 61.5% \u003e máx 10.0%",
-                    "rTeorico":  null
+                    "motivo":  "custo 133.3% \u003e máx 10.0%",
+                    "rTeorico":  -1
                 },
                 {
                     "id":  "GBPJPY|M1|2026.12.04 18:15",
