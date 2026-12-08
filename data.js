@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-07T20:53:48-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-07T21:39:34-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-07T20:53:48-03:00"
+                 "lastUpdated":  "2026-12-07T21:39:34-03:00"
              },
     "calendarNews":  [
                          {
@@ -997,7 +997,7 @@ window.TH_BOOK_DATA = {
                                     "pnlPct":  1.04,
                                     "pnlR":  1.42,
                                     "stopDiaHit":  false,
-                                    "blockedCost":  1,
+                                    "blockedCost":  2,
                                     "blockedNews":  0,
                                     "trades":  [
                                                    {
@@ -1468,6 +1468,17 @@ window.TH_BOOK_DATA = {
                                                                "modeloFonte":  "robô"
                                                            },
                                                            {
+                                                               "time":  "21:01",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 61.5% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Em andamento",
+                                                               "verdict":  "pending",
+                                                               "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
                                                                "time":  "22:07",
                                                                "symbol":  "GBPJPY",
                                                                "tf":  "M1",
@@ -1537,7 +1548,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-07",
-                      "generatedAt":  "2026-12-07T20:53:48-03:00",
+                      "generatedAt":  "2026-12-07T21:39:34-03:00",
                       "startBalance":  2460.41,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -2010,6 +2021,17 @@ window.TH_BOOK_DATA = {
                                                  "modeloFonte":  "robô"
                                              },
                                              {
+                                                 "time":  "21:01",
+                                                 "symbol":  "NZDUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 61.5% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
                                                  "time":  "22:07",
                                                  "symbol":  "GBPJPY",
                                                  "tf":  "M1",
@@ -2231,7 +2253,7 @@ window.TH_BOOK_DATA = {
                       "pnlPct":  1.04,
                       "pnlR":  1.42,
                       "stopDiaHit":  false,
-                      "blockedCost":  1,
+                      "blockedCost":  2,
                       "blockedNews":  0
                   }
 };
