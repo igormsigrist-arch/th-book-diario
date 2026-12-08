@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T13:01:21-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T16:00:34-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T13:01:21-03:00"
+                 "lastUpdated":  "2026-12-08T16:00:34-03:00"
              },
     "calendarNews":  [
                          {
@@ -1567,7 +1567,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T13:01:21-03:00",
+                      "generatedAt":  "2026-12-08T16:00:34-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1848,6 +1848,55 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -0.24,
                                          "spread":  0.011,
                                          "spreadPctStop":  4.7
+                                     },
+                                     {
+                                         "id":  "2026-12-08-NAS100-M1-155700",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "dir":  "Venda",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "15:57:00",
+                                         "closeTime":  "16:00:01",
+                                         "duration":  "3m 01s",
+                                         "lots":  0.75,
+                                         "pernas":  2,
+                                         "riskUsd":  18.87,
+                                         "entryPlan":  "26646.21",
+                                         "slPlan":  "26671.57",
+                                         "tpPlan":  "26519.42",
+                                         "entryReal":  "26646.46",
+                                         "exitReal":  "26645.59",
+                                         "slippage":  "+0,25 pts",
+                                         "pnlUsd":  0.65,
+                                         "pnlR":  0.03,
+                                         "status":  "BE",
+                                         "beHit":  true,
+                                         "partialHit":  false,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-08/155659_NAS100_M1_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-08/160000_NAS100_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-08/160001_NAS100_M1_SAIDA_P2_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_BE",
+                                                            "path":  "prints/2026-12-08/160001_NAS100_M1_SAIDA_P1_BE.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · SCOB",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.97,
+                                         "spreadPctStop":  6.8
                                      }
                                  ],
                       "filteredSetups":  [
@@ -1993,12 +2042,40 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "USDJPY",
                                          "tf":  "M5",
                                          "time":  "13:00:41"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-08/155659_NAS100_M1_ABERTA_VENDA.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "15:56:59"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-08/160000_NAS100_M1_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "16:00:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-08/160001_NAS100_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "16:00:01"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_BE",
+                                         "path":  "prints/2026-12-08/160001_NAS100_M1_SAIDA_P1_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "16:00:01"
                                      }
                                  ],
-                      "balance":  2547.05,
-                      "pnlUsd":  61.13,
-                      "pnlPct":  2.46,
-                      "pnlR":  3.74,
+                      "balance":  2547.7,
+                      "pnlUsd":  61.78,
+                      "pnlPct":  2.49,
+                      "pnlR":  3.77,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
                       "blockedNews":  0
