@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-08T10:33:38-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-08T11:03:19-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-08T10:33:38-03:00"
+                 "lastUpdated":  "2026-12-08T11:03:19-03:00"
              },
     "calendarNews":  [
                          {
@@ -1559,7 +1559,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-08",
-                      "generatedAt":  "2026-12-08T10:33:38-03:00",
+                      "generatedAt":  "2026-12-08T11:03:19-03:00",
                       "startBalance":  2485.92,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -1676,8 +1676,8 @@ window.TH_BOOK_DATA = {
                                          "entryReal":  "160.579",
                                          "exitReal":  "-",
                                          "slippage":  "-0,001 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
+                                         "pnlUsd":  0.13,
+                                         "pnlR":  0.01,
                                          "status":  "ABERTA",
                                          "beHit":  true,
                                          "partialHit":  false,
@@ -1690,11 +1690,15 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "BE",
                                                             "path":  "prints/2026-12-08/085000_USDJPY_M5_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-08/110225_USDJPY_M5_SAIDA_P2_BE.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · PDL",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.24,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      },
@@ -1941,12 +1945,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "10:32:53"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-08/110225_USDJPY_M5_SAIDA_P2_BE.png",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "time":  "11:02:25"
                                      }
                                  ],
-                      "balance":  2531.84,
-                      "pnlUsd":  45.92,
+                      "balance":  2531.97,
+                      "pnlUsd":  46.05,
                       "pnlPct":  1.85,
-                      "pnlR":  2.88,
+                      "pnlR":  2.89,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
                       "blockedNews":  0
