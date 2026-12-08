@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-07T22:14:37-03:00",
+    "geradoEm":  "2026-12-07T22:49:29-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1147,6 +1147,34 @@ window.TH_BALANCO = {
                     "spread":  0.023,
                     "spreadPctStop":  6.2,
                     "motivo":  "Ordem limite retirada: o setup saiu do desenho",
+                    "rTeorico":  null
+                },
+                {
+                    "id":  "AUDUSD|M1|2026.12.08 03:38",
+                    "classe":  "trade",
+                    "data":  "2026-12-07",
+                    "hora":  "22:39",
+                    "horaSaida":  null,
+                    "ativo":  "AUDUSD",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  "ABERTA",
+                    "modelo":  "Cont c/ IDM · OB-IDM",
+                    "modeloFonte":  "robô",
+                    "lote":  0.33,
+                    "riscoUsd":  18.15,
+                    "entrada":  0.65714,
+                    "stop":  0.65772,
+                    "alvo":  0.65541,
+                    "parcial":  0.65599,
+                    "entradaReal":  0.65717,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  0,
+                    "spreadPctStop":  0,
+                    "motivo":  null,
                     "rTeorico":  null
                 }
             ]
