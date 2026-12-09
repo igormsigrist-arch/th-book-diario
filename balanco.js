@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-09T14:09:30-03:00",
+    "geradoEm":  "2026-12-09T18:15:02-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -786,34 +786,6 @@ window.TH_BALANCO = {
                     "rTeorico":  0.22
                 },
                 {
-                    "id":  "EURJPY|M5|1970.01.01 00:00",
-                    "classe":  "sem ordem",
-                    "data":  "2026-12-07",
-                    "hora":  "10:07",
-                    "horaSaida":  null,
-                    "ativo":  "EURJPY",
-                    "tf":  "M5",
-                    "dir":  "Venda",
-                    "status":  "?",
-                    "modelo":  "—",
-                    "modeloFonte":  "—",
-                    "lote":  null,
-                    "riscoUsd":  null,
-                    "entrada":  0,
-                    "stop":  0,
-                    "alvo":  0,
-                    "parcial":  0,
-                    "entradaReal":  null,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
-                    "spread":  null,
-                    "spreadPctStop":  null,
-                    "motivo":  "Sem ordem nem recusa",
-                    "rTeorico":  0
-                },
-                {
                     "id":  "DAX40|M1|2026.12.07 15:09",
                     "classe":  "recusada",
                     "data":  "2026-12-07",
@@ -1596,6 +1568,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  15.6,
                     "motivo":  "custo 13.7% \u003e máx 10.0%",
                     "rTeorico":  2.77
+                },
+                {
+                    "id":  "EURJPY|M5|1970.01.01 00:00",
+                    "classe":  "sem ordem",
+                    "data":  "2026-12-09",
+                    "hora":  "15:56",
+                    "horaSaida":  null,
+                    "ativo":  "EURJPY",
+                    "tf":  "M5",
+                    "dir":  "Venda",
+                    "status":  "?",
+                    "modelo":  "—",
+                    "modeloFonte":  "—",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  0,
+                    "stop":  0,
+                    "alvo":  0,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  null,
+                    "spreadPctStop":  null,
+                    "motivo":  "Sem ordem nem recusa",
+                    "rTeorico":  0
                 }
             ]
 };
