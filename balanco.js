@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-09T10:08:36-03:00",
+    "geradoEm":  "2026-12-09T14:09:30-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1567,7 +1567,35 @@ window.TH_BALANCO = {
                     "spread":  1.63,
                     "spreadPctStop":  9.2,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  0.77
+                },
+                {
+                    "id":  "DAX40|M1|2026.12.09 15:55",
+                    "classe":  "recusada",
+                    "data":  "2026-12-09",
+                    "hora":  "10:56",
+                    "horaSaida":  null,
+                    "ativo":  "DAX40",
+                    "tf":  "M1",
+                    "dir":  "Compra",
+                    "status":  "alvo",
+                    "modelo":  "Cont c/ IDM · i-OB-EXT",
+                    "modeloFonte":  "robô",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  25915.18,
+                    "stop":  25904.75,
+                    "alvo":  25998.69,
+                    "parcial":  25925.61,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  1.63,
+                    "spreadPctStop":  15.6,
+                    "motivo":  "custo 13.7% \u003e máx 10.0%",
+                    "rTeorico":  2.77
                 }
             ]
 };

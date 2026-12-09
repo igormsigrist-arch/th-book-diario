@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-09T10:08:36-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-09T14:09:30-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5.0,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-09T10:08:36-03:00"
+                 "lastUpdated":  "2026-12-09T14:09:30-03:00"
              },
     "calendarNews":  [
                          {
@@ -2261,7 +2261,7 @@ window.TH_BOOK_DATA = {
                   },
     "liveToday":  {
                       "date":  "2026-12-09",
-                      "generatedAt":  "2026-12-09T10:08:36-03:00",
+                      "generatedAt":  "2026-12-09T14:09:30-03:00",
                       "startBalance":  2568.6,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -2326,6 +2326,17 @@ window.TH_BOOK_DATA = {
                                                  "verdict":  "pending",
                                                  "modelo":  "PP CHoCH s/ IDM int · PP Extremo HTF",
                                                  "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "10:56",
+                                                 "symbol":  "DAX40",
+                                                 "tf":  "M1",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 13.7% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Alvo (+2,77R)",
+                                                 "verdict":  "missed",
+                                                 "modelo":  "Cont c/ IDM · i-OB-EXT",
+                                                 "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
@@ -2363,7 +2374,7 @@ window.TH_BOOK_DATA = {
                       "pnlPct":  0.04,
                       "pnlR":  0.05,
                       "stopDiaHit":  false,
-                      "blockedCost":  1,
+                      "blockedCost":  2,
                       "blockedNews":  0
                   }
 };
