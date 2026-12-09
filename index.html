@@ -708,14 +708,14 @@
                  "accountName":  "The5ers High Stakes 2-Step",
                  "initialBalance":  2500,
                  "phase":  1,
-                 "targetF1Pct":  8.0,
-                 "targetF2Pct":  5.0,
-                 "maxDdPct":  10.0,
+                 "targetF1Pct":  8,
+                 "targetF2Pct":  5,
+                 "maxDdPct":  10,
                  "dailyStopPct":  1.5,
-                 "mesaDailyDdPct":  5.0,
+                 "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-09T18:15:02-03:00"
+                 "lastUpdated":  "2026-12-09T19:16:45-03:00"
              },
     "calendarNews":  [
                          {
@@ -951,7 +951,7 @@
                                     "pnlPct":  -0.76,
                                     "pnlR":  -2.11,
                                     "stopDiaHit":  false,
-                                    "stopDiaLimitPct":  2.0,
+                                    "stopDiaLimitPct":  2,
                                     "blockedCost":  2,
                                     "blockedNews":  0,
                                     "noteStopLimit":  "Stop diário de -1,0% aplicado no perfil TH_Hibrido após o fechamento do pregão de 02/12.",
@@ -988,7 +988,7 @@
                                                        "exitReal":  "27.325,39",
                                                        "slippage":  "+1,27 pts",
                                                        "pnlUsd":  -12.16,
-                                                       "pnlR":  -1.00,
+                                                       "pnlR":  -1,
                                                        "status":  "STOP",
                                                        "beHit":  false,
                                                        "partialHit":  false,
@@ -1072,7 +1072,7 @@
                                 },
                  "2026-12-03":  {
                                     "date":  "2026-12-03",
-                                    "stopDiaLimitPct":  1.0,
+                                    "stopDiaLimitPct":  1,
                                     "noteStopLimit":  "Dia montado em 03/12 por volta das 21h BRT a partir dos CSVs do TH_Ordens, do diário do MT5 e dos prints. Horários em BRT.",
                                     "macroSummary":  [
                                                          "Valores aproximados, de busca na web: S\u0026P 500 perto de 7.406 (+0,3%) depois de mínima perto de 7.306; Dow 51.156,87 (-0,20%); Nasdaq Composite 24.773,02 (+0,34%).",
@@ -1399,7 +1399,7 @@
                                 },
                  "2026-12-04":  {
                                     "date":  "2026-12-04",
-                                    "stopDiaLimitPct":  1.0,
+                                    "stopDiaLimitPct":  1,
                                     "noteStopLimit":  "Fechamento completo de 04/12 (BRT). Todas as 4 operações ocorreram em SP500 M1 entre 12:26 e 13:09 BRT (gráfico alternado temporariamente de M5 para M1 às 12:13 e devolvido a M5 às 13:00).",
                                     "macroSummary":  [
                                                          "NFP (10:30 BRT) surpreendeu com contração de -6K vagas (vs +90K/+92K esperado; out. revisado de 165K para 144K) e desemprego em 4,0% (vs 4,1%).",
@@ -2925,9 +2925,13 @@
                  "2026-12-09":  {
                                     "date":  "2026-12-09",
                                     "stopDiaLimitPct":  1.5,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "noteStopLimit":  "Stop diário de -1,5% não foi atingido. Resultado do dia na conta: -US$ 3,74 (saldo US$ 2.564,86): robô +US$ 1,00 em 1 operação (0 a 0) e -US$ 4,74 em 2 operações manuais de XAUUSD, que entram só no saldo.",
                                     "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                         "Fed: alta de 25 bps para 4,00%–4,25%, por 12 a 0; mediana dos dots indica mais duas altas em 2027.",
+                                                         "Banco do Canadá: alta de 25 bps para 2,75%.",
+                                                         "EUA: S\u0026P 500 7.258,07 (+0,01%), Dow 50.735,17 (-0,01%), Nasdaq Composite 24.063,38 (+0,16%), depois de cair perto de 0,9% na decisão.",
+                                                         "Europa: DAX ~25.975 (+0,84%) e FTSE 100 ~10.978 (+0,24%), valores preliminares de uma busca.",
+                                                         "FX depois do Fed (em horários diferentes): EURUSD ~1,085 a 1,087; USDJPY até ~161,5, maior desde julho. Ouro: fontes não batem (~3.859 a 3.865)."
                                                      ],
                                     "newsEvents":  [
                                                        "06:10 BRT · EUR (Medium): ECB President Lagarde Speaks",
@@ -2940,25 +2944,28 @@
                                                        "16:30 BRT · USD (High): FOMC Press Conference"
                                                    ],
                                     "positives":  [
-
+                                                      "O filtro de custo barrou o NZDUSD de madrugada, com spread entre 20% e 23% do stop.",
+                                                      "O 0 a 0 tirou o risco da compra do DAX40 em 5 minutos; o dia do robô terminou sem stop.",
+                                                      "Nenhuma queda de conexão registrada no diário do terminal."
                                                   ],
                                     "negatives":  [
-
+                                                      "O 0 a 0 real (25889,35) saiu antes do desenho: o robô fechou com +0,05R e o desenho com +0,77R.",
+                                                      "O setup do DAX40 das 10:56 foi barrado por custo (13,7%) e o desenho dele chegou ao alvo (+2,77R, teórico).",
+                                                      "As duas manuais de XAUUSD somaram -US$ 4,74 e deixaram o dia negativo.",
+                                                      "O terminal real foi reiniciado muitas vezes por testes (a partir de 15:56, 17:35 e 19:05)."
                                                   ],
                                     "nextSteps":  [
-
+                                                      "Conferir que o MT5 voltou com os 18 gráficos (linhas \"candles\" no log) depois dos testes desta noite.",
+                                                      "Antes das 10:30 de quinta, conferir se o filtro de notícias carregou o CPI.",
+                                                      "Continuar anotando os casos em que o 0 a 0 real sai antes do desenho, e os bloqueios por custo, antes de pensar em qualquer ajuste."
                                                   ],
                                     "outlookNextDay":  {
                                                            "targetDate":  "2026-12-10",
                                                            "holidayAlert":  "Sem feriado no calendário de 10/12.",
                                                            "summary":  [
-                                                                           "05:30 BRT · CHF (High): SNB Policy Rate (prev. 0.00% · ant. 0.00%)",
-                                                                           "05:30 BRT · CHF (High): SNB Monetary Policy Assessment",
-                                                                           "06:00 BRT · CHF (High): SNB Press Conference",
-                                                                           "10:30 BRT · USD (High): CPI m/m (prev. -0.1% · ant. 0.4%)",
-                                                                           "10:30 BRT · USD (High): CPI y/y (prev. 3.7% · ant. 3.7%)",
-                                                                           "10:30 BRT · USD (High): Core CPI m/m (prev. 0.2% · ant. 0.3%)",
-                                                                           "10:30 BRT · USD (High): Core CPI y/y (prev. 2.9% · ant. 2.6%)"
+                                                                           "Dólar levemente altista depois do Fed, a confirmar no CPI de quinta de manhã.",
+                                                                           "SNB cedo mexe com o franco; o resto tende a esperar o CPI.",
+                                                                           "USDJPY perto das máximas desde julho: risco de intervenção."
                                                                        ]
                                                        },
                                     "preMarket":  {
@@ -2982,6 +2989,8 @@
 
                                                                     ]
                                                   },
+                                    "expectationCheck":  "Pouco movimento no dólar até o FOMC, como previsto (DXY perto de 104,75). Depois das 16:00 o dólar subiu com o sinal de mais altas em 2027 e perdeu força na coletiva. BoC (2,75%) e RBNZ (3,00%) subiram como esperado.",
+                                    "dxySummary":  "DXY perto de 104,75 antes do FOMC; fechamento não encontrado. Treasury de 10 anos ~4,94% no fechamento.",
                                     "balance":  2564.86,
                                     "pnlUsd":  1,
                                     "pnlPct":  0.04,
@@ -2996,26 +3005,13 @@
                                                        "symbol":  "DAX40",
                                                        "tf":  "M1",
                                                        "dir":  "Compra",
-                                                       "type":  "Auto",
+                                                       "type":  "Cont c/ IDM · i-OB-EXT",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "10:01:00",
-                                                       "closeTime":  "10:08:01",
-                                                       "duration":  "7m 01s",
-                                                       "lots":  0.99,
-                                                       "pernas":  2,
-                                                       "riskUsd":  19.17,
                                                        "entryPlan":  "25886.59",
                                                        "slPlan":  "25869.93",
                                                        "tpPlan":  "25998.69",
-                                                       "entryReal":  "25887.72",
-                                                       "exitReal":  "25888.65",
-                                                       "slippage":  "+1,13 pts",
-                                                       "pnlUsd":  1,
-                                                       "pnlR":  0.05,
-                                                       "status":  "BE",
-                                                       "beHit":  true,
-                                                       "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Compra a mercado às 10:01 a 25887,72 (desenho 25886,59), stop 25869,93, parcial 25903,25 e alvo 25998,69, risco de US$ 19,17 em duas partes (0,74 + 0,25). Contexto no print: depois da queda da manhã, o preço reagiu na zona M15 SCOB, fez CHoCH e BOS de alta e recuou até a região do OB-IDM; o painel mostrava M15 em alta e diário em baixa. Às 10:06 o stop das duas partes foi para o 0 a 0 (25889,35) e às 10:08 o preço voltou e fechou ambas a 25888,65: +US$ 0,75 na P1 e +US$ 0,25 na P2, total +US$ 1,00 (+0,05R). O desenho, com o 0 a 0 em 25886,09, continuou, alcançou a parcial e encerrou às 10:14 com +0,77R.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -3036,9 +3032,22 @@
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · i-OB-EXT",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  1.63,
-                                                       "spreadPctStop":  9.2
+                                                       "spreadPctStop":  9.2,
+                                                       "lots":  0.99,
+                                                       "pernas":  2,
+                                                       "riskUsd":  19.17,
+                                                       "entryReal":  "25887.72",
+                                                       "exitReal":  "25888.65",
+                                                       "slippage":  "+1,13 pts",
+                                                       "pnlUsd":  1,
+                                                       "pnlR":  0.05,
+                                                       "status":  "BE",
+                                                       "closeTime":  "10:08:01",
+                                                       "duration":  "7m 01s",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    }
                                                ],
                                     "manualTrades":  [
@@ -3053,7 +3062,7 @@
                                                              "entryPlan":  "3786.72",
                                                              "slPlan":  "",
                                                              "tpPlan":  "",
-                                                             "analysis":  "OperaÃ§Ã£o manual (fora do robÃ´), lida no diÃ¡rio do terminal: compra de 0,01 a 3786,72, fechada a 3787,36. Resultado calculado pelos preÃ§os: +US$ 0,64 brutos, -US$ 0,08 de comissÃ£o (a mesma de 07/12) = +US$ 0,56. SÃ³ entra no saldo.",
+                                                             "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3786,72, fechada a 3787,36. Resultado calculado pelos preços: +US$ 0,64 brutos, -US$ 0,08 de comissão (a mesma de 07/12) = +US$ 0,56. Só entra no saldo.",
                                                              "prints":  [
 
                                                                         ],
@@ -3087,7 +3096,7 @@
                                                              "entryPlan":  "3787.92",
                                                              "slPlan":  "",
                                                              "tpPlan":  "",
-                                                             "analysis":  "OperaÃ§Ã£o manual (fora do robÃ´), lida no diÃ¡rio do terminal: compra de 0,01 a 3787,92, fechada a 3782,70. Resultado calculado pelos preÃ§os: -US$ 5,22 brutos, -US$ 0,08 de comissÃ£o = -US$ 5,30. SÃ³ entra no saldo.",
+                                                             "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3787,92, fechada a 3782,70. Resultado calculado pelos preços: -US$ 5,22 brutos, -US$ 0,08 de comissão = -US$ 5,30. Só entra no saldo.",
                                                              "prints":  [
 
                                                                         ],
@@ -3206,6 +3215,29 @@
                                                               "NZD: o RBNZ subiu o juro para 3,00% (como esperado) e elevou a trajetória. NZDUSD foi a ~0,5445, mas o mercado já tinha precificado a alta: pouco espaço para continuar.",
                                                               "Ouro: sustentado por dólar contido e yields em queda antes do Fed; dots duros viram o risco contra ele.",
                                                               "Índices e DAX40: sem gatilho próprio hoje; o fluxo depende da reação ao Fed. Perto das 16:00 vale deixar o filtro de notícias do robô trabalhar."
+                                                          ],
+                                         "keyEvents":  [
+
+                                                       ]
+                                     },
+                      "2026-12-10":  {
+                                         "date":  "2026-12-10",
+                                         "updatedAt":  "Pré-Pregão · 09/12 19:30 BRT",
+                                         "holidayAlert":  "Sem feriado no calendário de 10/12.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Levemente altista, a confirmar no CPI",
+                                                             "summary":  [
+                                                                             "O Fed subiu para 4,00%–4,25% e sinalizou mais duas altas em 2027, o que favorece o dólar. Mas o rali perdeu força na coletiva do Warsh e o juro de 10 anos caiu para ~4,94%, então o mercado ainda não comprou a ideia.",
+                                                                             "Quem decide é o CPI das 10:30: núcleo anual em 3,0% ou mais (esperado 2,9%) reforça o dólar; 2,8% ou menos tende a desfazer o efeito do Fed."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "EURUSD, AUDUSD e NZDUSD: o EURUSD caiu na decisão e voltou quase ao ponto de partida (~1,087). Sem direção clara até o CPI; depois dele, seguem o dólar.",
+                                                              "USDCHF: o franco está fraco e o SNB deve manter o juro em zero. Atenção a mudança na projeção de inflação ou fala de intervenção, que pode dar um tranco de manhã cedo.",
+                                                              "USDJPY, EURJPY e JPN225: o USDJPY chegou ao maior nível desde julho (~161,5). O viés segue de alta, mas com risco de intervenção do Japão: movimento brusco de queda é possível.",
+                                                              "US30, SP500 e NAS100: caíram perto de 0,9% com o Fed e fecharam quase no zero a zero. Sem viés definido até o CPI; chips foram o ponto forte.",
+                                                              "DAX40 e UK100: fecharam em alta antes da parte principal da reação ao Fed (FTSE em recorde), e podem abrir ajustando. Depois das 10:30 passam a depender do CPI.",
+                                                              "Cuidado: a manhã tende a ser de espera. O sinal que vale vem depois do CPI, com o filtro de notícias do robô ativo."
                                                           ],
                                          "keyEvents":  [
 
@@ -3467,7 +3499,7 @@
                                           "entryPlan":  "3786.72",
                                           "slPlan":  "",
                                           "tpPlan":  "",
-                                          "analysis":  "OperaÃ§Ã£o manual (fora do robÃ´), lida no diÃ¡rio do terminal: compra de 0,01 a 3786,72, fechada a 3787,36. Resultado calculado pelos preÃ§os: +US$ 0,64 brutos, -US$ 0,08 de comissÃ£o (a mesma de 07/12) = +US$ 0,56. SÃ³ entra no saldo.",
+                                          "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3786,72, fechada a 3787,36. Resultado calculado pelos preços: +US$ 0,64 brutos, -US$ 0,08 de comissão (a mesma de 07/12) = +US$ 0,56. Só entra no saldo.",
                                           "prints":  [
 
                                                      ],
@@ -3501,7 +3533,7 @@
                                           "entryPlan":  "3787.92",
                                           "slPlan":  "",
                                           "tpPlan":  "",
-                                          "analysis":  "OperaÃ§Ã£o manual (fora do robÃ´), lida no diÃ¡rio do terminal: compra de 0,01 a 3787,92, fechada a 3782,70. Resultado calculado pelos preÃ§os: -US$ 5,22 brutos, -US$ 0,08 de comissÃ£o = -US$ 5,30. SÃ³ entra no saldo.",
+                                          "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3787,92, fechada a 3782,70. Resultado calculado pelos preços: -US$ 5,22 brutos, -US$ 0,08 de comissão = -US$ 5,30. Só entra no saldo.",
                                           "prints":  [
 
                                                      ],
@@ -3528,7 +3560,7 @@
                },
     "liveToday":  {
                       "date":  "2026-12-09",
-                      "generatedAt":  "2026-12-09T18:15:02-03:00",
+                      "generatedAt":  "2026-12-09T19:16:45-03:00",
                       "startBalance":  2568.6,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -3594,7 +3626,7 @@
                                                "entryPlan":  "3786.72",
                                                "slPlan":  "",
                                                "tpPlan":  "",
-                                               "analysis":  "OperaÃ§Ã£o manual (fora do robÃ´), lida no diÃ¡rio do terminal: compra de 0,01 a 3786,72, fechada a 3787,36. Resultado calculado pelos preÃ§os: +US$ 0,64 brutos, -US$ 0,08 de comissÃ£o (a mesma de 07/12) = +US$ 0,56. SÃ³ entra no saldo.",
+                                               "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3786,72, fechada a 3787,36. Resultado calculado pelos preços: +US$ 0,64 brutos, -US$ 0,08 de comissão (a mesma de 07/12) = +US$ 0,56. Só entra no saldo.",
                                                "prints":  [
 
                                                           ],
@@ -3628,7 +3660,7 @@
                                                "entryPlan":  "3787.92",
                                                "slPlan":  "",
                                                "tpPlan":  "",
-                                               "analysis":  "OperaÃ§Ã£o manual (fora do robÃ´), lida no diÃ¡rio do terminal: compra de 0,01 a 3787,92, fechada a 3782,70. Resultado calculado pelos preÃ§os: -US$ 5,22 brutos, -US$ 0,08 de comissÃ£o = -US$ 5,30. SÃ³ entra no saldo.",
+                                               "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3787,92, fechada a 3782,70. Resultado calculado pelos preços: -US$ 5,22 brutos, -US$ 0,08 de comissão = -US$ 5,30. Só entra no saldo.",
                                                "prints":  [
 
                                                           ],
@@ -3743,7 +3775,7 @@
     { id: 14, symbol: 'NAS100', tf: 'M1', start: '14:00', end: FIM_IDX, session: 'NY tarde',      pp: false, parcial: '75% (1R)',  alvo: '5R',  risco: '0,75%' },
     { id: 15, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',      pp: false, parcial: '75% (1R)',  alvo: 'HTF', risco: '0,75%' },
     { id: 16, symbol: 'NZDUSD', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
-    { id: 17, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
+    { id: 17, symbol: 'EURJPY', tf: 'M5', start: '02:00', end: '14:00', session: 'Lon + NY manhã',pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,75% / 0,35%' },
     { id: 18, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',      pp: true,  parcial: '75%',       alvo: '5R',  risco: '0,75% / 0,35%' }
   ];
 
