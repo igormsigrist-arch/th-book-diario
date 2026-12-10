@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-10T11:34:32-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-10T15:04:11-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-10T11:34:32-03:00"
+                 "lastUpdated":  "2026-12-10T15:04:11-03:00"
              },
     "calendarNews":  [
                          {
@@ -1201,13 +1201,13 @@ window.TH_BOOK_DATA = {
                                                        "pernas":  2,
                                                        "riskUsd":  18.28,
                                                        "entryReal":  "25807.62",
-                                                       "exitReal":  "-",
+                                                       "exitReal":  "25807.60",
                                                        "slippage":  "+2,63 pts",
                                                        "pnlUsd":  -0.01,
                                                        "pnlR":  0,
                                                        "status":  "BE",
-                                                       "closeTime":  "10:43:00",
-                                                       "duration":  "8m 00s",
+                                                       "closeTime":  "10:44:07",
+                                                       "duration":  "9m 07s",
                                                        "beHit":  true,
                                                        "partialHit":  false,
                                                        "comUsd":  0
@@ -2852,11 +2852,47 @@ window.TH_BOOK_DATA = {
                                           "partialHit":  false,
                                           "comUsd":  -0.08
                                       }
+                                  ],
+                   "2026-12-10":  [
+                                      {
+                                          "id":  "2026-12-10-MANUAL-CPI",
+                                          "symbol":  "não identificado",
+                                          "tf":  "-",
+                                          "dir":  "-",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "~10:30",
+                                          "entryPlan":  "-",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Entrada manual por engano, fora do robô. Nas palavras do usuário: \"esqueci da noticia e entrei manualmente e tomei stop de 14 dolares sem quere\" (CPI dos EUA, 10:30). Valor de US$ 13,95 calculado pela diferença do total do dia no TH_Ordens; ativo, lote e preços não aparecem no log do terminal.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  "-",
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "-",
+                                          "exitReal":  "-",
+                                          "slippage":  "",
+                                          "pnlUsd":  -13.95,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "antes de 10:36",
+                                          "duration":  "-",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  0
+                                      }
                                   ]
                },
     "liveToday":  {
                       "date":  "2026-12-10",
-                      "generatedAt":  "2026-12-10T11:34:32-03:00",
+                      "generatedAt":  "2026-12-10T15:04:11-03:00",
                       "startBalance":  2564.86,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -2900,43 +2936,6 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -0.8,
                                          "spread":  0,
                                          "spreadPctStop":  0
-                                     },
-                                     {
-                                         "id":  "2026-12-10-EURJPY-M5-070500",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "dir":  "Compra",
-                                         "type":  "Auto",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "07:05:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
-                                         "lots":  0.28,
-                                         "pernas":  2,
-                                         "riskUsd":  18.68,
-                                         "entryPlan":  "174.820",
-                                         "slPlan":  "174.719",
-                                         "tpPlan":  "175.123",
-                                         "entryReal":  "174.820",
-                                         "exitReal":  "-",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-10/091001_EURJPY_M5_ABERTA_COMPRA.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "CHoCH c/ IDM · NY L",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  null,
-                                         "spread":  0.011,
-                                         "spreadPctStop":  10.9
                                      },
                                      {
                                          "id":  "2026-12-10-US30-M5-081500",
@@ -2987,8 +2986,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Auto",
                                          "tzLabel":  "BRT",
                                          "openTime":  "09:10:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "09:52:15",
+                                         "duration":  "42m 15s",
                                          "lots":  0.33,
                                          "pernas":  2,
                                          "riskUsd":  19.14,
@@ -2996,14 +2995,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "175.025",
                                          "tpPlan":  "175.330",
                                          "entryReal":  "175.112",
-                                         "exitReal":  "-",
+                                         "exitReal":  "175.025",
                                          "slippage":  "+0,011 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -19.14,
+                                         "pnlR":  -1,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -3012,7 +3011,7 @@ window.TH_BOOK_DATA = {
                                                     ],
                                          "modelo":  "Cont c/ IDM · NY L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -1.32,
                                          "spread":  0.011,
                                          "spreadPctStop":  12.6
                                      },
@@ -3059,7 +3058,40 @@ window.TH_BOOK_DATA = {
                                      }
                                  ],
                       "manualTrades":  [
+                                           {
+                                               "id":  "2026-12-10-MANUAL-CPI",
+                                               "symbol":  "não identificado",
+                                               "tf":  "-",
+                                               "dir":  "-",
+                                               "type":  "Manual",
+                                               "tzLabel":  "BRT",
+                                               "openTime":  "~10:30",
+                                               "entryPlan":  "-",
+                                               "slPlan":  "",
+                                               "tpPlan":  "",
+                                               "analysis":  "Entrada manual por engano, fora do robô. Nas palavras do usuário: \"esqueci da noticia e entrei manualmente e tomei stop de 14 dolares sem quere\" (CPI dos EUA, 10:30). Valor de US$ 13,95 calculado pela diferença do total do dia no TH_Ordens; ativo, lote e preços não aparecem no log do terminal.",
+                                               "prints":  [
 
+                                                          ],
+                                               "modelo":  "Manual",
+                                               "modeloFonte":  "manual",
+                                               "spread":  0,
+                                               "spreadPctStop":  0,
+                                               "lots":  "-",
+                                               "pernas":  1,
+                                               "riskUsd":  0,
+                                               "entryReal":  "-",
+                                               "exitReal":  "-",
+                                               "slippage":  "",
+                                               "pnlUsd":  -13.95,
+                                               "pnlR":  0,
+                                               "status":  "MANUAL",
+                                               "closeTime":  "antes de 10:36",
+                                               "duration":  "-",
+                                               "beHit":  false,
+                                               "partialHit":  false,
+                                               "comUsd":  0
+                                           }
                                        ],
                       "filteredSetups":  [
                                              {
@@ -3082,6 +3114,17 @@ window.TH_BOOK_DATA = {
                                                  "theoreticalOutcome":  "Em andamento",
                                                  "verdict":  "pending",
                                                  "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "07:20",
+                                                 "symbol":  "EURJPY",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho|perna=P2",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · NY L",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
@@ -3157,12 +3200,12 @@ window.TH_BOOK_DATA = {
                                          "time":  "11:33:45"
                                      }
                                  ],
-                      "balance":  2537.93,
-                      "pnlUsd":  -26.93,
-                      "pnlPct":  -1.05,
-                      "pnlR":  -1.92,
-                      "manualUsd":  0,
-                      "stopDiaHit":  false,
+                      "balance":  2504.84,
+                      "pnlUsd":  -46.07,
+                      "pnlPct":  -1.8,
+                      "pnlR":  -2.92,
+                      "manualUsd":  -13.95,
+                      "stopDiaHit":  true,
                       "blockedCost":  1,
                       "blockedNews":  0
                   }
