@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-10T09:25:20-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-10T11:29:28-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-10T09:25:20-03:00"
+                 "lastUpdated":  "2026-12-10T11:29:28-03:00"
              },
     "calendarNews":  [
                          {
@@ -2856,7 +2856,7 @@ window.TH_BOOK_DATA = {
                },
     "liveToday":  {
                       "date":  "2026-12-10",
-                      "generatedAt":  "2026-12-10T09:25:20-03:00",
+                      "generatedAt":  "2026-12-10T11:29:28-03:00",
                       "startBalance":  2564.86,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -3015,6 +3015,40 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  null,
                                          "spread":  0.011,
                                          "spreadPctStop":  12.6
+                                     },
+                                     {
+                                         "id":  "2026-12-10-EURUSD-M1-112800",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M1",
+                                         "dir":  "Compra",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "11:28:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.33,
+                                         "pernas":  2,
+                                         "riskUsd":  18.81,
+                                         "entryPlan":  "1.08248",
+                                         "slPlan":  "1.08195",
+                                         "tpPlan":  "1.08514",
+                                         "entryReal":  "1.08248",
+                                         "exitReal":  "-",
+                                         "slippage":  "0 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+
+                                                    ],
+                                         "modelo":  "CHoCH c/ IDM int · OB-EXT",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
