@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-10T11:29:28-03:00",
+    "geradoEm":  "2026-12-10T11:34:32-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1795,14 +1795,14 @@ window.TH_BALANCO = {
                 },
                 {
                     "id":  "EURUSD|M1|2026.12.10 16:08",
-                    "classe":  "pendente",
+                    "classe":  "trade",
                     "data":  "2026-12-10",
                     "hora":  "11:28",
-                    "horaSaida":  null,
+                    "horaSaida":  "11:33",
                     "ativo":  "EURUSD",
                     "tf":  "M1",
                     "dir":  "Compra",
-                    "status":  "ABERTA",
+                    "status":  "STOP",
                     "modelo":  "CHoCH c/ IDM int · OB-EXT",
                     "modeloFonte":  "robô",
                     "lote":  0.33,
@@ -1812,14 +1812,14 @@ window.TH_BALANCO = {
                     "alvo":  1.08514,
                     "parcial":  1.08355,
                     "entradaReal":  1.08248,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
+                    "saidaReal":  1.08196,
+                    "comUsd":  -1.32,
+                    "liquidoUsd":  -18.48,
+                    "r":  -0.98,
                     "spread":  0,
                     "spreadPctStop":  0,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -1
                 }
             ]
 };
