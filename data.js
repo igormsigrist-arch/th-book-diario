@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-10T19:38:27-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-10T19:42:15-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-10T19:38:27-03:00"
+                 "lastUpdated":  "2026-12-10T19:42:15-03:00"
              },
     "calendarNews":  [
                          {
@@ -2445,8 +2445,8 @@ window.TH_BOOK_DATA = {
                                     "date":  "2026-12-10",
                                     "stopDiaLimitPct":  1.6,
                                     "noteStopLimit":  "Pregão encerrado mais cedo pelo stop diário: registrado às 15:02 BRT, com a conta em -US$ 60,02 (-2,34%) no dia e limite de 1,60%. Robô -US$ 46,07 e manual -US$ 13,95. Sem posição nem ordem aberta.",
-                                    "expectationCheck":  "Ásia: calma, dólar perto de 104,60 antes do CPI, como a espera prevista. Londres: o SNB manteve o juro em zero e o franco caiu, como o alerta sobre o franco; o resto ficou de lado esperando o CPI. NY: o núcleo do CPI veio no esperado (2,9%), fora dos dois cenários do pré (3,0% ou mais / 2,8% ou menos); mesmo assim o dólar subiu, o EURUSD caiu e os índices venderam. Leitura parcial: NY ainda estava aberta no fechamento antecipado.",
-                                    "dxySummary":  "DXY perto de 104,60 antes do CPI e em torno de 105,3 depois, testando a máxima de 21 meses (as fontes divergem no nível exato: não confirmado). Fechamento do dia ainda não disponível. Yield de 10 anos: não encontrado.",
+                                    "expectationCheck":  "Ásia: calma, dólar perto de 104,60 antes do CPI, como a espera prevista. Londres: o SNB manteve o juro em zero e o franco caiu, como o alerta sobre o franco; o resto ficou de lado esperando o CPI. NY: o núcleo do CPI veio no esperado (2,9%), fora dos dois cenários do pré (3,0% ou mais / 2,8% ou menos); mesmo assim o dólar subiu, o EURUSD caiu e os índices fecharam perto de -3%.",
+                                    "dxySummary":  "DXY perto de 104,60 antes do CPI; depois, entre 105,38 (+0,7%) e 105,68 (+0,98%) conforme a fonte (fechamento não confirmado). Yield de 10 anos entre 4,91% e 4,95% (não confirmado).",
                                     "preMarket":  {
                                                       "date":  "2026-12-10",
                                                       "updatedAt":  "Pré-Pregão · 09/12 19:20 BRT",
@@ -2474,7 +2474,7 @@ window.TH_BOOK_DATA = {
                                                          "CPI dos EUA (novembro): -0,1% no mês e 3,7% em 12 meses; núcleo 0,2% no mês e 2,9% em 12 meses, em linha com o calendário. O dólar subiu depois do dado.",
                                                          "SNB manteve o juro em 0% e o franco caiu depois da decisão.",
                                                          "Europa fechou em queda: DAX -1,45% (25.598,44) e FTSE 100 -0,92% (10.877,32).",
-                                                         "Bolsas dos EUA em queda forte durante a tarde (CPI, Fed e ações ligadas a IA). Pregão ainda aberto no fechamento deste diário e fontes com valores diferentes: variação não confirmada."
+                                                         "Bolsas dos EUA fecharam em queda forte: Dow -3,13% (49.148,59), S\u0026P 500 -2,91% (7.046,57) e Nasdaq -3,03% (23.334,34), com venda de tecnologia."
                                                      ],
                                     "newsEvents":  [
                                                        "05:30 BRT · CHF (High): SNB manteve o juro em 0,00% (prev. 0,00%)",
@@ -2500,6 +2500,11 @@ window.TH_BOOK_DATA = {
                                                       "Evitar rodar testes no terminal real com posição aberta.",
                                                       "Em dia de notícia vermelha, não entrar à mão na janela da notícia."
                                                   ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-11",
+                                                           "holidayAlert":  "Sem feriado encontrado para 11/12.",
+                                                           "summary":  "Dólar altista, com risco de correção na sexta. Índices com viés de baixa e volatilidade alta; risco de intervenção no iene. PIB do Reino Unido às 04:00 e Waller às 16:00; orçamento dos EUA vence no fim do dia."
+                                                       },
                                     "balance":  2504.84,
                                     "pnlUsd":  -46.07,
                                     "pnlPct":  -1.8,
@@ -2839,6 +2844,29 @@ window.TH_BOOK_DATA = {
                                                               "US30, SP500 e NAS100: caíram perto de 0,9% com o Fed e fecharam quase no zero a zero. Sem viés definido até o CPI; chips foram o ponto forte.",
                                                               "DAX40 e UK100: fecharam em alta antes da parte principal da reação ao Fed (FTSE em recorde), e podem abrir ajustando. Depois das 10:30 passam a depender do CPI.",
                                                               "Cuidado: a manhã tende a ser de espera. O sinal que vale vem depois do CPI, com o filtro de notícias do robô ativo."
+                                                          ],
+                                         "keyEvents":  [
+
+                                                       ]
+                                     },
+                      "2026-12-11":  {
+                                         "date":  "2026-12-11",
+                                         "updatedAt":  "Pré-Pregão · 10/12 à noite",
+                                         "holidayAlert":  "Sem feriado encontrado para 11/12.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Altista, com risco de correção",
+                                                             "summary":  [
+                                                                             "O Fed subiu o juro e sinalizou mais duas altas, o CPI em linha não desfez isso e a venda de ações de tecnologia aumentou a procura por dólar. Depois de uma alta forte (perto de 105,4–105,7, nível não confirmado) e com agenda fraca, uma realização na sexta não surpreenderia."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "EURUSD, AUDUSD e NZDUSD: pressão de baixa. O EURUSD está perto do menor nível desde abril de 2025; AUD e NZD sofrem mais quando o mercado foge de risco.",
+                                                              "USDCHF: viés de alta, com franco fraco depois do SNB e dólar forte.",
+                                                              "USDJPY e EURJPY: USDJPY perto de 161,5, com alta travada pelo risco de intervenção do Japão e pela reunião do BoJ em 17–18/12, com alta de juro esperada. Queda brusca é possível. No EURJPY o euro fraco pesa contra a compra.",
+                                                              "US30, SP500 e NAS100: viés de baixa depois de quedas perto de 3% e VIX acima de 26. Volatilidade alta, com chance de repique forte.",
+                                                              "JPN225, DAX40 e UK100: podem abrir sentindo a queda de Nova York. O UK100 ainda tem o PIB do Reino Unido de madrugada.",
+                                                              "Cuidado: o orçamento do governo dos EUA vence no fim da sexta. As fontes divergem sobre o andamento do acordo (não confirmado); manchetes podem mexer o dólar e os índices à tarde.",
+                                                              "Cuidado: Waller, do Fed, fala à tarde. Ele já tinha defendido uma alta maior, então o tom dele pode reforçar o dólar."
                                                           ],
                                          "keyEvents":  [
 
@@ -3197,7 +3225,7 @@ window.TH_BOOK_DATA = {
                },
     "liveToday":  {
                       "date":  "2026-12-10",
-                      "generatedAt":  "2026-12-10T19:38:27-03:00",
+                      "generatedAt":  "2026-12-10T19:42:15-03:00",
                       "startBalance":  2564.86,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
