@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-09T19:17:21-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-10T05:20:32-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-09T19:17:21-03:00"
+                 "lastUpdated":  "2026-12-10T05:20:32-03:00"
              },
     "calendarNews":  [
                          {
@@ -2855,192 +2855,92 @@ window.TH_BOOK_DATA = {
                                   ]
                },
     "liveToday":  {
-                      "date":  "2026-12-09",
-                      "generatedAt":  "2026-12-09T19:17:21-03:00",
-                      "startBalance":  2568.6,
+                      "date":  "2026-12-10",
+                      "generatedAt":  "2026-12-10T05:20:32-03:00",
+                      "startBalance":  2564.86,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
                                      {
-                                         "id":  "2026-12-09-DAX40-M1-100100",
-                                         "symbol":  "DAX40",
-                                         "tf":  "M1",
-                                         "dir":  "Compra",
+                                         "id":  "2026-12-10-USDJPY-M5-050000",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
                                          "type":  "Auto",
                                          "tzLabel":  "BRT",
-                                         "openTime":  "10:01:00",
-                                         "closeTime":  "10:08:01",
-                                         "duration":  "7m 01s",
-                                         "lots":  0.99,
-                                         "pernas":  2,
-                                         "riskUsd":  19.17,
-                                         "entryPlan":  "25886.59",
-                                         "slPlan":  "25869.93",
-                                         "tpPlan":  "25998.69",
-                                         "entryReal":  "25887.72",
-                                         "exitReal":  "25888.65",
-                                         "slippage":  "+1,13 pts",
-                                         "pnlUsd":  1,
-                                         "pnlR":  0.05,
-                                         "status":  "BE",
-                                         "beHit":  true,
+                                         "openTime":  "05:00:00",
+                                         "closeTime":  "05:19:43",
+                                         "duration":  "19m 43s",
+                                         "lots":  0.2,
+                                         "pernas":  1,
+                                         "riskUsd":  8.87,
+                                         "entryPlan":  "161.073",
+                                         "slPlan":  "161.138",
+                                         "tpPlan":  "160.879",
+                                         "entryReal":  "161.075",
+                                         "exitReal":  "161.139",
+                                         "slippage":  "+0,002 pts",
+                                         "pnlUsd":  -8.74,
+                                         "pnlR":  -0.99,
+                                         "status":  "STOP",
+                                         "beHit":  false,
                                          "partialHit":  false,
                                          "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-09/100100_DAX40_M1_ABERTA_COMPRA.png"
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-10/050000_USDJPY_M5_ABERTA_VENDA.png"
                                                         },
                                                         {
-                                                            "tag":  "BE",
-                                                            "path":  "prints/2026-12-09/100600_DAX40_M1_BE.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_BE",
-                                                            "path":  "prints/2026-12-09/100801_DAX40_M1_SAIDA_P2_BE.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_BE",
-                                                            "path":  "prints/2026-12-09/100801_DAX40_M1_SAIDA_P1_BE.png"
+                                                            "tag":  "SAIDA_STOP",
+                                                            "path":  "prints/2026-12-10/051943_USDJPY_M5_SAIDA_STOP.png"
                                                         }
                                                     ],
-                                         "modelo":  "Cont c/ IDM · i-OB-EXT",
+                                         "modelo":  "PP CHoCH s/ IDM int · PP Extremo HTF",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  1.63,
-                                         "spreadPctStop":  9.2
+                                         "comUsd":  -0.8,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
-                                           {
-                                               "id":  "2026-12-09-XAUUSD-MANUAL-125034",
-                                               "symbol":  "XAUUSD",
-                                               "tf":  "-",
-                                               "dir":  "Compra",
-                                               "type":  "Manual",
-                                               "tzLabel":  "BRT",
-                                               "openTime":  "12:50:34",
-                                               "entryPlan":  "3786.72",
-                                               "slPlan":  "",
-                                               "tpPlan":  "",
-                                               "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3786,72, fechada a 3787,36. Resultado calculado pelos preços: +US$ 0,64 brutos, -US$ 0,08 de comissão (a mesma de 07/12) = +US$ 0,56. Só entra no saldo.",
-                                               "prints":  [
 
-                                                          ],
-                                               "modelo":  "Manual",
-                                               "modeloFonte":  "manual",
-                                               "spread":  0,
-                                               "spreadPctStop":  0,
-                                               "lots":  0.01,
-                                               "pernas":  1,
-                                               "riskUsd":  0,
-                                               "entryReal":  "3786.72",
-                                               "exitReal":  "3787.36",
-                                               "slippage":  "",
-                                               "pnlUsd":  0.56,
-                                               "pnlR":  0,
-                                               "status":  "MANUAL",
-                                               "closeTime":  "13:07:27",
-                                               "duration":  "16m",
-                                               "beHit":  false,
-                                               "partialHit":  false,
-                                               "comUsd":  -0.08
-                                           },
-                                           {
-                                               "id":  "2026-12-09-XAUUSD-MANUAL-131332",
-                                               "symbol":  "XAUUSD",
-                                               "tf":  "-",
-                                               "dir":  "Compra",
-                                               "type":  "Manual",
-                                               "tzLabel":  "BRT",
-                                               "openTime":  "13:13:32",
-                                               "entryPlan":  "3787.92",
-                                               "slPlan":  "",
-                                               "tpPlan":  "",
-                                               "analysis":  "Operação manual (fora do robô), lida no diário do terminal: compra de 0,01 a 3787,92, fechada a 3782,70. Resultado calculado pelos preços: -US$ 5,22 brutos, -US$ 0,08 de comissão = -US$ 5,30. Só entra no saldo.",
-                                               "prints":  [
-
-                                                          ],
-                                               "modelo":  "Manual",
-                                               "modeloFonte":  "manual",
-                                               "spread":  0,
-                                               "spreadPctStop":  0,
-                                               "lots":  0.01,
-                                               "pernas":  1,
-                                               "riskUsd":  0,
-                                               "entryReal":  "3787.92",
-                                               "exitReal":  "3782.70",
-                                               "slippage":  "",
-                                               "pnlUsd":  -5.3,
-                                               "pnlR":  0,
-                                               "status":  "MANUAL",
-                                               "closeTime":  "13:18:24",
-                                               "duration":  "4m",
-                                               "beHit":  false,
-                                               "partialHit":  false,
-                                               "comUsd":  -0.08
-                                           }
                                        ],
                       "filteredSetups":  [
                                              {
-                                                 "time":  "02:53",
-                                                 "symbol":  "NZDUSD",
-                                                 "tf":  "M1",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 20.5% \u003e máx 10.0%",
+                                                 "time":  "04:30",
+                                                 "symbol":  "USDCHF",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 25.5% \u003e máx 10.0%",
                                                  "theoreticalOutcome":  "Em andamento",
                                                  "verdict":  "pending",
-                                                 "modelo":  "PP CHoCH s/ IDM int · PP Extremo HTF",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "10:56",
-                                                 "symbol":  "DAX40",
-                                                 "tf":  "M1",
-                                                 "dir":  "Compra",
-                                                 "reason":  "custo 13.7% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Alvo (+2,77R)",
-                                                 "verdict":  "missed",
-                                                 "modelo":  "Cont c/ IDM · i-OB-EXT",
+                                                 "modelo":  "CHoCH c/ IDM · Ásia L",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
                                      {
-                                         "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-09/100100_DAX40_M1_ABERTA_COMPRA.png",
-                                         "symbol":  "DAX40",
-                                         "tf":  "M1",
-                                         "time":  "10:01:00"
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-10/050000_USDJPY_M5_ABERTA_VENDA.png",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "time":  "05:00:00"
                                      },
                                      {
-                                         "tag":  "BE",
-                                         "path":  "prints/2026-12-09/100600_DAX40_M1_BE.png",
-                                         "symbol":  "DAX40",
-                                         "tf":  "M1",
-                                         "time":  "10:06:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_BE",
-                                         "path":  "prints/2026-12-09/100801_DAX40_M1_SAIDA_P2_BE.png",
-                                         "symbol":  "DAX40",
-                                         "tf":  "M1",
-                                         "time":  "10:08:01"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_BE",
-                                         "path":  "prints/2026-12-09/100801_DAX40_M1_SAIDA_P1_BE.png",
-                                         "symbol":  "DAX40",
-                                         "tf":  "M1",
-                                         "time":  "10:08:01"
+                                         "tag":  "SAIDA_STOP",
+                                         "path":  "prints/2026-12-10/051943_USDJPY_M5_SAIDA_STOP.png",
+                                         "symbol":  "USDJPY",
+                                         "tf":  "M5",
+                                         "time":  "05:19:43"
                                      }
                                  ],
-                      "balance":  2564.86,
-                      "pnlUsd":  1,
-                      "pnlPct":  0.04,
-                      "pnlR":  0.05,
-                      "manualUsd":  -4.74,
+                      "balance":  2556.12,
+                      "pnlUsd":  -8.74,
+                      "pnlPct":  -0.34,
+                      "pnlR":  -0.99,
+                      "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  2,
+                      "blockedCost":  1,
                       "blockedNews":  0
                   }
 };
