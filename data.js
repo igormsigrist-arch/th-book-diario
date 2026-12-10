@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-10T05:20:32-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-10T09:25:20-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-10T05:20:32-03:00"
+                 "lastUpdated":  "2026-12-10T09:25:20-03:00"
              },
     "calendarNews":  [
                          {
@@ -2856,7 +2856,7 @@ window.TH_BOOK_DATA = {
                },
     "liveToday":  {
                       "date":  "2026-12-10",
-                      "generatedAt":  "2026-12-10T05:20:32-03:00",
+                      "generatedAt":  "2026-12-10T09:25:20-03:00",
                       "startBalance":  2564.86,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -2900,6 +2900,121 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -0.8,
                                          "spread":  0,
                                          "spreadPctStop":  0
+                                     },
+                                     {
+                                         "id":  "2026-12-10-EURJPY-M5-070500",
+                                         "symbol":  "EURJPY",
+                                         "tf":  "M5",
+                                         "dir":  "Compra",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "07:05:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.28,
+                                         "pernas":  2,
+                                         "riskUsd":  18.68,
+                                         "entryPlan":  "174.820",
+                                         "slPlan":  "174.719",
+                                         "tpPlan":  "175.123",
+                                         "entryReal":  "174.820",
+                                         "exitReal":  "-",
+                                         "slippage":  "0 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-10/091001_EURJPY_M5_ABERTA_COMPRA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "CHoCH c/ IDM · NY L",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0.011,
+                                         "spreadPctStop":  10.9
+                                     },
+                                     {
+                                         "id":  "2026-12-10-US30-M5-081500",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "08:15:00",
+                                         "closeTime":  "09:24:36",
+                                         "duration":  "1h 09m",
+                                         "lots":  0.01,
+                                         "pernas":  1,
+                                         "riskUsd":  5.32,
+                                         "entryPlan":  "50411.19",
+                                         "slPlan":  "50942.87",
+                                         "tpPlan":  "48816.16",
+                                         "entryReal":  "50411.63",
+                                         "exitReal":  "50382.74",
+                                         "slippage":  "+0,44 pts",
+                                         "pnlUsd":  0.29,
+                                         "pnlR":  0.05,
+                                         "status":  "FORA DO ROBO",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-10/081501_US30_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_fora_do_programa",
+                                                            "path":  "prints/2026-12-10/092436_US30_M5_SAIDA_fora_do_programa.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "CHoCH → SCOB s/ IDM · PDH (rompida)",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  3.34,
+                                         "spreadPctStop":  0.6
+                                     },
+                                     {
+                                         "id":  "2026-12-10-EURJPY-M5-091000",
+                                         "symbol":  "EURJPY",
+                                         "tf":  "M5",
+                                         "dir":  "Compra",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "09:10:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.33,
+                                         "pernas":  2,
+                                         "riskUsd":  19.14,
+                                         "entryPlan":  "175.101",
+                                         "slPlan":  "175.025",
+                                         "tpPlan":  "175.330",
+                                         "entryReal":  "175.112",
+                                         "exitReal":  "-",
+                                         "slippage":  "+0,011 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-10/091001_EURJPY_M5_ABERTA_COMPRA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · NY L",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0.011,
+                                         "spreadPctStop":  12.6
                                      }
                                  ],
                       "manualTrades":  [
@@ -2915,6 +3030,17 @@ window.TH_BOOK_DATA = {
                                                  "theoreticalOutcome":  "Em andamento",
                                                  "verdict":  "pending",
                                                  "modelo":  "CHoCH c/ IDM · Ásia L",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "06:05",
+                                                 "symbol":  "EURJPY",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
@@ -2932,12 +3058,33 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "USDJPY",
                                          "tf":  "M5",
                                          "time":  "05:19:43"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-10/081501_US30_M5_ABERTA_VENDA.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "08:15:01"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-10/091001_EURJPY_M5_ABERTA_COMPRA.png",
+                                         "symbol":  "EURJPY",
+                                         "tf":  "M5",
+                                         "time":  "09:10:01"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_fora_do_programa",
+                                         "path":  "prints/2026-12-10/092436_US30_M5_SAIDA_fora_do_programa.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "09:24:36"
                                      }
                                  ],
-                      "balance":  2556.12,
-                      "pnlUsd":  -8.74,
-                      "pnlPct":  -0.34,
-                      "pnlR":  -0.99,
+                      "balance":  2556.41,
+                      "pnlUsd":  -8.45,
+                      "pnlPct":  -0.33,
+                      "pnlR":  -0.94,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
