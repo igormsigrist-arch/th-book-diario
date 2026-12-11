@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-11T07:15:02-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-11T11:33:55-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-11T07:15:02-03:00"
+                 "lastUpdated":  "2026-12-11T11:33:55-03:00"
              },
     "calendarNews":  [
                          {
@@ -3236,7 +3236,7 @@ window.TH_BOOK_DATA = {
                },
     "liveToday":  {
                       "date":  "2026-12-11",
-                      "generatedAt":  "2026-12-11T07:15:02-03:00",
+                      "generatedAt":  "2026-12-11T11:33:55-03:00",
                       "startBalance":  2504.84,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -3284,6 +3284,51 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  5.85,
                                          "spreadPctStop":  3.6
+                                     },
+                                     {
+                                         "id":  "2026-12-11-NAS100-M1-113200",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "dir":  "Venda",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "11:32:00",
+                                         "closeTime":  "11:33:34",
+                                         "duration":  "1m 34s",
+                                         "lots":  0.35,
+                                         "pernas":  2,
+                                         "riskUsd":  18.43,
+                                         "entryPlan":  "26052.35",
+                                         "slPlan":  "26105.02",
+                                         "tpPlan":  "25788.98",
+                                         "entryReal":  "26054.53",
+                                         "exitReal":  "26107.52",
+                                         "slippage":  "+2,18 pts",
+                                         "pnlUsd":  -18.54,
+                                         "pnlR":  -1.01,
+                                         "status":  "STOP",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-11/113200_NAS100_M1_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-11/113326_NAS100_M1_SAIDA_P2_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_STOP",
+                                                            "path":  "prints/2026-12-11/113334_NAS100_M1_SAIDA_P1_STOP.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · OB-IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.98,
+                                         "spreadPctStop":  3.6
                                      }
                                  ],
                       "manualTrades":  [
@@ -3323,12 +3368,33 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "JPN225",
                                          "tf":  "M5",
                                          "time":  "07:14:19"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-11/113200_NAS100_M1_ABERTA_VENDA.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "11:32:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-11/113326_NAS100_M1_SAIDA_P2_STOP.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "11:33:26"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_STOP",
+                                         "path":  "prints/2026-12-11/113334_NAS100_M1_SAIDA_P1_STOP.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "11:33:34"
                                      }
                                  ],
-                      "balance":  2485.41,
-                      "pnlUsd":  -19.43,
-                      "pnlPct":  -0.78,
-                      "pnlR":  -1.03,
+                      "balance":  2466.87,
+                      "pnlUsd":  -37.97,
+                      "pnlPct":  -1.52,
+                      "pnlR":  -2.04,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
