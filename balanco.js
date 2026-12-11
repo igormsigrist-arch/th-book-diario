@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-11T05:20:09-03:00",
+    "geradoEm":  "2026-12-11T07:15:02-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -1876,6 +1876,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  11.8,
                     "motivo":  "custo 23.5% \u003e máx 10.0%",
                     "rTeorico":  null
+                },
+                {
+                    "id":  "JPN225|M5|2026.12.11 12:00",
+                    "classe":  "trade",
+                    "data":  "2026-12-11",
+                    "hora":  "07:05",
+                    "horaSaida":  "07:14",
+                    "ativo":  "JPN225",
+                    "tf":  "M5",
+                    "dir":  "Venda",
+                    "status":  "STOP",
+                    "modelo":  "Cont c/ IDM · SCOB",
+                    "modeloFonte":  "robô",
+                    "lote":  19.98,
+                    "riscoUsd":  18.78,
+                    "entrada":  57573.08,
+                    "stop":  57722.89,
+                    "alvo":  56824.02,
+                    "parcial":  57423.27,
+                    "entradaReal":  57572.75,
+                    "saidaReal":  57729.43,
+                    "comUsd":  0,
+                    "liquidoUsd":  -19.43,
+                    "r":  -1.03,
+                    "spread":  5.85,
+                    "spreadPctStop":  3.6,
+                    "motivo":  null,
+                    "rTeorico":  -1.01
                 }
             ]
 };
