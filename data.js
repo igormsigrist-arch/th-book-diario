@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-11T11:33:55-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-11T11:45:12-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-11T11:33:55-03:00"
+                 "lastUpdated":  "2026-12-11T11:45:12-03:00"
              },
     "calendarNews":  [
                          {
@@ -365,6 +365,179 @@ window.TH_BOOK_DATA = {
                                                                            "Alerta para sexta (04/12): combo de alto impacto USD (NFP + Taxa de Desemprego + Salários) às 10:30 BRT — filtro de notícias do TH_Ordens atuará ±5 min."
                                                                        ]
                                                        }
+                                },
+                 "2026-12-11":  {
+                                    "date":  "2026-12-11",
+                                    "balance":  2466.87,
+                                    "pnlUsd":  -37.97,
+                                    "pnlPct":  -1.52,
+                                    "pnlR":  -2.04,
+                                    "manualUsd":  0,
+                                    "stopDiaHit":  true,
+                                    "stopDiaLimitPct":  1.6,
+                                    "blockedCost":  1,
+                                    "blockedNews":  0,
+                                    "noteStopLimit":  "Pregão encerrado mais cedo pelo stop diário: registrado às 11:33 BRT, com o dia em -US$ 37,97 (-1,52%) e limite de 1,60% (não cabia nem meio risco). Sem posição nem ordem aberta.",
+                                    "expectationCheck":  "Ásia: o JPN225 sentiu a queda de Nova York, como previsto (Nikkei -3,76%). Londres: DAX e FTSE em queda e o dólar corrigiu cerca de 0,5%, o risco apontado no pré; AUDUSD fez mínima do ano. NY (até 11:37): Nasdaq-100 quase estável logo após a abertura, cedo para confirmar o viés de baixa. Waller e o orçamento dos EUA ainda não tinham acontecido.",
+                                    "dxySummary":  "DXY 105,21 (-0,45%) às 10:13 BRT, abaixo da máxima de 52 semanas de 105,76; outra fonte dá 105,17 (-0,50%). Retrato da manhã, não é fechamento. Yields: não encontrado.",
+                                    "preMarket":  {
+                                                      "date":  "2026-12-11",
+                                                      "updatedAt":  "Pré-Pregão · 10/12 à noite",
+                                                      "holidayAlert":  "Sem feriado encontrado para 11/12.",
+                                                      "dxyAnalysis":  {
+                                                                          "bias":  "Altista, com risco de correção",
+                                                                          "summary":  [
+                                                                                          "O Fed subiu o juro e sinalizou mais duas altas, o CPI em linha não desfez isso e a venda de ações de tecnologia aumentou a procura por dólar. Depois de uma alta forte (perto de 105,4–105,7, nível não confirmado) e com agenda fraca, uma realização na sexta não surpreenderia."
+                                                                                      ]
+                                                                      },
+                                                      "marketTrends":  [
+                                                                           "EURUSD, AUDUSD e NZDUSD: pressão de baixa. O EURUSD está perto do menor nível desde abril de 2025; AUD e NZD sofrem mais quando o mercado foge de risco.",
+                                                                           "USDCHF: viés de alta, com franco fraco depois do SNB e dólar forte.",
+                                                                           "USDJPY e EURJPY: USDJPY perto de 161,5, com alta travada pelo risco de intervenção do Japão e pela reunião do BoJ em 17–18/12, com alta de juro esperada. Queda brusca é possível. No EURJPY o euro fraco pesa contra a compra.",
+                                                                           "US30, SP500 e NAS100: viés de baixa depois de quedas perto de 3% e VIX acima de 26. Volatilidade alta, com chance de repique forte.",
+                                                                           "JPN225, DAX40 e UK100: podem abrir sentindo a queda de Nova York. O UK100 ainda tem o PIB do Reino Unido de madrugada.",
+                                                                           "Cuidado: o orçamento do governo dos EUA vence no fim da sexta. As fontes divergem sobre o andamento do acordo (não confirmado); manchetes podem mexer o dólar e os índices à tarde.",
+                                                                           "Cuidado: Waller, do Fed, fala à tarde. Ele já tinha defendido uma alta maior, então o tom dele pode reforçar o dólar."
+                                                                       ],
+                                                      "keyEvents":  [
+
+                                                                    ]
+                                                  },
+                                    "macroSummary":  [
+                                                         "PIB do Reino Unido de outubro: 0,0% no mês (previsto 0,1%, anterior 0,2%).",
+                                                         "Nikkei fechou em queda de 3,76% (57.564,61), com venda de ações ligadas a IA.",
+                                                         "No meio da manhã europeia, DAX -2,56% e FTSE 100 -1,62% (fonte única).",
+                                                         "Nasdaq-100 quase estável logo após a abertura (25.971,41, -0,03% às 11:37 BRT)."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "04:00 BRT · GBP (High): PIB m/m 0,0% (prev. 0,1%, ant. 0,2%)",
+                                                       "16:00 BRT · USD (Medium): fala de Waller (Fed), ainda não tinha acontecido no fechamento antecipado"
+                                                   ],
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-11-JPN225-M5-070500",
+                                                       "symbol":  "JPN225",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Cont c/ IDM · SCOB",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "07:05:00",
+                                                       "closeTime":  "07:14:19",
+                                                       "duration":  "9m 19s",
+                                                       "lots":  19.98,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.78,
+                                                       "entryPlan":  "57573.08",
+                                                       "slPlan":  "57722.89",
+                                                       "tpPlan":  "56824.02",
+                                                       "entryReal":  "57572.75",
+                                                       "exitReal":  "57729.43",
+                                                       "slippage":  "-0,33 pts",
+                                                       "pnlUsd":  -19.43,
+                                                       "pnlR":  -1.03,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Venda a mercado às 07:05 a 57572,75 em duas partes (14,98 com parcial 57423,27 e 5,00 com alvo 56824,02), stop 57722,89, risco de US$ 18,78. No print, H1 e diário em baixa: depois da queda da madrugada e de um novo BoS, o preço corrigiu para cima até perto da zona OB-EXT, abaixo da linha do ChoCh, e a venda de continuação saiu nessa correção. A alta continuou e levou o stop às 07:14, sem tocar a parcial: -US$ 19,43 (-1,03R). O desenho também encerrou no stop (-1,01R).",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-11/070500_JPN225_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_STOP",
+                                                                          "path":  "prints/2026-12-11/071419_JPN225_M5_SAIDA_P2_STOP.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_STOP",
+                                                                          "path":  "prints/2026-12-11/071419_JPN225_M5_SAIDA_P1_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · SCOB",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  5.85,
+                                                       "spreadPctStop":  3.6
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-11-NAS100-M1-113200",
+                                                       "symbol":  "NAS100",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "Cont c/ IDM · OB-IDM",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:32:00",
+                                                       "closeTime":  "11:33:34",
+                                                       "duration":  "1m 34s",
+                                                       "lots":  0.35,
+                                                       "pernas":  2,
+                                                       "riskUsd":  18.43,
+                                                       "entryPlan":  "26052.35",
+                                                       "slPlan":  "26105.02",
+                                                       "tpPlan":  "25788.98",
+                                                       "entryReal":  "26054.53",
+                                                       "exitReal":  "26107.52",
+                                                       "slippage":  "+2,18 pts",
+                                                       "pnlUsd":  -18.54,
+                                                       "pnlR":  -1.01,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Venda a mercado às 11:32, dois minutos depois da abertura de Nova York, em duas partes (0,26 com parcial 25999,68 e 0,09 com alvo 25788,98), entrada média 26054,53, stop 26105,02, risco de US$ 18,43. No print, M15 e diário em baixa: depois do BoS de baixa no M1, o preço oscilava em candles largos abaixo da zona OB-EXT e da linha do ChoCh. A alta atravessou a região e bateu o stop em cerca de um minuto e meio: -US$ 18,54 (-1,01R). Foi a perda que acionou o stop diário.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-11/113200_NAS100_M1_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_STOP",
+                                                                          "path":  "prints/2026-12-11/113326_NAS100_M1_SAIDA_P2_STOP.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_STOP",
+                                                                          "path":  "prints/2026-12-11/113334_NAS100_M1_SAIDA_P1_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · OB-IDM",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  1.98,
+                                                       "spreadPctStop":  3.6
+                                                   }
+                                               ],
+                                    "manualTrades":  [
+
+                                                     ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "02:58",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 23.5% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Em andamento",
+                                                               "verdict":  "pending",
+                                                               "modelo":  "PP CHoCH s/ IDM int · PP Extremo HTF",
+                                                               "modeloFonte":  "robô"
+                                                           }
+                                                       ],
+                                    "positives":  [
+                                                      "O stop diário funcionou: o robô pausou logo depois da segunda perda, dentro do limite de 1,60%.",
+                                                      "As duas perdas ficaram perto do risco planejado (-1,03R e -1,01R).",
+                                                      "O filtro de custo barrou o NZDUSD das 02:58.",
+                                                      "Depois de religar, às 05:19, os 18 gráficos carregaram sem posição nem ordem pendurada."
+                                                  ],
+                                    "negatives":  [
+                                                      "Dois stops em duas operações: vendas de continuação com o preço subindo no momento da entrada.",
+                                                      "O computador desligou às 03:31 e o MT5 só voltou às 05:19, inclusive dentro de janelas de operação.",
+                                                      "A entrada do NAS100 saiu na volatilidade da abertura de Nova York e levou o stop em um minuto e meio.",
+                                                      "O download do Forex Factory falhou com HTTP 429 às 10:29; o robô usou o calendário do MT5."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Ver por que o computador desligou às 03:31 (atualização do Windows ou energia).",
+                                                      "Acompanhar as entradas do NAS100 nos primeiros minutos depois das 11:30; um caso só não justifica mudar regra sem teste.",
+                                                      "Em uma revisão futura do TH_Ordens, avaliar registrar cada bloqueio por custo uma vez por setup."
+                                                  ]
                                 },
                  "2026-12-03":  {
                                     "date":  "2026-12-03",
@@ -3236,7 +3409,7 @@ window.TH_BOOK_DATA = {
                },
     "liveToday":  {
                       "date":  "2026-12-11",
-                      "generatedAt":  "2026-12-11T11:33:55-03:00",
+                      "generatedAt":  "2026-12-11T11:45:12-03:00",
                       "startBalance":  2504.84,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -3245,7 +3418,7 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "JPN225",
                                          "tf":  "M5",
                                          "dir":  "Venda",
-                                         "type":  "Auto",
+                                         "type":  "Cont c/ IDM · SCOB",
                                          "tzLabel":  "BRT",
                                          "openTime":  "07:05:00",
                                          "closeTime":  "07:14:19",
@@ -3264,7 +3437,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Venda a mercado às 07:05 a 57572,75 em duas partes (14,98 com parcial 57423,27 e 5,00 com alvo 56824,02), stop 57722,89, risco de US$ 18,78. No print, H1 e diário em baixa: depois da queda da madrugada e de um novo BoS, o preço corrigiu para cima até perto da zona OB-EXT, abaixo da linha do ChoCh, e a venda de continuação saiu nessa correção. A alta continuou e levou o stop às 07:14, sem tocar a parcial: -US$ 19,43 (-1,03R). O desenho também encerrou no stop (-1,01R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -3290,7 +3463,7 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "dir":  "Venda",
-                                         "type":  "Auto",
+                                         "type":  "Cont c/ IDM · OB-IDM",
                                          "tzLabel":  "BRT",
                                          "openTime":  "11:32:00",
                                          "closeTime":  "11:33:34",
@@ -3309,7 +3482,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Venda a mercado às 11:32, dois minutos depois da abertura de Nova York, em duas partes (0,26 com parcial 25999,68 e 0,09 com alvo 25788,98), entrada média 26054,53, stop 26105,02, risco de US$ 18,43. No print, M15 e diário em baixa: depois do BoS de baixa no M1, o preço oscilava em candles largos abaixo da zona OB-EXT e da linha do ChoCh. A alta atravessou a região e bateu o stop em cerca de um minuto e meio: -US$ 18,54 (-1,01R). Foi a perda que acionou o stop diário.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
