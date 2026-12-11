@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-10T19:42:15-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-11T05:20:09-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-10T19:42:15-03:00"
+                 "lastUpdated":  "2026-12-11T05:20:09-03:00"
              },
     "calendarNews":  [
                          {
@@ -2511,7 +2511,7 @@ window.TH_BOOK_DATA = {
                                     "pnlR":  -2.92,
                                     "manualUsd":  -13.95,
                                     "stopDiaHit":  true,
-                                    "blockedCost":  1,
+                                    "blockedCost":  2,
                                     "blockedNews":  0,
                                     "trades":  [
                                                    {
@@ -2747,6 +2747,17 @@ window.TH_BOOK_DATA = {
                                                                "theoreticalOutcome":  "Em andamento",
                                                                "verdict":  "pending",
                                                                "modelo":  "CHoCH c/ IDM · NY L",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "21:58",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 29.6% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "BE (0,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                                                "modeloFonte":  "robô"
                                                            }
                                                        ]
@@ -3224,325 +3235,38 @@ window.TH_BOOK_DATA = {
                                   ]
                },
     "liveToday":  {
-                      "date":  "2026-12-10",
-                      "generatedAt":  "2026-12-10T19:42:15-03:00",
-                      "startBalance":  2564.86,
+                      "date":  "2026-12-11",
+                      "generatedAt":  "2026-12-11T05:20:09-03:00",
+                      "startBalance":  2504.84,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
-                                     {
-                                         "id":  "2026-12-10-USDJPY-M5-050000",
-                                         "symbol":  "USDJPY",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "PP CHoCH s/ IDM int · PP Extremo HTF",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "05:00:00",
-                                         "closeTime":  "05:19:43",
-                                         "duration":  "19m 43s",
-                                         "lots":  0.2,
-                                         "pernas":  1,
-                                         "riskUsd":  8.87,
-                                         "entryPlan":  "161.073",
-                                         "slPlan":  "161.138",
-                                         "tpPlan":  "160.879",
-                                         "entryReal":  "161.075",
-                                         "exitReal":  "161.139",
-                                         "slippage":  "+0,002 pts",
-                                         "pnlUsd":  -8.74,
-                                         "pnlR":  -0.99,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Venda a mercado às 05:00 a 161,075 (desenho 161,073), stop 161,138 e alvo 160,879, risco reduzido de 0,35% (curto/PP), US$ 8,87. No print, o preço subia dentro da faixa interna depois de um i-BoS de baixa, logo abaixo do OB-IDM e da máxima da Ásia, com H1 em alta e diário em baixa: venda contra o H1. A alta continuou, passou do i-ChoCh e bateu o stop às 05:19 a 161,139: -US$ 8,74 (-0,99R). O desenho também encerrou no stop (-1R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-10/050000_USDJPY_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_STOP",
-                                                            "path":  "prints/2026-12-10/051943_USDJPY_M5_SAIDA_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "PP CHoCH s/ IDM int · PP Extremo HTF",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -0.8,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
-                                     },
-                                     {
-                                         "id":  "2026-12-10-US30-M5-081500",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "CHoCH → SCOB s/ IDM · PDH (rompida)",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "08:15:00",
-                                         "closeTime":  "09:24:36",
-                                         "duration":  "1h 09m",
-                                         "lots":  0.01,
-                                         "pernas":  1,
-                                         "riskUsd":  5.32,
-                                         "entryPlan":  "50411.19",
-                                         "slPlan":  "50942.87",
-                                         "tpPlan":  "48816.16",
-                                         "entryReal":  "50411.63",
-                                         "exitReal":  "50382.74",
-                                         "slippage":  "+0,44 pts",
-                                         "pnlUsd":  0.29,
-                                         "pnlR":  0.05,
-                                         "status":  "FORA DO ROBO",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Venda a mercado às 08:15 a 50411,63, stop distante em 50942,87 e alvo 48816,16, lote mínimo 0,01 (sem parcial, porque o lote não divide), risco de US$ 5,32. No print, H1 e diário em baixa, repique depois da queda da madrugada, abaixo da zona H1 SCOB. O preço chegou a recuar para perto de 50260 e voltou; a posição foi fechada pelo celular, fora do robô, às 09:24 a 50382,74: +US$ 0,29 (+0,05R). O desenho seguiu e encerrou no 0 a 0 às 11:45.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-10/081501_US30_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_fora_do_programa",
-                                                            "path":  "prints/2026-12-10/092436_US30_M5_SAIDA_fora_do_programa.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "CHoCH → SCOB s/ IDM · PDH (rompida)",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  3.34,
-                                         "spreadPctStop":  0.6
-                                     },
-                                     {
-                                         "id":  "2026-12-10-EURJPY-M5-091000",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "dir":  "Compra",
-                                         "type":  "Cont c/ IDM · NY L",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "09:10:00",
-                                         "closeTime":  "09:52:15",
-                                         "duration":  "42m 15s",
-                                         "lots":  0.33,
-                                         "pernas":  2,
-                                         "riskUsd":  19.14,
-                                         "entryPlan":  "175.101",
-                                         "slPlan":  "175.025",
-                                         "tpPlan":  "175.330",
-                                         "entryReal":  "175.112",
-                                         "exitReal":  "175.025",
-                                         "slippage":  "+0,011 pts",
-                                         "pnlUsd":  -19.14,
-                                         "pnlR":  -1,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Compra a mercado às 09:10 a 175,112 (desenho 175,101) em duas partes (0,16 com parcial 175,253 e 0,17 com alvo 175,330), stop 175,025, risco de US$ 19,14. No print, continuação de alta com H1 em alta e diário em baixa: depois do BoS, o preço recuou até a região dos 50% e acima do OB-IDM. O stop das duas partes foi executado na corretora às 09:52:15, com o MT5 fechado, e a saída foi recuperada do histórico às 15:03: -US$ 19,14 (-1,00R, já com US$ 1,32 de comissão).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-10/091001_EURJPY_M5_ABERTA_COMPRA.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · NY L",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -1.32,
-                                         "spread":  0.011,
-                                         "spreadPctStop":  12.6
-                                     },
-                                     {
-                                         "id":  "2026-12-10-EURUSD-M1-112800",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "dir":  "Compra",
-                                         "type":  "CHoCH c/ IDM int · OB-EXT",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "11:28:00",
-                                         "closeTime":  "11:33:44",
-                                         "duration":  "5m 44s",
-                                         "lots":  0.33,
-                                         "pernas":  2,
-                                         "riskUsd":  18.81,
-                                         "entryPlan":  "1.08248",
-                                         "slPlan":  "1.08195",
-                                         "tpPlan":  "1.08514",
-                                         "entryReal":  "1.08248",
-                                         "exitReal":  "1.08196",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  -18.48,
-                                         "pnlR":  -0.98,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Compra limite enviada às 11:28 a 1,08248 em duas partes (0,16 e 0,17), stop 1,08195, alvo 1,08514, risco de US$ 18,81. No print, depois da queda do CPI o M1 fez CHoCH de alta e i-BoS, com M15 em alta e diário em baixa; a ordem estava no recuo. Executou às 11:32:58 e, 46 segundos depois, a queda levou o stop a 1,08196: -US$ 18,48 (-0,98R). Foi aberta depois do alerta de stop diário das 10:36; o painel do EURUSD mostrava limite de -2,1%.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-10/113258_EURUSD_M5_ABERTA_COMPRA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-10/113344_EURUSD_M1_SAIDA_P2_STOP.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-10/113344_EURUSD_M1_SAIDA_P1_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "CHoCH c/ IDM int · OB-EXT",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -1.32,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
-                                     }
+
                                  ],
                       "manualTrades":  [
-                                           {
-                                               "id":  "2026-12-10-MANUAL-CPI",
-                                               "symbol":  "não identificado",
-                                               "tf":  "-",
-                                               "dir":  "-",
-                                               "type":  "Manual",
-                                               "tzLabel":  "BRT",
-                                               "openTime":  "~10:30",
-                                               "entryPlan":  "-",
-                                               "slPlan":  "",
-                                               "tpPlan":  "",
-                                               "analysis":  "Entrada manual por engano, fora do robô. Nas palavras do usuário: \"esqueci da noticia e entrei manualmente e tomei stop de 14 dolares sem quere\" (CPI dos EUA, 10:30). Valor de US$ 13,95 calculado pela diferença do total do dia no TH_Ordens; ativo, lote e preços não aparecem no log do terminal.",
-                                               "prints":  [
 
-                                                          ],
-                                               "modelo":  "Manual",
-                                               "modeloFonte":  "manual",
-                                               "spread":  0,
-                                               "spreadPctStop":  0,
-                                               "lots":  "-",
-                                               "pernas":  1,
-                                               "riskUsd":  0,
-                                               "entryReal":  "-",
-                                               "exitReal":  "-",
-                                               "slippage":  "",
-                                               "pnlUsd":  -13.95,
-                                               "pnlR":  0,
-                                               "status":  "MANUAL",
-                                               "closeTime":  "antes de 10:36",
-                                               "duration":  "-",
-                                               "beHit":  false,
-                                               "partialHit":  false,
-                                               "comUsd":  0
-                                           }
                                        ],
                       "filteredSetups":  [
                                              {
-                                                 "time":  "04:30",
-                                                 "symbol":  "USDCHF",
-                                                 "tf":  "M5",
+                                                 "time":  "02:58",
+                                                 "symbol":  "NZDUSD",
+                                                 "tf":  "M1",
                                                  "dir":  "Compra",
-                                                 "reason":  "custo 25.5% \u003e máx 10.0%",
+                                                 "reason":  "custo 23.5% \u003e máx 10.0%",
                                                  "theoreticalOutcome":  "Em andamento",
                                                  "verdict":  "pending",
-                                                 "modelo":  "CHoCH c/ IDM · Ásia L",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "06:05",
-                                                 "symbol":  "EURJPY",
-                                                 "tf":  "M5",
-                                                 "dir":  "Venda",
-                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "07:20",
-                                                 "symbol":  "EURJPY",
-                                                 "tf":  "M5",
-                                                 "dir":  "Compra",
-                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho|perna=P2",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "CHoCH c/ IDM · NY L",
+                                                 "modelo":  "PP CHoCH s/ IDM int · PP Extremo HTF",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-10/050000_USDJPY_M5_ABERTA_VENDA.png",
-                                         "symbol":  "USDJPY",
-                                         "tf":  "M5",
-                                         "time":  "05:00:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_STOP",
-                                         "path":  "prints/2026-12-10/051943_USDJPY_M5_SAIDA_STOP.png",
-                                         "symbol":  "USDJPY",
-                                         "tf":  "M5",
-                                         "time":  "05:19:43"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-10/081501_US30_M5_ABERTA_VENDA.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "08:15:01"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-10/091001_EURJPY_M5_ABERTA_COMPRA.png",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "time":  "09:10:01"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_fora_do_programa",
-                                         "path":  "prints/2026-12-10/092436_US30_M5_SAIDA_fora_do_programa.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "09:24:36"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-10/113258_EURUSD_M5_ABERTA_COMPRA.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "11:32:58"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-10/113344_EURUSD_M5_SAIDA_P1_STOP.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "11:33:44"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-10/113344_EURUSD_M1_SAIDA_P2_STOP.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "time":  "11:33:44"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-10/113344_EURUSD_M1_SAIDA_P1_STOP.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "time":  "11:33:44"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-10/113345_EURUSD_M5_SAIDA_P2_STOP.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "11:33:45"
-                                     }
+
                                  ],
                       "balance":  2504.84,
-                      "pnlUsd":  -46.07,
-                      "pnlPct":  -1.8,
-                      "pnlR":  -2.92,
-                      "manualUsd":  -13.95,
-                      "stopDiaHit":  true,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
+                      "manualUsd":  0,
+                      "stopDiaHit":  false,
                       "blockedCost":  1,
                       "blockedNews":  0
                   }
