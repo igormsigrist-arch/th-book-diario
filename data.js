@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-13T23:38:38-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-14T07:54:30-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-13T23:38:38-03:00"
+                 "lastUpdated":  "2026-12-14T07:54:30-03:00"
              },
     "calendarNews":  [
                          {
@@ -3506,7 +3506,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-14",
-                      "generatedAt":  "2026-12-13T23:38:38-03:00",
+                      "generatedAt":  "2026-12-14T07:54:30-03:00",
                       "startBalance":  2466.87,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -3516,7 +3516,28 @@ window.TH_BOOK_DATA = {
 
                                        ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "02:20",
+                                                 "symbol":  "USDCHF",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 21.9% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Stop (-1,13R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · OB-IDM",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "06:25",
+                                                 "symbol":  "SP500",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 13.4% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Alvo (+1,49R)",
+                                                 "verdict":  "missed",
+                                                 "modelo":  "CHoCH → SCOB c/ IDM · PDH",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
 
@@ -3527,7 +3548,7 @@ window.TH_BOOK_DATA = {
                       "pnlR":  0,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  0,
+                      "blockedCost":  2,
                       "blockedNews":  0
                   }
 };
