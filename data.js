@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-14T07:54:30-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-14T10:44:36-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-14T07:54:30-03:00"
+                 "lastUpdated":  "2026-12-14T10:44:36-03:00"
              },
     "calendarNews":  [
                          {
@@ -3506,11 +3506,59 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-14",
-                      "generatedAt":  "2026-12-14T07:54:30-03:00",
+                      "generatedAt":  "2026-12-14T10:44:36-03:00",
                       "startBalance":  2466.87,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
-
+                                     {
+                                         "id":  "2026-12-14-US30-M5-080500",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Auto",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "08:05:00",
+                                         "closeTime":  "10:41:48",
+                                         "duration":  "2h 36m",
+                                         "lots":  0.05,
+                                         "pernas":  2,
+                                         "riskUsd":  14.14,
+                                         "entryPlan":  "49162.76",
+                                         "slPlan":  "49445.53",
+                                         "tpPlan":  "48314.44",
+                                         "entryReal":  "49162.61",
+                                         "exitReal":  "49160.00",
+                                         "slippage":  "-0,15 pts",
+                                         "pnlUsd":  0.13,
+                                         "pnlR":  0.01,
+                                         "status":  "BE",
+                                         "beHit":  true,
+                                         "partialHit":  false,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-14/080500_US30_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-14/091000_US30_M5_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_BE",
+                                                            "path":  "prints/2026-12-14/104134_US30_M5_SAIDA_P1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-14/104149_US30_M5_SAIDA_P2_BE.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · i-OB-IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  3.22,
+                                         "spreadPctStop":  1.1
+                                     }
                                  ],
                       "manualTrades":  [
 
@@ -3537,18 +3585,56 @@ window.TH_BOOK_DATA = {
                                                  "verdict":  "missed",
                                                  "modelo":  "CHoCH → SCOB c/ IDM · PDH",
                                                  "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "07:59",
+                                                 "symbol":  "EURUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 10.0% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Stop (-1,00R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "CHoCH c/ IDM · NY L",
+                                                 "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
-
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-14/080500_US30_M5_ABERTA_VENDA.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "08:05:00"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-14/091000_US30_M5_BE.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "09:10:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_BE",
+                                         "path":  "prints/2026-12-14/104134_US30_M5_SAIDA_P1_BE.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "10:41:34"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-14/104149_US30_M5_SAIDA_P2_BE.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "10:41:49"
+                                     }
                                  ],
-                      "balance":  2466.87,
-                      "pnlUsd":  0,
-                      "pnlPct":  0,
-                      "pnlR":  0,
+                      "balance":  2467,
+                      "pnlUsd":  0.13,
+                      "pnlPct":  0.01,
+                      "pnlR":  0.01,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  2,
+                      "blockedCost":  3,
                       "blockedNews":  0
                   }
 };
