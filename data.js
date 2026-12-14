@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-14T13:37:01-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-14T18:15:05-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-14T13:37:01-03:00"
+                 "lastUpdated":  "2026-12-14T18:15:05-03:00"
              },
     "calendarNews":  [
                          {
@@ -2996,6 +2996,269 @@ window.TH_BOOK_DATA = {
                                     "stopDiaLimitPct":  2.3,
                                     "noteStopLimit":  "Limite elevado pelo usuário para 2,3% (+1 mão cheia); volta a 1,6% às 19:05. Antes da troca, o pregão tinha sido pausado às 11:33 BRT pelo limite de 1,60%, com o dia em -US$ 37,97 (-1,52%).",
                                     "stopDiaHit":  false
+                                },
+                 "2026-12-14":  {
+                                    "date":  "2026-12-14",
+                                    "stopDiaLimitPct":  1.6,
+                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "macroSummary":  [
+                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "10:30 BRT · CAD (High): Trimmed CPI y/y (prev. 1.9% · ant. 1.8%)",
+                                                       "10:30 BRT · CAD (High): Median CPI y/y (prev. 2.1% · ant. 2.0%)",
+                                                       "10:30 BRT · CAD (High): CPI m/m (prev. -0.4% · ant. 0.2%)"
+                                                   ],
+                                    "positives":  [
+
+                                                  ],
+                                    "negatives":  [
+
+                                                  ],
+                                    "nextSteps":  [
+
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-15",
+                                                           "holidayAlert":  "Sem feriado no calendário de 15/12.",
+                                                           "summary":  [
+                                                                           "04:00 BRT · GBP (Medium): Average Earnings Index 3m/y (prev. 3.4% · ant. 3.6%)",
+                                                                           "04:00 BRT · GBP (High): Unemployment Rate (prev. 4.6% · ant. 4.6%)",
+                                                                           "10:30 BRT · USD (High): PPI m/m (prev. -0.2% · ant. 0.3%)",
+                                                                           "10:30 BRT · USD (High): Core PPI m/m (prev. 0.2% · ant. 0.3%)",
+                                                                           "16:20 BRT · CAD (Medium): BOC Gov Macklem Speaks"
+                                                                       ]
+                                                       },
+                                    "preMarket":  {
+                                                      "date":  "2026-12-14",
+                                                      "updatedAt":  "Pré-Pregão · 11/12 às 19:15 (dados de sexta)",
+                                                      "holidayAlert":  "Sem feriado encontrado para 14/12.",
+                                                      "dxyAnalysis":  {
+                                                                          "bias":  "Altista, em pausa",
+                                                                          "summary":  [
+                                                                                          "DXY recuou cerca de 0,5% na sexta de manhã (105,2), abaixo da máxima de 52 semanas (105,76). Fechamento de sexta e tom do Waller não encontrados; sem confirmação de que a correção acabou."
+                                                                                      ]
+                                                                      },
+                                                      "marketTrends":  [
+                                                                           "EURUSD, AUDUSD e NZDUSD: pressão de baixa enquanto o dólar segurar; AUDUSD fez mínima do ano (0,6485) na sexta.",
+                                                                           "USDJPY e EURJPY: USDJPY perto de 161,0, risco de intervenção; BoJ decide em 18/12 (alta esperada, não confirmada).",
+                                                                           "US30, SP500 e NAS100: viés de baixa, volatilidade alta, repique forte possível; NAS100 levou stop na abertura de NY na sexta.",
+                                                                           "JPN225, DAX40 e UK100: abrem sentindo a queda de sexta (Nikkei -3,76%).",
+                                                                           "Cuidado: BCE e BoE decidem em 17/12 e o BoJ em 18/12 (horários não confirmados). Agenda de segunda e desfecho do orçamento dos EUA: não encontrados."
+                                                                       ],
+                                                      "keyEvents":  [
+
+                                                                    ]
+                                                  },
+                                    "balance":  2458.49,
+                                    "pnlUsd":  -8.38,
+                                    "pnlPct":  -0.34,
+                                    "pnlR":  -0.69,
+                                    "manualUsd":  0,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  4,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-14-US30-M5-080500",
+                                                       "symbol":  "US30",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "08:05:00",
+                                                       "closeTime":  "10:41:48",
+                                                       "duration":  "2h 36m",
+                                                       "lots":  0.05,
+                                                       "pernas":  2,
+                                                       "riskUsd":  14.14,
+                                                       "entryPlan":  "49162.76",
+                                                       "slPlan":  "49445.53",
+                                                       "tpPlan":  "48314.44",
+                                                       "entryReal":  "49162.61",
+                                                       "exitReal":  "49160.00",
+                                                       "slippage":  "-0,15 pts",
+                                                       "pnlUsd":  0.13,
+                                                       "pnlR":  0.01,
+                                                       "status":  "BE",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-14/080500_US30_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-14/091000_US30_M5_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_BE",
+                                                                          "path":  "prints/2026-12-14/104134_US30_M5_SAIDA_P1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_BE",
+                                                                          "path":  "prints/2026-12-14/104149_US30_M5_SAIDA_P2_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · i-OB-IDM",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  3.22,
+                                                       "spreadPctStop":  1.1
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-14-US30-M5-105500",
+                                                       "symbol":  "US30",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "10:55:00",
+                                                       "closeTime":  "-",
+                                                       "duration":  "em aberto",
+                                                       "lots":  0.05,
+                                                       "pernas":  2,
+                                                       "riskUsd":  13.79,
+                                                       "entryPlan":  "49171.09",
+                                                       "slPlan":  "49445.87",
+                                                       "tpPlan":  "48346.76",
+                                                       "entryReal":  "49169.64",
+                                                       "exitReal":  "-",
+                                                       "slippage":  "-1,45 pts",
+                                                       "pnlUsd":  7.35,
+                                                       "pnlR":  0.53,
+                                                       "status":  "ABERTA",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Operação em andamento.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-14/105500_US30_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "BE",
+                                                                          "path":  "prints/2026-12-14/113500_US30_M5_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_fora_do_programa",
+                                                                          "path":  "prints/2026-12-14/133621_US30_M5_SAIDA_P1_fora_do_programa.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · i-OB-IDM",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  3.22,
+                                                       "spreadPctStop":  1.1
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-14-DAX40-M1-113000",
+                                                       "symbol":  "DAX40",
+                                                       "tf":  "M1",
+                                                       "dir":  "Compra",
+                                                       "type":  "Auto",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:30:00",
+                                                       "closeTime":  "11:31:05",
+                                                       "duration":  "1m 05s",
+                                                       "lots":  0.68,
+                                                       "pernas":  2,
+                                                       "riskUsd":  12.87,
+                                                       "entryPlan":  "25405.18",
+                                                       "slPlan":  "25390.72",
+                                                       "tpPlan":  "25460.79",
+                                                       "entryReal":  "25412.26",
+                                                       "exitReal":  "25390.58",
+                                                       "slippage":  "+7,08 pts",
+                                                       "pnlUsd":  -15.86,
+                                                       "pnlR":  -1.23,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_COMPRA",
+                                                                          "path":  "prints/2026-12-14/113000_DAX40_M1_ABERTA_COMPRA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_STOP",
+                                                                          "path":  "prints/2026-12-14/113105_DAX40_M1_SAIDA_P2_STOP.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_STOP",
+                                                                          "path":  "prints/2026-12-14/113105_DAX40_M1_SAIDA_P1_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · M15 IDM",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  1.62,
+                                                       "spreadPctStop":  7.4
+                                                   }
+                                               ],
+                                    "manualTrades":  [
+
+                                                     ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "02:20",
+                                                               "symbol":  "USDCHF",
+                                                               "tf":  "M5",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 21.9% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Stop (-1,13R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "Cont c/ IDM · OB-IDM",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "06:25",
+                                                               "symbol":  "SP500",
+                                                               "tf":  "M5",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 13.4% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Alvo (+1,49R)",
+                                                               "verdict":  "missed",
+                                                               "modelo":  "CHoCH → SCOB c/ IDM · PDH",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "07:59",
+                                                               "symbol":  "EURUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 10.0% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "CHoCH c/ IDM · NY L",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "11:32",
+                                                               "symbol":  "DAX40",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 11.3% \u003e máx 10.9%",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "Cont c/ IDM · M15 IDM",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "11:33",
+                                                               "symbol":  "NAS100",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "sem espaço no stop diário (precisa 14.39, sobra -2.86)",
+                                                               "theoreticalOutcome":  "Stop (-0,98R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "Cont c/ IDM · Ásia H",
+                                                               "modeloFonte":  "robô"
+                                                           }
+                                                       ]
                                 }
              },
     "preMarket":  {
@@ -3498,7 +3761,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-14",
-                      "generatedAt":  "2026-12-14T13:37:01-03:00",
+                      "generatedAt":  "2026-12-14T18:15:05-03:00",
                       "startBalance":  2466.87,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
