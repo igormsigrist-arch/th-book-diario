@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-14T18:15:05-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-14T18:45:44-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-14T18:15:05-03:00"
+                 "lastUpdated":  "2026-12-14T18:45:44-03:00"
              },
     "calendarNews":  [
                          {
@@ -67,7 +67,7 @@ window.TH_BOOK_DATA = {
                              "country":  "USD",
                              "date":  "2026-12-15T08:30:00-05:00",
                              "impact":  "High",
-                             "forecast":  "-0.2%",
+                             "forecast":  "-0.1%",
                              "previous":  "0.3%"
                          },
                          {
@@ -91,7 +91,7 @@ window.TH_BOOK_DATA = {
                              "country":  "EUR",
                              "date":  "2026-12-16T03:15:00-05:00",
                              "impact":  "Medium",
-                             "forecast":  "48.0",
+                             "forecast":  "47.9",
                              "previous":  "47.9"
                          },
                          {
@@ -115,7 +115,7 @@ window.TH_BOOK_DATA = {
                              "country":  "EUR",
                              "date":  "2026-12-16T03:30:00-05:00",
                              "impact":  "Medium",
-                             "forecast":  "54.7",
+                             "forecast":  "54.6",
                              "previous":  "54.0"
                          },
                          {
@@ -163,7 +163,7 @@ window.TH_BOOK_DATA = {
                              "country":  "AUD",
                              "date":  "2026-12-16T19:30:00-05:00",
                              "impact":  "High",
-                             "forecast":  "20.5K",
+                             "forecast":  "23.0K",
                              "previous":  "-43.5K"
                          },
                          {
@@ -195,7 +195,7 @@ window.TH_BOOK_DATA = {
                              "country":  "GBP",
                              "date":  "2026-12-17T07:00:00-05:00",
                              "impact":  "High",
-                             "forecast":  "6-0-3",
+                             "forecast":  "5-0-4",
                              "previous":  "9-0-0"
                          },
                          {
@@ -227,7 +227,7 @@ window.TH_BOOK_DATA = {
                              "country":  "USD",
                              "date":  "2026-12-17T08:30:00-05:00",
                              "impact":  "Medium",
-                             "forecast":  "11.8",
+                             "forecast":  "12.3",
                              "previous":  "6.3"
                          },
                          {
@@ -267,7 +267,7 @@ window.TH_BOOK_DATA = {
                              "country":  "GBP",
                              "date":  "2026-12-18T02:00:00-05:00",
                              "impact":  "Medium",
-                             "forecast":  "-0.2%",
+                             "forecast":  "-0.3%",
                              "previous":  "0.7%"
                          },
                          {
@@ -3050,10 +3050,10 @@ window.TH_BOOK_DATA = {
 
                                                                     ]
                                                   },
-                                    "balance":  2458.49,
-                                    "pnlUsd":  -8.38,
-                                    "pnlPct":  -0.34,
-                                    "pnlR":  -0.69,
+                                    "balance":  2468.77,
+                                    "pnlUsd":  1.9,
+                                    "pnlPct":  0.08,
+                                    "pnlR":  0.06,
                                     "manualUsd":  0,
                                     "stopDiaHit":  false,
                                     "blockedCost":  4,
@@ -3067,22 +3067,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Auto",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "08:05:00",
-                                                       "closeTime":  "10:41:48",
-                                                       "duration":  "2h 36m",
-                                                       "lots":  0.05,
-                                                       "pernas":  2,
-                                                       "riskUsd":  14.14,
                                                        "entryPlan":  "49162.76",
                                                        "slPlan":  "49445.53",
                                                        "tpPlan":  "48314.44",
-                                                       "entryReal":  "49162.61",
-                                                       "exitReal":  "49160.00",
-                                                       "slippage":  "-0,15 pts",
-                                                       "pnlUsd":  0.13,
-                                                       "pnlR":  0.01,
-                                                       "status":  "BE",
-                                                       "beHit":  true,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -3104,9 +3091,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · i-OB-IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  3.22,
-                                                       "spreadPctStop":  1.1
+                                                       "spreadPctStop":  1.1,
+                                                       "lots":  0.05,
+                                                       "pernas":  2,
+                                                       "riskUsd":  14.14,
+                                                       "entryReal":  "49162.61",
+                                                       "exitReal":  "49160.00",
+                                                       "slippage":  "-0,15 pts",
+                                                       "pnlUsd":  0.13,
+                                                       "pnlR":  0.01,
+                                                       "status":  "BE",
+                                                       "closeTime":  "10:41:48",
+                                                       "duration":  "2h 36m",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    },
                                                    {
                                                        "id":  "2026-12-14-US30-M5-105500",
@@ -3116,23 +3116,23 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Auto",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "10:55:00",
-                                                       "closeTime":  "-",
-                                                       "duration":  "em aberto",
+                                                       "closeTime":  "18:45:00",
+                                                       "duration":  "7h 50m",
                                                        "lots":  0.05,
                                                        "pernas":  2,
                                                        "riskUsd":  13.79,
                                                        "entryPlan":  "49171.09",
                                                        "slPlan":  "49445.87",
                                                        "tpPlan":  "48346.76",
-                                                       "entryReal":  "49169.64",
-                                                       "exitReal":  "-",
-                                                       "slippage":  "-1,45 pts",
-                                                       "pnlUsd":  7.35,
-                                                       "pnlR":  0.53,
-                                                       "status":  "ABERTA",
+                                                       "entryReal":  "49168.84",
+                                                       "exitReal":  "48816.30",
+                                                       "slippage":  "-2,25 pts",
+                                                       "pnlUsd":  17.63,
+                                                       "pnlR":  1.28,
+                                                       "status":  "TP",
                                                        "beHit":  true,
                                                        "partialHit":  false,
-                                                       "analysis":  "Operação em andamento.",
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -3145,6 +3145,10 @@ window.TH_BOOK_DATA = {
                                                                       {
                                                                           "tag":  "SAIDA_P1_fora_do_programa",
                                                                           "path":  "prints/2026-12-14/133621_US30_M5_SAIDA_P1_fora_do_programa.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_fechamento_do_mercado_(overnight)",
+                                                                          "path":  "prints/2026-12-14/184500_US30_M5_SAIDA_P2_fechamento_do_mercado_(overnight).png"
                                                                       }
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · i-OB-IDM",
@@ -3161,22 +3165,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Auto",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "11:30:00",
-                                                       "closeTime":  "11:31:05",
-                                                       "duration":  "1m 05s",
-                                                       "lots":  0.68,
-                                                       "pernas":  2,
-                                                       "riskUsd":  12.87,
                                                        "entryPlan":  "25405.18",
                                                        "slPlan":  "25390.72",
                                                        "tpPlan":  "25460.79",
-                                                       "entryReal":  "25412.26",
-                                                       "exitReal":  "25390.58",
-                                                       "slippage":  "+7,08 pts",
-                                                       "pnlUsd":  -15.86,
-                                                       "pnlR":  -1.23,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -3194,9 +3185,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · M15 IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  1.62,
-                                                       "spreadPctStop":  7.4
+                                                       "spreadPctStop":  7.4,
+                                                       "lots":  0.68,
+                                                       "pernas":  2,
+                                                       "riskUsd":  12.87,
+                                                       "entryReal":  "25412.26",
+                                                       "exitReal":  "25390.58",
+                                                       "slippage":  "+7,08 pts",
+                                                       "pnlUsd":  -15.86,
+                                                       "pnlR":  -1.23,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "11:31:05",
+                                                       "duration":  "1m 05s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    }
                                                ],
                                     "manualTrades":  [
@@ -3761,7 +3765,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-14",
-                      "generatedAt":  "2026-12-14T18:15:05-03:00",
+                      "generatedAt":  "2026-12-14T18:45:44-03:00",
                       "startBalance":  2466.87,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -3822,23 +3826,23 @@ window.TH_BOOK_DATA = {
                                          "type":  "Auto",
                                          "tzLabel":  "BRT",
                                          "openTime":  "10:55:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "18:45:00",
+                                         "duration":  "7h 50m",
                                          "lots":  0.05,
                                          "pernas":  2,
                                          "riskUsd":  13.79,
                                          "entryPlan":  "49171.09",
                                          "slPlan":  "49445.87",
                                          "tpPlan":  "48346.76",
-                                         "entryReal":  "49169.64",
-                                         "exitReal":  "-",
-                                         "slippage":  "-1,45 pts",
-                                         "pnlUsd":  7.35,
-                                         "pnlR":  0.53,
-                                         "status":  "ABERTA",
+                                         "entryReal":  "49168.84",
+                                         "exitReal":  "48816.30",
+                                         "slippage":  "-2,25 pts",
+                                         "pnlUsd":  17.63,
+                                         "pnlR":  1.28,
+                                         "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -3851,6 +3855,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_fora_do_programa",
                                                             "path":  "prints/2026-12-14/133621_US30_M5_SAIDA_P1_fora_do_programa.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_fechamento_do_mercado_(overnight)",
+                                                            "path":  "prints/2026-12-14/184500_US30_M5_SAIDA_P2_fechamento_do_mercado_(overnight).png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · i-OB-IDM",
@@ -4035,12 +4043,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "13:36:21"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_fechamento_do_mercado_(overnight)",
+                                         "path":  "prints/2026-12-14/184500_US30_M5_SAIDA_P2_fechamento_do_mercado_(overnight).png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "18:45:00"
                                      }
                                  ],
-                      "balance":  2458.49,
-                      "pnlUsd":  -8.38,
-                      "pnlPct":  -0.34,
-                      "pnlR":  -0.69,
+                      "balance":  2468.77,
+                      "pnlUsd":  1.9,
+                      "pnlPct":  0.08,
+                      "pnlR":  0.06,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  4,
