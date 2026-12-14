@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-14T11:31:38-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-14T13:37:01-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-14T11:31:38-03:00"
+                 "lastUpdated":  "2026-12-14T13:37:01-03:00"
              },
     "calendarNews":  [
                          {
@@ -3498,7 +3498,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-14",
-                      "generatedAt":  "2026-12-14T11:31:38-03:00",
+                      "generatedAt":  "2026-12-14T13:37:01-03:00",
                       "startBalance":  2466.87,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -3570,21 +3570,29 @@ window.TH_BOOK_DATA = {
                                          "entryReal":  "49169.64",
                                          "exitReal":  "-",
                                          "slippage":  "-1,45 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
+                                         "pnlUsd":  7.35,
+                                         "pnlR":  0.53,
                                          "status":  "ABERTA",
-                                         "beHit":  false,
+                                         "beHit":  true,
                                          "partialHit":  false,
                                          "analysis":  "Operação em andamento.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
                                                             "path":  "prints/2026-12-14/105500_US30_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-14/113500_US30_M5_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_fora_do_programa",
+                                                            "path":  "prints/2026-12-14/133621_US30_M5_SAIDA_P1_fora_do_programa.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · i-OB-IDM",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  0,
                                          "spread":  3.22,
                                          "spreadPctStop":  1.1
                                      },
@@ -3670,6 +3678,28 @@ window.TH_BOOK_DATA = {
                                                  "verdict":  "saved",
                                                  "modelo":  "CHoCH c/ IDM · NY L",
                                                  "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "11:32",
+                                                 "symbol":  "DAX40",
+                                                 "tf":  "M1",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 11.3% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "Stop (-1,00R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · M15 IDM",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "11:33",
+                                                 "symbol":  "NAS100",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "sem espaço no stop diário (precisa 14.39, sobra -2.86)",
+                                                 "theoreticalOutcome":  "Stop (-0,98R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · Ásia H",
+                                                 "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
@@ -3728,15 +3758,29 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "time":  "11:31:05"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-14/113500_US30_M5_BE.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "11:35:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_fora_do_programa",
+                                         "path":  "prints/2026-12-14/133621_US30_M5_SAIDA_P1_fora_do_programa.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "13:36:21"
                                      }
                                  ],
-                      "balance":  2451.14,
-                      "pnlUsd":  -15.73,
-                      "pnlPct":  -0.64,
-                      "pnlR":  -1.22,
+                      "balance":  2458.49,
+                      "pnlUsd":  -8.38,
+                      "pnlPct":  -0.34,
+                      "pnlR":  -0.69,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  3,
+                      "blockedCost":  4,
                       "blockedNews":  0
                   }
 };
