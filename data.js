@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-11T19:17:27-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-13T22:10:58-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,232 +11,296 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-11T19:17:27-03:00"
+                 "lastUpdated":  "2026-12-13T22:10:58-03:00"
              },
     "calendarNews":  [
                          {
-                             "title":  "BOE Gov Bailey Speaks",
+                             "title":  "CPI m/m",
+                             "country":  "CAD",
+                             "date":  "2026-12-14T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "-0.4%",
+                             "previous":  "0.2%"
+                         },
+                         {
+                             "title":  "Median CPI y/y",
+                             "country":  "CAD",
+                             "date":  "2026-12-14T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "2.1%",
+                             "previous":  "2.0%"
+                         },
+                         {
+                             "title":  "Trimmed CPI y/y",
+                             "country":  "CAD",
+                             "date":  "2026-12-14T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "1.9%",
+                             "previous":  "1.8%"
+                         },
+                         {
+                             "title":  "Common CPI y/y",
+                             "country":  "CAD",
+                             "date":  "2026-12-14T08:30:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "2.6%",
+                             "previous":  "2.5%"
+                         },
+                         {
+                             "title":  "Unemployment Rate",
                              "country":  "GBP",
-                             "date":  "2026-12-07T04:15:00-05:00",
+                             "date":  "2026-12-15T02:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "4.6%",
+                             "previous":  "4.6%"
+                         },
+                         {
+                             "title":  "Average Earnings Index 3m/y",
+                             "country":  "GBP",
+                             "date":  "2026-12-15T02:00:00-05:00",
                              "impact":  "Medium",
-                             "forecast":  "",
-                             "previous":  ""
+                             "forecast":  "3.4%",
+                             "previous":  "3.6%"
                          },
                          {
-                             "title":  "ECB President-Designate Hernandez de Cos Speaks",
-                             "country":  "EUR",
-                             "date":  "2026-12-07T08:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Cash Rate",
-                             "country":  "AUD",
-                             "date":  "2026-12-07T22:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "4.85%",
-                             "previous":  "4.85%"
-                         },
-                         {
-                             "title":  "RBA Rate Statement",
-                             "country":  "AUD",
-                             "date":  "2026-12-07T22:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "RBA Press Conference",
-                             "country":  "AUD",
-                             "date":  "2026-12-07T23:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Italian Bank Holiday",
-                             "country":  "EUR",
-                             "date":  "2026-12-08T02:03:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Treasury Sec Bessent Speaks",
+                             "title":  "Core PPI m/m",
                              "country":  "USD",
-                             "date":  "2026-12-08T09:30:00-05:00",
-                             "impact":  "Medium",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Official Cash Rate",
-                             "country":  "NZD",
-                             "date":  "2026-12-08T20:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "3.00%",
-                             "previous":  "2.75%"
-                         },
-                         {
-                             "title":  "RBNZ Monetary Policy Statement",
-                             "country":  "NZD",
-                             "date":  "2026-12-08T20:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "RBNZ Rate Statement",
-                             "country":  "NZD",
-                             "date":  "2026-12-08T20:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "RBNZ Press Conference",
-                             "country":  "NZD",
-                             "date":  "2026-12-08T21:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "ECB President Lagarde Speaks",
-                             "country":  "EUR",
-                             "date":  "2026-12-09T04:10:00-05:00",
-                             "impact":  "Medium",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "BOC Rate Statement",
-                             "country":  "CAD",
-                             "date":  "2026-12-09T09:45:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Overnight Rate",
-                             "country":  "CAD",
-                             "date":  "2026-12-09T09:45:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "2.75%",
-                             "previous":  "2.50%"
-                         },
-                         {
-                             "title":  "BOC Press Conference",
-                             "country":  "CAD",
-                             "date":  "2026-12-09T10:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Federal Funds Rate",
-                             "country":  "USD",
-                             "date":  "2026-12-09T14:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "4.25%",
-                             "previous":  "4.00%"
-                         },
-                         {
-                             "title":  "FOMC Economic Projections",
-                             "country":  "USD",
-                             "date":  "2026-12-09T14:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "FOMC Statement",
-                             "country":  "USD",
-                             "date":  "2026-12-09T14:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "FOMC Press Conference",
-                             "country":  "USD",
-                             "date":  "2026-12-09T14:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "SNB Monetary Policy Assessment",
-                             "country":  "CHF",
-                             "date":  "2026-12-10T03:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "SNB Policy Rate",
-                             "country":  "CHF",
-                             "date":  "2026-12-10T03:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "0.00%",
-                             "previous":  "0.00%"
-                         },
-                         {
-                             "title":  "SNB Press Conference",
-                             "country":  "CHF",
-                             "date":  "2026-12-10T04:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Core CPI m/m",
-                             "country":  "USD",
-                             "date":  "2026-12-10T08:30:00-05:00",
+                             "date":  "2026-12-15T08:30:00-05:00",
                              "impact":  "High",
                              "forecast":  "0.2%",
                              "previous":  "0.3%"
                          },
                          {
-                             "title":  "Core CPI y/y",
+                             "title":  "PPI m/m",
                              "country":  "USD",
-                             "date":  "2026-12-10T08:30:00-05:00",
+                             "date":  "2026-12-15T08:30:00-05:00",
                              "impact":  "High",
-                             "forecast":  "2.9%",
-                             "previous":  "2.6%"
+                             "forecast":  "-0.2%",
+                             "previous":  "0.3%"
                          },
                          {
-                             "title":  "CPI m/m",
-                             "country":  "USD",
-                             "date":  "2026-12-10T08:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "-0.1%",
-                             "previous":  "0.4%"
-                         },
-                         {
-                             "title":  "CPI y/y",
-                             "country":  "USD",
-                             "date":  "2026-12-10T08:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "3.7%",
-                             "previous":  "3.7%"
-                         },
-                         {
-                             "title":  "GDP m/m",
-                             "country":  "GBP",
-                             "date":  "2026-12-11T02:00:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "0.1%",
-                             "previous":  "0.2%"
-                         },
-                         {
-                             "title":  "FOMC Member Waller Speaks",
-                             "country":  "USD",
-                             "date":  "2026-12-11T14:00:00-05:00",
+                             "title":  "BOC Gov Macklem Speaks",
+                             "country":  "CAD",
+                             "date":  "2026-12-15T14:20:00-05:00",
                              "impact":  "Medium",
                              "forecast":  "",
                              "previous":  ""
+                         },
+                         {
+                             "title":  "CPI y/y",
+                             "country":  "GBP",
+                             "date":  "2026-12-16T02:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "3.7%",
+                             "previous":  "3.6%"
+                         },
+                         {
+                             "title":  "French Flash Manufacturing PMI",
+                             "country":  "EUR",
+                             "date":  "2026-12-16T03:15:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "48.0",
+                             "previous":  "47.9"
+                         },
+                         {
+                             "title":  "French Flash Services PMI",
+                             "country":  "EUR",
+                             "date":  "2026-12-16T03:15:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "48.1",
+                             "previous":  "46.6"
+                         },
+                         {
+                             "title":  "German Flash Manufacturing PMI",
+                             "country":  "EUR",
+                             "date":  "2026-12-16T03:30:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "54.8",
+                             "previous":  "55.0"
+                         },
+                         {
+                             "title":  "German Flash Services PMI",
+                             "country":  "EUR",
+                             "date":  "2026-12-16T03:30:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "54.7",
+                             "previous":  "54.0"
+                         },
+                         {
+                             "title":  "Flash Manufacturing PMI",
+                             "country":  "GBP",
+                             "date":  "2026-12-16T04:30:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "52.9",
+                             "previous":  "52.7"
+                         },
+                         {
+                             "title":  "Flash Services PMI",
+                             "country":  "GBP",
+                             "date":  "2026-12-16T04:30:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "53.0",
+                             "previous":  "52.0"
+                         },
+                         {
+                             "title":  "Core Retail Sales m/m",
+                             "country":  "USD",
+                             "date":  "2026-12-16T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "-0.1%",
+                             "previous":  "0.6%"
+                         },
+                         {
+                             "title":  "Retail Sales m/m",
+                             "country":  "USD",
+                             "date":  "2026-12-16T08:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.0%",
+                             "previous":  "0.2%"
+                         },
+                         {
+                             "title":  "GDP q/q",
+                             "country":  "NZD",
+                             "date":  "2026-12-16T16:45:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "0.5%",
+                             "previous":  "0.2%"
+                         },
+                         {
+                             "title":  "Employment Change",
+                             "country":  "AUD",
+                             "date":  "2026-12-16T19:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "20.5K",
+                             "previous":  "-43.5K"
+                         },
+                         {
+                             "title":  "Unemployment Rate",
+                             "country":  "AUD",
+                             "date":  "2026-12-16T19:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "4.9%",
+                             "previous":  "4.9%"
+                         },
+                         {
+                             "title":  "EU Economic Summit",
+                             "country":  "EUR",
+                             "date":  "2026-12-17T06:15:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Monetary Policy Summary",
+                             "country":  "GBP",
+                             "date":  "2026-12-17T07:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "MPC Official Bank Rate Votes",
+                             "country":  "GBP",
+                             "date":  "2026-12-17T07:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "6-0-3",
+                             "previous":  "9-0-0"
+                         },
+                         {
+                             "title":  "Official Bank Rate",
+                             "country":  "GBP",
+                             "date":  "2026-12-17T07:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "4.25%",
+                             "previous":  "4.00%"
+                         },
+                         {
+                             "title":  "Main Refinancing Rate",
+                             "country":  "EUR",
+                             "date":  "2026-12-17T08:15:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "2.90%",
+                             "previous":  "2.65%"
+                         },
+                         {
+                             "title":  "Monetary Policy Statement",
+                             "country":  "EUR",
+                             "date":  "2026-12-17T08:15:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Philly Fed Manufacturing Index",
+                             "country":  "USD",
+                             "date":  "2026-12-17T08:30:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "11.8",
+                             "previous":  "6.3"
+                         },
+                         {
+                             "title":  "ECB Press Conference",
+                             "country":  "EUR",
+                             "date":  "2026-12-17T08:45:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "BOJ Policy Rate",
+                             "country":  "JPY",
+                             "date":  "2026-12-17T22:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "\u003c1.50%",
+                             "previous":  "\u003c1.25%"
+                         },
+                         {
+                             "title":  "Monetary Policy Statement",
+                             "country":  "JPY",
+                             "date":  "2026-12-17T22:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "BOJ Press Conference",
+                             "country":  "JPY",
+                             "date":  "2026-12-18T01:30:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Retail Sales m/m",
+                             "country":  "GBP",
+                             "date":  "2026-12-18T02:00:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "-0.2%",
+                             "previous":  "0.7%"
+                         },
+                         {
+                             "title":  "EU Economic Summit",
+                             "country":  "EUR",
+                             "date":  "2026-12-18T06:15:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Revised UoM Consumer Sentiment",
+                             "country":  "USD",
+                             "date":  "2026-12-18T10:00:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "55.8",
+                             "previous":  "55.7"
+                         },
+                         {
+                             "title":  "Revised UoM Inflation Expectations",
+                             "country":  "USD",
+                             "date":  "2026-12-18T10:00:00-05:00",
+                             "impact":  "Medium",
+                             "forecast":  "",
+                             "previous":  "3.5%"
                          }
                      ],
     "days":  {
@@ -3441,170 +3505,29 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-11",
-                      "generatedAt":  "2026-12-11T19:17:27-03:00",
-                      "startBalance":  2504.84,
-                      "stopDiaLimitPct":  2.3,
+                      "date":  "2026-12-14",
+                      "generatedAt":  "2026-12-13T22:10:58-03:00",
+                      "startBalance":  2466.87,
+                      "stopDiaLimitPct":  1.6,
                       "trades":  [
-                                     {
-                                         "id":  "2026-12-11-JPN225-M5-070500",
-                                         "symbol":  "JPN225",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · SCOB",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "07:05:00",
-                                         "closeTime":  "07:14:19",
-                                         "duration":  "9m 19s",
-                                         "lots":  19.98,
-                                         "pernas":  2,
-                                         "riskUsd":  18.78,
-                                         "entryPlan":  "57573.08",
-                                         "slPlan":  "57722.89",
-                                         "tpPlan":  "56824.02",
-                                         "entryReal":  "57572.75",
-                                         "exitReal":  "57729.43",
-                                         "slippage":  "-0,33 pts",
-                                         "pnlUsd":  -19.43,
-                                         "pnlR":  -1.03,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Venda a mercado às 07:05 a 57572,75 em duas partes (14,98 com parcial 57423,27 e 5,00 com alvo 56824,02), stop 57722,89, risco de US$ 18,78. No print, H1 e diário em baixa: depois da queda da madrugada e de um novo BoS, o preço corrigiu para cima até perto da zona OB-EXT, abaixo da linha do ChoCh, e a venda de continuação saiu nessa correção. A alta continuou e levou o stop às 07:14, sem tocar a parcial: -US$ 19,43 (-1,03R). O desenho também encerrou no stop (-1,01R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-11/070500_JPN225_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-11/071419_JPN225_M5_SAIDA_P2_STOP.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-11/071419_JPN225_M5_SAIDA_P1_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · SCOB",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  5.85,
-                                         "spreadPctStop":  3.6
-                                     },
-                                     {
-                                         "id":  "2026-12-11-NAS100-M1-113200",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · OB-IDM",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "11:32:00",
-                                         "closeTime":  "11:33:34",
-                                         "duration":  "1m 34s",
-                                         "lots":  0.35,
-                                         "pernas":  2,
-                                         "riskUsd":  18.43,
-                                         "entryPlan":  "26052.35",
-                                         "slPlan":  "26105.02",
-                                         "tpPlan":  "25788.98",
-                                         "entryReal":  "26054.53",
-                                         "exitReal":  "26107.52",
-                                         "slippage":  "+2,18 pts",
-                                         "pnlUsd":  -18.54,
-                                         "pnlR":  -1.01,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Venda a mercado às 11:32, dois minutos depois da abertura de Nova York, em duas partes (0,26 com parcial 25999,68 e 0,09 com alvo 25788,98), entrada média 26054,53, stop 26105,02, risco de US$ 18,43. No print, M15 e diário em baixa: depois do BoS de baixa no M1, o preço oscilava em candles largos abaixo da zona OB-EXT e da linha do ChoCh. A alta atravessou a região e bateu o stop em cerca de um minuto e meio: -US$ 18,54 (-1,01R). Foi a perda que acionou o stop diário.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-11/113200_NAS100_M1_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-11/113326_NAS100_M1_SAIDA_P2_STOP.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-11/113334_NAS100_M1_SAIDA_P1_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · OB-IDM",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  1.98,
-                                         "spreadPctStop":  3.6
-                                     }
+
                                  ],
                       "manualTrades":  [
 
                                        ],
                       "filteredSetups":  [
-                                             {
-                                                 "time":  "02:58",
-                                                 "symbol":  "NZDUSD",
-                                                 "tf":  "M1",
-                                                 "dir":  "Compra",
-                                                 "reason":  "custo 23.5% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "PP CHoCH s/ IDM int · PP Extremo HTF",
-                                                 "modeloFonte":  "robô"
-                                             }
+
                                          ],
                       "prints":  [
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-11/070500_JPN225_M5_ABERTA_VENDA.png",
-                                         "symbol":  "JPN225",
-                                         "tf":  "M5",
-                                         "time":  "07:05:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-11/071419_JPN225_M5_SAIDA_P2_STOP.png",
-                                         "symbol":  "JPN225",
-                                         "tf":  "M5",
-                                         "time":  "07:14:19"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-11/071419_JPN225_M5_SAIDA_P1_STOP.png",
-                                         "symbol":  "JPN225",
-                                         "tf":  "M5",
-                                         "time":  "07:14:19"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-11/113200_NAS100_M1_ABERTA_VENDA.png",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "time":  "11:32:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-11/113326_NAS100_M1_SAIDA_P2_STOP.png",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "time":  "11:33:26"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-11/113334_NAS100_M1_SAIDA_P1_STOP.png",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "time":  "11:33:34"
-                                     }
+
                                  ],
                       "balance":  2466.87,
-                      "pnlUsd":  -37.97,
-                      "pnlPct":  -1.52,
-                      "pnlR":  -2.04,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  1,
-                      "blockedNews":  0,
-                      "noteStopLimit":  "Limite elevado pelo usuário para 2,3% (+1 mão cheia); volta a 1,6% às 19:05. Antes da troca, o pregão tinha sido pausado às 11:33 BRT pelo limite de 1,60%, com o dia em -US$ 37,97 (-1,52%)."
+                      "blockedCost":  0,
+                      "blockedNews":  0
                   }
 };
