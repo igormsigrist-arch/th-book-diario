@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-15T10:20:45-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-15T12:40:36-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-15T10:20:45-03:00"
+                 "lastUpdated":  "2026-12-15T12:40:36-03:00"
              },
     "calendarNews":  [
                          {
@@ -3935,7 +3935,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-15",
-                      "generatedAt":  "2026-12-15T10:20:45-03:00",
+                      "generatedAt":  "2026-12-15T12:40:36-03:00",
                       "startBalance":  2457.14,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -3983,6 +3983,43 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -0.56,
                                          "spread":  0.01,
                                          "spreadPctStop":  6.3
+                                     },
+                                     {
+                                         "id":  "2026-12-15-EURUSD-M1-124000",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M1",
+                                         "dir":  "Venda",
+                                         "type":  "Cont c/ IDM · OB-EXT",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "12:40:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.26,
+                                         "pernas":  1,
+                                         "riskUsd":  14.3,
+                                         "entryPlan":  "1.07469",
+                                         "slPlan":  "1.07520",
+                                         "tpPlan":  "1.07217",
+                                         "entryReal":  "1.07470",
+                                         "exitReal":  "-",
+                                         "slippage":  "+0,00001 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-15/124001_EURUSD_M1_ABERTA_VENDA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · OB-EXT",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
@@ -4044,6 +4081,13 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "EURJPY",
                                          "tf":  "M5",
                                          "time":  "06:04:05"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-15/124001_EURUSD_M1_ABERTA_VENDA.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M1",
+                                         "time":  "12:40:01"
                                      }
                                  ],
                       "balance":  2458.05,
