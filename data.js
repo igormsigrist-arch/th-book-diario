@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-15T06:04:50-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-15T09:45:17-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-15T06:04:50-03:00"
+                 "lastUpdated":  "2026-12-15T09:45:17-03:00"
              },
     "calendarNews":  [
                          {
@@ -3000,14 +3000,14 @@ window.TH_BOOK_DATA = {
                  "2026-12-14":  {
                                     "date":  "2026-12-14",
                                     "stopDiaLimitPct":  1.6,
-                                    "noteStopLimit":  "Stop diário de 1,6% não foi atingido: o pior momento foi -1,14% (às 11:31, depois do stop do DAX40), contando as duas operações manuais da manhã. O robô só fechou o dia em -0,43% pelo painel do TH_Ordens.",
+                                    "noteStopLimit":  "Stop diário de 1,6% não foi atingido: o pior momento foi -1,14% (às 11:31, após o stop do DAX40), já contando as duas manuais (-US$ 12,43 líquido com US$ 0,80 de comissão no EURUSD). Fechamento da conta: -US$ 10,53 (-0,43%), saldo US$ 2.456,34.",
                                     "macroSummary":  [
-                                                         "O CPI do Canadá saiu às 10:30 BRT (previsto -0,4% m/m, 2,1% mediana e 1,9% aparada a/a); o resultado não foi encontrado.",
-                                                         "Fechamento de Wall Street, do DAX e dos demais ativos de segunda: não encontrado. Dado do dia pelo robô: US30 fechou o P2 a 48.654,31 às 18:45, com o dia dos EUA em queda de cerca de 1% desde 49.170.",
-                                                         "Semana de bancos centrais: BCE e BoE em 17/12 e BoJ em 18/12 (horários e valores não confirmados)."
+                                                         "CPI do Canadá (10:30 BRT, High) veio bem abaixo do esperado: -0,6% m/m (prev. -0,4%, ant. +0,2%) e 2,4% a/a (ante 3,1% em outubro), puxado por queda na gasolina.",
+                                                         "Wall Street fechou em queda forte puxada por tecnologia: S\u0026P 500 -1,2% (~6.921), Dow Jones -1,0% e Nasdaq 100 -1,37% (25.951,63); US 10Y encerrou em 4,86%.",
+                                                         "Europa mista (DAX +0,17% em 25.358,32; FTSE -0,31% em 10.757,71), Nikkei +1,94% (58.683,56) e Ouro pressionado em US$ 3.709–3.710."
                                                      ],
                                     "newsEvents":  [
-                                                       "10:30 BRT · CAD (High): CPI m/m, mediana e aparada a/a (resultado não encontrado)"
+                                                       "10:30 BRT · CAD (High): CPI m/m -0,6% (prev. -0,4%, ant. +0,2%) e CPI a/a 2,4% (ant. 3,1%) — bem abaixo do esperado"
                                                    ],
                                     "positives":  [
                                                       "As duas vendas de continuação no US30 respeitaram a direção de baixa de H1 e diário e deram +US$ 17,76 juntas (BE na primeira, +1,28R na segunda).",
@@ -3016,23 +3016,23 @@ window.TH_BOOK_DATA = {
                                                       "Nenhum bloqueio por notícia e nenhuma posição aberta depois do fechamento."
                                                   ],
                                     "negatives":  [
-                                                      "Duas operações manuais de manhã (EURUSD e NAS100) somaram cerca de -US$ 11,63 em 25 minutos e deixaram o dia em -0,50% antes da primeira operação do robô gerar resultado; isso reduziu o risco do DAX40 (14,57 para 12,87) e travou o NAS100 por falta de espaço no stop diário.",
-                                                      "A compra do DAX40 das 11:30 levou stop em 1 min 05 s, com -1,23R (acima de -1R por 7 pontos de diferença entre o desenho e a entrada a mercado).",
-                                                      "A P1 do US30 foi fechada fora do programa às 13:36 (+0,89R), antes da parcial; o log não diz quem fechou. O resultado foi bom, mas fora da regra do robô.",
-                                                      "Forex Factory voltou a falhar com HTTP 429 várias vezes; o robô usou o calendário do MT5."
+                                                      "Duas operações manuais de manhã (EURUSD -US$ 6,40 com comissão e NAS100 -US$ 6,03 = -US$ 12,43) deixaram o dia em -0,50% antes do robô engrenar, reduzindo o risco do DAX40 (14,57 para 12,87) e travando o NAS100 por falta de espaço no stop diário.",
+                                                      "A compra do DAX40 das 11:30 levou stop em 1 min 05 s com -1,23R devido ao gap de 7 pontos a mercado na abertura de NY (corrigido à noite na TH_Ordens 2.34 + pausa de inverno no DAX40).",
+                                                      "A P1 do US30 foi fechada fora do programa às 13:36 (+0,89R), antes da parcial planejada.",
+                                                      "Forex Factory retornou HTTP 429 em vários horários; o robô manteve proteção com o calendário nativo do MT5."
                                                   ],
                                     "nextSteps":  [
-                                                      "Confirmar se o fechamento da P1 do US30 às 13:36 foi manual e, se foi, registrar o motivo.",
-                                                      "Conferir a comissão das duas operações manuais no histórico da conta (o cálculo aqui é só pela diferença de preço).",
-                                                      "Acompanhar o PPI dos EUA às 10:30 BRT de terça e o desemprego do Reino Unido às 04:00 BRT antes de operar índices e GBP."
+                                                      "Confirmar se o fechamento da P1 do US30 às 13:36 foi manual e registrar o motivo.",
+                                                      "Evitar manuais antes da abertura de NY para não consumir a margem do stop diário (1,60%) do robô.",
+                                                      "Atenção máxima ao PPI dos EUA às 10:30 BRT de terça (15/12) e ao comportamento da ordem única (InpDuasOrdens=false)."
                                                   ],
                                     "outlookNextDay":  {
                                                            "targetDate":  "2026-12-15",
-                                                           "holidayAlert":  "Sem feriado no calendário de 15/12.",
+                                                           "holidayAlert":  "Sem feriado bancário em USD, EUR, GBP, JPY, AUD, NZD, CHF ou CAD em 15/12.",
                                                            "summary":  [
-                                                                           "Terça 15/12: dólar altista em pausa (fechamento de segunda não encontrado); viés de baixa nos índices dos EUA, que caíram cerca de 1% na segunda no US30.",
-                                                                           "04:00 BRT · GBP: desemprego (High) e ganhos médios (Medium). 10:30 BRT · USD: PPI e PPI núcleo (High). 16:20 BRT · CAD: Macklem (Medium).",
-                                                                           "Semana de BCE/BoE (17/12) e BoJ (18/12); quarta, 16/12: CPI do Reino Unido 04:00 BRT e vendas no varejo dos EUA 10:30 BRT."
+                                                                           "Terça 15/12: DXY altista (105,21–105,49, US 10Y em 4,86%) e viés de baixa nos índices EUA após queda de -1,0% a -1,37% na segunda.",
+                                                                           "04:00 BRT · GBP: desemprego saiu em 4,7% (prev. 4,6%) e salários em 3,3% (prev. 3,4%). Principal gatilho: 10:30 BRT · USD Core PPI (prev. 0,2%) e PPI m/m (prev. -0,1%).",
+                                                                           "16:20 BRT · CAD: Macklem (BoC). Semana: Qua 16/12 GBP CPI (04:00) e Varejo EUA (10:30); Qui 17/12 BCE e BoE; Sex 18/12 BoJ."
                                                                        ]
                                                        },
                                     "preMarket":  {
@@ -3056,8 +3056,8 @@ window.TH_BOOK_DATA = {
 
                                                                     ]
                                                   },
-                                    "expectationCheck":  "Ásia: o pré dizia que o JPN225 e o DAX40 abririam sentindo a queda de sexta; sem operação nem dado de Nikkei de segunda, não confirmado. Londres: o DAX40 levou stop em 1 min na compra das 11:30 (já fora do horário europeu forte), então a alta não se sustentou; dólar de segunda: não encontrado. NY: o viés de baixa dos índices dos EUA se confirmou no US30, que caiu de 49.169 (entrada das 10:55) para 48.654 (18:45), cerca de 1%; a venda de continuação fez +US$ 17,63. Decisões de BCE, BoE e BoJ ainda não aconteceram; o orçamento dos EUA continuou não encontrado.",
-                                    "dxySummary":  "DXY de segunda e yields: não encontrado (as buscas só trouxeram dados de outras datas). Último nível confirmado: 105,2 na manhã de sexta, abaixo da máxima de 52 semanas (105,76).",
+                                    "expectationCheck":  "Ásia: Nikkei subiu +1,94% (58.683,56), contrariando o viés negativo da abertura. Europa: mista (DAX +0,17% em 25.358,32; FTSE -0,31% em 10.757,71). NY: aderência total ao viés de baixa — S\u0026P 500 -1,2% (~6.921), Dow -1,0% e Nasdaq 100 -1,37% (25.951,63), validando as duas vendas do robô no US30. DXY: retomou alta (+0,4% a +0,5%, faixa 105,21–105,49) com US 10Y em 4,86%.",
+                                    "dxySummary":  "DXY avançou +0,4% a +0,5% (faixa 105,21–105,49) e US 10Y fechou em 4,86%, retomando a tendência altista após a pausa de sexta e pressionando pares europeus e ouro (US$ 3.709–3.710).",
                                     "balance":  2457.14,
                                     "pnlUsd":  1.9,
                                     "pnlPct":  0.08,
@@ -3483,24 +3483,27 @@ window.TH_BOOK_DATA = {
                                      },
                       "2026-12-15":  {
                                          "date":  "2026-12-15",
-                                         "updatedAt":  "Pré-Pregão · 14/12 às 19:20 (dados de segunda)",
-                                         "holidayAlert":  "Sem feriado encontrado para 15/12.",
+                                         "updatedAt":  "Pré-Pregão · 15/12 às 09:45 BRT (revisado com fechamento de segunda e UK 04:00)",
+                                         "holidayAlert":  "Sem feriado bancário em USD, EUR, GBP, JPY, AUD, NZD, CHF ou CAD em 15/12.",
                                          "dxyAnalysis":  {
-                                                             "bias":  "Altista, em pausa (não confirmado)",
+                                                             "bias":  "Altista (105,21–105,49 · US 10Y 4,86%)",
                                                              "summary":  [
-                                                                             "Fechamento do DXY de segunda e yields: não encontrado. O último nível confirmado é 105,2 (manhã de sexta), abaixo da máxima de 52 semanas (105,76). O Fed subiu o juro na semana passada e a semana traz BCE, BoE e BoJ; sem dado novo, o viés fica como estava. O PPI dos EUA às 10:30 BRT pode mexer o dólar."
+                                                                             "DXY retomou a força na segunda (+0,4% a +0,5%, faixa 105,21–105,49), próximo da máxima de 52 semanas (105,76), apoiado pelos yields de 10 anos dos EUA em 4,86% e Fed restritivo.",
+                                                                             "Principal catalisador de hoje: PPI e Core PPI dos EUA às 10:30 BRT (prev. -0,1% e 0,2% m/m). Surpresa altista tende a fortalecer o dólar e pressionar índices; leitura fraca pode gerar repique técnico."
                                                                          ]
                                                          },
                                          "marketTrends":  [
-                                                              "EURUSD, AUDUSD e NZDUSD: pressão de baixa enquanto o dólar segurar; sem dado de segunda para confirmar.",
-                                                              "USDJPY e EURJPY: risco de intervenção do Japão perto de 161 e BoJ em 18/12 (alta de juro esperada, não confirmada); queda brusca é possível.",
-                                                              "US30, SP500 e NAS100: viés de baixa. O US30 caiu cerca de 1% na segunda (de 49.170 às 10:55 para 48.654 às 18:45), com H1 e diário em baixa; um repique forte continua possível.",
-                                                              "GBPUSD, EURJPY e UK100: o desemprego do Reino Unido às 04:00 BRT pode mexer a libra e o UK100 na abertura de Londres.",
-                                                              "Cuidado: PPI dos EUA às 10:30 BRT (previsto -0,1% m/m, núcleo 0,2%).",
-                                                              "Cuidado: BCE e BoE decidem em 17/12 e o BoJ em 18/12 (horários não confirmados); o CPI do Reino Unido sai quarta às 04:00 BRT e o varejo dos EUA às 10:30 BRT."
+                                                              "EURUSD e USDCHF (sem PP): pressão de baixa no euro e suporte no dólar enquanto o DXY segurar acima de 105,20, com divergência Fed × BCE (decide quinta, 17/12).",
+                                                              "USDJPY e EURJPY: sensíveis aos yields em 4,86% no PPI das 10:30 BRT e ao risco de volatilidade pré-BoJ (18/12) perto de 161,0 no USDJPY.",
+                                                              "Índices EUA (US30, SP500 sem PP, NAS100 tarde): viés de baixa após segunda-feira forte de venda (S\u0026P -1,2% em ~6.921, Dow -1,0%, Nasdaq -1,37% em 25.951,63); PPI das 10:30 BRT define continuação ou repique.",
+                                                              "UK100 (sem PP): desemprego do Reino Unido subiu para 4,7% (prev. 4,6%) e salários caíram para 3,3% às 04:00 BRT — leitura dovish antes do BoE (17/12).",
+                                                              "NZDUSD M1 e Ouro (referência em US$ 3.709–3.710): pressionados pelo dólar forte e juros longos elevados."
                                                           ],
                                          "keyEvents":  [
-
+                                                           "04:00 BRT · GBP (High/Med): Desemprego saiu 4,7% (prev. 4,6%) e salários 3,3% (prev. 3,4%)",
+                                                           "10:30 BRT · USD (High): Core PPI m/m (prev. 0,2%, ant. 0,3%) e PPI m/m (prev. -0,1%, ant. 0,3%)",
+                                                           "16:20 BRT · CAD (Medium): Discurso Macklem (BoC)",
+                                                           "Semana: Qua 16/12 GBP CPI (04:00) e Varejo EUA (10:30); Qui 17/12 BCE e BoE; Sex 18/12 BoJ"
                                                        ]
                                      }
                   },
@@ -3932,7 +3935,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-15",
-                      "generatedAt":  "2026-12-15T06:04:50-03:00",
+                      "generatedAt":  "2026-12-15T09:45:17-03:00",
                       "startBalance":  2457.14,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -4007,6 +4010,17 @@ window.TH_BOOK_DATA = {
                                                  "verdict":  "saved",
                                                  "modelo":  "Cont c/ IDM · OB-IDM",
                                                  "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "07:01",
+                                                 "symbol":  "NZDUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 40.0% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "Stop (-0,95R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · OB-IDM",
+                                                 "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
@@ -4038,7 +4052,7 @@ window.TH_BOOK_DATA = {
                       "pnlR":  0.06,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  2,
+                      "blockedCost":  3,
                       "blockedNews":  0
                   }
 };
