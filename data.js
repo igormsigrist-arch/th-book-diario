@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-15T18:15:05-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-15T19:09:19-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-15T18:15:05-03:00"
+                 "lastUpdated":  "2026-12-15T19:09:19-03:00"
              },
     "calendarNews":  [
                          {
@@ -3342,44 +3342,9 @@ window.TH_BOOK_DATA = {
                  "2026-12-15":  {
                                     "date":  "2026-12-15",
                                     "stopDiaLimitPct":  1.6,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
-                                    "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
-                                                     ],
-                                    "newsEvents":  [
-                                                       "04:00 BRT · GBP (Medium): Average Earnings Index 3m/y (prev. 3.4% · ant. 3.6%)",
-                                                       "04:00 BRT · GBP (High): Unemployment Rate (prev. 4.6% · ant. 4.6%)",
-                                                       "10:30 BRT · USD (High): PPI m/m (prev. -0.1% · ant. 0.3%)",
-                                                       "10:30 BRT · USD (High): Core PPI m/m (prev. 0.2% · ant. 0.3%)",
-                                                       "16:20 BRT · CAD (Medium): BOC Gov Macklem Speaks"
-                                                   ],
-                                    "positives":  [
-
-                                                  ],
-                                    "negatives":  [
-
-                                                  ],
-                                    "nextSteps":  [
-
-                                                  ],
-                                    "outlookNextDay":  {
-                                                           "targetDate":  "2026-12-16",
-                                                           "holidayAlert":  "Sem feriado no calendário de 16/12.",
-                                                           "summary":  [
-                                                                           "04:00 BRT · GBP (High): CPI y/y (prev. 3.7% · ant. 3.6%)",
-                                                                           "05:15 BRT · EUR (Medium): French Flash Services PMI (prev. 48.1 · ant. 46.6)",
-                                                                           "05:15 BRT · EUR (Medium): French Flash Manufacturing PMI (prev. 47.9 · ant. 47.9)",
-                                                                           "05:30 BRT · EUR (Medium): German Flash Services PMI (prev. 54.6 · ant. 54.0)",
-                                                                           "05:30 BRT · EUR (Medium): German Flash Manufacturing PMI (prev. 54.8 · ant. 55.0)",
-                                                                           "06:30 BRT · GBP (Medium): Flash Services PMI (prev. 53.0 · ant. 52.0)",
-                                                                           "06:30 BRT · GBP (Medium): Flash Manufacturing PMI (prev. 52.9 · ant. 52.7)",
-                                                                           "10:30 BRT · USD (High): Retail Sales m/m (prev. 0.0% · ant. 0.2%)",
-                                                                           "10:30 BRT · USD (High): Core Retail Sales m/m (prev. -0.1% · ant. 0.6%)",
-                                                                           "18:45 BRT · NZD (High): GDP q/q (prev. 0.5% · ant. 0.2%)",
-                                                                           "21:30 BRT · AUD (High): Unemployment Rate (prev. 4.9% · ant. 4.9%)",
-                                                                           "21:30 BRT · AUD (High): Employment Change (prev. 23.0K · ant. -43.5K)"
-                                                                       ]
-                                                       },
+                                    "noteStopLimit":  "Dia encerrado em -1,09% (-1,86R), sem atingir o stop diário de -1,60%. Zero operações manuais; 3 bloqueios por custo no NZDUSD M1 evitaram -2,02R.",
+                                    "expectationCheck":  "Parcial: o PPI headline dos EUA veio abaixo do esperado (-0,2% m/m), desencadeando realização de lucro no DXY e forte repique comprador no EURUSD durante a sessão de NY — movimento que estopou duas vendas de continuação no EURUSD M1.",
+                                    "dxySummary":  "DXY recuou levemente das máximas recentes (105,74–106,00) por realização de lucro após o PPI cheio em -0,2%, enquanto o US 10Y permaneceu firme em 4,84%–4,86% sustentado pelo Core PPI em 0,2%.",
                                     "preMarket":  {
                                                       "date":  "2026-12-15",
                                                       "updatedAt":  "Pré-Pregão · 15/12 às 09:45 BRT (revisado com fechamento de segunda e UK 04:00)",
@@ -3405,15 +3370,115 @@ window.TH_BOOK_DATA = {
                                                                         "Semana: Qua 16/12 GBP CPI (04:00) e Varejo EUA (10:30); Qui 17/12 BCE e BoE; Sex 18/12 BoJ"
                                                                     ]
                                                   },
-                                    "balance":  2430.47,
-                                    "pnlUsd":  -26.67,
-                                    "pnlPct":  -1.09,
-                                    "pnlR":  -1.86,
+                                    "macroSummary":  [
+                                                         "EUA (PPI 10:30 BRT): PPI m/m veio em -0,2% (prev. -0,1%) e Core PPI em 0,2% (em linha com prev. 0,2%), gerando alívio pontual no Dólar mas mantendo yields longos elevados (US 10Y em 4,84%–4,86%).",
+                                                         "Índices EUA: tentativa de recuperação inicial limitada por temores inflacionários; S\u0026P 500 na faixa de 6.931–6.984 (abaixo de 7.000), Nasdaq perto de 23.308 e Dow em 47.842–48.499.",
+                                                         "FX e Ouro: EURUSD recuperou terreno em NY com o recuo do DXY; USDJPY cedeu levemente das máximas; Ouro (XAUUSD) buscou estabilização em US$ 3.701–3.704."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "04:00 BRT · GBP (High): Unemployment Rate — 4,7% (prev. 4,6% · ant. 4,6%)",
+                                                       "04:00 BRT · GBP (Medium): Average Earnings Index 3m/y — 3,3% (prev. 3,4% · ant. 3,6%)",
+                                                       "10:30 BRT · USD (High): PPI m/m — -0,2% (prev. -0,1% · ant. 0,3%)",
+                                                       "10:30 BRT · USD (High): Core PPI m/m — 0,2% (prev. 0,2% · ant. 0,3%)",
+                                                       "16:20 BRT · CAD (Medium): BOC Gov Macklem Speaks"
+                                                   ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-16",
+                                                           "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados em 16/12.",
+                                                           "summary":  [
+                                                                           "04:00 BRT · GBP (High): CPI y/y (prev. 3,7% · ant. 3,6%)",
+                                                                           "05:15–06:30 BRT · EUR/GBP (Medium): PMIs Flash de França, Alemanha e Reino Unido",
+                                                                           "10:30 BRT · USD (High): Core Retail Sales m/m (prev. -0,1% · ant. 0,6%) e Retail Sales m/m (prev. 0,0% · ant. 0,2%)",
+                                                                           "18:45 BRT · NZD (High): GDP q/q (prev. 0,5% · ant. 0,2%)",
+                                                                           "21:30 BRT · AUD (High): Employment Change (prev. 23,0K) e Unemployment Rate (prev. 4,9%)"
+                                                                       ]
+                                                       },
+                                    "positives":  [
+                                                      "Filtro de custo no NZDUSD M1 evitou 2 stops (-2,02R) em janelas de spread elevado.",
+                                                      "Gestão de BE no EURJPY M5 protegeu a compra da madrugada (+US$ 0,91 líquido).",
+                                                      "Zero operações manuais e risco rigorosamente controlado (~0,60% por trade)."
+                                                  ],
+                                    "negatives":  [
+                                                      "Duplo stop consecutivo no EURUSD M1 (12:40 e 12:58 BRT) contra forte repique comprador em NY.",
+                                                      "Conflito operacional entre instâncias EURUSD M1 e M5 simultâneas (envio duplicado de fechamento no log do terminal)."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Avaliar coexistência de EURUSD M1 e EURUSD M5 no mesmo símbolo para evitar fechamentos cruzados.",
+                                                      "Atenção redobrada amanhã (16/12) no GBP CPI (04:00 BRT), PMIs Europa/UK (05:15–06:30 BRT) e Vendas no Varejo EUA (10:30 BRT)."
+                                                  ],
+                                    "balance":  2403.8,
+                                    "pnlUsd":  -53.34,
+                                    "pnlPct":  -2.17,
+                                    "pnlR":  -3.72,
                                     "manualUsd":  0,
-                                    "stopDiaHit":  false,
+                                    "stopDiaHit":  true,
                                     "blockedCost":  3,
                                     "blockedNews":  0,
                                     "trades":  [
+                                                   {
+                                                       "symbol":  "EURJPY",
+                                                       "tf":  "M5",
+                                                       "dir":  "Compra",
+                                                       "type":  "Limit",
+                                                       "time":  "04:35–06:04 BRT",
+                                                       "setup":  "CHoCH c/ IDM · Ásia L",
+                                                       "lot":  0.14,
+                                                       "entry":  173.707,
+                                                       "sl":  173.55,
+                                                       "tp":  174.187,
+                                                       "exit":  173.724,
+                                                       "exitReason":  "BE",
+                                                       "pnlUsd":  0.91,
+                                                       "pnlR":  0.06,
+                                                       "analysis":  "Viés H1 de alta. Após varredura da mínima de Ásia (173,550) e captura de IDM, a ordem limite foi executada em 173,707. O preço avançou até 173,850 (ativando BE às 05:50 BRT em 173,724), mas falhou em romper o topo de Londres/BoS (173,855) e encerrou protegida no BE (+US$ 0,91 líquido).",
+                                                       "prints":  [
+                                                                      "prints/2026-12-15/043551_EURJPY_M5_ABERTA_COMPRA.png",
+                                                                      "prints/2026-12-15/055001_EURJPY_M5_BE.png",
+                                                                      "prints/2026-12-15/060405_EURJPY_M5_SAIDA_BE.png"
+                                                                  ]
+                                                   },
+                                                   {
+                                                       "symbol":  "EURUSD",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "Mercado",
+                                                       "time":  "12:40–12:57 BRT",
+                                                       "setup":  "Cont c/ IDM · OB-EXT",
+                                                       "lot":  0.26,
+                                                       "entry":  1.0747,
+                                                       "sl":  1.07522,
+                                                       "tp":  1.07217,
+                                                       "exit":  1.07519,
+                                                       "exitReason":  "Stop",
+                                                       "pnlUsd":  -13.78,
+                                                       "pnlR":  -0.96,
+                                                       "analysis":  "Viés M15/D de baixa. Venda a mercado na região de 50% (1,07470) após repique comprador em NY. O preço testou 1,07443 (encostando na linha de BE sem confirmar rompimento), mas o fluxo comprador pós-PPI prevaleceu e estopou em 1,07519 (-US$ 13,78 líquido).",
+                                                       "prints":  [
+                                                                      "prints/2026-12-15/124001_EURUSD_M1_ABERTA_VENDA.png",
+                                                                      "prints/2026-12-15/125718_EURUSD_M1_SAIDA_fora_do_programa.png"
+                                                                  ]
+                                                   },
+                                                   {
+                                                       "symbol":  "EURUSD",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "Mercado",
+                                                       "time":  "12:58–13:18 BRT",
+                                                       "setup":  "Cont c/ IDM · OB-EXT",
+                                                       "lot":  0.3,
+                                                       "entry":  1.07494,
+                                                       "sl":  1.0754,
+                                                       "tp":  1.07261,
+                                                       "exit":  1.07536,
+                                                       "exitReason":  "Stop",
+                                                       "pnlUsd":  -13.8,
+                                                       "pnlR":  -0.96,
+                                                       "analysis":  "Reentrada imediata 1 minuto após o primeiro stop, novamente contra o impulso comprador de NY. O preço recuou brevemente até 1,07455 sem acionar o BE (1,07443) e retomou a alta até o stop em 1,07536 (-US$ 13,80 líquido). Nota: instâncias M1 e M5 no mesmo símbolo geraram fechamento cruzado no log.",
+                                                       "prints":  [
+                                                                      "prints/2026-12-15/125801_EURUSD_M5_ABERTA_VENDA.png",
+                                                                      "prints/2026-12-15/131838_EURUSD_M1_SAIDA_fora_do_programa.png"
+                                                                  ]
+                                                   },
                                                    {
                                                        "id":  "2026-12-15-EURJPY-M5-043500",
                                                        "symbol":  "EURJPY",
@@ -3578,7 +3643,10 @@ window.TH_BOOK_DATA = {
                                                                "verdict":  "saved",
                                                                "modelo":  "Cont c/ IDM · OB-IDM",
                                                                "modeloFonte":  "robô"
-                                                           }
+                                                           },
+                                                           "07:01 BRT · NZDUSD M1 (Venda): bloqueado por custo (40,0% \u003e máx 10,9%) — desenho encerrou em stop (-0,95R).",
+                                                           "02:10 BRT · NZDUSD M1 (Venda): bloqueado por custo (28,1% \u003e máx 10,9%) — desenho encerrou em stop (-1,07R).",
+                                                           "00:17 BRT · NZDUSD M1 (Venda): bloqueado por custo (38,1% \u003e máx 10,9%) — desenho encerrou no BE (0,00R)."
                                                        ]
                                 }
              },
@@ -3746,6 +3814,33 @@ window.TH_BOOK_DATA = {
                                                            "10:30 BRT · USD (High): Core PPI m/m (prev. 0,2%, ant. 0,3%) e PPI m/m (prev. -0,1%, ant. 0,3%)",
                                                            "16:20 BRT · CAD (Medium): Discurso Macklem (BoC)",
                                                            "Semana: Qua 16/12 GBP CPI (04:00) e Varejo EUA (10:30); Qui 17/12 BCE e BoE; Sex 18/12 BoJ"
+                                                       ]
+                                     },
+                      "2026-12-16":  {
+                                         "date":  "2026-12-16",
+                                         "updatedAt":  "Pré-Pregão · 15/12 às 19:05 BRT",
+                                         "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados em USD, EUR, GBP, JPY, AUD, NZD, CHF ou CAD em 16/12.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Neutro-Altista em consolidação (105,74–106,00 · US 10Y 4,84%–4,86%)",
+                                                             "summary":  [
+                                                                             "DXY realizou parte dos ganhos recentes na terça-feira após o PPI headline em -0,2%, mas os yields longos seguem firmes perto de 4,85% com núcleo persistente.",
+                                                                             "Suporte em 105,20–105,40 e resistência em 106,00. O gatilho decisivo de quarta-feira será Vendas no Varejo dos EUA às 10:30 BRT (prev. 0,0% cheio / -0,1% núcleo)."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "EURUSD (M5/M1) e USDCHF (M5): PMIs Flash de França (05:15) e Alemanha (05:30 BRT) abrem Londres; Varejo EUA (10:30 BRT) dita NY na véspera do BCE (17/12).",
+                                                              "UK100 (M5): alta sensibilidade ao CPI do Reino Unido às 04:00 BRT (prev. 3,7%) e PMIs UK às 06:30 BRT antes do BoE (17/12).",
+                                                              "USDJPY (M5) e EURJPY (M5): guiados pelos yields de 10 anos no Varejo EUA (10:30 BRT) e posicionamento pré-BoJ (18/12).",
+                                                              "Índices EUA (US30 M5, SP500 M5, NAS100 M1 tarde): viés cauteloso abaixo de 7.000 no S\u0026P 500; Varejo (10:30) e PMIs EUA (11:45 BRT) definem direção.",
+                                                              "NZDUSD (M1): atenção ao PIB da Nova Zelândia às 18:45 BRT (prev. 0,5%) e emprego da Austrália às 21:30 BRT."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "04:00 BRT · GBP (High): CPI y/y (prev. 3,7% · ant. 3,6%)",
+                                                           "05:15–05:30 BRT · EUR (Medium): Flash PMIs de França e Alemanha",
+                                                           "06:30 BRT · GBP (Medium): Flash PMIs do Reino Unido",
+                                                           "10:30 BRT · USD (High): Core Retail Sales m/m (prev. -0,1% · ant. 0,6%) e Retail Sales m/m (prev. 0,0% · ant. 0,2%)",
+                                                           "18:45 BRT · NZD (High): GDP q/q (prev. 0,5% · ant. 0,2%)",
+                                                           "21:30 BRT · AUD (High): Employment Change (prev. 23,0K) e Unemployment Rate (prev. 4,9%)"
                                                        ]
                                      }
                   },
@@ -4177,7 +4272,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-15",
-                      "generatedAt":  "2026-12-15T18:15:05-03:00",
+                      "generatedAt":  "2026-12-15T19:09:19-03:00",
                       "startBalance":  2457.14,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
