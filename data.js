@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-15T12:58:01-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-15T13:19:17-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-15T12:58:01-03:00"
+                 "lastUpdated":  "2026-12-15T13:19:17-03:00"
              },
     "calendarNews":  [
                          {
@@ -3935,7 +3935,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-15",
-                      "generatedAt":  "2026-12-15T12:58:01-03:00",
+                      "generatedAt":  "2026-12-15T13:19:17-03:00",
                       "startBalance":  2457.14,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -4033,8 +4033,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · OB-EXT",
                                          "tzLabel":  "BRT",
                                          "openTime":  "12:58:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "13:18:37",
+                                         "duration":  "20m 37s",
                                          "lots":  0.3,
                                          "pernas":  1,
                                          "riskUsd":  14.4,
@@ -4042,23 +4042,27 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "1.07538",
                                          "tpPlan":  "1.07261",
                                          "entryReal":  "1.07494",
-                                         "exitReal":  "-",
+                                         "exitReal":  "1.07536",
                                          "slippage":  "+0,00002 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -13.8,
+                                         "pnlR":  -0.96,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "SAIDA_fora_do_programa",
                                                             "path":  "prints/2026-12-15/125718_EURUSD_M1_SAIDA_fora_do_programa.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_fora_do_programa",
+                                                            "path":  "prints/2026-12-15/131838_EURUSD_M1_SAIDA_fora_do_programa.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · OB-EXT",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -1.2,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      }
@@ -4143,12 +4147,33 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "EURUSD",
                                          "tf":  "M1",
                                          "time":  "12:57:18"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-15/125801_EURUSD_M5_ABERTA_VENDA.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "12:58:01"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_STOP",
+                                         "path":  "prints/2026-12-15/131838_EURUSD_M5_SAIDA_STOP.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "13:18:38"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_fora_do_programa",
+                                         "path":  "prints/2026-12-15/131838_EURUSD_M1_SAIDA_fora_do_programa.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M1",
+                                         "time":  "13:18:38"
                                      }
                                  ],
-                      "balance":  2444.27,
-                      "pnlUsd":  -12.87,
-                      "pnlPct":  -0.52,
-                      "pnlR":  -0.9,
+                      "balance":  2430.47,
+                      "pnlUsd":  -26.67,
+                      "pnlPct":  -1.09,
+                      "pnlR":  -1.86,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  3,
