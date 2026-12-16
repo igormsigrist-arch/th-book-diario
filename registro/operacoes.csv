@@ -55,7 +55,6 @@ USDJPY|M5|2026.12.08 12:20;sem ordem;2026-12-09;03:00;;USDJPY;M5;Compra;alvo;—
 NAS100|M1|2026.12.08 22:59;sem ordem;2026-12-09;05:56;;NAS100;M1;Venda;alvo;—;—;;;26682,52;26728,59;26453,23;0;;;;;;;;Sem ordem nem recusa;2
 DAX40|M1|2026.12.09 15:00;trade;2026-12-09;10:01;10:08;DAX40;M1;Compra;BE;Cont c/ IDM · i-OB-EXT;robô;0,99;19,17;25886,59;25869,93;25998,69;25903,25;25887,72;25888,65;0;1;0,05;1,63;9,2;;0,77
 DAX40|M1|2026.12.09 15:55;recusada;2026-12-09;10:56;;DAX40;M1;Compra;alvo;Cont c/ IDM · i-OB-EXT;robô;;;25915,18;25904,75;25998,69;25925,61;;;;;;1,63;15,6;custo 13.7% > máx 10.0%;2,77
-EURJPY|M5|1970.01.01 00:00;sem ordem;2026-12-09;15:56;;EURJPY;M5;Venda;?;—;—;;;0;0;0;0;;;;;;;;Sem ordem nem recusa;0
 USDCHF|M5|2026.12.10 09:00;recusada;2026-12-10;04:30;;USDCHF;M5;Compra;;CHoCH c/ IDM · Ásia L;robô;;;0,85134;0,85101;0,85299;0,852;;;;;;0,00005;15,2;custo 25.5% > máx 10.0%;
 USDJPY|M5|2026.12.10 07:05;trade;2026-12-10;05:00;05:19;USDJPY;M5;Venda;STOP;PP CHoCH s/ IDM int · PP Extremo HTF;robô;0,2;8,87;161,073;161,138;160,879;0;161,075;161,139;-0,8;-8,74;-0,99;0;0;;-1
 EURJPY|M5|2026.12.10 07:10;retirada;2026-12-10;06:05;;EURJPY;M5;Venda;;PP CHoCH s/ IDM · PP Extremo HTF;robô;;;175,317;175,372;175,151;0;;;;;;0,011;17,5;Ordem limite retirada: o setup saiu do desenho;
@@ -82,3 +81,8 @@ EURJPY|M5|2026.12.15 09:00;trade;2026-12-15;04:35;06:04;EURJPY;M5;Compra;BE;CHoC
 NZDUSD|M1|2026.12.15 12:00;recusada;2026-12-15;07:01;;NZDUSD;M1;Venda;stop;Cont c/ IDM · OB-IDM;robô;;;0,53493;0,53514;0,53392;0,53451;;;;;;0,00004;19;custo 40.0% > máx 10.9%;-0,95
 EURUSD|M1|2026.12.15 17:39;trade;2026-12-15;12:40;12:57;EURUSD;M1;Venda;STOP;Cont c/ IDM · OB-EXT;robô;0,26;14,3;1,07469;1,0752;1,07217;1,07368;1,0747;1,07519;-1,04;-13,78;-0,96;0;0;;-0,99
 EURUSD|M1|2026.12.15 17:57;trade;2026-12-15;12:58;13:18;EURUSD;M1;Venda;STOP;Cont c/ IDM · OB-EXT;robô;0,3;14,4;1,07492;1,07538;1,07261;1,074;1,07494;1,07536;-1,2;-13,8;-0,96;0;0;;-0,91
+NZDUSD|M1|2026.12.16 03:01;sem ordem;2026-12-15;22:23;;NZDUSD;M1;Venda;stop;—;—;;;0,53568;0,53585;0,53461;0;;;;;;;;Sem ordem nem recusa;-0,81
+EURUSD|M5|2026.12.15 20:45;retirada;2026-12-16;02:30;;EURUSD;M5;Venda;;CHoCH c/ IDM · OB-EXT;robô;;;1,07754;1,07801;1,07613;1,0766;;;;;;0;0;Ordem limite retirada: o setup saiu do desenho;
+EURUSD|M5|2026.12.16 07:45;recusada;2026-12-16;02:50;;EURUSD;M5;Venda;;Cont c/ IDM · OB-EXT;robô;;;1,07402;1,07427;1,07327;1,07352;;;;;;0;0;custo 16.7% > máx 10.9%;
+NZDUSD|M1|2026.12.16 08:14;recusada;2026-12-16;03:15;;NZDUSD;M1;Venda;stop;Cont c/ IDM · OB-EXT;robô;;;0,53433;0,53444;0,53392;0,53411;;;;;;0,00004;36,4;custo 160.0% > máx 10.9%;-0,91
+EURJPY|M5|1970.01.01 00:00;sem ordem;2026-12-16;05:46;;EURJPY;M5;Venda;?;—;—;;;0;0;0;0;;;;;;;;Sem ordem nem recusa;0

@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-15T20:54:14-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-16T05:49:39-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-15T20:54:14-03:00"
+                 "lastUpdated":  "2026-12-16T05:49:39-03:00"
              },
     "calendarNews":  [
                          {
@@ -4204,249 +4204,61 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-15",
-                      "generatedAt":  "2026-12-15T20:54:14-03:00",
-                      "startBalance":  2457.14,
+                      "date":  "2026-12-16",
+                      "generatedAt":  "2026-12-16T05:49:39-03:00",
+                      "startBalance":  2430.47,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
-                                     {
-                                         "id":  "2026-12-15-EURJPY-M5-043500",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "dir":  "Compra",
-                                         "type":  "CHoCH c/ IDM · Ásia L",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "04:35:00",
-                                         "closeTime":  "06:04:04",
-                                         "duration":  "1h 29m",
-                                         "lots":  0.14,
-                                         "pernas":  1,
-                                         "riskUsd":  14.31,
-                                         "entryPlan":  "173.709",
-                                         "slPlan":  "173.550",
-                                         "tpPlan":  "174.187",
-                                         "entryReal":  "173.707",
-                                         "exitReal":  "173.724",
-                                         "slippage":  "-0,002 pts",
-                                         "pnlUsd":  0.91,
-                                         "pnlR":  0.06,
-                                         "status":  "BE",
-                                         "beHit":  true,
-                                         "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-15/043551_EURJPY_M5_ABERTA_COMPRA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "BE",
-                                                            "path":  "prints/2026-12-15/055001_EURJPY_M5_BE.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_BE",
-                                                            "path":  "prints/2026-12-15/060405_EURJPY_M5_SAIDA_BE.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "CHoCH c/ IDM · Ásia L",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -0.56,
-                                         "spread":  0.01,
-                                         "spreadPctStop":  6.3
-                                     },
-                                     {
-                                         "id":  "2026-12-15-EURUSD-M1-124000",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · OB-EXT",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "12:40:00",
-                                         "closeTime":  "12:57:17",
-                                         "duration":  "17m 17s",
-                                         "lots":  0.26,
-                                         "pernas":  1,
-                                         "riskUsd":  14.3,
-                                         "entryPlan":  "1.07469",
-                                         "slPlan":  "1.07520",
-                                         "tpPlan":  "1.07217",
-                                         "entryReal":  "1.07470",
-                                         "exitReal":  "1.07519",
-                                         "slippage":  "+0,00001 pts",
-                                         "pnlUsd":  -13.78,
-                                         "pnlR":  -0.96,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-15/124001_EURUSD_M1_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_fora_do_programa",
-                                                            "path":  "prints/2026-12-15/125718_EURUSD_M1_SAIDA_fora_do_programa.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · OB-EXT",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -1.04,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
-                                     },
-                                     {
-                                         "id":  "2026-12-15-EURUSD-M1-125800",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · OB-EXT",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "12:58:00",
-                                         "closeTime":  "13:18:37",
-                                         "duration":  "20m 37s",
-                                         "lots":  0.3,
-                                         "pernas":  1,
-                                         "riskUsd":  14.4,
-                                         "entryPlan":  "1.07492",
-                                         "slPlan":  "1.07538",
-                                         "tpPlan":  "1.07261",
-                                         "entryReal":  "1.07494",
-                                         "exitReal":  "1.07536",
-                                         "slippage":  "+0,00002 pts",
-                                         "pnlUsd":  -13.8,
-                                         "pnlR":  -0.96,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "SAIDA_fora_do_programa",
-                                                            "path":  "prints/2026-12-15/125718_EURUSD_M1_SAIDA_fora_do_programa.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_fora_do_programa",
-                                                            "path":  "prints/2026-12-15/131838_EURUSD_M1_SAIDA_fora_do_programa.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · OB-EXT",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -1.2,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
-                                     }
+
                                  ],
                       "manualTrades":  [
 
                                        ],
                       "filteredSetups":  [
                                              {
-                                                 "time":  "00:17",
-                                                 "symbol":  "NZDUSD",
-                                                 "tf":  "M1",
+                                                 "time":  "02:30",
+                                                 "symbol":  "EURUSD",
+                                                 "tf":  "M5",
                                                  "dir":  "Venda",
-                                                 "reason":  "custo 38.1% \u003e máx 10.9%",
-                                                 "theoreticalOutcome":  "BE (0,00R)",
-                                                 "verdict":  "saved",
-                                                 "modelo":  "Cont c/ IDM · OB-IDM",
+                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · OB-EXT",
                                                  "modeloFonte":  "robô"
                                              },
                                              {
-                                                 "time":  "02:10",
-                                                 "symbol":  "NZDUSD",
-                                                 "tf":  "M1",
+                                                 "time":  "02:50",
+                                                 "symbol":  "EURUSD",
+                                                 "tf":  "M5",
                                                  "dir":  "Venda",
-                                                 "reason":  "custo 28.1% \u003e máx 10.9%",
-                                                 "theoreticalOutcome":  "Stop (-1,07R)",
-                                                 "verdict":  "saved",
-                                                 "modelo":  "Cont c/ IDM · OB-IDM",
+                                                 "reason":  "custo 16.7% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "Cont c/ IDM · OB-EXT",
                                                  "modeloFonte":  "robô"
                                              },
                                              {
-                                                 "time":  "07:01",
+                                                 "time":  "03:15",
                                                  "symbol":  "NZDUSD",
                                                  "tf":  "M1",
                                                  "dir":  "Venda",
-                                                 "reason":  "custo 40.0% \u003e máx 10.9%",
-                                                 "theoreticalOutcome":  "Stop (-0,95R)",
+                                                 "reason":  "custo 160.0% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "Stop (-0,91R)",
                                                  "verdict":  "saved",
-                                                 "modelo":  "Cont c/ IDM · OB-IDM",
+                                                 "modelo":  "Cont c/ IDM · OB-EXT",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
-                                     {
-                                         "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-15/043551_EURJPY_M5_ABERTA_COMPRA.png",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "time":  "04:35:51"
-                                     },
-                                     {
-                                         "tag":  "BE",
-                                         "path":  "prints/2026-12-15/055001_EURJPY_M5_BE.png",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "time":  "05:50:01"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_BE",
-                                         "path":  "prints/2026-12-15/060405_EURJPY_M5_SAIDA_BE.png",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "time":  "06:04:05"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-15/124001_EURUSD_M1_ABERTA_VENDA.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "time":  "12:40:01"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_STOP",
-                                         "path":  "prints/2026-12-15/125718_EURUSD_M5_SAIDA_STOP.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "12:57:18"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_fora_do_programa",
-                                         "path":  "prints/2026-12-15/125718_EURUSD_M1_SAIDA_fora_do_programa.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "time":  "12:57:18"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-15/125801_EURUSD_M5_ABERTA_VENDA.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "12:58:01"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_STOP",
-                                         "path":  "prints/2026-12-15/131838_EURUSD_M5_SAIDA_STOP.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "13:18:38"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_fora_do_programa",
-                                         "path":  "prints/2026-12-15/131838_EURUSD_M1_SAIDA_fora_do_programa.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M1",
-                                         "time":  "13:18:38"
-                                     }
+
                                  ],
                       "balance":  2430.47,
-                      "pnlUsd":  -26.67,
-                      "pnlPct":  -1.09,
-                      "pnlR":  -1.86,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  3,
+                      "blockedCost":  2,
                       "blockedNews":  0
                   }
 };
