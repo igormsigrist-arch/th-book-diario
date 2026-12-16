@@ -86,3 +86,4 @@ EURUSD|M5|2026.12.15 20:45;retirada;2026-12-16;02:30;;EURUSD;M5;Venda;;CHoCH c/ 
 EURUSD|M5|2026.12.16 07:45;recusada;2026-12-16;02:50;;EURUSD;M5;Venda;;Cont c/ IDM · OB-EXT;robô;;;1,07402;1,07427;1,07327;1,07352;;;;;;0;0;custo 16.7% > máx 10.9%;
 NZDUSD|M1|2026.12.16 08:14;recusada;2026-12-16;03:15;;NZDUSD;M1;Venda;stop;Cont c/ IDM · OB-EXT;robô;;;0,53433;0,53444;0,53392;0,53411;;;;;;0,00004;36,4;custo 160.0% > máx 10.9%;-0,91
 EURJPY|M5|1970.01.01 00:00;sem ordem;2026-12-16;05:46;;EURJPY;M5;Venda;?;—;—;;;0;0;0;0;;;;;;;;Sem ordem nem recusa;0
+NAS100|M5|2026.12.16 11:35;sem ordem;2026-12-16;09:15;;NAS100;M5;Venda;BE após a parcial;—;—;;;26042,83;26088,86;25904,63;0;;;;;;;;Sem ordem nem recusa;0,75
