@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-16T18:15:01-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-16T18:45:44-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-16T18:15:01-03:00"
+                 "lastUpdated":  "2026-12-16T18:45:44-03:00"
              },
     "calendarNews":  [
                          {
@@ -3653,10 +3653,10 @@ window.TH_BOOK_DATA = {
                                                                         "21:30 BRT · AUD (High): Employment Change (prev. 23,0K) e Unemployment Rate (prev. 4,9%)"
                                                                     ]
                                                   },
-                                    "balance":  2428.94,
-                                    "pnlUsd":  -1.53,
-                                    "pnlPct":  -0.06,
-                                    "pnlR":  0.01,
+                                    "balance":  2447.1,
+                                    "pnlUsd":  16.63,
+                                    "pnlPct":  0.68,
+                                    "pnlR":  1.26,
                                     "manualUsd":  0,
                                     "stopDiaHit":  false,
                                     "blockedCost":  3,
@@ -3911,8 +3911,8 @@ window.TH_BOOK_DATA = {
                                                        "type":  "CHoCH → SCOB c/ IDM · PDH",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "17:55:00",
-                                                       "closeTime":  "-",
-                                                       "duration":  "em aberto",
+                                                       "closeTime":  "18:45:00",
+                                                       "duration":  "50m 00s",
                                                        "lots":  0.43,
                                                        "pernas":  1,
                                                        "riskUsd":  14.5,
@@ -3920,14 +3920,14 @@ window.TH_BOOK_DATA = {
                                                        "slPlan":  "26370.54",
                                                        "tpPlan":  "26171.60",
                                                        "entryReal":  "26344.21",
-                                                       "exitReal":  "-",
+                                                       "exitReal":  "26288.81",
                                                        "slippage":  "+6,83 pts",
-                                                       "pnlUsd":  0,
-                                                       "pnlR":  0,
-                                                       "status":  "ABERTA",
+                                                       "pnlUsd":  18.16,
+                                                       "pnlR":  1.25,
+                                                       "status":  "TP",
                                                        "beHit":  true,
                                                        "partialHit":  true,
-                                                       "analysis":  "Operação em andamento.",
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -3940,11 +3940,15 @@ window.TH_BOOK_DATA = {
                                                                       {
                                                                           "tag":  "BE",
                                                                           "path":  "prints/2026-12-16/180000_NAS100_M1_BE.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_fechamento_do_mercado_(overnight)",
+                                                                          "path":  "prints/2026-12-16/184500_NAS100_M1_SAIDA_fechamento_do_mercado_(overnight).png"
                                                                       }
                                                                   ],
                                                        "modelo":  "CHoCH → SCOB c/ IDM · PDH",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  null,
+                                                       "comUsd":  0,
                                                        "spread":  2.09,
                                                        "spreadPctStop":  6.9
                                                    }
@@ -4622,7 +4626,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-16",
-                      "generatedAt":  "2026-12-16T18:15:01-03:00",
+                      "generatedAt":  "2026-12-16T18:45:44-03:00",
                       "startBalance":  2430.47,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -4875,8 +4879,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "CHoCH → SCOB c/ IDM · PDH",
                                          "tzLabel":  "BRT",
                                          "openTime":  "17:55:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "18:45:00",
+                                         "duration":  "50m 00s",
                                          "lots":  0.43,
                                          "pernas":  1,
                                          "riskUsd":  14.5,
@@ -4884,14 +4888,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "26370.54",
                                          "tpPlan":  "26171.60",
                                          "entryReal":  "26344.21",
-                                         "exitReal":  "-",
+                                         "exitReal":  "26288.81",
                                          "slippage":  "+6,83 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  18.16,
+                                         "pnlR":  1.25,
+                                         "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -4904,11 +4908,15 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "BE",
                                                             "path":  "prints/2026-12-16/180000_NAS100_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_fechamento_do_mercado_(overnight)",
+                                                            "path":  "prints/2026-12-16/184500_NAS100_M1_SAIDA_fechamento_do_mercado_(overnight).png"
                                                         }
                                                     ],
                                          "modelo":  "CHoCH → SCOB c/ IDM · PDH",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  0,
                                          "spread":  2.09,
                                          "spreadPctStop":  6.9
                                      }
@@ -5095,12 +5103,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "18:00:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_fechamento_do_mercado_(overnight)",
+                                         "path":  "prints/2026-12-16/184500_NAS100_M1_SAIDA_fechamento_do_mercado_(overnight).png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "18:45:00"
                                      }
                                  ],
-                      "balance":  2428.94,
-                      "pnlUsd":  -1.53,
-                      "pnlPct":  -0.06,
-                      "pnlR":  0.01,
+                      "balance":  2447.1,
+                      "pnlUsd":  16.63,
+                      "pnlPct":  0.68,
+                      "pnlR":  1.26,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  3,
