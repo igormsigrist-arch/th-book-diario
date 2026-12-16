@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-16T19:05:20-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-16T19:08:03-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-16T19:05:20-03:00"
+                 "lastUpdated":  "2026-12-16T19:08:03-03:00"
              },
     "calendarNews":  [
                          {
@@ -3585,45 +3585,44 @@ window.TH_BOOK_DATA = {
                  "2026-12-16":  {
                                     "date":  "2026-12-16",
                                     "stopDiaLimitPct":  1.6,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "noteStopLimit":  "Stop diário (-1,60%) não atingido. Mínimo intradiário chegou a -1,09% às 17:29 BRT após uma operação manual em NAS100 (-US$ 6,57), acionando redução automática de risco no 4º trade (14,16 -\u003e 12,27), mas o robô reverteu para +US$ 16,63 (+0,68% / +1,26R) no fechamento (líquido conta: +US$ 10,06).",
                                     "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                         "DXY subiu +0,80% para 106,56–106,57 com US 10Y em ~4,89%, pressionando o Ouro (XAUUSD -1,67% para US$ 3.673–3.677).",
+                                                         "Ações dos EUA tiveram forte recuperação no fim da sessão lideradas por tecnologia: S\u0026P 500 6.974 (+1,17%), Dow Jones 47.916 (+0,43%) e Nasdaq 23.448 (+1,48%).",
+                                                         "No calendário, Varejo dos EUA (Retail Sales e Core) veio estável em 0,0% m/m, CPI do Reino Unido em 3,6% y/y e PIB da Nova Zelândia em +0,5% q/q.",
+                                                         "Terminal log registrou 1 operação manual em NAS100 às 17:23–17:27 BRT (-US$ 6,57) e desconexões intermitentes pós-fechamento (18:48–19:01 BRT), já sem posições abertas."
                                                      ],
                                     "newsEvents":  [
-                                                       "04:00 BRT · GBP (High): CPI y/y (prev. 3.7% · ant. 3.6%)",
-                                                       "05:15 BRT · EUR (Medium): French Flash Services PMI (prev. 48.1 · ant. 46.6)",
-                                                       "05:15 BRT · EUR (Medium): French Flash Manufacturing PMI (prev. 47.9 · ant. 47.9)",
-                                                       "05:30 BRT · EUR (Medium): German Flash Services PMI (prev. 54.6 · ant. 54.0)",
-                                                       "05:30 BRT · EUR (Medium): German Flash Manufacturing PMI (prev. 54.8 · ant. 55.0)",
-                                                       "06:30 BRT · GBP (Medium): Flash Services PMI (prev. 53.0 · ant. 52.0)",
-                                                       "06:30 BRT · GBP (Medium): Flash Manufacturing PMI (prev. 52.9 · ant. 52.7)",
-                                                       "10:30 BRT · USD (High): Retail Sales m/m (prev. 0.0% · ant. 0.2%)",
-                                                       "10:30 BRT · USD (High): Core Retail Sales m/m (prev. -0.1% · ant. 0.6%)",
-                                                       "18:45 BRT · NZD (High): GDP q/q (prev. 0.5% · ant. 0.2%)",
-                                                       "21:30 BRT · AUD (High): Unemployment Rate (prev. 4.9% · ant. 4.9%)",
-                                                       "21:30 BRT · AUD (High): Employment Change (prev. 21.5K · ant. -43.5K)"
+                                                       "04:00 BRT · GBP (High): CPI y/y saiu 3,6% (prev. 3,7% · ant. 3,6%)",
+                                                       "05:15–06:30 BRT · EUR/GBP (Medium): PMIs Flash de França, Alemanha (Manuf. 52,1), Eurozona (Serv. 50,9) e Reino Unido",
+                                                       "10:30 BRT · USD (High): Retail Sales m/m saiu 0,0% (prev. 0,0% · ant. 0,2%) e Core Retail Sales m/m saiu 0,0% (prev. -0,1% · ant. 0,6%)",
+                                                       "11:45 BRT · USD (Low): Flash Manufacturing PMI 54,0 e Services PMI 54,5",
+                                                       "18:45 BRT · NZD (High): GDP q/q saiu +0,5% (prev. 0,5% · ant. 0,2%)",
+                                                       "21:30 BRT · AUD (High): Employment Change 23,0K (prev. 21,5K) e Unemployment Rate 4,9% (prev. 4,9%)"
                                                    ],
                                     "positives":  [
-
+                                                      "Gestão de parcial + BE no NAS100 M1 à tarde entregou 4 ganhos em 5 trades, virando o dia de -1,09% para +US$ 16,63 (+1,26R) no robô.",
+                                                      "Filtro de custo poupou +1,92R em NZDUSD M1 (03:15) e NAS100 M1 (17:19).",
+                                                      "Redução automática de risco (14,16 -\u003e 12,27) protegeu o limite de stop diário (-1,60%) após o drawdown intradiário."
                                                   ],
                                     "negatives":  [
-
+                                                      "Operação manual em NAS100 (17:23–17:27 BRT, -US$ 6,57) logo após bloqueio por custo do robô consumiu quase 40% do lucro automático do dia.",
+                                                      "Stop rápido no UK100 M5 (11:25 BRT, -1,03R) em compra contra o viés diário de baixa."
                                                   ],
                                     "nextSteps":  [
-
+                                                      "Evitar entradas manuais quando o robô bloquear um setup por custo; aguardar a próxima entrada automática.",
+                                                      "Super Quinta em 17/12 com BoE (09:00), BCE (10:15/10:45) e BoJ (00:30 de 18/12): manter operação 100% automática sob o filtro de notícias."
                                                   ],
                                     "outlookNextDay":  {
                                                            "targetDate":  "2026-12-17",
-                                                           "holidayAlert":  "Sem feriado no calendário de 17/12.",
+                                                           "holidayAlert":  "Sem feriados bancários em 17/12/2026; liquidez normal, porém altíssima volatilidade de Super Quinta (BoE, BCE e BoJ).",
                                                            "summary":  [
                                                                            "08:15 BRT · EUR (Medium): EU Economic Summit",
-                                                                           "09:00 BRT · GBP (High): Official Bank Rate (prev. 4.25% · ant. 4.00%)",
-                                                                           "09:00 BRT · GBP (High): MPC Official Bank Rate Votes (prev. 5-0-4 · ant. 9-0-0)",
-                                                                           "09:00 BRT · GBP (High): Monetary Policy Summary",
-                                                                           "10:15 BRT · EUR (High): Monetary Policy Statement",
-                                                                           "10:15 BRT · EUR (High): Main Refinancing Rate (prev. 2.90% · ant. 2.65%)",
-                                                                           "10:30 BRT · USD (Medium): Philly Fed Manufacturing Index (prev. 12.3 · ant. 6.3)",
-                                                                           "10:45 BRT · EUR (High): ECB Press Conference"
+                                                                           "09:00 BRT · GBP (High): Decisão de juros do BoE (prev. 4,25% · ant. 4,00%) e Ata/Votos (5-0-4)",
+                                                                           "10:15 BRT · EUR (High): Decisão de juros do BCE (prev. 2,90% · ant. 2,65%) e Comunicado",
+                                                                           "10:30 BRT · USD (Medium): Philly Fed Manufacturing Index (prev. 12,3 · ant. 6,3)",
+                                                                           "10:45 BRT · EUR (High): Coletiva de imprensa do BCE (Lagarde)",
+                                                                           "00:30 BRT (18/12) · JPY (High): Decisão de juros do BoJ (prev. \u003c1,50% · ant. \u003c1,25%)"
                                                                        ]
                                                        },
                                     "preMarket":  {
@@ -3653,6 +3652,8 @@ window.TH_BOOK_DATA = {
                                                                         "21:30 BRT · AUD (High): Employment Change (prev. 23,0K) e Unemployment Rate (prev. 4,9%)"
                                                                     ]
                                                   },
+                                    "expectationCheck":  "Alta aderência ao Pré-Pregão: Varejo dos EUA (10:30 BRT) confirmou o papel de catalisador, DXY rompeu 106,00 e o NAS100 entregou excelente volatilidade na sessão da tarde (5 dos 6 trades do dia, revertendo o resultado para positivo).",
+                                    "dxySummary":  "DXY fechou em forte alta na região de 106,56–106,57 (+0,80%), rompendo a resistência de 106,00, acompanhado pelo avanço do US 10Y para ~4,89%.",
                                     "balance":  2447.1,
                                     "pnlUsd":  16.63,
                                     "pnlPct":  0.68,
@@ -3686,7 +3687,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "STOP",
                                                        "beHit":  false,
                                                        "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Com viés H1 de alta e D de baixa, o robô comprou a mercado em 10531,74 buscando continuação acima da zona de demanda/OB-EXT. O preço não ganhou tração compradora e rompeu imediatamente para baixo, acionando o stop em 10506,15 em pouco mais de 5 minutos (-US$ 15,04 / -1,03R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -3727,7 +3728,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "BE",
                                                        "beHit":  true,
                                                        "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Com viés M15/D de baixa, o robô vendeu na região de resistência/OB-EXT (26066,41). O preço respondeu bem à venda, moveu o stop para BE às 15:02 (26064,44) e executou a parcial de 0,16 lote às 15:03 em 26001,02. Após testar 25995, o índice repicou e encerrou o restante (0,06 lote) protegido no BE em 26064,45 (+US$ 10,58 / +0,74R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -3776,7 +3777,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "STOP",
                                                        "beHit":  false,
                                                        "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Nova venda de continuação logo após a saída no BE anterior, em um momento de aceleração compradora do Nasdaq. O preço consolidou brevemente acima da entrada e rompeu o topo/CHoCH, estopando rapidamente em 26141,69 em 4m 42s (-US$ 15,45 / -1,08R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -3817,7 +3818,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "BE",
                                                        "beHit":  true,
                                                        "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Após o rali do Nasdaq até a região de 26340–26360 (PDH), o robô vendeu na rejeição de topo com risco reduzido (14,16 -\u003e 12,27) pelo limite de stop diário. Em 2 minutos o preço despencou, ativando BE (17:31) e parcial de 0,29 lote em 26310,96, antes de repicar e encerrar o saldo (0,10 lote) no BE em 26337,50 (+US$ 8,28 / +0,67R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -3870,7 +3871,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "BE",
                                                        "beHit":  true,
                                                        "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Reentrada imediata na mesma zona de rejeição do PDH (26335,82). O preço caiu de forma cadenciada até executar a parcial (0,30 lote em 26302,76 às 17:46), moveu o stop para BE (17:50 em 26333,84) e voltou para encerrar o restante (0,10 lote) no BE em 26333,99 (+US$ 10,10 / +0,71R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "SAIDA_BE",
@@ -3927,7 +3928,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "TP",
                                                        "beHit":  true,
                                                        "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Terceira e melhor venda na zona do PDH (entrada 26344,21 com slippage positivo de +6,83 pts). O preço despencou com forte momentum vendedor, bateu a parcial (0,32 lote em 26306,49 às 17:58), ativou BE (18:00) e chegou a encostar na linha de alvo (26171,60) antes de repicar e encerrar o saldo (0,11 lote) no lucro em 26288,81 pelo fechamento overnight (+US$ 18,16 / +1,25R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -4195,6 +4196,33 @@ window.TH_BOOK_DATA = {
                                                            "10:30 BRT · USD (High): Core Retail Sales m/m (prev. -0,1% · ant. 0,6%) e Retail Sales m/m (prev. 0,0% · ant. 0,2%)",
                                                            "18:45 BRT · NZD (High): GDP q/q (prev. 0,5% · ant. 0,2%)",
                                                            "21:30 BRT · AUD (High): Employment Change (prev. 23,0K) e Unemployment Rate (prev. 4,9%)"
+                                                       ]
+                                     },
+                      "2026-12-17":  {
+                                         "date":  "2026-12-17",
+                                         "updatedAt":  "Pré-Pregão · 16/12 às 19:05 BRT",
+                                         "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados em USD, EUR, GBP, JPY, AUD, NZD, CHF ou CAD em 17/12. Atenção máxima à Super Quinta (BoE, BCE e BoJ).",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Altista em momento de força (106,56–106,57 · US 10Y ~4,89%)",
+                                                             "summary":  [
+                                                                             "DXY rompeu a resistência de 106,00 na quarta-feira (+0,80%) impulsionado por yields longos perto de 4,89% e postura restritiva do Fed.",
+                                                                             "Suportes em 106,00, 105,40 e 104,80; resistências em 106,50–106,60, 107,00 e 107,50. Decisão do BCE (10:15 BRT) e coletiva de Lagarde (10:45 BRT) são os principais gatilhos."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "UK100 (M5): atenção máxima às 09:00 BRT na decisão do BoE (expectativa de alta de 25 bps para 4,25% em voto dividido 5-0-4).",
+                                                              "EURUSD (M5/M1) e USDCHF (M5): janela crítica entre 10:15 e 11:30 BRT com BCE (prev. 2,90%), coletiva de Lagarde (10:45) e dados dos EUA (10:30).",
+                                                              "USDJPY (M5) e EURJPY (M5): reagem ao BCE pela manhã e entram em modo de espera para a decisão do BoJ às 00:30 BRT (madrugada de 18/12).",
+                                                              "Índices EUA (US30 M5, SP500 M5, NAS100 M1 tarde): após forte recuperação na quarta (S\u0026P 500 em 6.974), NY reage ao Philly Fed (10:30) e ao apetite pós-BCE/BoE.",
+                                                              "NZDUSD (M1) e AUDUSD (M1): sem gatilhos High locais na sessão principal, guiados pelo DXY em NY e posicionamento pré-BoJ."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "08:15 BRT · EUR (Medium): EU Economic Summit",
+                                                           "09:00 BRT · GBP (High): Official Bank Rate (prev. 4,25% · ant. 4,00%) e MPC Votes (5-0-4)",
+                                                           "10:15 BRT · EUR (High): Main Refinancing Rate (prev. 2,90% · ant. 2,65%) e Statement",
+                                                           "10:30 BRT · USD (Medium): Philly Fed Manufacturing Index (prev. 12,3 · ant. 6,3)",
+                                                           "10:45 BRT · EUR (High): ECB Press Conference",
+                                                           "00:30 BRT (18/12) · JPY (High): BOJ Policy Rate (prev. \u003c1,50% · ant. \u003c1,25%) e Statement"
                                                        ]
                                      }
                   },
@@ -4626,7 +4654,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-16",
-                      "generatedAt":  "2026-12-16T19:05:20-03:00",
+                      "generatedAt":  "2026-12-16T19:08:03-03:00",
                       "startBalance":  2430.47,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
