@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-17T14:02:38-03:00",
+    "geradoEm":  "2026-12-17T16:43:52-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -3058,11 +3058,11 @@ window.TH_BALANCO = {
                     "classe":  "trade",
                     "data":  "2026-12-17",
                     "hora":  "13:15",
-                    "horaSaida":  null,
+                    "horaSaida":  "16:43",
                     "ativo":  "EURUSD",
                     "tf":  "M5",
                     "dir":  "Venda",
-                    "status":  "ABERTA",
+                    "status":  "STOP",
                     "modelo":  "CHoCH c/ IDM · H1 IDM",
                     "modeloFonte":  "robô",
                     "lote":  0.08,
@@ -3071,15 +3071,15 @@ window.TH_BALANCO = {
                     "stop":  1.07244,
                     "alvo":  1.06626,
                     "parcial":  1.06847,
-                    "entradaReal":  1.07085,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
+                    "entradaReal":  1.07086,
+                    "saidaReal":  1.07245,
+                    "comUsd":  -0.32,
+                    "liquidoUsd":  -13.04,
+                    "r":  -1,
                     "spread":  0,
                     "spreadPctStop":  0,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -1.01
                 },
                 {
                     "id":  "DAX40|M1|2026.12.17 18:54",

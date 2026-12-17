@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-17T14:02:38-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-17T16:43:52-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-17T14:02:38-03:00"
+                 "lastUpdated":  "2026-12-17T16:43:52-03:00"
              },
     "calendarNews":  [
                          {
@@ -4687,7 +4687,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-17",
-                      "generatedAt":  "2026-12-17T14:02:38-03:00",
+                      "generatedAt":  "2026-12-17T16:43:52-03:00",
                       "startBalance":  2447.1,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -4785,32 +4785,36 @@ window.TH_BOOK_DATA = {
                                          "type":  "CHoCH c/ IDM · H1 IDM",
                                          "tzLabel":  "BRT",
                                          "openTime":  "13:15:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "16:43:16",
+                                         "duration":  "3h 28m",
                                          "lots":  0.08,
                                          "pernas":  1,
                                          "riskUsd":  13.04,
                                          "entryPlan":  "1.07085",
                                          "slPlan":  "1.07244",
                                          "tpPlan":  "1.06626",
-                                         "entryReal":  "1.07085",
-                                         "exitReal":  "-",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "entryReal":  "1.07086",
+                                         "exitReal":  "1.07245",
+                                         "slippage":  "+0,00001 pts",
+                                         "pnlUsd":  -13.04,
+                                         "pnlR":  -1,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
                                                             "path":  "prints/2026-12-17/131609_EURUSD_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_STOP",
+                                                            "path":  "prints/2026-12-17/164316_EURUSD_M5_SAIDA_STOP.png"
                                                         }
                                                     ],
                                          "modelo":  "CHoCH c/ IDM · H1 IDM",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.32,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      },
@@ -5027,12 +5031,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "time":  "14:02:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_STOP",
+                                         "path":  "prints/2026-12-17/164316_EURUSD_M5_SAIDA_STOP.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "16:43:16"
                                      }
                                  ],
-                      "balance":  2446.96,
-                      "pnlUsd":  -0.14,
-                      "pnlPct":  -0.01,
-                      "pnlR":  0.05,
+                      "balance":  2433.92,
+                      "pnlUsd":  -13.18,
+                      "pnlPct":  -0.54,
+                      "pnlR":  -0.95,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  6,
