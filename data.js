@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-17T19:05:19-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-17T19:08:03-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-17T19:05:19-03:00"
+                 "lastUpdated":  "2026-12-17T19:08:03-03:00"
              },
     "calendarNews":  [
                          {
@@ -4040,40 +4040,41 @@ window.TH_BOOK_DATA = {
                  "2026-12-17":  {
                                     "date":  "2026-12-17",
                                     "stopDiaLimitPct":  1.6,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "noteStopLimit":  "Stop diário (-1,6%) não atingido. Drawdown máximo intradiário de -0,56%; no 4º trade (DAX40 M1, 13:55 BRT), o TH_Ordens reduziu automaticamente o risco de $14,54 para $12,77 para preservar a margem do stop diário enquanto EURUSD M5 estava aberto.",
                                     "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                         "Super Quinta de Bancos Centrais: BoE surpreendeu ao manter juros em 4,00% (voto 4-0-5 vs prev. 4,25%), enquanto o BCE elevou a taxa em 25 bps para 2,90% como esperado, sustentando o euro.",
+                                                         "Nos EUA, Philly Fed veio fraco (2,3 vs 12,3) e dados imobiliários frustraram, enquanto Unemployment Claims ficou forte em 181K (vs 195K).",
+                                                         "Forte rali de apetite a risco nas bolsas liderado por IA e semicondutores: US30 +2,14% (48.939), SP500 +3,13% (7.192), NAS100 +4,13% (24.417), DAX40 +1,53% (25.176) e UK100 +1,00% (10.596)."
                                                      ],
                                     "newsEvents":  [
-                                                       "08:15 BRT · EUR (Medium): EU Economic Summit",
-                                                       "09:00 BRT · GBP (High): Official Bank Rate (prev. 4.25% · ant. 4.00%)",
-                                                       "09:00 BRT · GBP (High): MPC Official Bank Rate Votes (prev. 5-0-4 · ant. 9-0-0)",
-                                                       "09:00 BRT · GBP (High): Monetary Policy Summary",
-                                                       "10:15 BRT · EUR (High): Monetary Policy Statement",
-                                                       "10:15 BRT · EUR (High): Main Refinancing Rate (prev. 2.90% · ant. 2.65%)",
-                                                       "10:30 BRT · USD (Medium): Philly Fed Manufacturing Index (prev. 12.3 · ant. 6.3)",
-                                                       "10:45 BRT · EUR (High): ECB Press Conference"
+                                                       "06:00 BRT · EUR (Medium): German ifo Business Climate — Real 90,7 (prev. 90,9 · ant. 90,6)",
+                                                       "09:00 BRT · GBP (High): BoE Official Bank Rate — Real 4,00% (prev. 4,25% · ant. 4,00%) | MPC Votes 4-0-5",
+                                                       "10:15 BRT · EUR (High): BCE Main Refinancing Rate — Real 2,90% (prev. 2,90% · ant. 2,65%)",
+                                                       "10:30 BRT · USD (Medium/High): Philly Fed 2,3 (prev. 12,3) | Unemployment Claims 181K (prev. 195K)",
+                                                       "10:45 BRT · EUR (High): ECB Press Conference (Lagarde)"
                                                    ],
                                     "positives":  [
-
+                                                      "Gestão de risco impecável: redução automática do risco no 4º trade ($14,54 -\u003e $12,77) manteve a conta rigidamente dentro do stop diário.",
+                                                      "Filtros de custo e janela macro NY (08:30 ET) salvaram 5 stops teóricos ao longo do dia.",
+                                                      "Execução cirúrgica no DAX40 M1: 1 BE defensivo que evitou stop e 1 TP completo com parcial + BE."
                                                   ],
                                     "negatives":  [
-
+                                                      "Dois stops cheios em Forex (USDCHF M5 e EURUSD M5) posicionados a favor do dólar em dia de realização do DXY pós-BCE.",
+                                                      "Instabilidade momentânea de conexão com FivePercentOnline-Real entre 14:29 e 14:36 BRT (13 reconexões curtas, sem impacto financeiro)."
                                                   ],
                                     "nextSteps":  [
-
+                                                      "Manter os parâmetros atuais sem alterações: fechamento em -0,54% em Super Quinta demonstra boa preservação de capital.",
+                                                      "Atenção máxima na madrugada de 18/12 à decisão do BoJ (00:30 BRT) e coletiva (03:30 BRT), especialmente em USDJPY e EURJPY."
                                                   ],
                                     "outlookNextDay":  {
                                                            "targetDate":  "2026-12-18",
-                                                           "holidayAlert":  "Sem feriado no calendário de 18/12.",
+                                                           "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados em USD, EUR, GBP, JPY, AUD, NZD, CHF ou CAD em sexta-feira, 18/12/2026.",
                                                            "summary":  [
-                                                                           "00:30 BRT · JPY (High): Monetary Policy Statement",
-                                                                           "00:30 BRT · JPY (High): BOJ Policy Rate (prev. \u003c1.50% · ant. \u003c1.25%)",
-                                                                           "03:30 BRT · JPY (High): BOJ Press Conference",
-                                                                           "04:00 BRT · GBP (Medium): Retail Sales m/m (prev. -0.3% · ant. 0.7%)",
-                                                                           "08:15 BRT · EUR (Medium): EU Economic Summit",
-                                                                           "12:00 BRT · USD (Medium): Revised UoM Inflation Expectations (prev.  · ant. 3.5%)",
-                                                                           "12:00 BRT · USD (Medium): Revised UoM Consumer Sentiment (prev. 55.8 · ant. 55.7)"
+                                                                           "00:30 BRT · JPY (High): BOJ Policy Rate (prev. \u003c1,50% · ant. \u003c1,25%) e Monetary Policy Statement.",
+                                                                           "03:30 BRT · JPY (High): BOJ Press Conference.",
+                                                                           "04:00 BRT · GBP (Medium): Retail Sales m/m (prev. -0,3% · ant. 0,7%).",
+                                                                           "08:15 BRT · EUR (Medium): EU Economic Summit.",
+                                                                           "12:00 BRT · USD (Medium): Revised UoM Consumer Sentiment (prev. 55,8 · ant. 55,7) e Inflation Expectations (ant. 3,5%)."
                                                                        ]
                                                        },
                                     "preMarket":  {
@@ -4103,6 +4104,8 @@ window.TH_BOOK_DATA = {
                                                                         "00:30 BRT (18/12) · JPY (High): BOJ Policy Rate (prev. \u003c1,50% · ant. \u003c1,25%) e Statement"
                                                                     ]
                                                   },
+                                    "expectationCheck":  "Alta aderência ao Pré-Pregão: a Super Quinta confirmou alta de 25 bps do BCE (2,90%) e provocou a realização técnica prevista no DXY em direção a 106,00 (-0,52%, fechando em ~106,06). Isso pressionou os dois trades comprados em dólar (USDCHF e EURUSD, ambos stop), enquanto o forte rali nas bolsas favoreceu o DAX40 M1 (1 BE e 1 TP).",
+                                    "dxySummary":  "DXY recuou -0,52% para ~106,06 (US 10Y firme em ~4,90%), realizando parte dos ganhos da véspera após o BCE elevar juros para 2,90% e o Philly Fed vir bem abaixo do esperado (2,3 vs 12,3).",
                                     "balance":  2433.92,
                                     "pnlUsd":  -13.18,
                                     "pnlPct":  -0.54,
@@ -4136,7 +4139,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "STOP",
                                                        "beHit":  false,
                                                        "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Compra a mercado em 0.86892 (CHoCH c/ IDM · OB-EXT, viés H1/D altista) após queda forte em Londres. Sem força compradora no fluxo pré-BCE, o par retomou a pressão vendedora e acionou o stop limpo em 0.86777 (-$13,65 / -1,01R) sem atingir parcial ou BE.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -4177,7 +4180,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "BE",
                                                        "beHit":  true,
                                                        "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Compra a mercado em 25053.50 (CHoCH → SCOB c/ IDM · Ásia L, viés M15 altista) após limpeza de liquidez pós-BCE. Avançou e rompeu estrutura interna, ativando BE às 11:25 (25055.13), mas devolveu antes da parcial e encerrou protegido em +$0,53 (+0,04R), evitando stop logo abaixo.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -4222,7 +4225,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "STOP",
                                                        "beHit":  false,
                                                        "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Venda limite acionada em 1.07086 (CHoCH c/ IDM · H1 IDM, viés H1/D baixista) no reteste de Extremo sem OB. Com o euro sustentado após a alta de juros do BCE e fraqueza do DXY, lateralizou acima da entrada por mais de 3h e rompeu o stop em 1.07245 (-$13,04 / -1,00R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -4263,7 +4266,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "TP",
                                                        "beHit":  true,
                                                        "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Trade de livro em continuação de alta (Cont c/ IDM · Ásia L) com risco reduzido automaticamente pelo stop diário ($14,54 -\u003e $12,77). Entrada em 25169.72, parcial de 0.59 lote em 25179.58 (13:59), BE imediato (14:00) e cravada no TP final em 25201.20 (14:01), rendendo +$12,98 (+1,02R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -4602,6 +4605,32 @@ window.TH_BOOK_DATA = {
                                                            "10:30 BRT · USD (Medium): Philly Fed Manufacturing Index (prev. 12,3 · ant. 6,3)",
                                                            "10:45 BRT · EUR (High): ECB Press Conference",
                                                            "00:30 BRT (18/12) · JPY (High): BOJ Policy Rate (prev. \u003c1,50% · ant. \u003c1,25%) e Statement"
+                                                       ]
+                                     },
+                      "2026-12-18":  {
+                                         "date":  "2026-12-18",
+                                         "updatedAt":  "Pré-Pregão · 17/12 às 19:08 BRT",
+                                         "holidayAlert":  "Sem feriados bancários ou fechamentos antecipados em USD, EUR, GBP, JPY, AUD, NZD, CHF ou CAD em 18/12. Atenção à decisão do BoJ na madrugada e ao ajuste de sexta-feira.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Neutro-Altista em consolidação técnica (~106,06 · US 10Y ~4,90%)",
+                                                             "summary":  [
+                                                                             "DXY realizou -0,52% na quinta-feira após alta de 25 bps do BCE e Philly Fed fraco (2,3), mas sustenta o suporte de 106,00 com US 10Y firme em ~4,90%.",
+                                                                             "Suportes em 106,00–105,90, 105,40 e 104,80; resistências em 106,38–106,50, 106,79 e 107,00. Decisão do BoJ (00:30 BRT) e UoM (12:00 BRT) são os principais gatilhos."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "USDJPY (M5) e EURJPY (M5): atenção máxima às 00:30 e 03:30 BRT na decisão e coletiva do BoJ (prev. \u003c1,50% vs \u003c1,25% ant.).",
+                                                              "UK100 (M5): reage às 04:00 BRT ao Retail Sales do Reino Unido (prev. -0,3% vs 0,7% ant.), digerindo a manutenção de juros do BoE.",
+                                                              "DAX40 (M1) e EURUSD (M5/M1): após alta do BCE e rali europeu (+1,53% no DAX), monitorar EU Economic Summit (08:15 BRT) e fluxo de abertura.",
+                                                              "Índices EUA (US30 M5, SP500 M5, NAS100 M1 tarde): após pregão explosivo (+3,13% SP500, +4,13% NAS100), atenção à realização de lucros de sexta e UoM (12:00 BRT).",
+                                                              "USDCHF (M5), AUDUSD (M1) e NZDUSD (M1): sem gatilhos High locais; guiados pelo DXY e pelo apetite de risco pós-BoJ."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "00:30 BRT · JPY (High): BOJ Policy Rate (prev. \u003c1,50% · ant. \u003c1,25%) e Statement",
+                                                           "03:30 BRT · JPY (High): BOJ Press Conference",
+                                                           "04:00 BRT · GBP (Medium): Retail Sales m/m (prev. -0,3% · ant. 0,7%)",
+                                                           "08:15 BRT · EUR (Medium): EU Economic Summit",
+                                                           "12:00 BRT · USD (Medium): Revised UoM Consumer Sentiment (prev. 55,8) e Inflation Expectations (ant. 3,5%)"
                                                        ]
                                      }
                   },
@@ -5033,7 +5062,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-17",
-                      "generatedAt":  "2026-12-17T19:05:19-03:00",
+                      "generatedAt":  "2026-12-17T19:08:03-03:00",
                       "startBalance":  2447.1,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
