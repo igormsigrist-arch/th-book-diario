@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-18T08:23:47-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-18T09:33:17-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-18T08:23:47-03:00"
+                 "lastUpdated":  "2026-12-18T09:33:17-03:00"
              },
     "calendarNews":  [
                          {
@@ -5084,7 +5084,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-18",
-                      "generatedAt":  "2026-12-18T08:23:47-03:00",
+                      "generatedAt":  "2026-12-18T09:33:17-03:00",
                       "startBalance":  2433.92,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5096,8 +5096,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "CHoCH c/ IDM · Ásia H",
                                          "tzLabel":  "BRT",
                                          "openTime":  "07:10:01",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "09:32:31",
+                                         "duration":  "2h 22m",
                                          "lots":  0.17,
                                          "pernas":  2,
                                          "riskUsd":  14.18,
@@ -5105,23 +5105,31 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "0.86826",
                                          "tpPlan":  "0.86478",
                                          "entryReal":  "0.86757",
-                                         "exitReal":  "-",
+                                         "exitReal":  "0.86834",
                                          "slippage":  "+0,00039 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -15.75,
+                                         "pnlR":  -1.11,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
                                                             "path":  "prints/2026-12-18/071002_USDCHF_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-18/093232_USDCHF_M5_SAIDA_P2_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_STOP",
+                                                            "path":  "prints/2026-12-18/093232_USDCHF_M5_SAIDA_P1_STOP.png"
                                                         }
                                                     ],
                                          "modelo":  "CHoCH c/ IDM · Ásia H",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.67999999999999994,
                                          "spread":  4E-05,
                                          "spreadPctStop":  5.2
                                      },
@@ -5218,40 +5226,6 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -1.08,
                                          "spread":  0,
                                          "spreadPctStop":  0
-                                     },
-                                     {
-                                         "id":  "2026-12-18-USDJPY-M5-075000",
-                                         "symbol":  "USDJPY",
-                                         "tf":  "M5",
-                                         "dir":  "Compra",
-                                         "type":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "07:50:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
-                                         "lots":  0.05,
-                                         "pernas":  1,
-                                         "riskUsd":  6.23,
-                                         "entryPlan":  "160.965",
-                                         "slPlan":  "160.770",
-                                         "tpPlan":  "161.550",
-                                         "entryReal":  "160.965",
-                                         "exitReal":  "-",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
-                                         "prints":  [
-
-                                                    ],
-                                         "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  null,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
@@ -5297,9 +5271,42 @@ window.TH_BOOK_DATA = {
                                                  "tf":  "M1",
                                                  "dir":  "Venda",
                                                  "reason":  "custo 14.0% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "BE após a parcial (+0,77R)",
+                                                 "verdict":  "missed",
+                                                 "modelo":  "Cont c/ IDM · OB-EXT",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "08:29",
+                                                 "symbol":  "NAS100",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 13.1% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "Stop (-0,99R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · OB-EXT",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "08:30",
+                                                 "symbol":  "EURUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 25.0% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "BE após a parcial (+1,03R)",
+                                                 "verdict":  "missed",
+                                                 "modelo":  "Cont c/ IDM · M15 IDM",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "09:00",
+                                                 "symbol":  "USDJPY",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "Ordem limite retirada: fim do horário das entradas",
                                                  "theoreticalOutcome":  "Em andamento",
                                                  "verdict":  "pending",
-                                                 "modelo":  "Cont c/ IDM · OB-EXT",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
@@ -5359,15 +5366,29 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "EURUSD",
                                          "tf":  "M1",
                                          "time":  "08:23:09"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-18/093232_USDCHF_M5_SAIDA_P2_STOP.png",
+                                         "symbol":  "USDCHF",
+                                         "tf":  "M5",
+                                         "time":  "09:32:32"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_STOP",
+                                         "path":  "prints/2026-12-18/093232_USDCHF_M5_SAIDA_P1_STOP.png",
+                                         "symbol":  "USDCHF",
+                                         "tf":  "M5",
+                                         "time":  "09:32:32"
                                      }
                                  ],
-                      "balance":  2421.1,
-                      "pnlUsd":  -12.82,
-                      "pnlPct":  -0.53,
-                      "pnlR":  -0.91,
+                      "balance":  2405.35,
+                      "pnlUsd":  -28.57,
+                      "pnlPct":  -1.17,
+                      "pnlR":  -2.02,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  4,
+                      "blockedCost":  6,
                       "blockedNews":  0
                   }
 };
