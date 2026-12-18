@@ -122,3 +122,4 @@ NAS100|M1|2026.12.18 13:15;recusada;2026-12-18;08:16;;NAS100;M1;Venda;BE após a
 NAS100|M1|2026.12.18 13:28;recusada;2026-12-18;08:29;;NAS100;M1;Venda;stop;Cont c/ IDM · OB-EXT;robô;;;27257,01;27272,19;27181,12;27241,83;;;;;;1,98;13;custo 13.1% > máx 10.9%;-0,99
 EURUSD|M1|2026.12.18 13:29;recusada;2026-12-18;08:30;;EURUSD;M1;Compra;BE após a parcial;Cont c/ IDM · M15 IDM;robô;;;1,07136;1,0712;1,07217;1,07168;;;;;;0;0;custo 25.0% > máx 10.9%;1,03
 USDJPY|M5|2026.12.18 11:45;retirada;2026-12-18;09:00;;USDJPY;M5;Compra;;PP CHoCH s/ IDM · PP Extremo HTF;robô;;;160,965;160,77;161,55;0;;;;;;0;0;Ordem limite retirada: fim do horário das entradas;
+DAX40|M1|2026.12.18 16:07;recusada;2026-12-18;11:08;;DAX40;M1;Compra;alvo;CHoCH → SCOB c/ IDM · M15 IDM;robô;;;25308,88;25296;25391,88;25321,76;;;;;;1,98;15,4;custo 14.5% > máx 10.9%;2,45
