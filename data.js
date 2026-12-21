@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-21T00:32:05-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-21T15:23:37-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-21T00:32:05-03:00"
+                 "lastUpdated":  "2026-12-21T15:23:37-03:00"
              },
     "calendarNews":  [
                          {
@@ -5232,7 +5232,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-21",
-                      "generatedAt":  "2026-12-21T00:32:05-03:00",
+                      "generatedAt":  "2026-12-21T15:23:37-03:00",
                       "startBalance":  2405.35,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5282,7 +5282,50 @@ window.TH_BOOK_DATA = {
 
                                        ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "00:46",
+                                                 "symbol":  "AUDUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 14.3% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "BE (0,00R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "02:00",
+                                                 "symbol":  "USDJPY",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "10:15",
+                                                 "symbol":  "USDCHF",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "Ordem limite retirada: abertura de macro NY (08:30 ET) (±15 min): setup pulado|perna=P1",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · Ásia H",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "10:25",
+                                                 "symbol":  "EURUSD",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "abertura de macro NY (08:30 ET) (±15 min): setup pulado",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH s/ IDM · Ásia H (rompida)",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
                                      {
@@ -5306,7 +5349,7 @@ window.TH_BOOK_DATA = {
                       "pnlR":  -0.96,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  0,
+                      "blockedCost":  1,
                       "blockedNews":  0
                   }
 };

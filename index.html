@@ -634,7 +634,7 @@
       <div class="brand-logo">TH</div>
       <div>
         <div class="brand-title">TH_Hibrido · Book de Trade Diário</div>
-        <div class="brand-sub" id="subHeaderInfo">The5ers High Stakes 2-Step · 12 Gráficos ativos (blocos de sessão) · 0,60% / 0,30%</div>
+        <div class="brand-sub" id="subHeaderInfo">The5ers High Stakes 2-Step · 10 Gráficos ativos (v289 · EUA no pregão americano) · 0,60% / 0,30%</div>
       </div>
     </div>
 
@@ -715,7 +715,7 @@
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-21T00:32:05-03:00"
+                 "lastUpdated":  "2026-12-21T15:23:37-03:00"
              },
     "calendarNews":  [
                          {
@@ -5936,7 +5936,7 @@
                          },
     "liveToday":  {
                       "date":  "2026-12-21",
-                      "generatedAt":  "2026-12-21T00:32:05-03:00",
+                      "generatedAt":  "2026-12-21T15:23:37-03:00",
                       "startBalance":  2405.35,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5986,7 +5986,50 @@
 
                                        ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "00:46",
+                                                 "symbol":  "AUDUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 14.3% \u003e máx 10.9%",
+                                                 "theoreticalOutcome":  "BE (0,00R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "02:00",
+                                                 "symbol":  "USDJPY",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "10:15",
+                                                 "symbol":  "USDCHF",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "Ordem limite retirada: abertura de macro NY (08:30 ET) (±15 min): setup pulado|perna=P1",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · Ásia H",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "10:25",
+                                                 "symbol":  "EURUSD",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "abertura de macro NY (08:30 ET) (±15 min): setup pulado",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH s/ IDM · Ásia H (rompida)",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
                                      {
@@ -6010,7 +6053,7 @@
                       "pnlR":  -0.96,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  0,
+                      "blockedCost":  1,
                       "blockedNews":  0
                   }
 };/*TH_INLINE_DATA_END*/</script>
@@ -6027,18 +6070,16 @@
   const FIM_FX  = nyParaBrt('16:10');
   const FIM_IDX = nyParaBrt('16:05');
   const CHARTS = [
-    { id: 1,  symbol: 'US30',   tf: 'M5', start: '03:00', end: '13:00', session: 'Londres + NY manhã',        pp: true,  parcial: '75% (1R)',  alvo: '3R',  risco: '0,60% / 0,30%' },
-    { id: 2,  symbol: 'EURUSD', tf: 'M5', start: '09:00', end: '18:00', session: 'NY manhã + NY tarde',       pp: false, parcial: '75% (1,5R)',alvo: '5R',  risco: '0,60%' },
-    { id: 3,  symbol: 'EURUSD', tf: 'M1', start: '03:00', end: '09:00', session: 'Londres',                   pp: false, parcial: '50%',       alvo: '5R',  risco: '0,60%' },
-    { id: 5,  symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '09:00', session: 'Ásia + Londres',            pp: false, parcial: '75%',       alvo: '5R',  risco: '0,60%' },
-    { id: 6,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '09:00', session: 'Ásia + Londres',            pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,60% / 0,30%' },
-    { id: 8,  symbol: 'NAS100', tf: 'M1', start: '13:00', end: '18:00', session: 'Londres 03–09h + NY tarde', pp: false, parcial: '75% (1R)',  alvo: '5R',  risco: '0,60%' },
-    { id: 9,  symbol: 'EURJPY', tf: 'M5', start: '21:00', end: '09:00', session: 'Ásia + Londres',            pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,60% / 0,30%' },
-    { id: 10, symbol: 'USDCHF', tf: 'M5', start: '21:00', end: '13:00', session: 'Ásia + Londres + NY manhã', pp: false, parcial: '75%',       alvo: '5R',  risco: '0,60%' },
-    { id: 11, symbol: 'USDJPY', tf: 'M5', start: '21:00', end: '09:00', session: 'Ásia + Londres',            pp: true,  parcial: '50%',       alvo: '3R',  risco: '0,60% / 0,30%' },
-    { id: 12, symbol: 'DAX40',  tf: 'M1', start: '09:00', end: '18:00', session: 'NY manhã + NY tarde',       pp: false, parcial: '75% (1R)',  alvo: 'HTF', risco: '0,60%' },
-    { id: 13, symbol: 'SP500',  tf: 'M5', start: '21:00', end: '09:00', session: 'Ásia + Londres',            pp: false, parcial: '75% (1R)',  alvo: '3R',  risco: '0,60%' },
-    { id: 15, symbol: 'UK100',  tf: 'M5', start: '03:00', end: '13:00', session: 'Londres + NY manhã',        pp: false, parcial: '75% (1R)',  alvo: '5R',  risco: '0,60%' }
+    { id: 1,  symbol: 'US30',   tf: 'M5', start: '09:00', end: '16:00', session: 'Pregão EUA (09–16h)',         pp: true,  parcial: '75% (1R)',   alvo: '3R',  risco: '0,60% / 0,30%' },
+    { id: 2,  symbol: 'EURUSD', tf: 'M5', start: '07:00', end: '18:00', session: 'Londres final + NY',          pp: false, parcial: '75% (1,5R)', alvo: '5R',  risco: '0,60%' },
+    { id: 3,  symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '09:00', session: 'Ásia + Londres',              pp: false, parcial: '75%',        alvo: '5R',  risco: '0,60%' },
+    { id: 4,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '09:00', session: 'Ásia + Londres',              pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,60% / 0,30%' },
+    { id: 5,  symbol: 'NAS100', tf: 'M1', start: '10:00', end: '18:00', blocks: [['10:00', '12:00'], ['14:00', '18:00']], session: 'Pregão EUA (10–12h · 14–18h)', pp: false, parcial: '75% (1R)', alvo: '5R', risco: '0,60%' },
+    { id: 6,  symbol: 'EURJPY', tf: 'M5', start: '21:00', end: '09:00', session: 'Ásia + Londres',              pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,60% / 0,30%' },
+    { id: 7,  symbol: 'USDCHF', tf: 'M5', start: '21:00', end: '13:00', session: 'Ásia + Londres + NY manhã',   pp: false, parcial: '75%',        alvo: '5R',  risco: '0,60%' },
+    { id: 8,  symbol: 'USDJPY', tf: 'M5', start: '21:00', end: '09:00', session: 'Ásia + Londres',              pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,60% / 0,30%' },
+    { id: 9,  symbol: 'DAX40',  tf: 'M1', start: '09:00', end: '18:00', session: 'NY manhã + NY tarde',         pp: false, parcial: '75% (1R)',   alvo: 'HTF', risco: '0,60%' },
+    { id: 10, symbol: 'UK100',  tf: 'M5', start: '03:00', end: '13:00', session: 'Londres + NY manhã',          pp: false, parcial: '75% (1R)',   alvo: '5R',  risco: '0,60%' }
   ];
 
   let DATA = window.TH_BOOK_DATA || {
@@ -6137,17 +6178,23 @@
     return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
   }
 
+  function chartBlocks(chart) {
+    return chart.blocks ? chart.blocks : [[chart.start, chart.end]];
+  }
+
   function isChartActiveAt(chart, minNow, state) {
     const st = state || nowBrtState();
     if (isWeekendClosed(st)) return false;
-    const s = toMin(chart.start);
-    const e = toMin(chart.end);
-    if (s < e) return minNow >= s && minNow < e;
-    return minNow >= s || minNow < e; // wraps midnight (21:00-03:00)
+    return chartBlocks(chart).some(([st0, en0]) => {
+      const s = toMin(st0);
+      const e = toMin(en0);
+      if (s < e) return minNow >= s && minNow < e;
+      return minNow >= s || minNow < e; // wraps midnight (21:00-03:00)
+    });
   }
 
   function nextTransitionInfo(minNow) {
-    const marks = [...new Set(CHARTS.flatMap(c => [toMin(c.start), toMin(c.end)]))].sort((a, b) => a - b); // inícios e fins da grade
+    const marks = [...new Set(CHARTS.flatMap(c => chartBlocks(c).flatMap(([s, e]) => [toMin(s), toMin(e)])))].sort((a, b) => a - b); // inícios e fins da grade
     let next = marks.find(m => m > minNow);
     let diff = next !== undefined ? next - minNow : (1440 - minNow + marks[0]);
     if (next === undefined) next = marks[0];
@@ -7322,10 +7369,12 @@
     const wraps = [];
     const daytime = [];
     charts.forEach(c => {
-      const s = toMin(c.start);
-      const e = toMin(c.end);
-      if (s >= e) wraps.push({ s, e, wraps: true, charts: [c] });
-      else daytime.push({ s, e, wraps: false, charts: [c] });
+      chartBlocks(c).forEach(([st0, en0]) => {
+        const s = toMin(st0);
+        const e = toMin(en0);
+        if (s >= e) wraps.push({ s, e, wraps: true, charts: [c] });
+        else daytime.push({ s, e, wraps: false, charts: [c] });
+      });
     });
 
     const out = [];
@@ -7394,9 +7443,10 @@
           <div>Janela(s)</div>
         </div>
         ${timelineRows.map(row => {
-          const segs = row.windows.map(w => mergedSegHtml(w, w.charts.some(c => isChartActiveAt(c, minNow, brt)))).join('');
+          const isWinAct = w => !weekend && (w.wraps ? (minNow >= w.s || minNow < w.e) : (minNow >= w.s && minNow < w.e));
+          const segs = row.windows.map(w => mergedSegHtml(w, isWinAct(w))).join('');
           const winsHtml = row.windows.map(w => {
-            const act = w.charts.some(c => isChartActiveAt(c, minNow, brt));
+            const act = isWinAct(w);
             return `<span style="${act ? 'color:var(--green); font-weight:700;' : 'color:var(--text-muted);'}">${minToHHMM(w.s)}–${minToHHMM(w.e)}</span>`;
           }).join('<span style="color:var(--text-soft);"> · </span>');
           const tfBadges = row.tfs.map(tf => `<span class="badge ${tf === 'M1' ? 'badge-purple' : 'badge-blue'}">${tf}</span>`).join(' ');
