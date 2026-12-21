@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-18T18:15:03-03:00",
+    "geradoEm":  "2026-12-21T00:32:05-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -3472,6 +3472,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  15.4,
                     "motivo":  "custo 14.5% \u003e máx 10.9%",
                     "rTeorico":  2.45
+                },
+                {
+                    "id":  "AUDUSD|M1|2026.12.21 04:25",
+                    "classe":  "trade",
+                    "data":  "2026-12-21",
+                    "hora":  "23:38",
+                    "horaSaida":  "00:31",
+                    "ativo":  "AUDUSD",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  "STOP",
+                    "modelo":  "PP CHoCH s/ IDM · Rev PDH",
+                    "modeloFonte":  "robô",
+                    "lote":  0.13,
+                    "riscoUsd":  7.15,
+                    "entrada":  0.64738,
+                    "stop":  0.64796,
+                    "alvo":  0.64564,
+                    "parcial":  0,
+                    "entradaReal":  0.64745,
+                    "saidaReal":  0.64794,
+                    "comUsd":  -0.52,
+                    "liquidoUsd":  -6.89,
+                    "r":  -0.96,
+                    "spread":  1E-05,
+                    "spreadPctStop":  1.9,
+                    "motivo":  null,
+                    "rTeorico":  -0.84
                 }
             ]
 };
