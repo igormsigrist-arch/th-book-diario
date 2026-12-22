@@ -129,3 +129,7 @@ AUDUSD|M1|2026.12.21 10:12;sem ordem;2026-12-21;06:13;;AUDUSD;M1;Compra;alvo;—
 USDCHF|M5|2026.12.21 13:20;retirada;2026-12-21;10:15;;USDCHF;M5;Venda;;CHoCH c/ IDM · Ásia H;robô;;;0,86866;0,87034;0,86478;0,86529;;;;;;0,00004;2,3;Ordem limite retirada: abertura de macro NY (08:30 ET) (±15 min): setup pulado|perna=P1;
 EURUSD|M5|2026.12.21 15:20;recusada;2026-12-21;10:25;;EURUSD;M5;Venda;;CHoCH s/ IDM · Ásia H (rompida);robô;;;1,07052;1,07123;1,06699;1,06946;;;;;;0;0;abertura de macro NY (08:30 ET) (±15 min): setup pulado;
 AUDUSD|M1|2026.12.21 04:25;trade;2026-12-21;23:38;00:31;AUDUSD;M1;Venda;STOP;PP CHoCH s/ IDM · Rev PDH;robô;0,13;7,15;0,64738;0,64796;0,64564;0;0,64745;0,64794;-0,52;-6,89;-0,96;0,00001;1,9;;-0,84
+AUDUSD|M1|2026.12.22 04:50;recusada;2026-12-21;23:51;;AUDUSD;M1;Compra;BE após a parcial;Cont c/ IDM · M15 IDM;robô;;;0,64835;0,64822;0,64875;0,64861;;;;;;0;0;custo 23.5% > máx 10.0%;0,85
+AUDUSD|M1|2026.12.22 05:24;recusada;2026-12-22;00:25;;AUDUSD;M1;Compra;stop;Cont c/ IDM · NY L;robô;;;0,64832;0,64822;0,64862;0,64852;;;;;;0;0;custo 33.3% > máx 10.0%;-1,2
+AUDUSD|M5|2026.12.22 06:05;recusada;2026-12-22;01:35;;AUDUSD;M5;Venda;;PP CHoCH s/ IDM · PP Extremo HTF;robô;;;0,64883;0,64896;0,64845;0;;;;;;0;0;custo 30.8% > máx 10.0%;
+SP500|M5|2026.12.22 11:50;sem ordem;2026-12-22;07:20;;SP500;M5;Compra;stop;—;—;;;7323,01;7315,32;7346,55;0;;;;;;;;Sem ordem nem recusa;-0,98

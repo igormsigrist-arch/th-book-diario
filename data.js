@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-21T21:16:41-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-22T10:35:41-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-21T21:16:41-03:00"
+                 "lastUpdated":  "2026-12-22T10:35:41-03:00"
              },
     "calendarNews":  [
                          {
@@ -4176,17 +4176,6 @@ window.TH_BOOK_DATA = {
                                                            },
                                                            {
                                                                "time":  "04:20",
-                                                               "symbol":  "NZDUSD",
-                                                               "tf":  "M1",
-                                                               "dir":  "Venda",
-                                                               "reason":  "custo 64.3% \u003e máx 10.9%",
-                                                               "theoreticalOutcome":  "Alvo (+2,02R)",
-                                                               "verdict":  "missed",
-                                                               "modelo":  "Cont c/ IDM · OB-IDM",
-                                                               "modeloFonte":  "robô"
-                                                           },
-                                                           {
-                                                               "time":  "04:20",
                                                                "symbol":  "NAS100",
                                                                "tf":  "M1",
                                                                "dir":  "Venda",
@@ -4194,6 +4183,17 @@ window.TH_BOOK_DATA = {
                                                                "theoreticalOutcome":  "Stop (-1,01R)",
                                                                "verdict":  "saved",
                                                                "modelo":  "Cont c/ IDM · OB-EXT",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "04:20",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 64.3% \u003e máx 10.9%",
+                                                               "theoreticalOutcome":  "Alvo (+2,02R)",
+                                                               "verdict":  "missed",
+                                                               "modelo":  "Cont c/ IDM · OB-IDM",
                                                                "modeloFonte":  "robô"
                                                            },
                                                            {
@@ -4267,25 +4267,28 @@ window.TH_BOOK_DATA = {
                  "2026-12-18":  {
                                     "date":  "2026-12-18",
                                     "stopDiaLimitPct":  1.6,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "noteStopLimit":  "Stop diário (-1,6%) não atingido. Fechamento líquido em -1,17% (-US$ 28,57 / -2,02R) com 3 operações em Forex durante Londres/manhã de NY.",
                                     "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                         "Bank of Japan (BoJ) elevou juros em 25 bps para 1,50% (voto 7-2, maior nível desde 1995, efetivo em 21/12).",
+                                                         "Vendas no Varejo do Reino Unido surpreenderam em +0,3% m/m (vs prev. -0,3%); UoM Consumer Sentiment final subiu para 56,4 (máxima de 10 meses; expectativa de inflação em 3,5%).",
+                                                         "DXY fechou em 106,43 (+0,36%) e S\u0026P 500 engatou a 3ª alta seguida (+1,46%, aos 7.301,33)."
                                                      ],
                                     "newsEvents":  [
-                                                       "03:30 BRT · JPY (High): BOJ Press Conference",
-                                                       "04:00 BRT · GBP (Medium): Retail Sales m/m (prev. -0.3% · ant. 0.7%)",
-                                                       "08:15 BRT · EUR (Medium): EU Economic Summit",
-                                                       "12:00 BRT · USD (Medium): Revised UoM Inflation Expectations (prev.  · ant. 3.5%)",
-                                                       "12:00 BRT · USD (Medium): Revised UoM Consumer Sentiment (prev. 55.8 · ant. 55.7)"
+                                                       "00:30 BRT · JPY (High): BOJ Policy Rate 1,50% (prev. \u003c1,50% · ant. \u003c1,25% · voto 7-2)",
+                                                       "04:00 BRT · GBP (Medium): Retail Sales m/m +0,3% (prev. -0,3% · ant. 0,7%)",
+                                                       "12:00 BRT · USD (Medium): Revised UoM Consumer Sentiment 56,4 (prev. 55,8 · ant. 55,7) · Inflation Expectations 3,5%"
                                                    ],
                                     "positives":  [
-
+                                                      "Gestão de BE no 1º trade do EURUSD M1 (07:15) travou +US$ 0,41 e protegeu contra a reversão.",
+                                                      "Stop diário (-1,6%) preservado sem violações e zero falhas durante a decisão do BoJ na madrugada."
                                                   ],
                                     "negatives":  [
-
+                                                      "Dois stops cheios em Forex (USDCHF M5 -1,11R e 2ª entrada EURUSD M1 -0,94R) posicionados contra o fortalecimento do DXY (+0,36%) e contra o viés Diário.",
+                                                      "Sete setups recusados por custo \u003e 10,9% (salvando 2 stops, mas perdendo 4 ganhos/parciais teóricos, incluindo +2,45R no DAX40 M1)."
                                                   ],
                                     "nextSteps":  [
-
+                                                      "Monitorar o desempenho de EURUSD M1 e a exposição contra o viés Diário em dias de dólar forte.",
+                                                      "Atenção à liquidez mais reduzida na semana de Natal (21/12 a 25/12)."
                                                   ],
                                     "preMarket":  {
                                                       "date":  "2026-12-18",
@@ -4313,6 +4316,15 @@ window.TH_BOOK_DATA = {
                                                                         "12:00 BRT · USD (Medium): Revised UoM Consumer Sentiment (prev. 55,8) e Inflation Expectations (ant. 3,5%)"
                                                                     ]
                                                   },
+                                    "expectationCheck":  "Parcialmente confirmado: BoJ confirmou alta de 25 bps para 1,50% (7-2), UK Retail Sales surpreendeu em +0,3% e UoM subiu a 56,4; DXY sustentou 106,00 e avançou até 106,43 (+0,36%), enquanto S\u0026P 500 subiu +1,46% (7.301,33).",
+                                    "dxySummary":  "DXY defendeu o suporte de 106,00 e fechou em alta de +0,36% aos 106,43, pressionando o euro e sustentando USDCHF na manhã de sexta-feira.",
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-21",
+                                                           "holidayAlert":  "Sem feriados bancários em 21/12/2026; liquidez mais seletiva por ser semana de Natal.",
+                                                           "summary":  [
+                                                                           "Agenda limpa sem eventos High/Medium relevantes em 21/12; foco no fluxo pós-BoJ e posicionamento pré-Natal."
+                                                                       ]
+                                                       },
                                     "balance":  2405.35,
                                     "pnlUsd":  -28.57,
                                     "pnlPct":  -1.17,
@@ -4333,7 +4345,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "0.86718",
                                                        "slPlan":  "0.86826",
                                                        "tpPlan":  "0.86478",
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Venda limite em 0.86757 (CHoCH c/ IDM após varrida da máxima da Ásia, viés H1 Baixa / D Alta, 2 pernas P1 0,12 + P2 0,05). Ficou ~2h20 lateralizada sem força para perder 0.86670 e acionar BE, até o fortalecimento do dólar (DXY rumo a 106,43) romper 0.86826 e acionar stop cheio (-US$ 15,75 / -1,11R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -4378,7 +4390,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "1.07170",
                                                        "slPlan":  "1.07119",
                                                        "tpPlan":  "1.07424",
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Compra a mercado em 1.07168 (Cont c/ IDM em M15 IDM, viés M15 Alta / D Baixa, P1 0,13 + P2 0,14). Avançou até ~1.07225, acionando o BE defensivo com folga às 07:31 e encerrando no zero a zero positivo (+US$ 0,41 / +0,03R) às 07:40 antes da queda.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -4427,7 +4439,7 @@ window.TH_BOOK_DATA = {
                                                        "entryPlan":  "1.07168",
                                                        "slPlan":  "1.07120",
                                                        "tpPlan":  "1.07410",
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Reentrada comprada no mesmo M15 IDM em 1.07168 (viés M15 Alta / D Baixa, P1 0,13 + P2 0,14). Testou várias vezes o nível de BE (1.07184) sem sustentar fechamento acima, acumulou liquidez e rompeu forte para baixo às 08:23, encerrando no stop cheio (-US$ 13,23 / -0,94R) contra o DXY forte.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -4559,36 +4571,44 @@ window.TH_BOOK_DATA = {
                  "2026-12-21":  {
                                     "date":  "2026-12-21",
                                     "stopDiaLimitPct":  1.6,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "noteStopLimit":  "Stop diário não atingido (-0,29% / -US$ 6,89 / -0,96R em 1 trade do robô). Às 16:33 BRT o MT5 foi restaurado ao estado exato de 08/12 (Visual 1.21 + Ordens 2.26 + 18 gráficos). Houve ainda 1 trade manual fora do robô em EURUSD (10:29-10:51, fechado no zero a zero).",
                                     "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                         "Segunda-feira de agenda limpa (sem eventos High/Medium no Forex Factory), com liquidez mais seletiva na abertura da semana de Natal.",
+                                                         "Bolsas EUA mantiveram rali de fim de ano: S\u0026P 500 +0,66% (7.349,16), Nasdaq +0,52% (25.017,28) e Dow Jones +0,45% (49.799,83).",
+                                                         "Yield de 10 anos dos EUA superou 5% (5,02%), enquanto DXY acomodou na faixa de 105,90-106,18. No fechamento (16:33 BRT), a grade do MT5 foi restaurada ao padrão exato de 08/12 (18 gráficos)."
                                                      ],
                                     "newsEvents":  [
-
+                                                       "Sem eventos High ou Medium agendados no Forex Factory em 21/12/2026."
                                                    ],
                                     "positives":  [
-
+                                                      "Perda diária muito contida (-0,29% / -US$ 6,89) graças ao risco reduzido de Ping Pong (0,30%).",
+                                                      "Filtro de custo (14,3% \u003e 10,9%) bloqueou uma 2ª tentativa no mesmo range do AUDUSD M1 (00:46, BE teórico).",
+                                                      "Restauração limpa e validada para o estado exato de 08/12 (Visual 1.21 / Ordens 2.26 / 18 gráficos carregados com 0 erros)."
                                                   ],
                                     "negatives":  [
-
+                                                      "Baixa liquidez da abertura da sessão asiática manteve o AUDUSD M1 lateralizado por 53 min até violar o stop.",
+                                                      "Bloqueio antigo de Macro NY (±15 min) ainda estava ativo de manhã e retirou/pulou setups em USDCHF M5 (10:15) e EURUSD M5 (10:25)."
                                                   ],
                                     "nextSteps":  [
-
+                                                      "Manter o estado restaurado de 08/12 estável sem novas mudanças de parâmetros para acumular amostra limpa fora da amostra.",
+                                                      "Atenção em 22/12 ao CB Consumer Confidence (12:00 BRT) e à redução gradual de liquidez pré-Natal (Core PCE/GDP em 23/12 e feriados em 24-25/12)."
                                                   ],
                                     "outlookNextDay":  {
                                                            "targetDate":  "2026-12-22",
-                                                           "holidayAlert":  "Sem feriado no calendário de 22/12.",
+                                                           "holidayAlert":  "Sem feriados bancários em 22/12/2026. Atenção à liquidez menor de semana de Natal (Core PCE/GDP em 23/12 e feriados generalizados em 24-25/12).",
                                                            "summary":  [
-                                                                           "12:00 BRT · USD (Medium): CB Consumer Confidence (prev. 101.6 · ant. 103.3)"
+                                                                           "12:00 BRT · USD (Medium): CB Consumer Confidence (prev. 101,6 · ant. 103,3)",
+                                                                           "Sem eventos High em 22/12; próximo bloco High em 23/12 às 10:30 BRT (Core PCE, Final GDP EUA, GDP CAD) e 22:05 BRT (BOJ Gov Ueda)."
                                                                        ]
                                                        },
+                                    "dxySummary":  "US 10Y voltou acima de 5% (fechou em 5,02%, +4 bps) enquanto o DXY consolidou em 105,90-106,18 em liquidez pré-feriado; EURUSD fechou perto de 1,0700.",
                                     "balance":  2398.46,
                                     "pnlUsd":  -6.89,
                                     "pnlPct":  -0.29,
                                     "pnlR":  -0.96,
                                     "manualUsd":  0,
                                     "stopDiaHit":  false,
-                                    "blockedCost":  1,
+                                    "blockedCost":  2,
                                     "blockedNews":  0,
                                     "trades":  [
                                                    {
@@ -4615,7 +4635,7 @@ window.TH_BOOK_DATA = {
                                                        "status":  "STOP",
                                                        "beHit":  false,
                                                        "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Venda a mercado de Ping Pong em 0.64745 (PP CHoCH s/ IDM após varrida do PDH ~0.64795, meio risco 0,30%, lote 0,13, viés M15 Alta / D Baixa). Permaneceu 53 min travada no range asiático sem romper 0.64738 com força para acionar BE; acabou marcando i-BoS de alta e rompendo o topo em 0.64794 (-US$ 6,89 / -0,96R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -4679,6 +4699,17 @@ window.TH_BOOK_DATA = {
                                                                "theoreticalOutcome":  "Em andamento",
                                                                "verdict":  "pending",
                                                                "modelo":  "CHoCH s/ IDM · Ásia H (rompida)",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "23:51",
+                                                               "symbol":  "AUDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Compra",
+                                                               "reason":  "custo 23.5% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "BE após a parcial (+0,85R)",
+                                                               "verdict":  "missed",
+                                                               "modelo":  "Cont c/ IDM · M15 IDM",
                                                                "modeloFonte":  "robô"
                                                            }
                                                        ]
@@ -4928,6 +4959,29 @@ window.TH_BOOK_DATA = {
                                                            "04:00 BRT · GBP (Medium): Retail Sales m/m (prev. -0,3% · ant. 0,7%)",
                                                            "08:15 BRT · EUR (Medium): EU Economic Summit",
                                                            "12:00 BRT · USD (Medium): Revised UoM Consumer Sentiment (prev. 55,8) e Inflation Expectations (ant. 3,5%)"
+                                                       ]
+                                     },
+                      "2026-12-22":  {
+                                         "date":  "2026-12-22",
+                                         "updatedAt":  "Pré-Pregão · 22/12 às 10:35 BRT",
+                                         "holidayAlert":  "Sem feriados bancários em 22/12/2026. Semana de Natal com liquidez progressivamente menor: atenção aos dados High de amanhã (23/12: Core PCE, Final GDP, CAD GDP, Ueda) e feriados em 24-25/12.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Altista em consolidação próximo às máximas (~106,00-106,20 · US 10Y em 5,02%)",
+                                                             "summary":  [
+                                                                             "US 10Y voltou acima de 5% (5,02% em 21/12), mantendo piso firme para o dólar no regime higher-for-longer enquanto o DXY consolida em 105,90-106,20.",
+                                                                             "Suportes em 105,90-106,00, 105,40 e 104,80; resistências em 106,40-106,50, 106,80 e 107,00. Gatilho do dia: CB Consumer Confidence às 12:00 BRT."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "Índices EUA (US30 M5 06-12h, SP500 M5 06-12h, NAS100 M1 10-12h / 14-18:15): embalados por 4 altas seguidas (S\u0026P 500 7.349, Nasdaq 25.017, Dow 49.800), monitorando US 10Y \u003e 5% e CB Consumer Confidence (12:00 BRT).",
+                                                              "Índices Europa/Ásia (DAX40 M1 10-12h, UK100 M5 06-12h, JPN225 M5 04-10h): acompanham o apetite a risco de Wall Street; JPN225 digere a alta do BoJ para 1,50%.",
+                                                              "EURUSD (M5 10-18:15 / 21-03h, M1 04-10h) e USDCHF (M5 10-13h): guiados pelo eixo DXY 106,00 e US 10Y \u003e 5%, com EURUSD pressionado em ~1,0700.",
+                                                              "USDJPY (M5 04-10h) e EURJPY (M5 10-13h): volatilidade pós-BoJ (1,50%) e posicionamento pré-discurso de Ueda amanhã (23/12).",
+                                                              "AUDUSD (M1/M5 21-03h) e NZDUSD (M1 21-03h / 04-10h, M5 10-13h): sem eventos locais; atenção a spreads mais largos na madrugada pré-Natal."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "12:00 BRT · USD (Medium): CB Consumer Confidence (prev. 101,6 · ant. 103,3)",
+                                                           "Sem eventos High hoje (22/12) · Amanhã (23/12) 10:30 BRT: USD Core PCE, USD Final GDP e CAD GDP (High)"
                                                        ]
                                      }
                   },
@@ -5358,125 +5412,50 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-21",
-                      "generatedAt":  "2026-12-21T21:16:41-03:00",
-                      "startBalance":  2405.35,
+                      "date":  "2026-12-22",
+                      "generatedAt":  "2026-12-22T10:35:41-03:00",
+                      "startBalance":  2398.46,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
-                                     {
-                                         "id":  "2026-12-20-AUDUSD-M1-233800",
-                                         "symbol":  "AUDUSD",
-                                         "tf":  "M1",
-                                         "dir":  "Venda",
-                                         "type":  "PP CHoCH s/ IDM · Rev PDH",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "23:38:00",
-                                         "closeTime":  "00:31:25",
-                                         "duration":  "53m 25s",
-                                         "lots":  0.13,
-                                         "pernas":  1,
-                                         "riskUsd":  7.15,
-                                         "entryPlan":  "0.64738",
-                                         "slPlan":  "0.64796",
-                                         "tpPlan":  "0.64564",
-                                         "entryReal":  "0.64745",
-                                         "exitReal":  "0.64794",
-                                         "slippage":  "+0,00007 pts",
-                                         "pnlUsd":  -6.89,
-                                         "pnlR":  -0.96,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-20/233803_AUDUSD_M1_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_STOP",
-                                                            "path":  "prints/2026-12-21/003128_AUDUSD_M1_SAIDA_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "PP CHoCH s/ IDM · Rev PDH",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -0.52,
-                                         "spread":  1E-05,
-                                         "spreadPctStop":  1.9
-                                     }
+
                                  ],
                       "manualTrades":  [
 
                                        ],
                       "filteredSetups":  [
                                              {
-                                                 "time":  "00:46",
+                                                 "time":  "00:25",
                                                  "symbol":  "AUDUSD",
                                                  "tf":  "M1",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 14.3% \u003e máx 10.9%",
-                                                 "theoreticalOutcome":  "BE (0,00R)",
-                                                 "verdict":  "saved",
-                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "02:00",
-                                                 "symbol":  "USDJPY",
-                                                 "tf":  "M5",
                                                  "dir":  "Compra",
-                                                 "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                 "reason":  "custo 33.3% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Stop (-1,20R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "Cont c/ IDM · NY L",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "01:35",
+                                                 "symbol":  "AUDUSD",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 30.8% \u003e máx 10.0%",
                                                  "theoreticalOutcome":  "Em andamento",
                                                  "verdict":  "pending",
                                                  "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "10:15",
-                                                 "symbol":  "USDCHF",
-                                                 "tf":  "M5",
-                                                 "dir":  "Venda",
-                                                 "reason":  "Ordem limite retirada: abertura de macro NY (08:30 ET) (±15 min): setup pulado|perna=P1",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "CHoCH c/ IDM · Ásia H",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "10:25",
-                                                 "symbol":  "EURUSD",
-                                                 "tf":  "M5",
-                                                 "dir":  "Venda",
-                                                 "reason":  "abertura de macro NY (08:30 ET) (±15 min): setup pulado",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "CHoCH s/ IDM · Ásia H (rompida)",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-20/233803_AUDUSD_M1_ABERTA_VENDA.png",
-                                         "symbol":  "AUDUSD",
-                                         "tf":  "M1",
-                                         "time":  "23:38:03"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_STOP",
-                                         "path":  "prints/2026-12-21/003128_AUDUSD_M1_SAIDA_STOP.png",
-                                         "symbol":  "AUDUSD",
-                                         "tf":  "M1",
-                                         "time":  "00:31:28"
-                                     }
+
                                  ],
                       "balance":  2398.46,
-                      "pnlUsd":  -6.89,
-                      "pnlPct":  -0.29,
-                      "pnlR":  -0.96,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  1,
+                      "blockedCost":  2,
                       "blockedNews":  0
                   }
 };
