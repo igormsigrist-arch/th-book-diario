@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-22T18:15:04-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-22T19:05:16-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-22T18:15:04-03:00"
+                 "lastUpdated":  "2026-12-22T19:05:16-03:00"
              },
     "calendarNews":  [
                          {
@@ -4784,22 +4784,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Cont c/ IDM · SCOB",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "11:30:00",
-                                                       "closeTime":  "11:30:31",
-                                                       "duration":  "31s",
-                                                       "lots":  0.22,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.88,
                                                        "entryPlan":  "1.06999",
                                                        "slPlan":  "1.07049",
                                                        "tpPlan":  "1.06750",
-                                                       "entryReal":  "1.07002",
-                                                       "exitReal":  "1.07049",
-                                                       "slippage":  "+0,00003 pts",
-                                                       "pnlUsd":  -11.2,
-                                                       "pnlR":  -0.94,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -4817,9 +4804,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · SCOB",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  -0.88,
                                                        "spread":  0,
-                                                       "spreadPctStop":  0
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.22,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.88,
+                                                       "entryReal":  "1.07002",
+                                                       "exitReal":  "1.07049",
+                                                       "slippage":  "+0,00003 pts",
+                                                       "pnlUsd":  -11.2,
+                                                       "pnlR":  -0.94,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "11:30:31",
+                                                       "duration":  "31s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  -0.88
                                                    }
                                                ],
                                     "manualTrades":  [
@@ -5560,7 +5560,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-22",
-                      "generatedAt":  "2026-12-22T18:15:04-03:00",
+                      "generatedAt":  "2026-12-22T19:05:16-03:00",
                       "startBalance":  2398.46,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
