@@ -715,7 +715,7 @@
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-22T19:05:16-03:00"
+                 "lastUpdated":  "2026-12-22T19:07:47-03:00"
              },
     "calendarNews":  [
                          {
@@ -5421,30 +5421,40 @@
                  "2026-12-22":  {
                                     "date":  "2026-12-22",
                                     "stopDiaLimitPct":  1.6,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "noteStopLimit":  "Stop diário (-1,5% EA / -1,6% Book) não atingido. CSV TH_Ordens registrou 1 trade (-,20 / -0,47%), mas o log do terminal registrou adicionalmente uma compra no SP500 (07:04–07:19 BRT, 0.71 lote, ~-,53 / -0,23%), levando a perda real do dia no painel do EA a -0,70% (~-,73).",
                                     "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                         "CB Consumer Confidence (12:00 BRT) decepcionou em 92,2 (prev. 101,6 · ant. 103,3), enquanto Richmond Manufacturing veio em 4 (ant. 3) e PIB final do Reino Unido (Q3) confirmou 0,7%.",
+                                                         "Wall Street encerrou em queda puxada por tecnologia após novas restrições à exportação de chips de IA para a China: Nasdaq -1,1% (24.745,98), S\u0026P 500 -0,4% (7.318,07) e Dow -0,04% (49.781,23).",
+                                                         "DXY fechou elevado em ~106,30 e US 10Y permaneceu em ~5,01%; ouro recuou 0,7%–1,1% (.610–.617/oz) e Europa/pares operaram em liquidez contida pré-Natal."
                                                      ],
                                     "newsEvents":  [
-                                                       "12:00 BRT · USD (Medium): CB Consumer Confidence (prev. 101.6 · ant. 103.3)"
+                                                       "04:00 BRT · GBP (Low): Final GDP q/q — resultado 0,7% (prev. 0,7% · ant. 0,7%)",
+                                                       "12:00 BRT · USD (Medium): CB Consumer Confidence — resultado 92,2 (prev. 101,6 · ant. 103,3)",
+                                                       "12:00 BRT · USD (Low): Richmond Manufacturing Index — resultado 4 (prev. 4 · ant. 3)"
                                                    ],
                                     "positives":  [
-
+                                                      "Filtro de custo máximo (10%) protegeu a conta no AUDUSD M1 (00:25 BRT, custo 33,3%), evitando um stop cheio de -1,20R.",
+                                                      "Disciplina de risco preservada: perda total do dia (-0,70% incluindo SP500) ficou bem abaixo do limite diário (-1,5%).",
+                                                      "Execução limpa no EURUSD M5 com spread 0,0 e slippage mínimo (+0,3 pip)."
                                                   ],
                                     "negatives":  [
-
+                                                      "Stop imediato (31s) no EURUSD M5 com risco apertado (5 pips) em liquidez rasa pré-Natal.",
+                                                      "Operação no SP500 às 07:04 BRT (~-,53 / -0,23%) registrada no log do terminal após reconexão não foi gravada no SP500_M5.csv, gerando divergência frente ao Book.",
+                                                      "Desconexões pontuais do servidor FivePercentOnline-Real, erros HTTP 429 recorrentes no Forex Factory (fallback MT5 ativo) e flood de linhas de bloqueio no AUDUSD_M5.csv."
                                                   ],
                                     "nextSteps":  [
-
+                                                      "Atenção máxima amanhã (23/12) ao bloco High das 10:30 BRT (USD Core PCE, USD Final GDP e CAD GDP) e ao discurso de Ueda (BoJ) às 22:05 BRT.",
+                                                      "Avaliar reduzir ou pausar exposição nos feriados de 24/12 (EUR/NZD/AUD + fechamento antecipado EUA) e 25/12 (feriado global).",
+                                                      "Em manutenção futura do EA, investigar a ausência de registro do SP500 pós-reconexão no CSV e aplicar throttle nos logs de bloqueio por custo."
                                                   ],
                                     "outlookNextDay":  {
                                                            "targetDate":  "2026-12-23",
-                                                           "holidayAlert":  "Sem feriado no calendário de 23/12.",
+                                                           "holidayAlert":  "Sem feriados bancários em 23/12/2026, mas liquidez reduzida na véspera do Natal. Feriados em 24/12 (Alemanha, NZD, AUD + fechamento antecipado EUA às 15:00 BRT) e 25/12 (feriado global).",
                                                            "summary":  [
-                                                                           "10:30 BRT · USD (High): Final GDP q/q (prev. 4.3% · ant. 4.3%)",
-                                                                           "10:30 BRT · USD (Medium): Final GDP Price Index q/q (prev. 1.9% · ant. 1.9%)",
-                                                                           "10:30 BRT · CAD (High): GDP m/m (prev. 0.2% · ant. -0.3%)",
-                                                                           "10:30 BRT · USD (High): Core PCE Price Index m/m (prev. 0.2% · ant. 0.3%)",
+                                                                           "10:30 BRT · USD (High): Core PCE Price Index m/m (prev. 0,2% · ant. 0,3%)",
+                                                                           "10:30 BRT · USD (High): Final GDP q/q (prev. 4,3% · ant. 4,3%)",
+                                                                           "10:30 BRT · USD (Medium): Final GDP Price Index q/q (prev. 1,9% · ant. 1,9%)",
+                                                                           "10:30 BRT · CAD (High): GDP m/m (prev. 0,2% · ant. -0,3%)",
                                                                            "22:05 BRT · JPY (High): BOJ Gov Ueda Speaks"
                                                                        ]
                                                        },
@@ -5471,6 +5481,8 @@
                                                                         "Sem eventos High hoje (22/12) · Amanhã (23/12) 10:30 BRT: USD Core PCE, USD Final GDP e CAD GDP (High)"
                                                                     ]
                                                   },
+                                    "expectationCheck":  "Parcial a alta: liquidez reduzida pré-Natal e US 10Y firme acima de 5% (~5,01%) mantiveram o DXY elevado (~106,30), conforme previsto. O CB Consumer Confidence veio bem abaixo do esperado (92,2 vs 101,6), e as bolsas dos EUA recuaram puxadas por tecnologia (restrições de chips de IA à China).",
+                                    "dxySummary":  "DXY firme próximo às máximas em ~106,30 e US 10Y sustentado em ~5,01% (acima do piso psicológico de 5,00%), mantendo pressão sobre EURUSD (~1,0700) e ouro (~.610–.617) mesmo após o tropeço da confiança do consumidor.",
                                     "balance":  2387.26,
                                     "pnlUsd":  -11.2,
                                     "pnlPct":  -0.47,
@@ -5491,7 +5503,7 @@
                                                        "entryPlan":  "1.06999",
                                                        "slPlan":  "1.07049",
                                                        "tpPlan":  "1.06750",
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Venda a mercado em EURUSD M5 (Cont c/ IDM · SCOB) alinhada ao viés HTF de baixa (H1 e D em Baixa), acionada após captura no H1 SCOB e BoS de baixa no retorno ao OB-EXT (1.06999, média real 1.07002, spread 0.0). Na abertura imediata do candle de 11:30 BRT houve puxada compradora direta de 5 pips, acionando o stop (1.07049 / 1.07048) em apenas 31s sem chance de parcial (1.06924) ou BE (-,20 / -0,94R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -5833,6 +5845,32 @@
                                          "keyEvents":  [
                                                            "12:00 BRT · USD (Medium): CB Consumer Confidence (prev. 101,6 · ant. 103,3)",
                                                            "Sem eventos High hoje (22/12) · Amanhã (23/12) 10:30 BRT: USD Core PCE, USD Final GDP e CAD GDP (High)"
+                                                       ]
+                                     },
+                      "2026-12-23":  {
+                                         "date":  "2026-12-23",
+                                         "updatedAt":  "Pré-Pregão · 22/12 às 19:05 BRT",
+                                         "holidayAlert":  "Sem feriados bancários em 23/12/2026, mas atenção à liquidez reduzida e agenda comprimida pré-Natal. Feriados em 24/12 (Alemanha/EUR, NZD, AUD + fechamento antecipado NYSE/NASDAQ às 15:00 BRT) e 25/12 (USD, EUR, GBP, CHF, CAD fechados).",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Altista com cautela pré-PCE (DXY ~106,30 · US 10Y ~5,01%)",
+                                                             "summary":  [
+                                                                             "DXY segue firme próximo às máximas (~106,30) com US 10Y sustentado acima de 5,00% (~5,01%), mesmo após o recuo forte do CB Consumer Confidence (92,2).",
+                                                                             "Suportes em 105,90–106,00, 105,40 e 104,80; resistências em 106,40–106,50, 106,80 e 107,00. Core PCE e Final GDP às 10:30 BRT definem o rompimento ou realização pré-feriado."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "Índices EUA (US30 M5 06-12h, SP500 M5 06-12h, NAS100 M1 10-12h / 14-18:15): após realização liderada por tech (Nasdaq -1,1%), janela da manhã cruza o bloco High das 10:30 BRT; liquidez cai à tarde.",
+                                                              "Índices Europa/Ásia (DAX40 M1 10-12h, UK100 M5 06-12h, JPN225 M5 04-10h): DAX40 tende a perder liquidez antes do feriado alemão de 24/12; JPN225 acompanha humor global e aguarda Ueda (22:05 BRT).",
+                                                              "EURUSD (M5 10-18:15 / 21-03h, M1 04-10h) e USDCHF (M5 10-13h): exposição direta ao Core PCE/GDP (10:30 BRT); EURUSD segue pressionado em ~1,0700 com viés HTF de baixa.",
+                                                              "USDJPY (M5 04-10h) e EURJPY (M5 10-13h): sensíveis ao US 10Y (10:30 BRT) e ao discurso High de Kazuo Ueda (BoJ) às 22:05 BRT.",
+                                                              "AUDUSD (M1/M5 21-03h) e NZDUSD (M1 21-03h / 04-10h, M5 10-13h): atenção a spreads largos na madrugada e à aproximação dos feriados bancários de NZD e AUD em 24/12."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "10:30 BRT · USD (High): Core PCE Price Index m/m (prev. 0,2% · ant. 0,3%)",
+                                                           "10:30 BRT · USD (High): Final GDP q/q (prev. 4,3% · ant. 4,3%)",
+                                                           "10:30 BRT · USD (Medium): Final GDP Price Index q/q (prev. 1,9% · ant. 1,9%)",
+                                                           "10:30 BRT · CAD (High): GDP m/m (prev. 0,2% · ant. -0,3%)",
+                                                           "22:05 BRT · JPY (High): BOJ Gov Ueda Speaks"
                                                        ]
                                      }
                   },
@@ -6264,7 +6302,7 @@
                          },
     "liveToday":  {
                       "date":  "2026-12-22",
-                      "generatedAt":  "2026-12-22T19:05:16-03:00",
+                      "generatedAt":  "2026-12-22T19:07:47-03:00",
                       "startBalance":  2398.46,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
