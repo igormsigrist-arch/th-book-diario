@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-22T10:35:41-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-22T11:31:10-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-22T10:35:41-03:00"
+                 "lastUpdated":  "2026-12-22T11:31:10-03:00"
              },
     "calendarNews":  [
                          {
@@ -5413,11 +5413,55 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-22",
-                      "generatedAt":  "2026-12-22T10:35:41-03:00",
+                      "generatedAt":  "2026-12-22T11:31:10-03:00",
                       "startBalance":  2398.46,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
-
+                                     {
+                                         "id":  "2026-12-22-EURUSD-M5-113000",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Cont c/ IDM · SCOB",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "11:30:00",
+                                         "closeTime":  "11:30:31",
+                                         "duration":  "31s",
+                                         "lots":  0.22,
+                                         "pernas":  2,
+                                         "riskUsd":  11.88,
+                                         "entryPlan":  "1.06999",
+                                         "slPlan":  "1.07049",
+                                         "tpPlan":  "1.06750",
+                                         "entryReal":  "1.07002",
+                                         "exitReal":  "1.07049",
+                                         "slippage":  "+0,00003 pts",
+                                         "pnlUsd":  -11.2,
+                                         "pnlR":  -0.94,
+                                         "status":  "STOP",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-22/113001_EURUSD_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-22/113032_EURUSD_M5_SAIDA_P2_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_STOP",
+                                                            "path":  "prints/2026-12-22/113032_EURUSD_M5_SAIDA_P1_STOP.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · SCOB",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  -0.88,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
+                                     }
                                  ],
                       "manualTrades":  [
 
@@ -5447,12 +5491,32 @@ window.TH_BOOK_DATA = {
                                              }
                                          ],
                       "prints":  [
-
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-22/113001_EURUSD_M5_ABERTA_VENDA.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "11:30:01"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-22/113032_EURUSD_M5_SAIDA_P2_STOP.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "11:30:32"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_STOP",
+                                         "path":  "prints/2026-12-22/113032_EURUSD_M5_SAIDA_P1_STOP.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "11:30:32"
+                                     }
                                  ],
-                      "balance":  2398.46,
-                      "pnlUsd":  0,
-                      "pnlPct":  0,
-                      "pnlR":  0,
+                      "balance":  2387.26,
+                      "pnlUsd":  -11.2,
+                      "pnlPct":  -0.47,
+                      "pnlR":  -0.94,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
