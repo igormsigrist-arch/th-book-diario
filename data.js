@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-21T16:34:16-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-21T21:16:41-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-21T16:34:16-03:00"
+                 "lastUpdated":  "2026-12-21T21:16:41-03:00"
              },
     "calendarNews":  [
                          {
@@ -4555,6 +4555,133 @@ window.TH_BOOK_DATA = {
                                                                "modeloFonte":  "robô"
                                                            }
                                                        ]
+                                },
+                 "2026-12-21":  {
+                                    "date":  "2026-12-21",
+                                    "stopDiaLimitPct":  1.6,
+                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "macroSummary":  [
+                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                     ],
+                                    "newsEvents":  [
+
+                                                   ],
+                                    "positives":  [
+
+                                                  ],
+                                    "negatives":  [
+
+                                                  ],
+                                    "nextSteps":  [
+
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-22",
+                                                           "holidayAlert":  "Sem feriado no calendário de 22/12.",
+                                                           "summary":  [
+                                                                           "12:00 BRT · USD (Medium): CB Consumer Confidence (prev. 101.6 · ant. 103.3)"
+                                                                       ]
+                                                       },
+                                    "balance":  2398.46,
+                                    "pnlUsd":  -6.89,
+                                    "pnlPct":  -0.29,
+                                    "pnlR":  -0.96,
+                                    "manualUsd":  0,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  1,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-20-AUDUSD-M1-233800",
+                                                       "symbol":  "AUDUSD",
+                                                       "tf":  "M1",
+                                                       "dir":  "Venda",
+                                                       "type":  "PP CHoCH s/ IDM · Rev PDH",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "23:38:00",
+                                                       "closeTime":  "00:31:25",
+                                                       "duration":  "53m 25s",
+                                                       "lots":  0.13,
+                                                       "pernas":  1,
+                                                       "riskUsd":  7.15,
+                                                       "entryPlan":  "0.64738",
+                                                       "slPlan":  "0.64796",
+                                                       "tpPlan":  "0.64564",
+                                                       "entryReal":  "0.64745",
+                                                       "exitReal":  "0.64794",
+                                                       "slippage":  "+0,00007 pts",
+                                                       "pnlUsd":  -6.89,
+                                                       "pnlR":  -0.96,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-20/233803_AUDUSD_M1_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_STOP",
+                                                                          "path":  "prints/2026-12-21/003128_AUDUSD_M1_SAIDA_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP CHoCH s/ IDM · Rev PDH",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  -0.52,
+                                                       "spread":  1E-05,
+                                                       "spreadPctStop":  1.9
+                                                   }
+                                               ],
+                                    "manualTrades":  [
+
+                                                     ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "00:46",
+                                                               "symbol":  "AUDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 14.3% \u003e máx 10.9%",
+                                                               "theoreticalOutcome":  "BE (0,00R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "02:00",
+                                                               "symbol":  "USDJPY",
+                                                               "tf":  "M5",
+                                                               "dir":  "Compra",
+                                                               "reason":  "Ordem limite retirada: o setup saiu do desenho",
+                                                               "theoreticalOutcome":  "Em andamento",
+                                                               "verdict":  "pending",
+                                                               "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "10:15",
+                                                               "symbol":  "USDCHF",
+                                                               "tf":  "M5",
+                                                               "dir":  "Venda",
+                                                               "reason":  "Ordem limite retirada: abertura de macro NY (08:30 ET) (±15 min): setup pulado|perna=P1",
+                                                               "theoreticalOutcome":  "Em andamento",
+                                                               "verdict":  "pending",
+                                                               "modelo":  "CHoCH c/ IDM · Ásia H",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "10:25",
+                                                               "symbol":  "EURUSD",
+                                                               "tf":  "M5",
+                                                               "dir":  "Venda",
+                                                               "reason":  "abertura de macro NY (08:30 ET) (±15 min): setup pulado",
+                                                               "theoreticalOutcome":  "Em andamento",
+                                                               "verdict":  "pending",
+                                                               "modelo":  "CHoCH s/ IDM · Ásia H (rompida)",
+                                                               "modeloFonte":  "robô"
+                                                           }
+                                                       ]
                                 }
              },
     "preMarket":  {
@@ -5232,7 +5359,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-21",
-                      "generatedAt":  "2026-12-21T16:34:16-03:00",
+                      "generatedAt":  "2026-12-21T21:16:41-03:00",
                       "startBalance":  2405.35,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
