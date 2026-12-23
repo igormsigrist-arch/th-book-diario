@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-23T07:30:19-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-23T08:05:56-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-23T07:30:19-03:00"
+                 "lastUpdated":  "2026-12-23T08:05:56-03:00"
              },
     "calendarNews":  [
                          {
@@ -5598,7 +5598,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-23",
-                      "generatedAt":  "2026-12-23T07:30:19-03:00",
+                      "generatedAt":  "2026-12-23T08:05:56-03:00",
                       "startBalance":  2387.26,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5659,8 +5659,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · NY H (rompida)",
                                          "tzLabel":  "BRT",
                                          "openTime":  "07:20:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "08:05:17",
+                                         "duration":  "45m 17s",
                                          "lots":  0.56,
                                          "pernas":  2,
                                          "riskUsd":  11.83,
@@ -5668,14 +5668,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "49972.99",
                                          "tpPlan":  "49888.43",
                                          "entryReal":  "49951.86",
-                                         "exitReal":  "-",
+                                         "exitReal":  "49945.17",
                                          "slippage":  "+0,01 pts",
-                                         "pnlUsd":  7.15,
-                                         "pnlR":  0.6,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  3.74,
+                                         "pnlR":  0.32,
+                                         "status":  "TP",
                                          "beHit":  false,
                                          "partialHit":  true,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "SAIDA_P2_STOP",
@@ -5688,6 +5688,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_PARCIAL",
                                                             "path":  "prints/2026-12-23/072946_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-23/080519_US30_M5_SAIDA_P2_STOP.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · NY H (rompida)",
@@ -5748,12 +5752,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "07:29:46"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-23/080519_US30_M5_SAIDA_P2_STOP.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "08:05:19"
                                      }
                                  ],
-                      "balance":  2398.3,
-                      "pnlUsd":  11.04,
-                      "pnlPct":  0.46,
-                      "pnlR":  0.93,
+                      "balance":  2394.89,
+                      "pnlUsd":  7.63,
+                      "pnlPct":  0.32,
+                      "pnlR":  0.65,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
