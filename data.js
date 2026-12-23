@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-23T07:19:45-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-23T07:30:19-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-23T07:19:45-03:00"
+                 "lastUpdated":  "2026-12-23T07:30:19-03:00"
              },
     "calendarNews":  [
                          {
@@ -5598,7 +5598,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-23",
-                      "generatedAt":  "2026-12-23T07:19:45-03:00",
+                      "generatedAt":  "2026-12-23T07:30:19-03:00",
                       "startBalance":  2387.26,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5639,6 +5639,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P2_STOP",
                                                             "path":  "prints/2026-12-23/071859_US30_M5_SAIDA_P2_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-23/072001_US30_M5_ABERTA_VENDA.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Ásia H (rompida)",
@@ -5646,6 +5650,51 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  3.12,
                                          "spreadPctStop":  10.6
+                                     },
+                                     {
+                                         "id":  "2026-12-23-US30-M5-072000",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Cont c/ IDM · NY H (rompida)",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "07:20:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.56,
+                                         "pernas":  2,
+                                         "riskUsd":  11.83,
+                                         "entryPlan":  "49951.85",
+                                         "slPlan":  "49972.99",
+                                         "tpPlan":  "49888.43",
+                                         "entryReal":  "49951.86",
+                                         "exitReal":  "-",
+                                         "slippage":  "+0,01 pts",
+                                         "pnlUsd":  7.15,
+                                         "pnlR":  0.6,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  true,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-23/071859_US30_M5_SAIDA_P2_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-23/072001_US30_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_PARCIAL",
+                                                            "path":  "prints/2026-12-23/072946_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · NY H (rompida)",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  3.41,
+                                         "spreadPctStop":  14
                                      }
                                  ],
                       "manualTrades":  [
@@ -5685,12 +5734,26 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "07:18:59"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-23/072001_US30_M5_ABERTA_VENDA.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "07:20:01"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_PARCIAL",
+                                         "path":  "prints/2026-12-23/072946_US30_M5_SAIDA_P1_PARCIAL.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "07:29:46"
                                      }
                                  ],
-                      "balance":  2391.15,
-                      "pnlUsd":  3.89,
-                      "pnlPct":  0.16,
-                      "pnlR":  0.33,
+                      "balance":  2398.3,
+                      "pnlUsd":  11.04,
+                      "pnlPct":  0.46,
+                      "pnlR":  0.93,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
