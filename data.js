@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-23T11:05:56-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-23T11:28:58-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-23T11:05:56-03:00"
+                 "lastUpdated":  "2026-12-23T11:28:58-03:00"
              },
     "calendarNews":  [
                          {
@@ -5598,7 +5598,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-23",
-                      "generatedAt":  "2026-12-23T11:05:56-03:00",
+                      "generatedAt":  "2026-12-23T11:28:58-03:00",
                       "startBalance":  2387.26,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5708,8 +5708,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "CHoCH → SCOB c/ IDM · M15 IDM",
                                          "tzLabel":  "BRT",
                                          "openTime":  "10:56:01",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "11:28:18",
+                                         "duration":  "32m 17s",
                                          "lots":  0.6,
                                          "pernas":  2,
                                          "riskUsd":  11.92,
@@ -5717,14 +5717,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "26262.30",
                                          "tpPlan":  "26345.19",
                                          "entryReal":  "26282.10",
-                                         "exitReal":  "-",
+                                         "exitReal":  "26314.80",
                                          "slippage":  "+2,02 pts",
-                                         "pnlUsd":  0.38,
-                                         "pnlR":  0.03,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  20.93,
+                                         "pnlR":  1.76,
+                                         "status":  "TP",
                                          "beHit":  true,
-                                         "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "partialHit":  true,
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -5737,6 +5737,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P2_BE",
                                                             "path":  "prints/2026-12-23/110504_DAX40_M1_SAIDA_P2_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_PARCIAL",
+                                                            "path":  "prints/2026-12-23/112820_DAX40_M1_SAIDA_P1_PARCIAL.png"
                                                         }
                                                     ],
                                          "modelo":  "CHoCH → SCOB c/ IDM · M15 IDM",
@@ -5825,12 +5829,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "DAX40",
                                          "tf":  "M1",
                                          "time":  "11:05:04"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_PARCIAL",
+                                         "path":  "prints/2026-12-23/112820_DAX40_M1_SAIDA_P1_PARCIAL.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:28:20"
                                      }
                                  ],
-                      "balance":  2395.27,
-                      "pnlUsd":  8.01,
-                      "pnlPct":  0.34,
-                      "pnlR":  0.68,
+                      "balance":  2415.82,
+                      "pnlUsd":  28.56,
+                      "pnlPct":  1.2,
+                      "pnlR":  2.41,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,

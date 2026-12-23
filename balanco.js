@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-23T11:05:56-03:00",
+    "geradoEm":  "2026-12-23T11:28:58-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -3898,11 +3898,11 @@ window.TH_BALANCO = {
                     "classe":  "trade",
                     "data":  "2026-12-23",
                     "hora":  "10:56",
-                    "horaSaida":  null,
+                    "horaSaida":  "11:28",
                     "ativo":  "DAX40",
                     "tf":  "M1",
                     "dir":  "Compra",
-                    "status":  "ABERTA",
+                    "status":  "TP",
                     "modelo":  "CHoCH → SCOB c/ IDM · M15 IDM",
                     "modeloFonte":  "robô",
                     "lote":  0.6,
@@ -3912,14 +3912,14 @@ window.TH_BALANCO = {
                     "alvo":  26345.19,
                     "parcial":  26297.86,
                     "entradaReal":  26282.1,
-                    "saidaReal":  null,
+                    "saidaReal":  26314.8,
                     "comUsd":  0,
-                    "liquidoUsd":  null,
-                    "r":  null,
+                    "liquidoUsd":  20.93,
+                    "r":  1.76,
                     "spread":  1.63,
                     "spreadPctStop":  8.9,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  2.36
                 }
             ]
 };
