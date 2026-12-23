@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-23T08:05:56-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-23T11:05:56-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-23T08:05:56-03:00"
+                 "lastUpdated":  "2026-12-23T11:05:56-03:00"
              },
     "calendarNews":  [
                          {
@@ -5598,7 +5598,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-23",
-                      "generatedAt":  "2026-12-23T08:05:56-03:00",
+                      "generatedAt":  "2026-12-23T11:05:56-03:00",
                       "startBalance":  2387.26,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5699,6 +5699,51 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  3.41,
                                          "spreadPctStop":  14
+                                     },
+                                     {
+                                         "id":  "2026-12-23-DAX40-M1-105601",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "dir":  "Compra",
+                                         "type":  "CHoCH → SCOB c/ IDM · M15 IDM",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "10:56:01",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.6,
+                                         "pernas":  2,
+                                         "riskUsd":  11.92,
+                                         "entryPlan":  "26280.08",
+                                         "slPlan":  "26262.30",
+                                         "tpPlan":  "26345.19",
+                                         "entryReal":  "26282.10",
+                                         "exitReal":  "-",
+                                         "slippage":  "+2,02 pts",
+                                         "pnlUsd":  0.38,
+                                         "pnlR":  0.03,
+                                         "status":  "ABERTA",
+                                         "beHit":  true,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-23/105603_DAX40_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-23/110502_DAX40_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-23/110504_DAX40_M1_SAIDA_P2_BE.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "CHoCH → SCOB c/ IDM · M15 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.63,
+                                         "spreadPctStop":  8.9
                                      }
                                  ],
                       "manualTrades":  [
@@ -5759,12 +5804,33 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "08:05:19"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-23/105603_DAX40_M1_ABERTA_COMPRA.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:56:03"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-23/110502_DAX40_M1_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:05:02"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-23/110504_DAX40_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:05:04"
                                      }
                                  ],
-                      "balance":  2394.89,
-                      "pnlUsd":  7.63,
-                      "pnlPct":  0.32,
-                      "pnlR":  0.65,
+                      "balance":  2395.27,
+                      "pnlUsd":  8.01,
+                      "pnlPct":  0.34,
+                      "pnlR":  0.68,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,

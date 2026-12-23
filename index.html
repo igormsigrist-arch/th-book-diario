@@ -715,7 +715,7 @@
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-23T08:05:56-03:00"
+                 "lastUpdated":  "2026-12-23T11:05:56-03:00"
              },
     "calendarNews":  [
                          {
@@ -6302,7 +6302,7 @@
                          },
     "liveToday":  {
                       "date":  "2026-12-23",
-                      "generatedAt":  "2026-12-23T08:05:56-03:00",
+                      "generatedAt":  "2026-12-23T11:05:56-03:00",
                       "startBalance":  2387.26,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -6403,6 +6403,51 @@
                                          "comUsd":  0,
                                          "spread":  3.41,
                                          "spreadPctStop":  14
+                                     },
+                                     {
+                                         "id":  "2026-12-23-DAX40-M1-105601",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "dir":  "Compra",
+                                         "type":  "CHoCH → SCOB c/ IDM · M15 IDM",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "10:56:01",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.6,
+                                         "pernas":  2,
+                                         "riskUsd":  11.92,
+                                         "entryPlan":  "26280.08",
+                                         "slPlan":  "26262.30",
+                                         "tpPlan":  "26345.19",
+                                         "entryReal":  "26282.10",
+                                         "exitReal":  "-",
+                                         "slippage":  "+2,02 pts",
+                                         "pnlUsd":  0.38,
+                                         "pnlR":  0.03,
+                                         "status":  "ABERTA",
+                                         "beHit":  true,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-23/105603_DAX40_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-23/110502_DAX40_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-23/110504_DAX40_M1_SAIDA_P2_BE.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "CHoCH → SCOB c/ IDM · M15 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  0,
+                                         "spread":  1.63,
+                                         "spreadPctStop":  8.9
                                      }
                                  ],
                       "manualTrades":  [
@@ -6463,12 +6508,33 @@
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "08:05:19"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-23/105603_DAX40_M1_ABERTA_COMPRA.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "10:56:03"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-23/110502_DAX40_M1_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:05:02"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-23/110504_DAX40_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "DAX40",
+                                         "tf":  "M1",
+                                         "time":  "11:05:04"
                                      }
                                  ],
-                      "balance":  2394.89,
-                      "pnlUsd":  7.63,
-                      "pnlPct":  0.32,
-                      "pnlR":  0.65,
+                      "balance":  2395.27,
+                      "pnlUsd":  8.01,
+                      "pnlPct":  0.34,
+                      "pnlR":  0.68,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
@@ -6488,7 +6554,7 @@
   const FIM_FX  = nyParaBrt('16:10');
   const FIM_IDX = nyParaBrt('16:05');
   const CHARTS = [
-    { id: 1,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '75% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
+    { id: 1,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
     { id: 2,  symbol: 'EURUSD', tf: 'M5', start: '10:00', end: '18:15', session: 'NY manhã + NY tarde', pp: false, parcial: '75% (1,5R)', alvo: '5R',  risco: '0,50%' },
     { id: 3,  symbol: 'EURUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '50%',        alvo: '5R',  risco: '0,50%' },
     { id: 4,  symbol: 'EURUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: false, parcial: '50%',        alvo: '3R',  risco: '0,50%' },
@@ -6496,16 +6562,16 @@
     { id: 6,  symbol: 'NZDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '75%',        alvo: '5R',  risco: '0,50%' },
     { id: 7,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
     { id: 8,  symbol: 'AUDUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 9,  symbol: 'NAS100', tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',            pp: false, parcial: '75% (1R)',   alvo: '5R',  risco: '0,50%' },
-    { id: 10, symbol: 'NAS100', tf: 'M1', start: '14:00', end: '18:15', session: 'NY tarde',            pp: false, parcial: '75% (1R)',   alvo: '5R',  risco: '0,50%' },
+    { id: 9,  symbol: 'NAS100', tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
+    { id: 10, symbol: 'NAS100', tf: 'M1', start: '14:00', end: '18:15', session: 'NY tarde',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
     { id: 11, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
     { id: 12, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '75%',        alvo: '5R',  risco: '0,50% / 0,35%' },
     { id: 13, symbol: 'USDJPY', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 14, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',            pp: false, parcial: '75% (1R)',   alvo: 'HTF', risco: '0,50%' },
-    { id: 15, symbol: 'SP500',  tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '75% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
+    { id: 14, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: 'HTF', risco: '0,50%' },
+    { id: 15, symbol: 'SP500',  tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
     { id: 16, symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '5R',  risco: '0,50% / 0,35%' },
-    { id: 17, symbol: 'UK100',  tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '75% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' },
-    { id: 18, symbol: 'JPN225', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '75% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' }
+    { id: 17, symbol: 'UK100',  tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' },
+    { id: 18, symbol: 'JPN225', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' }
   ];
 
   let DATA = window.TH_BOOK_DATA || {
