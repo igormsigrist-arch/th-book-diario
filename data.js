@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-24T08:41:28-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-24T08:52:20-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-24T08:41:28-03:00"
+                 "lastUpdated":  "2026-12-24T08:52:20-03:00"
              },
     "calendarNews":  [
                          {
@@ -5875,7 +5875,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-24",
-                      "generatedAt":  "2026-12-24T08:41:28-03:00",
+                      "generatedAt":  "2026-12-24T08:52:20-03:00",
                       "startBalance":  2415.82,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -6014,8 +6014,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · Ásia H",
                                          "tzLabel":  "BRT",
                                          "openTime":  "08:05:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "08:51:38",
+                                         "duration":  "46m 38s",
                                          "lots":  0.67,
                                          "pernas":  2,
                                          "riskUsd":  11.92,
@@ -6023,14 +6023,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "50270.30",
                                          "tpPlan":  "50199.09",
                                          "entryReal":  "50252.50",
-                                         "exitReal":  "-",
+                                         "exitReal":  "50244.92",
                                          "slippage":  "0 pts",
-                                         "pnlUsd":  4.49,
-                                         "pnlR":  0.38,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  5.07,
+                                         "pnlR":  0.43,
+                                         "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -6039,6 +6039,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_PARCIAL",
                                                             "path":  "prints/2026-12-24/081941_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-24/085139_US30_M5_SAIDA_P2_BE.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Ásia H",
@@ -6156,12 +6160,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "EURUSD",
                                          "tf":  "M1",
                                          "time":  "08:40:55"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-24/085139_US30_M5_SAIDA_P2_BE.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "08:51:39"
                                      }
                                  ],
-                      "balance":  2436.39,
-                      "pnlUsd":  20.57,
-                      "pnlPct":  0.85,
-                      "pnlR":  1.76,
+                      "balance":  2436.97,
+                      "pnlUsd":  21.15,
+                      "pnlPct":  0.88,
+                      "pnlR":  1.81,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  2,
