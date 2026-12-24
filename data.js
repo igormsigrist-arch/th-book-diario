@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-24T08:52:20-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-24T09:45:36-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-24T08:52:20-03:00"
+                 "lastUpdated":  "2026-12-24T09:45:36-03:00"
              },
     "calendarNews":  [
                          {
@@ -5875,7 +5875,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-24",
-                      "generatedAt":  "2026-12-24T08:52:20-03:00",
+                      "generatedAt":  "2026-12-24T09:45:36-03:00",
                       "startBalance":  2415.82,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5977,32 +5977,36 @@ window.TH_BOOK_DATA = {
                                          "type":  "PP SCOB s/ IDM · Rev Ásia H",
                                          "tzLabel":  "BRT",
                                          "openTime":  "07:55:01",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "09:45:00",
+                                         "duration":  "1h 49m",
                                          "lots":  0.45,
                                          "pernas":  1,
                                          "riskUsd":  8.3,
                                          "entryPlan":  "10944.48",
                                          "slPlan":  "10958.19",
                                          "tpPlan":  "10875.92",
-                                         "entryReal":  "10943.74",
-                                         "exitReal":  "-",
-                                         "slippage":  "-0,74 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "entryReal":  "10943.98",
+                                         "exitReal":  "10942.44",
+                                         "slippage":  "-0,50 pts",
+                                         "pnlUsd":  0.88,
+                                         "pnlR":  0.11,
+                                         "status":  "TP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
                                                             "path":  "prints/2026-12-24/075503_UK100_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_fechamento_do_mercado_(overnight)",
+                                                            "path":  "prints/2026-12-24/094502_UK100_M5_SAIDA_fechamento_do_mercado_(overnight).png"
                                                         }
                                                     ],
                                          "modelo":  "PP SCOB s/ IDM · Rev Ásia H",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  0,
                                          "spread":  0.85,
                                          "spreadPctStop":  5.3
                                      },
@@ -6050,6 +6054,43 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  4.97,
                                          "spreadPctStop":  24.3
+                                     },
+                                     {
+                                         "id":  "2026-12-24-US30-M5-093000",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Cont c/ IDM · Ásia H",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "09:30:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.43,
+                                         "pernas":  2,
+                                         "riskUsd":  11.87,
+                                         "entryPlan":  "50251.61",
+                                         "slPlan":  "50282.41",
+                                         "tpPlan":  "50159.21",
+                                         "entryReal":  "50254.20",
+                                         "exitReal":  "-",
+                                         "slippage":  "+2,59 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-24/093001_US30_M5_ABERTA_VENDA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · Ásia H",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  4.54,
+                                         "spreadPctStop":  13.8
                                      }
                                  ],
                       "manualTrades":  [
@@ -6087,6 +6128,17 @@ window.TH_BOOK_DATA = {
                                                  "theoreticalOutcome":  "Stop (-1,06R)",
                                                  "verdict":  "saved",
                                                  "modelo":  "Cont c/ IDM · i-OB-EXT",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "09:30",
+                                                 "symbol":  "NZDUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 18.6% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · SCOB",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
@@ -6167,15 +6219,29 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "08:51:39"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-24/093001_US30_M5_ABERTA_VENDA.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "09:30:01"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_fechamento_do_mercado_(overnight)",
+                                         "path":  "prints/2026-12-24/094502_UK100_M5_SAIDA_fechamento_do_mercado_(overnight).png",
+                                         "symbol":  "UK100",
+                                         "tf":  "M5",
+                                         "time":  "09:45:02"
                                      }
                                  ],
-                      "balance":  2436.97,
-                      "pnlUsd":  21.15,
-                      "pnlPct":  0.88,
-                      "pnlR":  1.81,
+                      "balance":  2437.85,
+                      "pnlUsd":  22.03,
+                      "pnlPct":  0.91,
+                      "pnlR":  1.92,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  2,
+                      "blockedCost":  3,
                       "blockedNews":  0
                   }
 };
