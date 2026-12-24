@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-24T08:20:20-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-24T08:41:28-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-24T08:20:20-03:00"
+                 "lastUpdated":  "2026-12-24T08:41:28-03:00"
              },
     "calendarNews":  [
                          {
@@ -5875,7 +5875,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-24",
-                      "generatedAt":  "2026-12-24T08:20:20-03:00",
+                      "generatedAt":  "2026-12-24T08:41:28-03:00",
                       "startBalance":  2415.82,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5898,11 +5898,11 @@ window.TH_BOOK_DATA = {
                                          "entryReal":  "1.06780",
                                          "exitReal":  "-",
                                          "slippage":  "-0,00004 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
+                                         "pnlUsd":  11.52,
+                                         "pnlR":  1,
                                          "status":  "ABERTA",
                                          "beHit":  true,
-                                         "partialHit":  false,
+                                         "partialHit":  true,
                                          "analysis":  "Operação em andamento.",
                                          "prints":  [
                                                         {
@@ -5912,11 +5912,15 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "BE",
                                                             "path":  "prints/2026-12-24/073424_EURUSD_M1_BE.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_PARCIAL",
+                                                            "path":  "prints/2026-12-24/084055_EURUSD_M1_SAIDA_P1_PARCIAL.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Ásia L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.36,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      },
@@ -6138,12 +6142,26 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "08:19:41"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_PARCIAL",
+                                         "path":  "prints/2026-12-24/084055_EURUSD_M5_SAIDA_P1_PARCIAL.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "08:40:55"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_PARCIAL",
+                                         "path":  "prints/2026-12-24/084055_EURUSD_M1_SAIDA_P1_PARCIAL.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M1",
+                                         "time":  "08:40:55"
                                      }
                                  ],
-                      "balance":  2424.87,
-                      "pnlUsd":  9.05,
-                      "pnlPct":  0.37,
-                      "pnlR":  0.76,
+                      "balance":  2436.39,
+                      "pnlUsd":  20.57,
+                      "pnlPct":  0.85,
+                      "pnlR":  1.76,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  2,

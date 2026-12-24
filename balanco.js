@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-24T08:20:20-03:00",
+    "geradoEm":  "2026-12-24T08:41:28-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -3997,7 +3997,7 @@ window.TH_BALANCO = {
                     "parcial":  1.0691,
                     "entradaReal":  1.0678,
                     "saidaReal":  null,
-                    "comUsd":  null,
+                    "comUsd":  -0.36,
                     "liquidoUsd":  null,
                     "r":  null,
                     "spread":  0,
