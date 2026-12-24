@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-24T10:52:42-03:00",
+    "geradoEm":  "2026-12-24T10:55:53-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4199,7 +4199,7 @@ window.TH_BALANCO = {
                     "spread":  4.54,
                     "spreadPctStop":  13.8,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -1
                 },
                 {
                     "id":  "NZDUSD|M1|2026.12.24 14:56",
@@ -4254,6 +4254,34 @@ window.TH_BALANCO = {
                     "r":  null,
                     "spread":  4E-05,
                     "spreadPctStop":  3.2,
+                    "motivo":  null,
+                    "rTeorico":  null
+                },
+                {
+                    "id":  "US30|M5|2026.12.24 15:50",
+                    "classe":  "trade",
+                    "data":  "2026-12-24",
+                    "hora":  "10:55",
+                    "horaSaida":  "10:55",
+                    "ativo":  "US30",
+                    "tf":  "M5",
+                    "dir":  "Venda",
+                    "status":  "STOP",
+                    "modelo":  "Cont c/ IDM · Ásia H",
+                    "modeloFonte":  "robô",
+                    "lote":  0.93,
+                    "riscoUsd":  12.01,
+                    "entrada":  50274.17,
+                    "stop":  50286.44,
+                    "alvo":  50237.37,
+                    "parcial":  50261.9,
+                    "entradaReal":  50275.07,
+                    "saidaReal":  50288.38,
+                    "comUsd":  0,
+                    "liquidoUsd":  -12.38,
+                    "r":  -1.03,
+                    "spread":  4.54,
+                    "spreadPctStop":  34.3,
                     "motivo":  null,
                     "rTeorico":  null
                 }
