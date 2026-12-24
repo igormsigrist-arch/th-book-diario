@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-24T07:59:09-03:00",
+    "geradoEm":  "2026-12-24T08:20:20-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4059,7 +4059,7 @@ window.TH_BALANCO = {
                     "spread":  4.54,
                     "spreadPctStop":  33.5,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  0.48
                 },
                 {
                     "id":  "UK100|M5|2026.12.24 12:50",
@@ -4088,6 +4088,62 @@ window.TH_BALANCO = {
                     "spreadPctStop":  5.3,
                     "motivo":  null,
                     "rTeorico":  null
+                },
+                {
+                    "id":  "US30|M5|2026.12.24 13:00",
+                    "classe":  "trade",
+                    "data":  "2026-12-24",
+                    "hora":  "08:05",
+                    "horaSaida":  null,
+                    "ativo":  "US30",
+                    "tf":  "M5",
+                    "dir":  "Venda",
+                    "status":  "ABERTA",
+                    "modelo":  "Cont c/ IDM · Ásia H",
+                    "modeloFonte":  "robô",
+                    "lote":  0.67,
+                    "riscoUsd":  11.92,
+                    "entrada":  50252.5,
+                    "stop":  50270.3,
+                    "alvo":  50199.09,
+                    "parcial":  50234.7,
+                    "entradaReal":  50252.5,
+                    "saidaReal":  null,
+                    "comUsd":  0,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  4.97,
+                    "spreadPctStop":  24.3,
+                    "motivo":  null,
+                    "rTeorico":  null
+                },
+                {
+                    "id":  "NZDUSD|M1|2026.12.24 13:06",
+                    "classe":  "recusada",
+                    "data":  "2026-12-24",
+                    "hora":  "08:07",
+                    "horaSaida":  null,
+                    "ativo":  "NZDUSD",
+                    "tf":  "M1",
+                    "dir":  "Compra",
+                    "status":  "stop",
+                    "modelo":  "Cont c/ IDM · i-OB-EXT",
+                    "modeloFonte":  "robô",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  0.53846,
+                    "stop":  0.5383,
+                    "alvo":  0.53923,
+                    "parcial":  0.53879,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  5E-05,
+                    "spreadPctStop":  31.2,
+                    "motivo":  "custo 34.6% \u003e máx 10.0%",
+                    "rTeorico":  -1.06
                 }
             ]
 };
