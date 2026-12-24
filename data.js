@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-24T07:54:45-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-24T07:59:09-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-24T07:54:45-03:00"
+                 "lastUpdated":  "2026-12-24T07:59:09-03:00"
              },
     "calendarNews":  [
                          {
@@ -5875,7 +5875,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-24",
-                      "generatedAt":  "2026-12-24T07:54:45-03:00",
+                      "generatedAt":  "2026-12-24T07:59:09-03:00",
                       "startBalance":  2415.82,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5928,8 +5928,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · Ásia H",
                                          "tzLabel":  "BRT",
                                          "openTime":  "07:50:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "07:58:32",
+                                         "duration":  "8m 32s",
                                          "lots":  1.03,
                                          "pernas":  2,
                                          "riskUsd":  12,
@@ -5937,14 +5937,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "50270.27",
                                          "tpPlan":  "50221.31",
                                          "entryReal":  "50258.20",
-                                         "exitReal":  "-",
+                                         "exitReal":  "50253.77",
                                          "slippage":  "+0,17 pts",
-                                         "pnlUsd":  3.97,
-                                         "pnlR":  0.33,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  4.56,
+                                         "pnlR":  0.38,
+                                         "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -5953,6 +5953,10 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_PARCIAL",
                                                             "path":  "prints/2026-12-24/075359_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-24/075833_US30_M5_SAIDA_P2_BE.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Ásia H",
@@ -5987,7 +5991,10 @@ window.TH_BOOK_DATA = {
                                          "partialHit":  false,
                                          "analysis":  "Operação em andamento.",
                                          "prints":  [
-
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-24/075503_UK100_M5_ABERTA_VENDA.png"
+                                                        }
                                                     ],
                                          "modelo":  "PP SCOB s/ IDM · Rev Ásia H",
                                          "modeloFonte":  "robô",
@@ -6051,12 +6058,26 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "07:53:59"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-24/075503_UK100_M5_ABERTA_VENDA.png",
+                                         "symbol":  "UK100",
+                                         "tf":  "M5",
+                                         "time":  "07:55:03"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-24/075833_US30_M5_SAIDA_P2_BE.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "07:58:33"
                                      }
                                  ],
-                      "balance":  2419.79,
-                      "pnlUsd":  3.97,
-                      "pnlPct":  0.16,
-                      "pnlR":  0.33,
+                      "balance":  2420.38,
+                      "pnlUsd":  4.56,
+                      "pnlPct":  0.19,
+                      "pnlR":  0.38,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
