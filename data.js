@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-24T10:55:53-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-24T11:39:42-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-24T10:55:53-03:00"
+                 "lastUpdated":  "2026-12-24T11:39:42-03:00"
              },
     "calendarNews":  [
                          {
@@ -5875,7 +5875,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-24",
-                      "generatedAt":  "2026-12-24T10:55:53-03:00",
+                      "generatedAt":  "2026-12-24T11:39:42-03:00",
                       "startBalance":  2415.82,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
@@ -5887,8 +5887,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · Ásia L",
                                          "tzLabel":  "BRT",
                                          "openTime":  "05:51:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "11:39:00",
+                                         "duration":  "5h 48m",
                                          "lots":  0.18,
                                          "pernas":  2,
                                          "riskUsd":  11.52,
@@ -5896,14 +5896,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "1.06721",
                                          "tpPlan":  "1.07098",
                                          "entryReal":  "1.06780",
-                                         "exitReal":  "-",
+                                         "exitReal":  "1.07005",
                                          "slippage":  "-0,00004 pts",
-                                         "pnlUsd":  11.52,
-                                         "pnlR":  1,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  39.78,
+                                         "pnlR":  3.45,
+                                         "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -5916,11 +5916,15 @@ window.TH_BOOK_DATA = {
                                                         {
                                                             "tag":  "SAIDA_P1_PARCIAL",
                                                             "path":  "prints/2026-12-24/084055_EURUSD_M1_SAIDA_P1_PARCIAL.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_TP",
+                                                            "path":  "prints/2026-12-24/113902_EURUSD_M1_SAIDA_P2_TP.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Ásia L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  -0.36,
+                                         "comUsd":  -0.72,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      },
@@ -6380,12 +6384,26 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "10:55:15"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_TP",
+                                         "path":  "prints/2026-12-24/113902_EURUSD_M5_SAIDA_P2_TP.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "11:39:02"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_TP",
+                                         "path":  "prints/2026-12-24/113902_EURUSD_M1_SAIDA_P2_TP.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M1",
+                                         "time":  "11:39:02"
                                      }
                                  ],
-                      "balance":  2411.55,
-                      "pnlUsd":  -4.27,
-                      "pnlPct":  -0.18,
-                      "pnlR":  -0.28,
+                      "balance":  2439.81,
+                      "pnlUsd":  23.99,
+                      "pnlPct":  0.99,
+                      "pnlR":  2.17,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  4,
