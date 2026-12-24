@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-24T19:05:15-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-24T19:06:33-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-24T19:05:15-03:00"
+                 "lastUpdated":  "2026-12-24T19:06:33-03:00"
              },
     "calendarNews":  [
                          {
@@ -5129,11 +5129,7 @@ window.TH_BOOK_DATA = {
                                     "date":  "2026-12-24",
                                     "stopDiaLimitPct":  1.6,
                                     "noteStopLimit":  "Stop diário (-1,5% EA / -1,6% Book) não atingido. Dia positivo encerrado antecipadamente às 14:28 BRT (Véspera de Natal, MT5 fechado com 0 posições/ordens). Houve 2 micro-operações manuais de 0,01 US30 (+$0,01 aprox.), explicando +1,79% no painel vs +1,78% no Book.",
-                                    "macroSummary":  [
-                                                         "Véspera de Natal com feriados bancários na Alemanha (DAX40), Nova Zelândia (NZD) e Austrália (AUD), e fechamento antecipado de NYSE/NASDAQ às 15:00 BRT e Treasuries às 16:00 BRT.",
-                                                         "DXY cedeu levemente para 106,20–106,30 com realização pré-feriado enquanto US 10Y permaneceu elevado em 5,02%–5,04% após Core PCE (3,4% a/a) e PIB final (4,3%); enfraquecimento pontual do dólar destravou grandes alvos em EURUSD (+$39,78) e USDCHF (+$19,06).",
-                                                         "Bolsas dos EUA subiram ~0,6%–0,7% na sessão encurtada apoiadas pela extensão da trégua EUA–China e queda do petróleo, castigando as vendas tardias em US30 M5 (-$26,30 combinados nos 2 últimos trades)."
-                                                     ],
+                                    "macroSummary":  "Sessão encurtada de Véspera de Natal com feriados bancários na Alemanha (DAX40), NZD e AUD, e fechamento antecipado nos EUA às 15:00 BRT. Fechamento oficial: S\u0026P 500 7.430,93 (+0,71%), Dow Jones 50.539,15 (+0,86%), Nasdaq 25.187,15 (+0,63%), Ouro (XAUUSD) .637-.654 (+0,55% a +0,94%), DXY 106,11-106,23 (-0,24%), US 10Y 5,03% (+1 bp), EURUSD 1,0678-1,0701 (+0,23%) e USDJPY 161,82-161,94.",
                                     "newsEvents":  [
                                                        "Dia todo · EUR/NZD/AUD (Holiday): Feriados bancários (Alemanha, Nova Zelândia, Austrália)",
                                                        "10:30 BRT · USD (Low): Unemployment Claims antecipado para 23/12 — resultado 181K (prev. 190K · ant. 181K)",
@@ -5921,6 +5917,24 @@ window.TH_BOOK_DATA = {
                                                            "Manhã EUA · USD: Goods Trade Balance e Prelim Wholesale Inventories m/m",
                                                            "Noite (~20:00 BRT) · JPY: BOJ Core CPI y/y"
                                                        ]
+                                     },
+                      "2026-12-25":  {
+                                         "date":  "2026-12-25",
+                                         "updatedAt":  "2026-12-24 19:06 BRT",
+                                         "holidayAlert":  "FERIADO BANCÁRIO GLOBAL (Natal): USD, EUR (Alemanha, França, Itália), GBP, CHF e CAD fechados o dia todo. Japão sem feriado mas com liquidez internacional quase nula. Manter o MT5 desligado e retomar na segunda-feira 28/12.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Neutro (Mercado Fechado)",
+                                                             "summary":  "DXY fechou 24/12 em 106,11-106,23 (-0,24%) e US 10Y em 5,03% (+1 bp). Sem negociação bancária global em 25/12. Níveis de referência para a retomada em 28/12: resistências 106,40-106,50 / 106,80 / 107,00; suportes 105,90-106,00 / 105,40 / 104,80."
+                                                         },
+                                         "marketTrends":  [
+                                                              "Índices EUA (US30, SP500, NAS100) e Europa (DAX40, UK100): fechados pelo feriado de Natal.",
+                                                              "Forex (EURUSD, USDCHF, USDJPY, EURJPY, AUDUSD, NZDUSD) e JPN225: liquidez institucional quase nula; manter robô desligado."
+                                                          ],
+                                         "keyEvents":  [
+                                                           "Dia todo | CHF, EUR, GBP, CAD, USD | Holiday — Feriados Bancários de Natal",
+                                                           "02:00 BRT | JPY | Low — Housing Starts y/y (prev. 0,5% | ant. -10,0%)",
+                                                           "04:02 BRT | CNY | Low — Foreign Direct Investment ytd/y (ant. -2,4%)"
+                                                       ]
                                      }
                   },
     "manual":  {
@@ -6351,7 +6365,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-24",
-                      "generatedAt":  "2026-12-24T19:05:15-03:00",
+                      "generatedAt":  "2026-12-24T19:06:33-03:00",
                       "startBalance":  2415.82,
                       "stopDiaLimitPct":  1.6,
                       "trades":  [
