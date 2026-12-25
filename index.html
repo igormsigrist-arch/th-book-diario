@@ -151,7 +151,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T20:04:48-03:00"
+                 "lastUpdated":  "2026-12-25T20:06:49-03:00"
              },
     "calendarNews":  [
                          {
@@ -6574,7 +6574,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T20:04:48-03:00",
+                      "generatedAt":  "2026-12-25T20:06:49-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6661,20 +6661,22 @@ let D = window.TH_BOOK_DATA, dias = [], NOT = [], INI = 2500, META = 2700, PISO 
 const fase = () => Number(ls('th_book_phase') || D.meta.phase || 1);
 function prepara() {
   D.days ||= {}; D.preMarket ||= {}; D.calendarNews ||= [];
-  dias = Object.keys(D.days).sort();
   INI = Number(D.meta.initialBalance) || 2500;
   META = INI * (1 + ({ 1: D.meta.targetF1Pct || 8, 2: D.meta.targetF2Pct || 5 }[fase()] || 10) / 100);
   PISO = INI * (1 - (D.meta.maxDdPct || 10) / 100);
   NOT = D.calendarNews.map(n => { const x = new Date(n.date); return { ...n, d: fuso(x, { y: 1 }), m: mi(fuso(x, {})), ny: fuso(x, {}, NY) }; }).sort((a, b) => a.d.localeCompare(b.d) || a.m - b.m);
+  dias = Object.keys(D.days).sort().filter(d => !semPregao(d));
 }
+// feriado gravado sem operação não é pregão. Natal e Ano Novo ficam fixos porque o calendário só guarda a semana atual
+const semPregao = d => !(D.days[d]?.trades || []).length && !(vivoDe(d)?.trades || []).length && !Number(D.days[d]?.manualUsd) && (fechadoEm(d) || /-(12-25|01-01)$/.test(d));
 const vivoDe = d => D.liveToday && D.liveToday.date === d ? D.liveToday : null;
 const saldoAtual = () => { const u = dias.at(-1), l = D.liveToday; return l && (!u || l.date > u) && l.balance ? l.balance : u ? D.days[u].balance : INI; };
-// limite do stop do dia: exceção do dia, senão o gravado; de 21 a 24/12/2026 o arquivo dizia 1,6% e o robô usava 1,5%
-const limDe = d => { const x = (D.limiteStopPorDia || {})[d]; if (x) return Number(x.pct); if (d >= '2026-12-21' && d <= '2026-12-24') return 1.5; return Number(D.days[d]?.stopDiaLimitPct) || Number(D.meta.dailyStopPct) || 1.5; };
+// limite do stop do dia: exceção do dia, senão o gravado; de 21 a 25/12/2026 o arquivo dizia 1,6% e o robô usava 1,5%
+const limDe = d => { const x = (D.limiteStopPorDia || {})[d]; if (x) return Number(x.pct); if (d >= '2026-12-21' && d <= '2026-12-25') return 1.5; return Number(D.days[d]?.stopDiaLimitPct) || Number(D.meta.dailyStopPct) || 1.5; };
 const feriados = d => [...new Set(NOT.filter(n => n.d === d && n.impact === 'Holiday').map(n => n.country))];
 const fechadoEm = d => { const f = feriados(d); return [0, 6].includes(dow(d)) || (f.includes('USD') && f.includes('GBP')); };
 const proxPreg = d => { for (let i = 1; i < 9; i++) { const x = maisDias(d, i); if (!fechadoEm(x)) return x; } return maisDias(d, 1); };
-const previsao = d => { for (const k of [...dias].reverse()) { const o = D.days[k].outlookNextDay; if (o && o.targetDate === d) return o; } return null; };
+const previsao = d => { for (const k of Object.keys(D.days).sort().reverse()) { const o = D.days[k].outlookNextDay; if (o && o.targetDate === d) return o; } return null; };
 function agoraBrt() { // de domingo às 21h até meia-noite já conta como o pregão de segunda
   const n = relogio(), cal = fuso(n, { y: 1 }), m = mi(fuso(n, {})), w = dow(cal), dom = w === 0 && m >= 1260;
   return { d: dom ? maisDias(cal, 1) : cal, m, dom, sexta: w === 5 && m >= nyParaBrt('16:10') };
@@ -6693,7 +6695,7 @@ function ctx() {
   const c = {}, a = agoraBrt(), ult = dias.at(-1), vazio = { trades: [], filteredSetups: [], pnlUsd: 0, pnlR: 0, pnlPct: 0, manualUsd: 0 };
   c.hoje = a.d; c.real = !st.dia; c.m = null;
   if (st.dia) c.d = st.dia;
-  else if (a.sexta || (fechadoEm(a.d) && !(vivoDe(a.d)?.trades || []).length)) { c.fechado = true; c.d = a.sexta && (D.days[a.d] || vivoDe(a.d)) ? a.d : ult || a.d; } // fechado: mostra o último pregão e prepara o próximo
+  else if (a.sexta || (fechadoEm(a.d) && !(vivoDe(a.d)?.trades || []).length)) { c.fechado = true; c.d = a.sexta && !semPregao(a.d) && (D.days[a.d] || vivoDe(a.d)) ? a.d : ult || a.d; } // fechado: mostra o último pregão e prepara o próximo
   else { c.d = a.d; c.vivo = true; c.m = a.m; }
   c.mn = c.m === null ? null : a.dom ? c.m - 1440 : c.m; // minuto dentro do pregão (negativo no domingo à noite)
   c.day = D.days[c.d] || vivoDe(c.d) || vazio;
