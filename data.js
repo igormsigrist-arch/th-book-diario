@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-25T19:32:49-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-25T19:34:35-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T19:32:49-03:00"
+                 "lastUpdated":  "2026-12-25T19:34:35-03:00"
              },
     "calendarNews":  [
                          {
@@ -5573,6 +5573,76 @@ window.TH_BOOK_DATA = {
                                                                "modeloFonte":  "robô"
                                                            }
                                                        ]
+                                },
+                 "2026-12-25":  {
+                                    "date":  "2026-12-25",
+                                    "stopDiaLimitPct":  1.6,
+                                    "noteStopLimit":  "Feriado Bancário Global de Natal — sem pregão nos principais mercados (EUA, Europa, Reino Unido, Suíça e Canadá). Stop diário (-1,5% EA / -1,6% Book) não atingido. MT5 aberto brevemente de 15:49 a 16:43 BRT com 0 posições e 0 ordens.",
+                                    "macroSummary":  "Feriado Bancário Global de Natal (NYSE, NASDAQ, CME, Treasuries, Londres e principais bolsas europeias fechadas). Referências mantidas no fechamento de 24/12: S\u0026P 500 7.430,93 (+0,71%), Dow Jones 50.539,15 (+0,86%), Nasdaq 25.187,15 (+0,63%), DXY 106,11-106,33, US 10Y 5,02%-5,03%, Ouro (XAUUSD) ~.586-.600, EURUSD ~1,0678-1,0701 e USDJPY ~161,82-161,94.",
+                                    "newsEvents":  [
+                                                       "Dia todo · CHF, EUR (FR/DE/IT), GBP, CAD, USD (Holiday): Feriados Bancários de Natal",
+                                                       "02:00 BRT · JPY (Low): Housing Starts y/y (prev. 0,5% · ant. -10,0% · resultado não confirmado)",
+                                                       "04:00 BRT · CNY (Low): Foreign Direct Investment ytd/y (ant. -2,4% · resultado não confirmado)"
+                                                   ],
+                                    "positives":  [
+                                                      "Disciplina total mantida: zero exposição no feriado bancário global de Natal, preservando integralmente o saldo de .458,87 e os ganhos acumulados de 23/12-24/12 (+,61).",
+                                                      "ff_cache.json atualizado normalmente às 16:30 BRT, mantendo a base de calendário limpa para a virada da semana."
+                                                  ],
+                                    "negatives":  [
+                                                      "Nenhum ponto negativo operacional no dia. Apenas registro técnico no log MQL5 de memória não liberada no OnDeinit do TH_SMC_Visual ao encerrar o terminal às 16:43 BRT, sem impacto operacional."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Retomar o operacional na segunda-feira (28/12), atentando aos feriados bancários de Boxing Day observado em GBP (UK100), CAD, AUD e NZD.",
+                                                      "Manter o filtro de custo (10%) ativo na reabertura asiática de domingo à noite (27/12 21:00 BRT), quando spreads em AUDUSD e NZDUSD tendem a abrir alargados."
+                                                  ],
+                                    "preMarket":  {
+                                                      "date":  "2026-12-25",
+                                                      "updatedAt":  "2026-12-24 19:06 BRT",
+                                                      "holidayAlert":  "FERIADO BANCÁRIO GLOBAL (Natal): USD, EUR (Alemanha, França, Itália), GBP, CHF e CAD fechados o dia todo. Japão sem feriado mas com liquidez internacional quase nula. Manter o MT5 desligado e retomar na segunda-feira 28/12.",
+                                                      "dxyAnalysis":  {
+                                                                          "bias":  "Neutro (Mercado Fechado)",
+                                                                          "summary":  "DXY fechou 24/12 em 106,11-106,23 (-0,24%) e US 10Y em 5,03% (+1 bp). Sem negociação bancária global em 25/12. Níveis de referência para a retomada em 28/12: resistências 106,40-106,50 / 106,80 / 107,00; suportes 105,90-106,00 / 105,40 / 104,80."
+                                                                      },
+                                                      "marketTrends":  [
+                                                                           "Índices EUA (US30, SP500, NAS100) e Europa (DAX40, UK100): fechados pelo feriado de Natal.",
+                                                                           "Forex (EURUSD, USDCHF, USDJPY, EURJPY, AUDUSD, NZDUSD) e JPN225: liquidez institucional quase nula; manter robô desligado."
+                                                                       ],
+                                                      "keyEvents":  [
+                                                                        "Dia todo | CHF, EUR, GBP, CAD, USD | Holiday — Feriados Bancários de Natal",
+                                                                        "02:00 BRT | JPY | Low — Housing Starts y/y (prev. 0,5% | ant. -10,0%)",
+                                                                        "04:02 BRT | CNY | Low — Foreign Direct Investment ytd/y (ant. -2,4%)"
+                                                                    ]
+                                                  },
+                                    "expectationCheck":  "100% aderente ao Pré-Pregão: o feriado bancário global de Natal paralisou a liquidez institucional nos principais mercados, e nenhuma operação foi realizada.",
+                                    "dxySummary":  "Mercados americanos fechados pelo Natal; DXY e US 10Y mantidos nas referências da véspera (DXY 106,11-106,33 · US 10Y 5,02%-5,03%).",
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2026-12-28",
+                                                           "holidayAlert":  "SEGUNDA (28/12, BOXING DAY OBSERVADO): Feriados bancários em GBP (Reino Unido/UK100), CAD (Canadá), AUD (Austrália) e NZD (Nova Zelândia). EUA e Zona do Euro abertos, porém com liquidez reduzida de fim de ano.",
+                                                           "summary":  [
+                                                                           "Dia todo · GBP/CAD/AUD/NZD (Holiday): Boxing Day Observado (Londres, Toronto, Sydney e Wellington fechadas)",
+                                                                           "Manhã Europa · EUR (Low/Medium): German Prelim CPI m/m",
+                                                                           "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -,7B · ant. -,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
+                                                                           "12:30 BRT · USD (Low): Dallas Fed Manufacturing Index (ant. 6,8)",
+                                                                           "Noite (~20:00 BRT) · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
+                                                                       ]
+                                                       },
+                                    "balance":  2458.87,
+                                    "pnlUsd":  0,
+                                    "pnlPct":  0,
+                                    "pnlR":  0,
+                                    "manualUsd":  0,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  0,
+                                    "blockedNews":  0,
+                                    "trades":  [
+
+                                               ],
+                                    "manualTrades":  [
+
+                                                     ],
+                                    "filteredSetups":  [
+
+                                                       ]
                                 }
              },
     "preMarket":  {
@@ -5897,27 +5967,28 @@ window.TH_BOOK_DATA = {
                                      },
                       "2026-12-28":  {
                                          "date":  "2026-12-28",
-                                         "updatedAt":  "Pré-Pregão · 24/12 às 14:35 BRT",
-                                         "holidayAlert":  "NATAL (25/12) FECHADO GLOBALMENTE · SEGUNDA (28/12, BOXING DAY OBSERVADO): Feriados bancários em GBP (Reino Unido/UK100) e CAD (Canadá). EUA e Zona do Euro operam normalmente, porém com liquidez reduzida da última semana do ano.",
+                                         "updatedAt":  "Pré-Pregão · 25/12 às 19:35 BRT",
+                                         "holidayAlert":  "SEGUNDA (28/12, BOXING DAY OBSERVADO): Feriados bancários em GBP (Reino Unido/UK100), CAD (Canadá), AUD (Austrália) e NZD (Nova Zelândia). EUA, Zona do Euro, Japão e Suíça operam normalmente, porém com liquidez severamente reduzida da última semana do ano.",
                                          "dxyAnalysis":  {
-                                                             "bias":  "Neutro-altista em faixa de resistência (DXY ~106,20–106,30 · US 10Y 5,02%–5,04%)",
+                                                             "bias":  "Neutro-altista em faixa de resistência (DXY 106,11–106,33 · US 10Y 5,02%–5,03%)",
                                                              "summary":  [
-                                                                             "DXY recuou levemente antes do Natal após falhar em romper 106,40–106,50, enquanto US 10Y segue acima de 5,00% (5,02%–5,04%) sustentado por Core PCE (3,4% a/a) e Final GDP (4,3%).",
+                                                                             "DXY encerrou a semana de Natal abaixo da resistência 106,40–106,50, enquanto o US 10Y segue firme acima de 5,00% (5,02%–5,03%) sustentado por Core PCE (3,4% a/a) e Final GDP (4,3%).",
                                                                              "Suportes em 105,90–106,00, 105,40 e 104,80; resistências em 106,40–106,50, 106,80 e 107,00."
                                                                          ]
                                                          },
                                          "marketTrends":  [
-                                                              "Índices EUA (US30 M5 06-12h, SP500 M5 06-12h, NAS100 M1 10-12h / 14-18:15): retomam após forte alta pré-Natal (+0,6% a +0,7% em 24/12); atenção a fluxos de rebalanceamento de fim de ano em livros rasos.",
-                                                              "Índices Europa/Ásia (DAX40 M1 10-12h, UK100 M5 06-12h, JPN225 M5 04-10h): UK100 sem liquidez/fechado (Boxing Day); DAX40 reabre após feriado alemão reagindo ao German Prelim CPI; JPN225 acompanha digestão do Tokyo Core CPI e BOJ Core CPI.",
-                                                              "EURUSD e USDCHF: protagonistas de 24/12 (+$58,84 somados); com Londres fechada, liquidez tende a concentrar na abertura de NY e no German Prelim CPI.",
-                                                              "USDJPY e EURJPY: atenção à reação ao Tokyo Core CPI (24/12 à noite) e ao BOJ Core CPI y/y no fim da segunda-feira (~20:00 BRT).",
-                                                              "AUDUSD e NZDUSD: spreads tendem a abrir alargados na reabertura asiática pós-Natal (domingo 27/12 às 21:00 BRT)."
+                                                              "Índices EUA (US30 M5 06-12h, SP500 M5 06-12h, NAS100 M1 10-12h / 14-18:15): retomam após alta pré-Natal (+0,63% a +0,86% em 24/12); atenção a fluxos de rebalanceamento de fim de ano em livros rasos.",
+                                                              "Índices Europa/Ásia (DAX40 M1 10-12h, UK100 M5 06-12h, JPN225 M5 04-10h): UK100 fechado/sem liquidez (Boxing Day em Londres); DAX40 reabre após feriado alemão reagindo ao German Prelim CPI; JPN225 acompanha BOJ Core CPI.",
+                                                              "EURUSD e USDCHF: sem Londres (GBP feriado), liquidez tende a concentrar na abertura de Nova York (10:30-12:00 BRT) e no German Prelim CPI.",
+                                                              "USDJPY e EURJPY: atenção à digestão do Tokyo Core CPI e ao BOJ Core CPI y/y no fim da segunda-feira (~20:00 BRT).",
+                                                              "AUDUSD e NZDUSD: feriados bancários na Austrália e Nova Zelândia — alto risco de spreads alargados na abertura asiática (domingo 27/12 às 21:00 BRT)."
                                                           ],
                                          "keyEvents":  [
-                                                           "Dia todo · GBP/CAD (Holiday): Boxing Day Observado (Reino Unido e Canadá fechados)",
-                                                           "Manhã Europa · EUR: German Prelim CPI m/m",
-                                                           "Manhã EUA · USD: Goods Trade Balance e Prelim Wholesale Inventories m/m",
-                                                           "Noite (~20:00 BRT) · JPY: BOJ Core CPI y/y"
+                                                           "Dia todo · GBP/CAD/AUD/NZD (Holiday): Boxing Day Observado (Reino Unido, Canadá, Austrália e Nova Zelândia fechados)",
+                                                           "Manhã Europa · EUR (Low/Medium): German Prelim CPI m/m",
+                                                           "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -,7B · ant. -,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
+                                                           "12:30 BRT · USD (Low): Dallas Fed Manufacturing Index (ant. 6,8)",
+                                                           "Noite (~20:00 BRT) · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
                                                        ]
                                      },
                       "2026-12-25":  {
@@ -6367,7 +6438,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T19:32:49-03:00",
+                      "generatedAt":  "2026-12-25T19:34:35-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
