@@ -1,708 +1,136 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-o="a" data-t="dark">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#2563eb">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08161b">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Book TH">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Diário TH">
 <link rel="manifest" href="manifest.json">
-<title>TH_Hibrido · Book de Trade Diário</title>
+<title>Diário TH</title>
 <style>
-  :root {
-    --bg: #f4f6f9;
-    --surface: #ffffff;
-    --surface-2: #f8fafc;
-    --border: #e2e8f0;
-    --border-strong: #cbd5e1;
-    --text: #0f172a;
-    --text-muted: #64748b;
-    --text-soft: #94a3b8;
-    --accent: #2563eb;
-    --accent-bg: #eff6ff;
-    --green: #16a34a;
-    --green-bg: #dcfce7;
-    --green-border: #86efac;
-    --red: #dc2626;
-    --red-bg: #fee2e2;
-    --red-border: #fca5a5;
-    --amber: #d97706;
-    --amber-bg: #fef3c7;
-    --amber-border: #fcd34d;
-    --purple: #7c3aed;
-    --purple-bg: #f3e8ff;
-    --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
-    --radius: 12px;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-  }
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+html{--raio:22px;--ok:#6fe0ae;--ruim:#ff9385;--aviso:#ffc878;--ac:#8fd0ff;--tinta:#f1f7f9;--t2:rgba(233,244,248,.74);--linha:rgba(255,255,255,.14);
+ --v1:rgba(255,255,255,.17);--v2:rgba(255,255,255,.055);--brilho:rgba(255,255,255,.42);--borda:rgba(255,255,255,.13);--sombra:rgba(0,0,0,.55);--poco:rgba(0,0,0,.2);--jan:rgba(255,255,255,.17);--jan2:rgba(255,255,255,.4);--base:#08161b}
+html[data-t=light]{--ok:#08704a;--ruim:#b3301f;--aviso:#8a5200;--ac:#1450c8;--tinta:#101c26;--t2:rgba(16,28,38,.74);--linha:rgba(16,28,38,.13);
+ --v1:rgba(255,255,255,.74);--v2:rgba(255,255,255,.42);--brilho:#fff;--borda:rgba(255,255,255,.65);--sombra:rgba(40,62,86,.34);--poco:rgba(16,28,38,.07);--jan:rgba(16,28,38,.13);--jan2:rgba(16,28,38,.34);--base:#dfeaec}
+body{margin:0;background:var(--base);color:var(--tinta);font:14px/1.45 "Segoe UI Variable Text","SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+button,summary{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px;border-radius:8px}
+h1,h2,h3,p{margin:0}h2{font-size:13px;font-weight:600;color:var(--t2)}
+.num{font-family:"Segoe UI Variable Display","SF Pro Display",system-ui,"Segoe UI",sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.02}
+.ok{color:var(--ok)}.ruim{color:var(--ruim)}.av{color:var(--aviso)}.t2{color:var(--t2)}.f13{font-size:13px}
+.fundo{position:fixed;inset:0;z-index:-1;background:var(--base)}
+[data-o=a] .fundo{background:radial-gradient(60vw 60vh at 12% 4%,#13747d 0,transparent 70%),radial-gradient(55vw 60vh at 92% 6%,#2a55a3 0,transparent 68%),radial-gradient(60vw 55vh at 70% 108%,#7a432a 0,transparent 66%),#08161b}
+[data-o=a][data-t=light] .fundo{background:radial-gradient(60vw 60vh at 12% 4%,#8fcfd3 0,transparent 70%),radial-gradient(55vw 60vh at 92% 6%,#a9c3f3 0,transparent 68%),radial-gradient(60vw 55vh at 70% 108%,#f3bd97 0,transparent 66%),#dfeaec}
+[data-o=c] .fundo{background:radial-gradient(48vw 60vh at 8% 22%,#1c4384 0,transparent 68%),radial-gradient(44vw 60vh at 96% 82%,#7c3f24 0,transparent 66%),radial-gradient(44vw 50vh at 62% -6%,#11605d 0,transparent 66%),#101318}
+[data-o=c][data-t=light] .fundo{background:radial-gradient(48vw 60vh at 8% 22%,#a3c1fa 0,transparent 68%),radial-gradient(44vw 60vh at 96% 82%,#f9c3a3 0,transparent 66%),radial-gradient(44vw 50vh at 62% -6%,#a2dedb 0,transparent 66%),#e9edf2}
+/* vidro */
+.g{position:relative;border-radius:var(--raio);background:linear-gradient(140deg,var(--v1),var(--v2) 62%);-webkit-backdrop-filter:blur(22px) saturate(175%);backdrop-filter:blur(22px) saturate(175%);
+ box-shadow:inset 1px 1px 0 -.2px var(--brilho),inset -1px -1px 0 -.4px var(--borda),inset 0 0 0 1px var(--borda),inset 0 -14px 22px -18px var(--brilho),0 18px 36px -22px var(--sombra)}
+.lente{-webkit-backdrop-filter:blur(14px) saturate(190%);backdrop-filter:url(#lente) blur(11px) saturate(180%)}
+.cx{padding:14px 16px}
+.lin{display:flex;align-items:center;gap:8px}.ent{justify-content:space-between}.wrap{flex-wrap:wrap}
+.pil{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:4px 11px;background:var(--poco);font-size:13px;white-space:nowrap}
+.pt{width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+/* segmentado dentro do app */
+.sg{display:inline-flex;padding:3px;border-radius:99px;background:var(--poco)}.sg button{padding:3px 11px;border-radius:99px;font-size:13px}.sg button[aria-pressed=true]{background:var(--v1);box-shadow:inset 0 0 0 1px var(--borda)}
+.topo{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.topo h1{font-size:17px;font-weight:650}.topo .fim{margin-left:auto}
+.nav{display:flex;gap:2px}.nav button{padding:6px 12px;border-radius:99px;color:var(--t2)}.nav button[aria-current]{color:var(--tinta);background:var(--v1);box-shadow:inset 0 0 0 1px var(--borda)}
+.setas{display:inline-flex;align-items:center;gap:2px}.setas button{width:30px;height:30px;border-radius:50%;text-align:center;font-size:17px}.setas button:disabled{opacity:.3;cursor:default}.setas button:hover,.op:hover,.dia:hover{background:var(--poco)}
+/* linha do dia */
+.ld{display:grid;grid-template-columns:62px 1fr;column-gap:8px;position:relative}
+.ld .eixo{position:relative;height:18px;font-size:12px;color:var(--t2)}.ld .eixo span{position:absolute;transform:translateX(-50%)}
+.ld .nm{font-size:12.5px;line-height:var(--h);height:var(--h);font-weight:550;border-radius:6px}.ld .nm[aria-pressed=true]{background:var(--jan2);padding-left:5px}
+.ld .pista{position:relative;height:var(--h);border-top:1px solid var(--linha)}
+.jan{position:absolute;top:25%;bottom:22%;border-radius:5px;background:var(--jan)}.jan.on{background:var(--jan2);box-shadow:inset 0 0 0 1px var(--brilho)}.jan.m1{top:32%;bottom:30%}
+.tr{position:absolute;top:18%;bottom:16%;min-width:7px;border-radius:5px;background:var(--ok);box-shadow:0 0 0 1.5px var(--base)}.tr.r{background:var(--ruim)}.tr.a{background:repeating-linear-gradient(120deg,var(--ac) 0 6px,transparent 6px 9px);box-shadow:inset 0 0 0 1.5px var(--ac)}
+.tr::after{content:"";position:absolute;inset:-7px -5px}.apag{opacity:.22}
+.sob{position:absolute;left:70px;right:0;top:18px;bottom:0;pointer-events:none}
+.sob i{position:absolute;top:0;bottom:0;width:2px;background:repeating-linear-gradient(var(--aviso) 0 5px,transparent 5px 9px)}.sob i.hi{background:var(--ruim)}
+.sob b{position:absolute;top:0;bottom:-2px;width:2px;background:var(--tinta);border-radius:2px}.sob b::before{content:attr(data-h);position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:var(--tinta);color:var(--base);font-size:12px;font-weight:650;border-radius:99px;padding:0 7px}
+/* operações */
+.op{display:grid;grid-template-columns:38px 1fr auto;gap:0 8px;width:100%;padding:7px 8px;border-radius:12px;align-items:center}
+.op+.op{margin-top:1px}.op strong+.t2{display:inline}.op .t2{font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.op strong{font-weight:600}
+.vazio{padding:12px 8px;color:var(--t2)}
+details{border-top:1px solid var(--linha)}details summary{list-style:none;padding:7px 0;display:flex;gap:8px;justify-content:space-between;font-weight:550;cursor:pointer}summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--t2);font-size:16px;line-height:1.2}details[open] summary::after{content:"–"}details p{padding:0 0 9px;color:var(--t2);font-size:13px}
+.corta{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ev{display:grid;grid-template-columns:46px 40px 1fr;gap:0 8px;padding:4px 0;font-size:13px;align-items:baseline}.ev.ja{opacity:.5}
+.bar{display:grid;grid-template-columns:62px 1fr 58px;gap:8px;align-items:center;width:100%;height:20px;font-size:12.5px;border-radius:6px}.bar[aria-pressed=true]{background:var(--jan2)}.bar .pi{position:relative;height:9px}.bar .pi i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--ok)}.bar .pi i.r{background:var(--ruim)}.bar .pi u{position:absolute;left:var(--z);top:-3px;bottom:-3px;width:1px;background:var(--linha)}.bar em{font-style:normal;text-align:right}
+.cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.cal small{text-align:center;color:var(--t2);font-size:12px}
+.dia{border-radius:9px;padding:3px 2px;text-align:center;font-size:12.5px;line-height:1.25;background:var(--poco)}.dia span{display:block;font-size:12px}.dia[aria-pressed=true]{box-shadow:0 0 0 2px var(--tinta)}.dia:disabled{cursor:default;opacity:.45}
+.regua{position:relative;height:34px;margin:18px 4px 0}.regua .tl{position:absolute;left:0;right:0;top:8px;height:8px;border-radius:9px;background:linear-gradient(90deg,var(--ruim),var(--aviso) 36%,var(--jan2) 55%,var(--ok))}.regua .mk{position:absolute;top:2px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--tinta);box-shadow:0 0 0 3px var(--base)}.regua .zz{position:absolute;top:4px;width:2px;height:16px;background:var(--tinta)}.regua span{position:absolute;top:24px;font-size:12px;color:var(--t2);white-space:nowrap}
+.viz{width:100%}.viz svg{display:block;width:100%;height:100%;overflow:visible}svg text{fill:var(--t2);font-size:12px}
+#dica{position:fixed;z-index:60;pointer-events:none;max-width:270px;padding:8px 11px;border-radius:12px;background:var(--tinta);color:var(--base);font-size:13px;opacity:0;transition:opacity .12s}#dica.v{opacity:1}
+dialog{border:0;color:var(--tinta);width:min(760px,calc(100vw - 24px));max-height:86dvh;overflow:auto;padding:20px}dialog::backdrop{background:rgba(4,10,16,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+dialog.g{background:linear-gradient(140deg,var(--v1),var(--v2)),color-mix(in srgb,var(--base) 78%,transparent)}
+.passos{position:relative;height:54px;margin:16px 30px 6px}.passos::before{content:"";position:absolute;left:0;right:0;top:9px;height:4px;border-radius:4px;background:var(--jan2)}.passos div{position:absolute;transform:translateX(-50%);text-align:center;font-size:12px;white-space:nowrap}.passos div::before{content:"";display:block;width:14px;height:14px;margin:4px auto 3px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 3px var(--base)}.passos div.baixo{padding-top:0}
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.fotos button{border-radius:12px;overflow:hidden;background:var(--poco)}.fotos img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.fotos span{display:block;padding:4px 8px;font-size:12px}
+.foto1{width:100%;border-radius:12px;margin-top:10px}
+.quad{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.quad div{background:var(--poco);border-radius:12px;padding:8px 11px;font-size:13px}.quad b{display:block;font-size:15px;font-weight:600}
 
-  [data-theme="dark"] {
-    --bg: #0b1120;
-    --surface: #111827;
-    --surface-2: #1e293b;
-    --border: #1f2937;
-    --border-strong: #334155;
-    --text: #f1f5f9;
-    --text-muted: #94a3b8;
-    --text-soft: #64748b;
-    --accent: #3b82f6;
-    --accent-bg: rgba(59, 130, 246, 0.14);
-    --green: #22c55e;
-    --green-bg: rgba(34, 197, 94, 0.14);
-    --green-border: rgba(34, 197, 94, 0.35);
-    --red: #ef4444;
-    --red-bg: rgba(239, 68, 68, 0.14);
-    --red-border: rgba(239, 68, 68, 0.35);
-    --amber: #f59e0b;
-    --amber-bg: rgba(245, 158, 11, 0.14);
-    --amber-border: rgba(245, 158, 11, 0.35);
-    --purple: #a78bfa;
-    --purple-bg: rgba(167, 139, 250, 0.15);
-    --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
-  }
+/* ---------- A · Painel ---------- */
+.A{padding:10px 16px 14px;display:grid;gap:10px;grid-template:"topo topo topo topo" auto "ce linha linha cd" minmax(0,1fr) "curva curva cal lado" 232px / 292px 1fr 268px 296px;min-height:calc(100dvh - 46px)}
+.A .topo{grid-area:topo}.A .ce{grid-area:ce}.A .cd{grid-area:cd}.A .ce,.A .cd{display:flex;flex-direction:column;gap:10px;min-height:0}.A .ops,.A .pre{flex:1;min-height:0}.A .res{grid-area:res}.A .linha{grid-area:linha;display:flex;flex-direction:column}.A .agenda{grid-area:agenda}.A .ops{grid-area:ops}.A .pre{grid-area:pre}.A .curva{grid-area:curva;display:flex;flex-direction:column}.A .cald{grid-area:cal}.A .lado{grid-area:lado}
+.A .res .num{font-size:38px}.A .ld{flex:1;min-height:270px;grid-template-rows:18px repeat(12,1fr)}.A .ld .nm,.A .ld .pista{height:auto}.A .ld .nm{display:flex;align-items:center;line-height:1}.A .cal{gap:3px}.A .dia{padding:1px 2px;line-height:1.22}
+@media(min-width:1200px){.A{height:max(716px,calc(100dvh - 46px))}.A .rola{overflow:auto;scrollbar-width:thin}}
+@media(max-width:1199px){.A .ce,.A .cd{display:contents}.A{grid-template:"topo topo" auto "res agenda" auto "linha linha" auto "ops pre" auto "curva curva" 210px "cal lado" auto/1fr 1fr}}
+@media(max-width:640px){.A{display:flex;flex-direction:column;padding-inline:12px}.A .topo{order:0}.A .res{order:1}.A .agenda{order:2}.A .linha{order:3}.A .ops{order:4}.A .pre{order:5}.A .curva{order:6;height:220px}.A .cald{order:7}.A .lado{order:8}.A .ops,.A .pre{flex:none}.A .linha{min-height:400px}}
 
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--sans);
-    font-size: 14px;
-    line-height: 1.5;
-    transition: background 0.18s ease, color 0.18s ease;
-  }
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-  /* Header */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    box-shadow: var(--shadow);
-  }
-  .topbar-inner {
-    max-width: 1320px;
-    margin: 0 auto;
-    padding: 10px 20px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .brand-logo {
-    width: 34px;
-    height: 34px;
-    border-radius: 9px;
-    background: linear-gradient(135deg, #2563eb, #1d4ed8);
-    color: #fff;
-    font-weight: 800;
-    font-family: var(--mono);
-    display: grid;
-    place-items: center;
-    font-size: 13px;
-    letter-spacing: -0.5px;
-  }
-  .brand-title { font-weight: 700; font-size: 15px; line-height: 1.2; }
-  .brand-sub { font-size: 12px; color: var(--text-muted); }
+/* ---------- C · Anéis ---------- */
+.C{max-width:1240px;margin:0 auto;padding:16px 20px 104px;display:grid;grid-template-columns:372px 1fr;gap:16px;align-items:start}
+.C .topo{grid-column:1/-1}.C .esq{display:grid;gap:14px;position:sticky;top:60px}.C .aneis{padding:20px}.C .aneis svg{display:block;width:min(270px,78%);margin:2px auto 12px}.C .aneis .num{font-size:31px;fill:var(--tinta)}
+.C .leg{display:grid;grid-template-columns:12px 1fr auto;gap:9px 10px;align-items:center}.C .leg i{width:12px;height:12px;border-radius:50%}
+.C .conteudo{display:grid;gap:14px}.C .dois{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}.C .ld{--h:22px}.C .prox .num{font-size:46px}.C .cal{gap:7px}.C .cal .dia{padding:9px 2px;font-size:15px}
+.dock{position:fixed;z-index:15;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:4px;padding:6px;border-radius:99px}.dock button{display:grid;justify-items:center;gap:1px;padding:7px 20px;border-radius:99px;font-size:12.5px;color:var(--t2);min-height:48px}.dock button[aria-current]{background:var(--v1);color:var(--tinta);box-shadow:inset 0 0 0 1px var(--borda),inset 1px 1px 0 var(--brilho)}.dock svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.C{grid-template-columns:minmax(0,1fr);padding-inline:12px}.C .esq{position:static}.C .aneis svg{width:210px}.dock button{padding:7px 13px}}
+@media(max-width:700px){.topo .fim{margin-left:0}.topo .fim.lente{position:fixed;z-index:15;bottom:14px;left:50%;transform:translateX(-50%)}.nav button{padding:11px 9px;font-size:13px}}
+*{scrollbar-width:thin;scrollbar-color:var(--jan2) transparent}
+.sg{white-space:nowrap}
+.P{max-width:1366px;margin:0 auto;padding:10px 16px 28px;display:grid;gap:12px}
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px;align-items:start}.dupla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:12px;align-items:start}
+.gl{display:grid;grid-template-columns:1.1fr 1.2fr .9fr 112px;gap:0 12px;align-items:center;width:100%;padding:8px;border-top:1px solid var(--linha)}.gl.tr3{grid-template-columns:1.2fr 1fr 100px}.gl:hover{background:var(--poco)}.gl .t2{font-size:12.5px}.gl[aria-expanded=true]{background:var(--poco)}.sub{padding:4px 0 8px 10px;border-left:2px solid var(--ac);margin:0 0 6px 6px}
+.nt summary{align-items:baseline}.nt .ev{padding:0;font-weight:400}.nt p{padding-left:94px}
+.quad b{margin-top:2px}.bar{grid-template-columns:minmax(62px,auto) 1fr 58px}.tres .bar{grid-template-columns:140px 1fr 58px}.tres .bar span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:700px){.P{padding:10px 12px 88px}.gl{grid-template-columns:1fr 1.15fr 82px}.gl .est{display:none}.dock button{padding:7px 9px}.C .quad{grid-template-columns:1fr 1fr}}
 
-  .header-widgets {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-  }
-  .pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 10px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    font-size: 12px;
-    color: var(--text);
-    white-space: nowrap;
-  }
-  .pill.clickable { cursor: pointer; }
-  .pill.clickable:hover { border-color: var(--accent); }
-  .pill-mono { font-family: var(--mono); font-weight: 600; }
-  .dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    display: inline-block;
-  }
-  .dot-green { background: var(--green); box-shadow: 0 0 0 3px var(--green-bg); }
-  .dot-amber { background: var(--amber); }
-  .dot-red { background: var(--red); }
-  .dot-muted { background: var(--text-soft); }
-
-  .btn {
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text);
-    padding: 6px 12px;
-    border-radius: 8px;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-  }
-  .btn:hover { border-color: var(--border-strong); }
-  .btn-primary {
-    background: var(--accent);
-    color: #fff;
-    border-color: var(--accent);
-  }
-  .btn-primary:hover { opacity: 0.92; }
-
-  /* Tabs */
-  .nav-bar {
-    max-width: 1320px;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: flex;
-    gap: 4px;
-    overflow-x: auto;
-    border-top: 1px solid var(--border);
-  }
-  .nav-tab {
-    background: transparent;
-    border: none;
-    border-bottom: 2px solid transparent;
-    color: var(--text-muted);
-    padding: 10px 14px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    white-space: nowrap;
-  }
-  .nav-tab:hover { color: var(--text); }
-  .nav-tab.active {
-    color: var(--accent);
-    border-bottom-color: var(--accent);
-  }
-
-  /* Main Container */
-  .container {
-    max-width: 1320px;
-    margin: 0 auto;
-    padding: 20px;
-  }
-  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-  .grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-  .diario-layout { display: grid; grid-template-columns: 310px minmax(0, 1fr); gap: 18px; align-items: start; }
-
-  @media (max-width: 1024px) {
-    .diario-layout { grid-template-columns: 1fr; }
-    .grid-5, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .grid-3 { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 640px) {
-    .grid-2, .grid-4, .grid-5 { grid-template-columns: 1fr; }
-  }
-
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 16px;
-    box-shadow: var(--shadow);
-  }
-  .card + .card { margin-top: 16px; }
-  .card-title {
-    font-size: 14px;
-    font-weight: 700;
-    margin: 0 0 12px 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-  }
-  .muted { color: var(--text-muted); }
-  .mono { font-family: var(--mono); }
-
-  /* KPI Cards */
-  .kpi {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 13px 15px;
-    box-shadow: var(--shadow);
-  }
-  .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); font-weight: 600; }
-  .kpi-val { font-size: 20px; font-weight: 800; font-family: var(--mono); margin-top: 4px; }
-  .kpi-sub { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
-  .pos { color: var(--green); }
-  .neg { color: var(--red); }
-  .warn { color: var(--amber); }
-
-  /* Badges */
-  .badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    padding: 2px 8px;
-    border-radius: 6px;
-    font-size: 11px;
-    font-weight: 700;
-    border: 1px solid transparent;
-  }
-  .badge-green { background: var(--green-bg); color: var(--green); border-color: var(--green-border); }
-  .badge-red { background: var(--red-bg); color: var(--red); border-color: var(--red-border); }
-  .badge-amber { background: var(--amber-bg); color: var(--amber); border-color: var(--amber-border); }
-  .badge-blue { background: var(--accent-bg); color: var(--accent); }
-  .badge-purple { background: var(--purple-bg); color: var(--purple); }
-  .badge-muted { background: var(--surface-2); color: var(--text-muted); border-color: var(--border); }
-
-  /* Progress bars */
-  .progress-track {
-    width: 100%;
-    height: 8px;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    overflow: hidden;
-    margin-top: 8px;
-  }
-  .progress-fill {
-    height: 100%;
-    border-radius: 999px;
-    transition: width 0.25s ease;
-  }
-
-  /* Calendar */
-  .cal-head {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 10px;
-  }
-  .cal-grid {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 4px;
-    text-align: center;
-  }
-  .cal-dow {
-    font-size: 10px;
-    font-weight: 700;
-    color: var(--text-muted);
-    padding: 4px 0;
-  }
-  .cal-day {
-    min-height: 44px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    padding: 4px 2px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: 11px;
-    cursor: default;
-  }
-  .cal-day.empty { border-color: transparent; background: transparent; }
-  .cal-day.has-data { cursor: pointer; font-weight: 700; }
-  .cal-day.has-data:hover { border-color: var(--accent); }
-  .cal-day.win { background: var(--green-bg); border-color: var(--green-border); color: var(--green); }
-  .cal-day.loss { background: var(--red-bg); border-color: var(--red-border); color: var(--red); }
-  .cal-day.flat { background: var(--amber-bg); border-color: var(--amber-border); color: var(--amber); }
-  .cal-day.selected { outline: 2px solid var(--accent); outline-offset: 1px; }
-  .cal-day.is-today { border: 2px solid var(--accent); }
-  .live-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; padding:10px 14px; border-left:4px solid var(--green); }
-  .cal-pct { font-family: var(--mono); font-size: 9.5px; line-height: 1.1; margin-top: 2px; }
-
-  /* Trade Card */
-  .trade-card {
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 14px;
-    background: var(--surface-2);
-    margin-bottom: 12px;
-  }
-  .trade-card:last-child { margin-bottom: 0; }
-  .trade-header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    margin-bottom: 10px;
-  }
-  .trade-specs {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 8px;
-    font-size: 12px;
-    padding: 10px;
-    border-radius: 8px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    margin-bottom: 10px;
-  }
-  @media (max-width: 700px) {
-    .trade-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .tl-row, .tl-hours { grid-template-columns: 115px 1fr 110px; }
-    .tl-win-col { white-space: normal; }
-    .grade-cfg-line { display: flex; flex-wrap: wrap; gap: 6px; }
-  }
-  .spec-label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; }
-  .spec-val { font-family: var(--mono); font-weight: 600; font-size: 12px; }
-
-  /* Prints Gallery */
-  .prints-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
-    gap: 10px;
-    margin-top: 10px;
-  }
-  .print-thumb {
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    background: var(--surface);
-    cursor: pointer;
-    transition: transform 0.12s ease, border-color 0.12s ease;
-  }
-  .print-thumb:hover { transform: translateY(-2px); border-color: var(--accent); }
-  .print-thumb img { width: 100%; height: 110px; object-fit: cover; display: block; }
-  .print-cap { padding: 5px 8px; font-size: 11px; font-family: var(--mono); color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-  /* Tables */
-  .table-wrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
-  th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); font-weight: 700; background: var(--surface-2); }
-  tr:hover td { background: var(--surface-2); }
-
-  /* Timeline 24h */
-  .tl-row {
-    display: grid;
-    grid-template-columns: 138px 1fr 165px;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 5px;
-    font-size: 12px;
-  }
-  .tl-bar-wrap {
-    position: relative;
-    height: 14px;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    overflow: hidden;
-  }
-  .tl-seg {
-    position: absolute;
-    top: 2px;
-    bottom: 2px;
-    border-radius: 4px;
-    background: rgba(37, 99, 235, 0.35);
-    border: 1px solid rgba(37, 99, 235, 0.65);
-  }
-  .tl-seg.active-now {
-    background: rgba(22, 163, 74, 0.45);
-    border-color: var(--green);
-  }
-  .tl-now-line {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 2px;
-    background: var(--red);
-    z-index: 5;
-  }
-  .tl-hours {
-    display: grid;
-    grid-template-columns: 138px 1fr 165px;
-    gap: 10px;
-    font-size: 10px;
-    font-family: var(--mono);
-    color: var(--text-muted);
-    margin-bottom: 6px;
-  }
-  .tl-hours > div:last-child { text-align: right; }
-  .tl-win-col { font-size: 11px; white-space: nowrap; text-align: right; }
-  .tl-ticks {
-    display: flex;
-    justify-content: space-between;
-  }
-  .grade-table td { padding: 6px 10px; vertical-align: middle; }
-  .grade-cfg-list { display: flex; flex-direction: column; gap: 3px; }
-  .grade-cfg-line {
-    display: grid;
-    grid-template-columns: 36px 94px 102px 58px 70px 1fr;
-    align-items: center;
-    gap: 8px;
-    font-size: 12px;
-  }
-  .dxy-box {
-    padding: 10px 12px;
-    border-radius: 8px;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--accent);
-    margin-bottom: 12px;
-  }
-  .expect-box {
-    padding: 9px 12px;
-    border-radius: 8px;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--green);
-    margin-bottom: 12px;
-    font-size: 13px;
-  }
-  details.pm-details {
-    margin-top: 12px;
-    padding: 8px 12px;
-    border-radius: 8px;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-  }
-  details.pm-details summary {
-    cursor: pointer;
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--text-muted);
-  }
-
-  /* Calendario & Noticias (Painel Semanal 5 colunas) */
-  .news-highlights-box {
-    background: rgba(245, 158, 11, 0.12);
-    border: 1px solid rgba(217, 119, 6, 0.45);
-    border-radius: 10px;
-    padding: 12px 16px;
-    margin-bottom: 12px;
-  }
-  .news-holidays-box {
-    background: rgba(37, 99, 235, 0.08);
-    border: 1px solid rgba(37, 99, 235, 0.35);
-    border-radius: 10px;
-    padding: 10px 16px;
-    margin-bottom: 14px;
-  }
-  .news-box-label {
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-    margin-bottom: 6px;
-  }
-  .news-week-grid {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 12px;
-    align-items: start;
-  }
-  @media (max-width: 1100px) {
-    .news-week-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-  @media (max-width: 640px) {
-    .news-week-grid { grid-template-columns: 1fr; }
-  }
-  .news-day-col {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-  }
-  .news-day-col.has-holiday { border-color: rgba(37, 99, 235, 0.55); }
-  .news-day-col.is-today { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-  .news-day-head {
-    padding: 9px 11px;
-    background: var(--surface-2);
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 6px;
-    font-size: 12px;
-  }
-  .news-item {
-    display: grid;
-    grid-template-columns: 46px 1fr;
-    gap: 8px;
-    padding: 9px 11px;
-    border-bottom: 1px solid var(--border);
-    font-size: 12px;
-    line-height: 1.35;
-  }
-  .news-item:last-child { border-bottom: none; }
-  .news-item.passed { opacity: 0.45; }
-  .news-time-col { font-family: var(--mono); line-height: 1.25; }
-  .news-sq {
-    display: inline-block;
-    width: 7px;
-    height: 7px;
-    border-radius: 2px;
-    margin-right: 4px;
-    vertical-align: 1px;
-  }
-  .sq-high { background: var(--red); }
-  .sq-med { background: var(--amber); }
-  .sq-hol { background: var(--accent); }
-
-  /* Textarea / Notes */
-  textarea.notes-box {
-    width: 100%;
-    min-height: 92px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    font-family: var(--sans);
-    font-size: 13px;
-    padding: 10px;
-    resize: vertical;
-  }
-  textarea.notes-box:focus { outline: 2px solid var(--accent); border-color: transparent; }
-
-  /* Lists */
-  ul.clean { margin: 0; padding-left: 18px; }
-  ul.clean li { margin-bottom: 6px; }
-
-  /* Filter Pills */
-  .filter-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-  .chip {
-    padding: 5px 11px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--text-muted);
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-
-  /* Modal / Lightbox */
-  .modal-backdrop {
-    position: fixed;
-    inset: 0;
-    background: rgba(2, 6, 23, 0.72);
-    z-index: 100;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-  }
-  .modal-backdrop.open { display: flex; }
-  .modal-box {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    max-width: 820px;
-    width: 100%;
-    max-height: 88vh;
-    overflow: auto;
-    padding: 18px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
-  }
-  .lightbox-img {
-    max-width: 100%;
-    max-height: 76vh;
-    border-radius: 8px;
-    display: block;
-    margin: 0 auto;
-  }
-
-  .hidden { display: none !important; }
+/* ---------- app definitivo: A no computador, C no celular ---------- */
+.A{grid-template:"topo topo topo topo" auto "ce linha linha cd" minmax(0,1fr) "curva curva cal lado" 238px / 300px 1fr 268px 304px;min-height:100dvh}
+@media(min-width:1200px){.A{height:max(684px,100dvh)}}
+@media(max-width:1199px){.A{grid-template:"topo topo" auto "res agenda" auto "linha linha" auto "ops pre" auto "curva curva" 210px "cal lado" auto/1fr 1fr;height:auto}.A .topo .fim{margin-left:0}}
+.A .cald{display:flex;flex-direction:column}.A .cald .cal{flex:1}
+.mes{margin:-4px 0 4px}.mes strong{font-size:13px;font-weight:600}.mes .setas button{width:22px;height:20px;font-size:15px;line-height:18px}
+.C .mes{margin:0 0 8px}.C .mes strong{font-size:14px}.C .mes .setas button{width:36px;height:36px;font-size:20px}
+.ico{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none}.ico:hover{background:var(--poco)}.ico svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+button.pil:hover{background:var(--v1)}
+a{color:var(--ac)}
+textarea,input[type=text],input[type=password]{width:100%;font:inherit;color:inherit;background:var(--poco);border:1px solid var(--linha);border-radius:12px;padding:9px 11px}
+textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,input::placeholder{color:var(--t2);opacity:.8}
+.cartao{display:flex;flex-direction:column}.cartao .corpo{margin-top:8px}.cartao textarea{min-height:120px}
+.lista{margin:0;padding:0 0 8px 16px;color:var(--t2);font-size:13px}.lista li+li{margin-top:5px}
+.ligar{color:var(--ac);font-size:13px}.ligar:hover{text-decoration:underline}
+#fotoG{width:min(1240px,calc(100vw - 20px));padding:14px}#fotoG .tela{overflow:auto;max-height:calc(86dvh - 70px);border-radius:12px;margin-top:10px;cursor:zoom-in}#fotoG img{display:block;width:100%}#fotoG .tela.zoom{cursor:zoom-out}#fotoG .tela.zoom img{width:auto;max-width:none}
+.aj{display:grid;gap:14px;margin-top:14px}.aj>div{border-top:1px solid var(--linha);padding-top:12px}.aj h2{margin-bottom:7px}.aj label{display:block;font-size:13px;margin-bottom:9px}.aj label input{margin-top:4px}
+.bt{border-radius:99px;padding:7px 14px;background:var(--poco);box-shadow:inset 0 0 0 1px var(--borda);font-size:13px;cursor:pointer;display:inline-block}.bt:hover{background:var(--v1)}.bt.pri{background:var(--ac);color:var(--base);font-weight:600}
+.reb{position:relative;overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:7px 9px;text-align:right;white-space:nowrap;border-top:1px solid var(--linha)}th{border:0;color:var(--t2);font-weight:550}th:first-child,td:first-child{text-align:left}
+/* no celular, o painel de anéis e a próxima notícia aparecem só na aba Hoje */
+@media(max-width:900px){.C{padding-top:12px;gap:12px}.C .esq,.C .conteudo{gap:12px}.C:not([data-aba=hoje]) .esq{display:none}.C .topo h1{display:none}.C .topo .setas{margin-right:auto}.C .setas button{width:38px;height:38px}.C .topo{gap:6px;flex-wrap:nowrap}.C .topo .pil{overflow:hidden;text-overflow:ellipsis}.C .prox .num{font-size:38px}.C .aneis{padding:16px}.C .aneis svg{width:236px}.C .f13,.C .op .t2{font-size:13px}.dock{width:max-content;max-width:calc(100vw - 12px)}.sg button{padding:7px 12px}.C .pil{padding:5px 11px}.C .sg{max-width:100%;overflow-x:auto}textarea,input[type=text],input[type=password]{font-size:16px}}
+@media(max-width:380px){.dock button{padding:7px 7px;font-size:12px}}
+@media(max-width:700px){dialog{width:100vw;max-width:100vw;max-height:92dvh;margin:auto 0 0;border-radius:22px 22px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}.passos{margin-inline:22px}#fotoG{width:100vw;margin:auto}}
 </style>
 </head>
 <body>
-
-<header class="topbar">
-  <div class="topbar-inner">
-    <div class="brand">
-      <div class="brand-logo">TH</div>
-      <div>
-        <div class="brand-title">TH_Hibrido · Book de Trade Diário</div>
-        <div class="brand-sub" id="subHeaderInfo">The5ers High Stakes 2-Step · 18 Gráficos ativos · Estado 08/12 (Visual 1.21.1 / Ordens 2.26.2) · 0,50% / 0,35%</div>
-      </div>
-    </div>
-
-    <div class="header-widgets">
-      <div class="pill" title="Horário de Brasília (GMT-3) e Nova York">
-        <span class="muted">BRT</span>
-        <span class="pill-mono" id="clockBrt">--:--:--</span>
-        <span class="muted">·</span>
-        <span class="muted">NY</span>
-        <span class="pill-mono" id="clockNy">--:--:--</span>
-      </div>
-      <div class="pill clickable" id="radarPill" title="Clique para ver os ativos ativos agora">
-        <span class="dot dot-green" id="radarDot"></span>
-        <span id="radarText">Carregando sessões...</span>
-      </div>
-      <div class="pill clickable" id="newsPill" title="Clique para abrir a aba Calendário &amp; Notícias">
-        <span class="dot dot-amber" id="newsDot"></span>
-        <span id="newsText">Notícias...</span>
-      </div>
-      <button class="btn" id="themeBtn" type="button">Tema escuro</button>
-    </div>
-  </div>
-
-  <nav class="nav-bar" id="navBar">
-    <button class="nav-tab active" data-tab="diario">Diário</button>
-    <button class="nav-tab" data-tab="desempenho">Desempenho</button>
-    <button class="nav-tab" data-tab="grade">Grade &amp; Horários</button>
-    <button class="nav-tab" data-tab="noticias">Calendário &amp; Notícias</button>
-    <a href="balanco.html" style="align-self:center; padding:0 14px; color:var(--text-muted); text-decoration:none; font-weight:600; font-size:13.5px;">Balanço →</a>
-  </nav>
-</header>
-
-<main class="container">
-  <!-- ABA 1: DIARIO -->
-  <section id="tab-diario"></section>
-
-  <!-- ABA 2: DESEMPENHO -->
-  <section id="tab-desempenho" class="hidden"></section>
-
-  <!-- ABA 3: GRADE & HORARIOS -->
-  <section id="tab-grade" class="hidden"></section>
-
-  <!-- ABA 4: CALENDARIO & NOTICIAS -->
-  <section id="tab-noticias" class="hidden"></section>
-</main>
-
-<!-- Modal Notícias / Radar -->
-<div class="modal-backdrop" id="infoModal">
-  <div class="modal-box">
-    <div class="card-title">
-      <span id="infoModalTitle">Detalhes</span>
-      <button class="btn" id="closeInfoModal" type="button">Fechar</button>
-    </div>
-    <div id="infoModalBody"></div>
-  </div>
-</div>
-
-<!-- Lightbox Prints -->
-<div class="modal-backdrop" id="lightboxModal">
-  <div class="modal-box" style="max-width: 1180px;">
-    <div class="card-title">
-      <span class="mono" id="lightboxTitle">Print</span>
-      <button class="btn" id="closeLightbox" type="button">Fechar (Esc)</button>
-    </div>
-    <img id="lightboxImg" class="lightbox-img" src="" alt="Print do trade">
-  </div>
-</div>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lente" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".008 .02" numOctaves="1" seed="4" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div class="fundo"></div>
+<main id="app"><p style="padding:24px">Carregando os dados do diário…</p></main>
+<dialog id="folha" class="g"></dialog>
+<dialog id="fotoG" class="g"></dialog>
+<div id="dica" role="status"></div>
 <script id="th-inline-data">/*TH_INLINE_DATA_START*/window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -711,11 +139,11 @@
                  "targetF1Pct":  8,
                  "targetF2Pct":  5,
                  "maxDdPct":  10,
-                 "dailyStopPct":  1.6,
+                 "dailyStopPct":  1.5,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T00:53:44-03:00"
+                 "lastUpdated":  "2026-12-25T15:58:57-03:00"
              },
     "calendarNews":  [
                          {
@@ -7071,9 +6499,9 @@
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T00:53:44-03:00",
+                      "generatedAt":  "2026-12-25T15:58:57-03:00",
                       "startBalance":  2458.87,
-                      "stopDiaLimitPct":  1.6,
+                      "stopDiaLimitPct":  1.5,
                       "trades":  [
 
                                  ],
@@ -7098,1556 +6526,396 @@
 };/*TH_INLINE_DATA_END*/</script>
 <script src="./data.js"></script>
 <script>
-(function () {
-  'use strict';
-
-  // Grade em uso no MT5 (perfil TH_Hibrido, atualizada em 14/12/2026): 14 gráficos ativos no inverno (16 abertos no MT5; NZDUSD M1 Ásia e DAX40 M1 pausados no inverno e voltam no verão; 1 ordem única com parcial automática), 10 ativos ativos no inverno.
-  // Janelas de inverno desde 09/12/2026: EURJPY 02-14, EURUSD M5 07-18, US30 08-12, EURUSD M1 06-16, NZDUSD M1 22-10, USDCHF 23-08, USDJPY 04-12, UK100 07-12.
-  // CADJPY M5 saiu em 08/12/2026; JPN225 M5 e AUDUSD M5 saíram em 13/12/2026. Risco 0,60% / 0,30% (stop diário 1,6%).
-  // TH_Ordens 2.32: trava entre gráficos no mesmo ativo, filtro macro NY 08:30 ET (±15m) e teto de custo 20% nos 4 M5 (10% nos demais).
-  // Fim de NY: 45 min antes do fechamento (TH_Ordens 2.26), 16:10 de NY no forex e 16:05 nos índices.
-  const FIM_FX  = nyParaBrt('16:10');
-  const FIM_IDX = nyParaBrt('16:05');
-  const CHARTS = [
-    { id: 1,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 2,  symbol: 'EURUSD', tf: 'M5', start: '10:00', end: '18:15', session: 'NY manhã + NY tarde', pp: false, parcial: '75% (1,5R)', alvo: '5R',  risco: '0,50%' },
-    { id: 3,  symbol: 'EURUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '50%',        alvo: '5R',  risco: '0,50%' },
-    { id: 4,  symbol: 'EURUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: false, parcial: '50%',        alvo: '3R',  risco: '0,50%' },
-    { id: 5,  symbol: 'NZDUSD', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 6,  symbol: 'NZDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '75%',        alvo: '5R',  risco: '0,50%' },
-    { id: 7,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 8,  symbol: 'AUDUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 9,  symbol: 'NAS100', tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
-    { id: 10, symbol: 'NAS100', tf: 'M1', start: '14:00', end: '18:15', session: 'NY tarde',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
-    { id: 11, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 12, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '75%',        alvo: '5R',  risco: '0,50% / 0,35%' },
-    { id: 13, symbol: 'USDJPY', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 14, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '14:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: 'HTF', risco: '0,50%' },
-    { id: 15, symbol: 'SP500',  tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
-    { id: 16, symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '5R',  risco: '0,50% / 0,35%' },
-    { id: 17, symbol: 'UK100',  tf: 'M5', start: '06:00', end: '14:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' },
-    { id: 18, symbol: 'JPN225', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' }
-  ];
-
-  let DATA = window.TH_BOOK_DATA || {
-    meta: { accountName: 'The5ers High Stakes 2-Step', initialBalance: 2500, phase: 1, targetF1Pct: 8, targetF2Pct: 5, maxDdPct: 10, dailyStopPct: 1.5, mesaDailyDdPct: 5.0, minProfitDays: 3, minProfitDayPct: 0.5 },
-    calendarNews: [],
-    days: {}
-  };
-
-  let dayKeys = Object.keys(DATA.days || {}).sort();
-  let currentToday = tradingDayBrtStr();
-  let selectedDate = defaultTradingDate();
-  let calYear = Number(selectedDate.slice(0, 4));
-  let calMonth = Number(selectedDate.slice(5, 7)) - 1;
-  let gradeFilter = 'ALL';
-
-  function todayBrtStr() {
-    const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
-    const map = {};
-    parts.forEach(p => { map[p.type] = p.value; });
-    return `${map.year}-${map.month}-${map.day}`;
-  }
-
-  function tradingDayBrtStr(state) {
-    const calDay = todayBrtStr();
-    const st = state || nowBrtState();
-    if (st.dow === 0 && st.min >= 21 * 60) return addDaysIso(calDay, 1);
-    return calDay;
-  }
-
-  function isoDayOfWeek(iso) {
-    const [y, m, d] = String(iso).split('-').map(Number);
-    return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
-  }
-
-  function addDaysIso(iso, delta) {
-    const [y, m, d] = String(iso).split('-').map(Number);
-    const dt = new Date(Date.UTC(y, m - 1, d + delta));
-    return `${dt.getUTCFullYear()}-${String(dt.getUTCMonth() + 1).padStart(2, '0')}-${String(dt.getUTCDate()).padStart(2, '0')}`;
-  }
-
-  function nowBrtState() {
-    const parts = new Intl.DateTimeFormat('en-US', {
-      timeZone: 'America/Sao_Paulo', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
-    }).formatToParts(new Date());
-    const map = {};
-    parts.forEach(p => { map[p.type] = p.value; });
-    const dowMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
-    return { dow: dowMap[map.weekday] ?? 0, min: (Number(map.hour) % 24) * 60 + Number(map.minute) };
-  }
-
-  function nowBrtMinutes() {
-    return nowBrtState().min;
-  }
-
-  function isWeekendClosed(state) {
-    const { dow, min } = state || nowBrtState();
-    if (dow === 6) return true; // Sábado inteiro
-    if (dow === 5 && min >= toMin(FIM_FX)) return true; // Sexta: depois do fim da última janela
-    if (dow === 0 && min < 21 * 60) return true; // Domingo antes das 21:00 BRT
-    return false;
-  }
-
-  function isNonTradingToday(state) {
-    const { dow, min } = state || nowBrtState();
-    return dow === 6 || (dow === 0 && min < 21 * 60);
-  }
-
-  function defaultTradingDate(state) {
-    if (DATA.days && DATA.days[currentToday]) return currentToday;
-    if (!isNonTradingToday(state)) return currentToday;
-    return dayKeys.length ? dayKeys[dayKeys.length - 1] : currentToday;
-  }
-
-  function weekendReopenInfo(state) {
-    const { dow, min } = state || nowBrtState();
-    let diffMin = 0;
-    if (dow === 5) diffMin = (1440 - min) + 1440 + 1260;
-    else if (dow === 6) diffMin = (1440 - min) + 1260;
-    else if (dow === 0) diffMin = Math.max(0, 1260 - min);
-    const h = Math.floor(diffMin / 60);
-    const m = diffMin % 60;
-    return { label: 'Dom 21:00', diffText: `${h}h${String(m).padStart(2, '0')}` };
-  }
-
-  function toMin(hhmm) {
-    const [h, m] = hhmm.split(':').map(Number);
-    return h * 60 + m;
-  }
-
-  // Hora de Nova York -> Brasília, com o horário de verão dos EUA do momento
-  function nyParaBrt(hhmm) {
-    const agora = new Date();
-    const h = tz => Number(new Intl.DateTimeFormat('en-GB', { timeZone: tz, hour: '2-digit', hourCycle: 'h23' }).format(agora));
-    const dif = (h('America/Sao_Paulo') - h('America/New_York') + 24) % 24;
-    const m = (toMin(hhmm) + dif * 60) % 1440;
-    return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
-  }
-
-  function chartBlocks(chart) {
-    return chart.blocks ? chart.blocks : [[chart.start, chart.end]];
-  }
-
-  function isChartActiveAt(chart, minNow, state) {
-    const st = state || nowBrtState();
-    if (isWeekendClosed(st)) return false;
-    return chartBlocks(chart).some(([st0, en0]) => {
-      const s = toMin(st0);
-      const e = toMin(en0);
-      if (s < e) return minNow >= s && minNow < e;
-      return minNow >= s || minNow < e; // wraps midnight (21:00-03:00)
-    });
-  }
-
-  function nextTransitionInfo(minNow) {
-    const marks = [...new Set(CHARTS.flatMap(c => chartBlocks(c).flatMap(([s, e]) => [toMin(s), toMin(e)])))].sort((a, b) => a - b); // inícios e fins da grade
-    let next = marks.find(m => m > minNow);
-    let diff = next !== undefined ? next - minNow : (1440 - minNow + marks[0]);
-    if (next === undefined) next = marks[0];
-    const h = Math.floor(diff / 60);
-    const m = diff % 60;
-    const hh = String(Math.floor(next / 60)).padStart(2, '0') + ':' + String(next % 60).padStart(2, '0');
-    return { nextLabel: hh, diffText: `${h}h${String(m).padStart(2, '0')}` };
-  }
-
-  function fmtUsd(v) {
-    const n = Number(v || 0);
-    const sign = n > 0 ? '+' : (n < 0 ? '-' : '');
-    return `${sign}US$ ${Math.abs(n).toFixed(2).replace('.', ',')}`;
-  }
-  function fmtPct(v) {
-    const n = Number(v || 0);
-    const sign = n > 0 ? '+' : (n < 0 ? '-' : '');
-    return `${sign}${Math.abs(n).toFixed(2).replace('.', ',')}%`;
-  }
-  function fmtR(v) {
-    const n = Number(v || 0);
-    const sign = n > 0 ? '+' : (n < 0 ? '-' : '');
-    return `${sign}${Math.abs(n).toFixed(2).replace('.', ',')}R`;
-  }
-  function esc(str) {
-    return String(str ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  }
-
-  // Theme
-  const savedTheme = localStorage.getItem('th_book_theme') || 'light';
-  document.documentElement.setAttribute('data-theme', savedTheme);
-  const themeBtn = document.getElementById('themeBtn');
-  themeBtn.textContent = savedTheme === 'dark' ? 'Tema claro' : 'Tema escuro';
-  themeBtn.addEventListener('click', () => {
-    const cur = document.documentElement.getAttribute('data-theme');
-    const next = cur === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('th_book_theme', next);
-    themeBtn.textContent = next === 'dark' ? 'Tema claro' : 'Tema escuro';
-  });
-
-  let newsFilterMode = 'ALL'; // 'ALL' (High+Medium+Holiday) | 'HIGH' (High+Holiday)
-  let showPastNews = false;
-  let newsMyAssetsOnly = true;
-
-  function parseNewsBrt() {
-    const nowMs = Date.now();
-    return (DATA.calendarNews || []).map(ev => {
-      const dt = new Date(ev.date);
-      const ts = dt.getTime();
-      const dStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(dt);
-      const tStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(dt);
-      const nyStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(dt);
-      const wStr = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', weekday: 'short' }).format(dt);
-      return { ...ev, ts, brtDate: dStr, brtTime: tStr, nyTime: nyStr, brtWeekday: wStr.replace('.', ''), passed: ts < nowMs };
-    }).sort((a, b) => a.ts - b.ts);
-  }
-
-  function getCurrencyAssetsMap() {
-    const map = {};
-    const add = (ccy, sym) => {
-      if (!map[ccy]) map[ccy] = new Set();
-      map[ccy].add(sym);
-    };
-    const syms = [...new Set(CHARTS.map(c => c.symbol))].sort();
-    syms.forEach(sym => {
-      if (sym.includes('USD') || sym === 'US30' || sym === 'SP500' || sym === 'NAS100' || sym === 'XAUUSD') add('USD', sym);
-      if (sym.includes('EUR') || sym === 'DAX40') add('EUR', sym);
-      if (sym.includes('GBP') || sym === 'UK100') add('GBP', sym);
-      if (sym.includes('JPY') || sym === 'JPN225') add('JPY', sym);
-      if (sym.includes('AUD')) add('AUD', sym);
-      if (sym.includes('NZD')) add('NZD', sym);
-      if (sym.includes('CHF')) add('CHF', sym);
-      if (sym.includes('CAD')) add('CAD', sym);
-    });
-    const out = {};
-    Object.keys(map).forEach(k => { out[k] = [...map[k]].sort(); });
-    return out;
-  }
-
-  // ===== Dia atual (virada à meia-noite BRT), dados ao vivo e recarga automática =====
-  let pendingRender = false;
-  let lastSeenUpdate = (DATA.meta && DATA.meta.lastUpdated) || '';
-
-  function optionKeys() {
-    return (dayKeys.includes(currentToday) || isNonTradingToday()) ? dayKeys : dayKeys.concat([currentToday]);
-  }
-  function refreshKeys() {
-    dayKeys = Object.keys(DATA.days || {}).sort();
-  }
-  function lastClosedBalance() {
-    const ks = dayKeys.filter(k => k < currentToday);
-    if (ks.length) return Number(DATA.days[ks[ks.length - 1]].balance || 0);
-    return Number((DATA.meta && DATA.meta.initialBalance) || 0);
-  }
-  function getExpectationsForDate(iso) {
-    const keys = Object.keys(DATA.days || {}).sort();
-    for (let i = keys.length - 1; i >= 0; i--) {
-      const o = DATA.days[keys[i]].outlookNextDay;
-      if (o && o.targetDate === iso) return o;
-    }
-    for (let i = keys.length - 1; i >= 0; i--) {
-      const o = DATA.days[keys[i]].outlookNextDay;
-      if (o) return Object.assign({ stale: true }, o);
-    }
-    return null;
-  }
-  function getPreMarketForDate(iso) {
-    return (DATA.preMarket && DATA.preMarket[iso]) ? DATA.preMarket[iso] : null;
-  }
-  function renderPreMarketContent(pm, fallbackSummary) {
-    if (!pm) {
-      return fallbackSummary ? `<ul class="clean">${fallbackSummary.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
-    }
-    const dxy = pm.dxyAnalysis;
-    const biasTxt = dxy && dxy.bias ? dxy.bias : '';
-    const biasCls = /alta|altista|bull/i.test(biasTxt) ? 'badge-green' : (/baixa|baixista|bear/i.test(biasTxt) ? 'badge-red' : 'badge-blue');
-    const trends = (pm.marketTrends && pm.marketTrends.length) ? pm.marketTrends : (fallbackSummary || []);
-    return `
-      ${dxy ? `
-        <div class="dxy-box">
-          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
-            <strong style="font-size:12px;">Mercado do Dólar (DXY)</strong>
-            ${biasTxt ? `<span class="badge ${biasCls}">${esc(biasTxt)}</span>` : ''}
-          </div>
-          ${Array.isArray(dxy.summary) ? `<ul class="clean">${dxy.summary.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p style="margin:0;">${esc(dxy.summary || '')}</p>`}
-        </div>
-      ` : ''}
-      ${trends.length ? `
-        <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase; margin-bottom:6px;">Tendências &amp; Expectativas do Pregão</div>
-        <ul class="clean">${trends.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-      ` : ''}
-    `;
-  }
-  function buildLiveDay() {
-    const lt = (DATA.liveToday && DATA.liveToday.date === currentToday) ? DATA.liveToday : null;
-    const bal = lastClosedBalance();
-    return {
-      date: currentToday,
-      isLive: true,
-      balance: lt ? lt.balance : bal,
-      pnlUsd: lt ? lt.pnlUsd : 0,
-      pnlPct: lt ? lt.pnlPct : 0,
-      pnlR: lt ? lt.pnlR : 0,
-      stopDiaHit: lt ? !!lt.stopDiaHit : false,
-      stopDiaLimitPct: (DATA.meta && DATA.meta.dailyStopPct) || 1.5,
-      blockedCost: lt ? (lt.blockedCost || 0) : 0,
-      blockedNews: lt ? (lt.blockedNews || 0) : 0,
-      trades: lt ? (lt.trades || []) : [],
-      manualUsd: lt ? (lt.manualUsd || 0) : 0,
-      manualTrades: lt ? (lt.manualTrades || []) : [],
-      filteredSetups: lt ? (lt.filteredSetups || []) : [],
-      generatedAt: lt ? lt.generatedAt : '',
-      macroSummary: [], newsEvents: [], positives: [], negatives: [], nextSteps: []
-    };
-  }
-  function liveCardsHtml(day) {
-    const brt = nowBrtState();
-    const weekend = isWeekendClosed(brt);
-    const reopen = weekend ? weekendReopenInfo(brt) : null;
-    const isSunAsiaLive = brt.dow === 0 && brt.min >= 21 * 60 && day.date === currentToday;
-    const dayDow = isoDayOfWeek(day.date);
-    const isAfterFriClose = dayDow === 5 && day.date === currentToday && brt.dow === 5 && brt.min >= 18 * 60;
-    const expectMonday = isSunAsiaLive || dayDow === 6 || dayDow === 0 || isAfterFriClose;
-    const targetIso = isSunAsiaLive ? day.date : (expectMonday ? addDaysIso(day.date, dayDow === 5 ? 3 : (dayDow === 6 ? 2 : 1)) : day.date);
-
-    const pm = getPreMarketForDate(targetIso);
-    const exp = getExpectationsForDate(targetIso);
-    const items = parseNewsBrt().filter(n => n.brtDate === targetIso);
-    const slots = {};
-    items.forEach(n => { (slots[n.brtTime] = slots[n.brtTime] || []).push(n); });
-    const times = Object.keys(slots).sort();
-    const holidays = items.filter(n => n.impact === 'Holiday');
-    const holAlert = (pm && pm.holidayAlert) || (exp && exp.holidayAlert) || '';
-    const holWarn = holidays.length > 0 || (/feriado|holiday|fechamento|reduzida/i.test(holAlert) && !/sem feriado/i.test(holAlert));
-
-    const topBarTitle = weekend
-      ? `<strong>Final de semana (${esc(day.date)}) · Mercado fechado</strong>`
-      : (isSunAsiaLive
-        ? `<strong>Pregão de segunda-feira (${esc(day.date)}) · Sessão Ásia aberta</strong>`
-        : `<strong>Pregão de hoje (${esc(day.date)}) · Em andamento</strong>`);
-    const topBarSub = weekend
-      ? `Nenhum gráfico ativo agora · A grade reabre ${reopen.label} BRT (em ${reopen.diffText}) para a sessão Ásia de segunda-feira (${esc(targetIso)})`
-      : (isSunAsiaLive
-        ? `Trades da Ásia de domingo a partir das 21:00 BRT contabilizados na segunda-feira (${esc(day.date)})`
-        : `Virada automática à 00:00 BRT · trades, prints e análise completa atualizados no fechamento (18:15 BRT)`);
-
-    const expTitle = (expectMonday || isSunAsiaLive)
-      ? `Análise Pré-Pregão · Segunda-feira (${esc(targetIso)})`
-      : `Análise Pré-Pregão (${esc(day.date)})`;
-    const expStaleMsg = expectMonday
-      ? `Projeção mais recente disponível (a projeção para segunda-feira ${esc(targetIso)} é gerada na sexta às 18:15 BRT).`
-      : `Projeção mais recente disponível (a de hoje será gerada às 18:15 de ontem pela automação).`;
-    const expEmptyMsg = expectMonday
-      ? `Ainda não há análise pré-pregão cadastrada para segunda-feira (${esc(targetIso)}).`
-      : `Ainda não há análise pré-pregão para hoje. Ela é gerada após o fechamento do dia anterior.`;
-
-    const newsTitle = (expectMonday || isSunAsiaLive)
-      ? `Agenda de notícias de segunda-feira (${esc(targetIso)} · BRT)`
-      : `Agenda de notícias de hoje (BRT)`;
-    const newsEmptyLabel = (expectMonday || isSunAsiaLive)
-      ? `Sem notícias High/Medium para segunda-feira`
-      : `Sem notícias High/Medium hoje`;
-
-    return `
-      ${pm ? `<div class="card">
-        <div class="card-title">
-          <span>${expTitle}</span>
-          <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
-            ${(pm && pm.updatedAt) ? `<span class="badge badge-muted">${esc(pm.updatedAt)}</span>` : ''}
-            ${(holAlert && holWarn) ? `<span class="badge badge-amber">${esc(holAlert)}</span>` : ''}
-          </div>
-        </div>
-        ${(pm || exp) ? `
-          ${(!pm && exp && exp.stale) ? `<p class="muted" style="font-size:12px; margin-top:0;">${expStaleMsg}</p>` : ''}
-          ${renderPreMarketContent(pm, null)}
-        ` : `<p class="muted">${expEmptyMsg}</p>`}
-        ${holidays.length ? `<div style="margin-top:8px;">${holidays.map(h => `<span class="badge badge-amber">Feriado ${esc(h.country)}: ${esc(h.title)}</span>`).join(' ')}</div>` : ''}
-      </div>` : ''}
-
-      <div class="card">
-        <div class="card-title">
-          <span>${newsTitle}</span>
-          <span class="badge badge-muted">${items.length} evento(s) · eventos passados ficam esmaecidos</span>
-        </div>
-        ${times.length ? `
-          <div class="table-wrap"><table>
-            <thead><tr><th style="width:80px;">Hora</th><th style="width:90px;">Moeda(s)</th><th style="width:90px;">Impacto</th><th>Evento(s)</th></tr></thead>
-            <tbody>
-              ${times.map(tm => {
-                const its = slots[tm];
-                const hasHol = its.some(i => i.impact === 'Holiday');
-                const hasHigh = its.some(i => i.impact === 'High');
-                const allPassed = its.every(i => i.passed);
-                const badge = hasHol ? '<span class="badge badge-amber">Feriado</span>' : (hasHigh ? '<span class="badge badge-red">High</span>' : '<span class="badge badge-amber">Medium</span>');
-                return `<tr style="${allPassed ? 'opacity:0.5;' : ''}">
-                  <td class="mono"><b>${esc(tm)}</b></td>
-                  <td><b>${esc([...new Set(its.map(i => i.country))].join(', '))}</b></td>
-                  <td>${badge}</td>
-                  <td>${its.map(i => `<div><b>${esc(i.title)}</b>${(i.forecast || i.previous) ? `<span class="mono muted" style="font-size:11px;"> (Prev: ${esc(i.forecast || '-')} | Ant: ${esc(i.previous || '-')})</span>` : ''}</div>`).join('')}</td>
-                </tr>`;
-              }).join('')}
-            </tbody>
-          </table></div>
-        ` : `<div style="padding:4px 0;"><span class="badge badge-green">${newsEmptyLabel}</span></div>`}
-      </div>
-    `;
-  }
-  function rerenderActive() {
-    const act = document.querySelector('.nav-tab.active');
-    const t = act ? act.dataset.tab : 'diario';
-    if (t === 'diario') renderDiario();
-    else if (t === 'desempenho') renderDesempenho();
-    else if (t === 'grade') renderGrade();
-    else if (t === 'noticias') renderNoticias();
-  }
-  function checkDayRollover() {
-    const nowDay = tradingDayBrtStr();
-    if (nowDay !== currentToday) {
-      const prevDefault = defaultTradingDate();
-      const followToday = (selectedDate === currentToday || selectedDate === prevDefault);
-      currentToday = nowDay;
-      if (followToday) {
-        selectedDate = defaultTradingDate();
-        calYear = Number(selectedDate.slice(0, 4));
-        calMonth = Number(selectedDate.slice(5, 7)) - 1;
-      }
-      rerenderActive();
-      reloadBookData();
-    }
-  }
-  function reloadBookData() {
-    return new Promise(resolve => {
-      const s = document.createElement('script');
-      s.src = './data.js?t=' + Date.now();
-      s.onload = () => {
-        const nd = window.TH_BOOK_DATA;
-        s.remove();
-        if (nd && nd.meta) {
-          const changed = nd.meta.lastUpdated !== lastSeenUpdate;
-          DATA = nd;
-          lastSeenUpdate = nd.meta.lastUpdated;
-          refreshKeys();
-          if (changed) pendingRender = true;
-        }
-        resolve();
-      };
-      s.onerror = () => { s.remove(); resolve(); };
-      document.head.appendChild(s);
-    });
-  }
-
-  // Clocks & Header Pills
-  function updateHeaderLive() {
-    const now = new Date();
-    document.getElementById('clockBrt').textContent = new Intl.DateTimeFormat('pt-BR', {
-      timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
-    }).format(now);
-    document.getElementById('clockNy').textContent = new Intl.DateTimeFormat('pt-BR', {
-      timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
-    }).format(now);
-
-    const brt = nowBrtState();
-    const minNow = brt.min;
-    const weekend = isWeekendClosed(brt);
-    const active = CHARTS.filter(c => isChartActiveAt(c, minNow, brt));
-    const trans = nextTransitionInfo(minNow);
-    const radarDot = document.getElementById('radarDot');
-    const radarText = document.getElementById('radarText');
-    if (weekend) {
-      const reopen = weekendReopenInfo(brt);
-      radarDot.className = 'dot dot-muted';
-      radarText.textContent = `Final de semana · 0/${CHARTS.length} gráficos ativos · reabre ${reopen.label} (${reopen.diffText})`;
-    } else if (active.length > 0) {
-      radarDot.className = 'dot dot-green';
-      radarText.textContent = `${active.length}/${CHARTS.length} gráficos ativos agora · próx. virada ${trans.nextLabel} (${trans.diffText})`;
-    } else {
-      radarDot.className = 'dot dot-muted';
-      radarText.textContent = `0/${CHARTS.length} ativos agora · abre às ${trans.nextLabel} (em ${trans.diffText})`;
-    }
-
-    const today = todayBrtStr();
-    const newsList = parseNewsBrt();
-    const holidaysToday = newsList.filter(n => n.brtDate === today && n.impact === 'Holiday');
-    const nextHighToday = newsList.find(n => !n.passed && n.brtDate === today && n.impact === 'High');
-    const nextHighWeek = newsList.find(n => !n.passed && n.impact === 'High');
-    const newsDot = document.getElementById('newsDot');
-    const newsText = document.getElementById('newsText');
-
-    if (holidaysToday.length > 0) {
-      newsDot.className = 'dot dot-amber';
-      const countries = [...new Set(holidaysToday.map(h => h.country))].join('/');
-      newsText.textContent = `FERIADO hoje (${countries}) · ${nextHighToday ? `Próx. High: ${nextHighToday.brtTime} ${nextHighToday.country}` : 'atenção à liquidez'}`;
-    } else if (nextHighToday) {
-      newsDot.className = 'dot dot-red';
-      newsText.textContent = `Próx. High hoje: ${nextHighToday.brtTime} ${nextHighToday.country} (${nextHighToday.title})`;
-    } else if (nextHighWeek) {
-      newsDot.className = 'dot dot-green';
-      newsText.textContent = `Sem High hoje · Próx: ${nextHighWeek.brtWeekday} ${nextHighWeek.brtTime} ${nextHighWeek.country}`;
-    } else {
-      newsDot.className = 'dot dot-green';
-      newsText.textContent = `Sem High restante na semana`;
-    }
-  }
-
-  // Modals
-  const infoModal = document.getElementById('infoModal');
-  document.getElementById('closeInfoModal').addEventListener('click', () => infoModal.classList.remove('open'));
-  infoModal.addEventListener('click', e => { if (e.target === infoModal) infoModal.classList.remove('open'); });
-
-  const lightboxModal = document.getElementById('lightboxModal');
-  document.getElementById('closeLightbox').addEventListener('click', () => lightboxModal.classList.remove('open'));
-  lightboxModal.addEventListener('click', e => { if (e.target === lightboxModal) lightboxModal.classList.remove('open'); });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') {
-      infoModal.classList.remove('open');
-      lightboxModal.classList.remove('open');
-    }
-  });
-
-  window.openPrintLightbox = function (src, label) {
-    document.getElementById('lightboxImg').src = src;
-    document.getElementById('lightboxTitle').textContent = label;
-    lightboxModal.classList.add('open');
-  };
-
-  document.getElementById('radarPill').addEventListener('click', () => {
-    const brt = nowBrtState();
-    const minNow = brt.min;
-    const weekend = isWeekendClosed(brt);
-    const reopen = weekend ? weekendReopenInfo(brt) : null;
-    const active = CHARTS.filter(c => isChartActiveAt(c, minNow, brt));
-    const inactive = CHARTS.filter(c => !isChartActiveAt(c, minNow, brt));
-    document.getElementById('infoModalTitle').textContent = weekend
-      ? `Radar de Sessões Agora (Final de semana · 0/${CHARTS.length} ativos)`
-      : `Radar de Sessões Agora (${active.length}/${CHARTS.length} ativos)`;
-    document.getElementById('infoModalBody').innerHTML = `
-      <p class="muted" style="margin-top:0">${weekend
-        ? `Mercado fechado (final de semana). Nenhum gráfico está ativo agora — a grade reabre em ${reopen.label} BRT (em ${reopen.diffText}).`
-        : 'Horário atual em Brasília (GMT-3). Gráficos fora da janela continuam gerenciando posições abertas, mas não disparam novas entradas.'}</p>
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title"><span class="pos">Ativos Agora (${active.length})</span></div>
-          ${active.length ? `<ul class="clean">${active.map(c => `<li><b>${c.symbol} ${c.tf}</b> <span class="mono muted">(${c.start}–${c.end})</span> · ${c.session} · PP: ${c.pp ? 'Sim' : 'Não'}</li>`).join('')}</ul>` : `<p class="muted">${weekend ? 'Nenhum gráfico ativo (final de semana).' : 'Nenhum gráfico na janela neste minuto.'}</p>`}
-        </div>
-        <div class="card">
-          <div class="card-title"><span class="muted">Em Espera (${inactive.length})</span></div>
-          <ul class="clean">${inactive.map(c => `<li><b>${c.symbol} ${c.tf}</b> <span class="mono muted">(${c.start}–${c.end})</span> · ${c.session}</li>`).join('')}</ul>
-        </div>
-      </div>
-    `;
-    infoModal.classList.add('open');
-  });
-
-  function switchTab(target) {
-    document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === target));
-    ['diario', 'desempenho', 'grade', 'noticias'].forEach(t => {
-      document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== target);
-    });
-    if (target === 'grade') renderGrade();
-    if (target === 'desempenho') renderDesempenho();
-    if (target === 'noticias') renderNoticias();
-  }
-
-  document.getElementById('newsPill').addEventListener('click', () => switchTab('noticias'));
-
-  // Tab Navigation
-  document.querySelectorAll('.nav-tab').forEach(btn => {
-    btn.addEventListener('click', () => switchTab(btn.dataset.tab));
-  });
-
-  // Notes Helpers (localStorage + GitHub Cloud Sync na branch 'notes')
-  function b64EncodeUtf8(str) {
-    const bytes = new TextEncoder().encode(str);
-    let bin = '';
-    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
-    return btoa(bin);
-  }
-  function b64DecodeUtf8(b64) {
-    const bin = atob(String(b64 || '').replace(/\s+/g, ''));
-    const bytes = new Uint8Array(bin.length);
-    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    return new TextDecoder().decode(bytes);
-  }
-  function getCloudCfg() {
-    try { return JSON.parse(localStorage.getItem('th_book_cloud_cfg') || 'null'); } catch (e) { return null; }
-  }
-  function setCloudCfg(cfg) {
-    if (!cfg) localStorage.removeItem('th_book_cloud_cfg');
-    else localStorage.setItem('th_book_cloud_cfg', JSON.stringify(cfg));
-  }
-  function getNotesMeta() {
-    try { return JSON.parse(localStorage.getItem('th_book_notes_meta') || '{}') || {}; } catch (e) { return {}; }
-  }
-  function setNotesMeta(meta) {
-    localStorage.setItem('th_book_notes_meta', JSON.stringify(meta));
-  }
-  function collectLocalNotes() {
-    const meta = getNotesMeta();
-    const out = {};
-    for (let i = 0; i < localStorage.length; i++) {
-      const k = localStorage.key(i);
-      if (k && k.startsWith('th_book_note_')) {
-        const key = k.slice('th_book_note_'.length);
-        out[key] = { text: localStorage.getItem(k) || '', updatedAt: Number(meta[key] || 0) };
-      }
-    }
-    return out;
-  }
-  function getNote(key) {
-    return localStorage.getItem(`th_book_note_${key}`) || '';
-  }
-  let cloudSyncState = { status: getCloudCfg() ? 'idle' : 'local', msg: '' };
-  let cloudPushTimer = null;
-  function updateCloudBadge() {
-    const b = document.getElementById('cloudStatusBadge');
-    if (!b) return;
-    const cfg = getCloudCfg();
-    if (!cfg || !cfg.token) {
-      b.className = 'badge badge-muted';
-      b.textContent = 'Só local';
-      return;
-    }
-    if (cloudSyncState.status === 'syncing') {
-      b.className = 'badge badge-amber';
-      b.textContent = 'Sincronizando...';
-    } else if (cloudSyncState.status === 'ok') {
-      b.className = 'badge badge-green';
-      b.textContent = cloudSyncState.msg || 'Nuvem sincronizada';
-    } else if (cloudSyncState.status === 'error') {
-      b.className = 'badge badge-red';
-      b.textContent = cloudSyncState.msg || 'Erro de sync';
-    } else {
-      b.className = 'badge badge-blue';
-      b.textContent = 'Nuvem ativa';
-    }
-  }
-  function setNote(key, val) {
-    localStorage.setItem(`th_book_note_${key}`, val);
-    const meta = getNotesMeta();
-    meta[key] = Date.now();
-    setNotesMeta(meta);
-    if (getCloudCfg()) {
-      clearTimeout(cloudPushTimer);
-      cloudPushTimer = setTimeout(() => syncNotesCloud('push'), 1500);
-    }
-  }
-  function applyMergedNotes(merged) {
-    const meta = getNotesMeta();
-    Object.keys(merged).forEach(key => {
-      const rec = merged[key];
-      if (!rec) return;
-      const cur = localStorage.getItem(`th_book_note_${key}`) || '';
-      const curTs = Number(meta[key] || 0);
-      if (Number(rec.updatedAt || 0) >= curTs) {
-        if (rec.text !== cur) localStorage.setItem(`th_book_note_${key}`, rec.text || '');
-        meta[key] = Number(rec.updatedAt || curTs);
-        document.querySelectorAll(`textarea[data-note-key="${CSS.escape(key)}"]`).forEach(ta => {
-          if (document.activeElement !== ta && ta.value !== (rec.text || '')) ta.value = rec.text || '';
-        });
-      }
-    });
-    setNotesMeta(meta);
-  }
-  async function syncNotesCloud(mode = 'pull', retry = 0) {
-    const cfg = getCloudCfg();
-    if (!cfg || !cfg.owner || !cfg.repo || !cfg.token) {
-      cloudSyncState = { status: 'local', msg: '' };
-      updateCloudBadge();
-      return;
-    }
-    const branch = cfg.branch || 'notes';
-    const url = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/notes.json`;
-    cloudSyncState = { status: 'syncing', msg: '' };
-    updateCloudBadge();
-    try {
-      const res = await fetch(`${url}?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, {
-        headers: { 'Authorization': `Bearer ${cfg.token}`, 'Accept': 'application/vnd.github+json' },
-        cache: 'no-store'
-      });
-      let sha = null;
-      let remoteNotes = {};
-      if (res.status === 200) {
-        const j = await res.json();
-        sha = j.sha;
-        const parsed = JSON.parse(b64DecodeUtf8(j.content || ''));
-        remoteNotes = parsed.notes || {};
-      } else if (res.status !== 404) {
-        throw new Error(`HTTP ${res.status}`);
-      }
-      const localNotes = collectLocalNotes();
-      const merged = {};
-      const keys = new Set([...Object.keys(remoteNotes), ...Object.keys(localNotes)]);
-      let needPush = (mode === 'push');
-      keys.forEach(k => {
-        const r = remoteNotes[k];
-        const l = localNotes[k];
-        if (r && l) {
-          if ((l.updatedAt || 0) > (r.updatedAt || 0) && l.text !== r.text) { merged[k] = l; needPush = true; }
-          else merged[k] = r;
-        } else if (l) {
-          merged[k] = l;
-          if (l.text) needPush = true;
-        } else if (r) {
-          merged[k] = r;
-        }
-      });
-      applyMergedNotes(merged);
-      if (needPush) {
-        const payload = { version: 1, updatedAt: new Date().toISOString(), notes: merged };
-        const body = {
-          message: `Sync notas ${todayBrtStr()}`,
-          content: b64EncodeUtf8(JSON.stringify(payload, null, 2)),
-          branch
-        };
-        if (sha) body.sha = sha;
-        const putRes = await fetch(url, {
-          method: 'PUT',
-          headers: {
-            'Authorization': `Bearer ${cfg.token}`,
-            'Accept': 'application/vnd.github+json',
-            'Content-Type': 'application/json'
-          },
-          body: JSON.stringify(body)
-        });
-        if (putRes.status === 409 && retry < 1) return syncNotesCloud('push', retry + 1);
-        if (!putRes.ok) throw new Error(`PUT ${putRes.status}`);
-      }
-      const hhmm = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit' }).format(new Date());
-      cloudSyncState = { status: 'ok', msg: `Sincronizado ${hhmm}` };
-    } catch (err) {
-      cloudSyncState = { status: 'error', msg: `Erro (${err.message || 'rede'})` };
-    }
-    updateCloudBadge();
-  }
-  function openNotesCloudModal() {
-    const cfg = getCloudCfg() || { owner: '', repo: 'th-book-diario', branch: 'notes', token: '' };
-    document.getElementById('infoModalTitle').textContent = 'Sincronizar Anotações (Notebook ↔ Celular)';
-    document.getElementById('infoModalBody').innerHTML = `
-      <p class="muted" style="margin-top:0">As anotações pessoais são salvas na branch privada <code>notes</code> (arquivo <code>notes.json</code>) do seu repositório no GitHub. Nada é enviado para servidores de terceiros.</p>
-      <div style="display:grid; gap:10px; max-width:520px;">
-        <label style="font-size:12px; font-weight:600;">Usuário GitHub
-          <input id="cfgOwner" type="text" value="${esc(cfg.owner || '')}" placeholder="ex: igormsigrist" style="width:100%; margin-top:4px; padding:8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text);">
-        </label>
-        <label style="font-size:12px; font-weight:600;">Repositório privado
-          <input id="cfgRepo" type="text" value="${esc(cfg.repo || 'th-book-diario')}" style="width:100%; margin-top:4px; padding:8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text);">
-        </label>
-        <label style="font-size:12px; font-weight:600;">Token GitHub (Fine-Grained · só Contents Read &amp; Write neste repo)
-          <input id="cfgToken" type="password" value="${esc(cfg.token || '')}" placeholder="github_pat_..." style="width:100%; margin-top:4px; padding:8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text);">
-        </label>
-        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:4px;">
-          <button class="btn btn-primary" id="saveCloudCfgBtn" type="button">Salvar e Sincronizar</button>
-          ${cfg.token ? `<button class="btn" id="copyPairLinkBtn" type="button">Copiar link de pareamento para o celular</button>` : ''}
-          ${cfg.token ? `<button class="btn" id="clearCloudCfgBtn" type="button">Desconectar</button>` : ''}
-        </div>
-        <div id="cloudCfgFeedback" class="muted" style="font-size:12px;"></div>
-      </div>
-    `;
-    document.getElementById('saveCloudCfgBtn').addEventListener('click', async () => {
-      const owner = document.getElementById('cfgOwner').value.trim();
-      const repo = document.getElementById('cfgRepo').value.trim() || 'th-book-diario';
-      const token = document.getElementById('cfgToken').value.trim();
-      if (!owner || !token) { document.getElementById('cloudCfgFeedback').textContent = 'Preencha usuário e token.'; return; }
-      setCloudCfg({ owner, repo, branch: 'notes', token });
-      await syncNotesCloud('push');
-      renderDiario();
-      openNotesCloudModal();
-    });
-    const cp = document.getElementById('copyPairLinkBtn');
-    if (cp) cp.addEventListener('click', async () => {
-      const cur = getCloudCfg();
-      const pairUrl = `${location.origin}${location.pathname}#pair=${b64EncodeUtf8(JSON.stringify(cur))}`;
-      try {
-        await navigator.clipboard.writeText(pairUrl);
-        document.getElementById('cloudCfgFeedback').textContent = 'Link copiado! Abra 1 vez no navegador do celular para parear e depois apague a mensagem onde enviou o link.';
-      } catch (e) {
-        prompt('Copie o link abaixo, abra 1 vez no celular e depois apague a mensagem:', pairUrl);
-      }
-    });
-    const cl = document.getElementById('clearCloudCfgBtn');
-    if (cl) cl.addEventListener('click', () => {
-      setCloudCfg(null);
-      cloudSyncState = { status: 'local', msg: '' };
-      infoModal.classList.remove('open');
-      renderDiario();
-    });
-    infoModal.classList.add('open');
-  }
-  (function checkPairHash() {
-    if (location.hash && location.hash.startsWith('#pair=')) {
-      try {
-        const raw = b64DecodeUtf8(location.hash.slice(6));
-        const cfg = JSON.parse(raw);
-        if (cfg && cfg.owner && cfg.repo && cfg.token) setCloudCfg({ owner: cfg.owner, repo: cfg.repo, branch: cfg.branch || 'notes', token: cfg.token });
-      } catch (e) {}
-      history.replaceState(null, '', location.pathname + location.search);
-    }
-  })();
-
-  // ==================== ABA 1: DIARIO ====================
-  function renderDiario() {
-    const el = document.getElementById('tab-diario');
-    const brt = nowBrtState();
-    const nonTradingNow = isNonTradingToday(brt);
-    const day = DATA.days[selectedDate] || (selectedDate === currentToday ? buildLiveDay() : null);
-    const monthNames = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
-    const firstDow = new Date(calYear, calMonth, 1).getDay();
-    const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
-
-    let calCells = '';
-    for (let i = 0; i < firstDow; i++) calCells += `<div class="cal-day empty"></div>`;
-    for (let d = 1; d <= daysInMonth; d++) {
-      const iso = `${calYear}-${String(calMonth + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
-      const rec = DATA.days[iso];
-      let cls = 'cal-day';
-      let sub = '';
-      if (rec) {
-        cls += ' has-data';
-        if (rec.pnlPct > 0.01) cls += ' win';
-        else if (rec.pnlPct < -0.01) cls += ' loss';
-        else cls += ' flat';
-        sub = `<div class="cal-pct">${rec.pnlPct > 0 ? '+' : ''}${rec.pnlPct.toFixed(2)}%</div>`;
-      }
-      if (iso === currentToday && (rec || !nonTradingNow)) { cls += ' is-today'; if (!rec) { cls += ' has-data'; sub = '<div class="cal-pct">Hoje</div>'; } }
-      if (iso === selectedDate) cls += ' selected';
-      calCells += `<div class="${cls}" data-date="${iso}"><span>${d}</span>${sub}</div>`;
-    }
-
-    const trades = day ? (day.trades || []) : [];
-    const wins = trades.filter(t => t.pnlUsd > 0 && t.status !== 'BE' && t.status !== 'TROCA TF').length;
-    const bes = trades.filter(t => t.status !== 'ABERTA' && (Math.abs(t.pnlUsd) < 0.01 || t.status === 'BE')).length;
-    const losses = trades.filter(t => t.pnlUsd < 0 && t.status !== 'BE' && t.status !== 'TROCA TF').length;
-    const stopLimit = day ? (day.stopDiaLimitPct || DATA.meta.dailyStopPct || 1.5) : 1.5;
-    const ddUsed = day && day.pnlPct < 0 ? Math.min(100, (Math.abs(day.pnlPct) / stopLimit) * 100) : 0;
-
-    el.innerHTML = `
-      <div class="diario-layout">
-        <aside>
-          <div class="card">
-            <div class="cal-head">
-              <button class="btn" id="calPrev" type="button">&lsaquo;</button>
-              <strong>${monthNames[calMonth]} ${calYear}</strong>
-              <button class="btn" id="calNext" type="button">&rsaquo;</button>
-            </div>
-            <div class="cal-grid">
-              <div class="cal-dow">D</div><div class="cal-dow">S</div><div class="cal-dow">T</div>
-              <div class="cal-dow">Q</div><div class="cal-dow">Q</div><div class="cal-dow">S</div><div class="cal-dow">S</div>
-              ${calCells}
-            </div>
-            <div style="margin-top:12px; display:flex; gap:6px; align-items:center;">
-              <select id="daySelect" style="flex:1; padding:6px 8px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2); color:var(--text); font-family:var(--mono); font-size:12px;">
-                ${optionKeys().slice().reverse().map(k => `<option value="${k}" ${k === selectedDate ? 'selected' : ''}>${k} ${DATA.days[k] ? '(' + fmtPct(DATA.days[k].pnlPct) + ')' : (brt.dow === 0 && brt.min >= 21 * 60 ? '(Hoje · Ásia aberta)' : '(Hoje · Em andamento)')}</option>`).join('')}
-              </select>
-              <button class="btn" id="todayBtn" type="button">Hoje</button>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-title">
-              <span>Anotações &amp; Nuvem</span>
-              <span class="badge badge-muted" id="cloudStatusBadge">Só local</span>
-            </div>
-            <p class="muted" style="font-size:12px; margin-top:0">Notas salvas neste navegador e sincronizadas entre notebook e celular via repositório privado.</p>
-            <div style="display:flex; gap:8px; flex-wrap:wrap;">
-              <button class="btn btn-primary" id="openCloudCfgBtn" type="button">Configurar / Parear</button>
-              ${getCloudCfg() ? `<button class="btn" id="syncNowBtn" type="button">Sincronizar agora</button>` : ''}
-              <button class="btn" id="exportNotesBtn" type="button">Exportar JSON</button>
-              <label class="btn" style="cursor:pointer;">
-                Importar
-                <input type="file" id="importNotesInput" accept=".json" style="display:none;">
-              </label>
-            </div>
-            <div class="muted mono" style="font-size:11px; margin-top:10px;">Última sincronização do Book:<br>${esc(DATA.meta.lastUpdated || '-')}</div>
-          </div>
-        </aside>
-
-        <div>
-          ${day ? `
-            <div class="grid-5" style="margin-bottom:16px;">
-              <div class="kpi">
-                <div class="kpi-label">Resultado do Dia</div>
-                <div class="kpi-val ${day.pnlUsd >= 0 ? 'pos' : 'neg'}">${fmtUsd(day.pnlUsd)}</div>
-                <div class="kpi-sub mono">${fmtPct(day.pnlPct)} · Saldo ${fmtUsd(day.balance).replace('+', '')}${day.manualUsd ? `<br>Manuais ${fmtUsd(day.manualUsd)} (só no saldo)<br><strong>Conta no dia ${fmtUsd(day.pnlUsd + day.manualUsd)}</strong>` : ''}</div>
-              </div>
-              <div class="kpi">
-                <div class="kpi-label">Resultado em R</div>
-                <div class="kpi-val ${day.pnlR >= 0 ? 'pos' : 'neg'}">${fmtR(day.pnlR)}</div>
-                <div class="kpi-sub">${trades.length} trade(s) real(is)</div>
-              </div>
-              <div class="kpi">
-                <div class="kpi-label">Placar (W / BE / L)</div>
-                <div class="kpi-val">${wins} / ${bes} / ${losses}</div>
-                <div class="kpi-sub">Win rate: ${trades.length ? Math.round((wins / trades.length) * 100) : 0}%</div>
-              </div>
-              <div class="kpi">
-                <div class="kpi-label">Stop Diário (-${stopLimit.toFixed(1).replace('.', ',')}%)</div>
-                <div class="kpi-val ${day.stopDiaHit ? 'neg' : ''}">${day.stopDiaHit ? 'ATINGIDO' : 'OK'}</div>
-                <div class="progress-track"><div class="progress-fill" style="width:${ddUsed.toFixed(0)}%; background:${ddUsed >= 85 ? 'var(--red)' : 'var(--amber)'};"></div></div>
-              </div>
-              <div class="kpi">
-                <div class="kpi-label">Bloqueios do Robô</div>
-                <div class="kpi-val">${(day.blockedCost || 0) + (day.blockedNews || 0)}</div>
-                <div class="kpi-sub">Custo: ${day.blockedCost || 0} · Notícia: ${day.blockedNews || 0}</div>
-              </div>
-            </div>
-
-            ${day.noteStopLimit ? `<div class="card" style="padding:10px 14px; border-left:4px solid var(--accent); margin-bottom:16px;"><span class="badge badge-blue">Nota de configuração</span> <span style="margin-left:6px;">${esc(day.noteStopLimit)}</span></div>` : ''}
-
-            ${day.isLive ? liveCardsHtml(day) : ''}
-            <div class="card" ${day.isLive ? 'style="display:none"' : ''}>
-              <div class="card-title">
-                <span>Pós-Pregão · Panorama Macro, Dólar &amp; Notícias (${esc(day.date)})</span>
-                <span class="badge badge-muted">Fechamento 18:15 BRT</span>
-              </div>
-              ${day.expectationCheck ? `<div class="expect-box"><strong>Aderência ao Pré-Pregão:</strong> ${esc(day.expectationCheck)}</div>` : ''}
-              ${day.dxySummary ? `
-                <div class="dxy-box">
-                  <strong style="font-size:12px; display:block; margin-bottom:4px;">Mercado do Dólar (DXY)</strong>
-                  ${Array.isArray(day.dxySummary) ? `<ul class="clean">${day.dxySummary.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p style="margin:0;">${esc(day.dxySummary)}</p>`}
-                </div>
-              ` : ''}
-              <div class="grid-2">
-                <div>
-                  <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase; margin-bottom:6px;">Mercado &amp; Volatilidade</div>
-                  <ul class="clean">${(day.macroSummary || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-                </div>
-                <div>
-                  <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase; margin-bottom:6px;">Principais Eventos Econômicos</div>
-                  <ul class="clean">${(day.newsEvents || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-                </div>
-              </div>
-              ${(() => {
-                const pmDay = day.preMarket || getPreMarketForDate(day.date);
-                return pmDay ? `<details class="pm-details"><summary>Ver Análise Pré-Pregão registrada (${esc(day.date)})</summary><div style="margin-top:8px;">${renderPreMarketContent(pmDay)}</div></details>` : '';
-              })()}
-              ${day.outlookNextDay ? (() => {
-                const nextPm = day.outlookNextDay.targetDate ? getPreMarketForDate(day.outlookNextDay.targetDate) : null;
-                const isMon = day.outlookNextDay.targetDate && isoDayOfWeek(day.outlookNextDay.targetDate) === 1;
-                return `
-                  <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border);">
-                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
-                      <div class="muted" style="font-size:11px; font-weight:700; text-transform:uppercase;">${isMon ? `Pré-Pregão · O que esperar para segunda-feira (${esc(day.outlookNextDay.targetDate)})` : `Pré-Pregão · O que esperar para o próximo pregão (${esc(day.outlookNextDay.targetDate || '')})`}</div>
-                      <span class="badge ${/feriado|holiday|fechamento|reduzida/i.test((nextPm && nextPm.holidayAlert) || day.outlookNextDay.holidayAlert || '') && !/sem feriado/i.test((nextPm && nextPm.holidayAlert) || day.outlookNextDay.holidayAlert || '') ? 'badge-amber' : 'badge-green'}">
-                        ${esc((nextPm && nextPm.holidayAlert) || day.outlookNextDay.holidayAlert || 'Liquidez normal')}
-                      </span>
-                    </div>
-                    ${nextPm ? renderPreMarketContent(nextPm, day.outlookNextDay.summary) : `<ul class="clean">${(day.outlookNextDay.summary || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`}
-                  </div>
-                `;
-              })() : ''}
-            </div>
-
-            ${(day.manualTrades && day.manualTrades.length) ? `<div class="card" style="margin-bottom:16px;">
-              <div class="card-title">
-                <span>Operações manuais (${day.manualTrades.length}) · só no saldo</span>
-                <span class="muted" style="font-size:12px;">Fora do resultado, do R e do placar do robô</span>
-              </div>
-              <div class="table-wrap"><table>
-                <thead><tr><th>Hora</th><th>Ativo</th><th>Dir.</th><th>Lote</th><th>Entrada → Saída</th><th>Resultado</th></tr></thead>
-                <tbody>${day.manualTrades.map(m => `<tr><td class="mono">${esc(m.openTime)}–${esc(m.closeTime)}</td><td>${esc(m.symbol)}</td><td>${esc(m.dir)}</td><td class="mono">${m.lots}</td><td class="mono">${esc(m.entryReal)} → ${esc(m.exitReal)}</td><td class="mono ${m.pnlUsd >= 0 ? 'pos' : 'neg'}">${fmtUsd(m.pnlUsd)}</td></tr>`).join('')}</tbody>
-              </table></div>
-              <div class="muted" style="font-size:12px; margin-top:6px;">Total manual: ${fmtUsd(day.manualUsd || 0)}</div>
-            </div>` : ''}
-
-            <div class="card">
-              <div class="card-title">
-                <span>Trades Reais do Dia (${trades.length})</span>
-                <span class="muted" style="font-size:12px;">Clique em qualquer print para ampliar</span>
-              </div>
-              ${trades.length ? [...trades].reverse().map((t, idx) => `
-                <div class="trade-card">
-                  <div class="trade-header">
-                    <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-                      <strong style="font-size:15px;">#${trades.length - idx} · ${esc(t.symbol)} ${esc(t.tf)}</strong>
-                      <span class="badge ${t.dir === 'Compra' ? 'badge-green' : 'badge-red'}">${esc(t.dir)}</span>
-                      <span class="badge badge-blue">${esc(t.type || 'HTF')}</span>
-                      ${t.partialHit ? '<span class="badge badge-purple">Parcial</span>' : ''}
-                      ${t.beHit ? '<span class="badge badge-amber">BE</span>' : ''}
-                      <span class="badge ${t.status === 'TROCA TF' ? 'badge-muted' : t.pnlUsd >= 0 ? 'badge-green' : 'badge-red'}">${esc(t.status)}</span>
-                    </div>
-                    <div class="mono" style="font-weight:800; font-size:15px;" class="${t.pnlUsd >= 0 ? 'pos' : 'neg'}">
-                      <span class="${t.pnlUsd >= 0 ? 'pos' : 'neg'}">${fmtUsd(t.pnlUsd)} (${fmtR(t.pnlR)})</span>
-                    </div>
-                  </div>
-
-                  <div class="trade-specs">
-                    <div><div class="spec-label">Horário (${esc(t.tzLabel || 'Srv')})</div><div class="spec-val">${esc(t.openTime)} → ${esc(t.closeTime)} (${esc(t.duration)})</div></div>
-                    <div><div class="spec-label">Lote / Risco</div><div class="spec-val">${esc(t.lots)} · US$ ${Number(t.riskUsd || 0).toFixed(2).replace('.', ',')}</div></div>
-                    <div><div class="spec-label">Desenho (E / SL / TP)</div><div class="spec-val">${esc(t.entryPlan)} | ${esc(t.slPlan)} | ${esc(t.tpPlan)}</div></div>
-                    <div><div class="spec-label">Execução Real / Slip</div><div class="spec-val">${esc(t.entryReal)} → ${esc(t.exitReal)} (${esc(t.slippage || '0')})</div></div>
-                  </div>
-
-                  <p style="margin:6px 0 8px 0;"><strong>Leitura técnica:</strong> ${esc(t.analysis)}</p>
-
-                  ${(t.prints && t.prints.length) ? `
-                    <div class="prints-grid">
-                      ${t.prints.map(p => `
-                        <div class="print-thumb" onclick="openPrintLightbox('${esc(p.path)}', '${esc(t.symbol)} ${esc(t.tf)} · ${esc(p.tag)}')">
-                          <img src="${esc(p.path)}" alt="${esc(p.tag)}">
-                          <div class="print-cap">${esc(p.tag)}</div>
-                        </div>
-                      `).join('')}
-                    </div>
-                  ` : `<div class="muted" style="font-size:12px;">Sem prints PNG vinculados a este trade (captura automática ativa na <code>TH_Ordens v2.13</code> a partir de 03/12).</div>`}
-
-                  <div style="margin-top:10px;">
-                    <div class="muted" style="font-size:11px; font-weight:700; margin-bottom:4px;">Anotação pessoal deste trade (salva automático):</div>
-                    <textarea class="notes-box" data-note-key="trade_${esc(t.id)}" placeholder="Escreva sua observação sobre entrada, contexto, emoção ou execução...">${esc(getNote('trade_' + t.id))}</textarea>
-                  </div>
-                </div>
-              `).join('') : '<p class="muted">Nenhum trade executado neste dia.</p>'}
-            </div>
-
-            <div class="card">
-              <div class="card-title">Setups Filtrados pelo Robô (${(day.filteredSetups || []).length})</div>
-              ${(day.filteredSetups && day.filteredSetups.length) ? `
-                <div class="table-wrap">
-                  <table>
-                    <thead><tr><th>Hora</th><th>Ativo</th><th>Direção</th><th>Motivo do Bloqueio</th><th>Desfecho Teórico</th></tr></thead>
-                    <tbody>
-                      ${day.filteredSetups.map(f => `
-                        <tr>
-                          <td class="mono">${esc(f.time)}</td>
-                          <td><b>${esc(f.symbol)} ${esc(f.tf)}</b></td>
-                          <td>${esc(f.dir)}</td>
-                          <td>${esc(f.reason)}</td>
-                          <td><span class="badge ${f.verdict === 'saved' ? 'badge-green' : 'badge-amber'}">${esc(f.theoreticalOutcome)}</span></td>
-                        </tr>
-                      `).join('')}
-                    </tbody>
-                  </table>
-                </div>
-              ` : '<p class="muted">Nenhum bloqueio registrado.</p>'}
-            </div>
-
-            <div class="grid-3" ${day.isLive ? 'style="display:none"' : ''}>
-              <div class="card">
-                <div class="card-title"><span class="pos">Pontos Positivos</span></div>
-                <ul class="clean">${(day.positives || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-              </div>
-              <div class="card">
-                <div class="card-title"><span class="neg">Pontos Negativos</span></div>
-                <ul class="clean">${(day.negatives || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-              </div>
-              <div class="card">
-                <div class="card-title"><span class="badge badge-blue">Próximos Passos</span></div>
-                <ul class="clean">${(day.nextSteps || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-              </div>
-            </div>
-
-            <div class="card" style="margin-top:16px;">
-              <div class="card-title">Observações Gerais do Pregão (${esc(day.date)})</div>
-              <textarea class="notes-box" data-note-key="day_${esc(day.date)}" placeholder="Resumo pessoal do dia, disciplina, condições do mercado...">${esc(getNote('day_' + day.date))}</textarea>
-            </div>
-          ` : '<div class="card"><p class="muted">Sem dados registrados para esta data.</p></div>'}
-        </div>
-      </div>
-    `;
-
-    // Bind events
-    const tb = document.getElementById('todayBtn');
-    if (tb) tb.addEventListener('click', () => {
-      selectedDate = defaultTradingDate();
-      calYear = Number(selectedDate.slice(0, 4));
-      calMonth = Number(selectedDate.slice(5, 7)) - 1;
-      renderDiario();
-    });
-    document.getElementById('calPrev').addEventListener('click', () => {
-      calMonth--; if (calMonth < 0) { calMonth = 11; calYear--; } renderDiario();
-    });
-    document.getElementById('calNext').addEventListener('click', () => {
-      calMonth++; if (calMonth > 11) { calMonth = 0; calYear++; } renderDiario();
-    });
-    document.querySelectorAll('.cal-day.has-data').forEach(cell => {
-      cell.addEventListener('click', () => { selectedDate = cell.dataset.date; renderDiario(); });
-    });
-    document.getElementById('daySelect').addEventListener('change', e => {
-      selectedDate = e.target.value;
-      calYear = Number(selectedDate.slice(0, 4));
-      calMonth = Number(selectedDate.slice(5, 7)) - 1;
-      renderDiario();
-    });
-    document.querySelectorAll('textarea[data-note-key]').forEach(ta => {
-      ta.addEventListener('input', () => setNote(ta.dataset.noteKey, ta.value));
-    });
-    updateCloudBadge();
-    const ocb = document.getElementById('openCloudCfgBtn');
-    if (ocb) ocb.addEventListener('click', openNotesCloudModal);
-    const snb = document.getElementById('syncNowBtn');
-    if (snb) snb.addEventListener('click', () => syncNotesCloud('pull'));
-    document.getElementById('exportNotesBtn').addEventListener('click', () => {
-      const notes = {};
-      for (let i = 0; i < localStorage.length; i++) {
-        const k = localStorage.key(i);
-        if (k && k.startsWith('th_book_note_')) notes[k] = localStorage.getItem(k);
-      }
-      const blob = new Blob([JSON.stringify(notes, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = `th_book_notas_${todayBrtStr()}.json`;
-      a.click();
-    });
-    document.getElementById('importNotesInput').addEventListener('change', e => {
-      const file = e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = () => {
-        try {
-          const obj = JSON.parse(reader.result);
-          Object.keys(obj).forEach(k => { if (k.startsWith('th_book_note_')) localStorage.setItem(k, obj[k]); });
-          renderDiario();
-        } catch (err) { alert('Arquivo JSON inválido.'); }
-      };
-      reader.readAsText(file);
-    });
-  }
-
-  // ==================== ABA 2: DESEMPENHO ====================
-  function renderDesempenho() {
-    const el = document.getElementById('tab-desempenho');
-    const phase = Number(localStorage.getItem('th_book_phase') || DATA.meta.phase || 1);
-    const targetPct = phase === 1 ? (DATA.meta.targetF1Pct || 8) : (phase === 2 ? (DATA.meta.targetF2Pct || 5) : 10);
-
-    const allDays = dayKeys.map(k => DATA.days[k]);
-    const allTrades = allDays.flatMap(d => (d.trades || []).map(t => ({ ...t, date: d.date })));
-    const totalUsd = allDays.reduce((s, d) => s + Number(d.pnlUsd || 0), 0);
-    const totalPct = allDays.reduce((s, d) => s + Number(d.pnlPct || 0), 0);
-    const totalR = allDays.reduce((s, d) => s + Number(d.pnlR || 0), 0);
-    const profitDays = allDays.filter(d => Number(d.pnlPct || 0) >= (DATA.meta.minProfitDayPct || 0.5)).length;
-    const wins = allTrades.filter(t => t.pnlUsd > 0);
-    const losses = allTrades.filter(t => t.pnlUsd < 0);
-    const winRate = allTrades.length ? (wins.filter(t => t.status !== 'BE').length / allTrades.length) * 100 : 0;
-    const grossWin = wins.reduce((s, t) => s + t.pnlUsd, 0);
-    const grossLoss = Math.abs(losses.reduce((s, t) => s + t.pnlUsd, 0));
-    const pf = grossLoss > 0 ? (grossWin / grossLoss) : (grossWin > 0 ? 99 : 0);
-    const expR = allTrades.length ? (totalR / allTrades.length) : 0;
-
-    // Progress towards target & DD safety
-    const targetProgress = Math.max(0, Math.min(100, (totalPct / targetPct) * 100));
-    const ddUsedPct = totalPct < 0 ? Math.min(100, (Math.abs(totalPct) / (DATA.meta.maxDdPct || 10)) * 100) : 0;
-
-    // Breakdown by Symbol + TF
-    const byAsset = {};
-    allTrades.forEach(t => {
-      const k = `${t.symbol} ${t.tf}`;
-      if (!byAsset[k]) byAsset[k] = { key: k, n: 0, wins: 0, usd: 0, r: 0 };
-      byAsset[k].n++;
-      if (t.pnlUsd > 0 && t.status !== 'BE') byAsset[k].wins++;
-      byAsset[k].usd += Number(t.pnlUsd || 0);
-      byAsset[k].r += Number(t.pnlR || 0);
-    });
-    const assetRows = Object.values(byAsset).sort((a, b) => b.r - a.r);
-
-    // Projeções Mensais (21 pregões úteis/mês) & Resumo Mensal
-    const nDias = allDays.length;
-    const mediaPctDia = nDias ? totalPct / nDias : 0;
-    const mediaUsdDia = nDias ? totalUsd / nDias : 0;
-    const curBal = nDias ? Number(allDays[nDias - 1].balance || DATA.meta.initialBalance || 2500) : Number(DATA.meta.initialBalance || 2500);
-    const faltaPct = Math.max(0, targetPct - totalPct);
-    const realMesPct = mediaPctDia * 21;
-    const realMesUsd = mediaUsdDia * 21;
-    const diasRestReal = mediaPctDia > 0.005 ? Math.ceil(faltaPct / mediaPctDia) : null;
-    const consMesPct = 1.85;
-    const consMesUsd = curBal * (consMesPct / 100);
-    const baseMesPct = 2.95;
-    const baseMesUsd = curBal * (baseMesPct / 100);
-
-    const byMonth = {};
-    allDays.forEach(d => {
-      const m = d.date.slice(0, 7);
-      if (!byMonth[m]) byMonth[m] = { mes: m, dias: 0, trades: 0, wins: 0, profitDays: 0, blocked: 0, r: 0, pct: 0, usd: 0 };
-      const bm = byMonth[m];
-      bm.dias++;
-      const dt = d.trades || [];
-      bm.trades += dt.length;
-      bm.wins += dt.filter(t => t.pnlUsd > 0 && t.status !== 'BE' && t.status !== 'TROCA TF').length;
-      if (Number(d.pnlPct || 0) >= (DATA.meta.minProfitDayPct || 0.5)) bm.profitDays++;
-      bm.blocked += (d.blockedCost || 0) + (d.blockedNews || 0);
-      bm.r += Number(d.pnlR || 0);
-      bm.pct += Number(d.pnlPct || 0);
-      bm.usd += Number(d.pnlUsd || 0);
-    });
-    const monthRows = Object.values(byMonth).sort((a, b) => b.mes.localeCompare(a.mes));
-
-    // SVG Equity Curve
-    let cumPct = 0;
-    const pts = [{ label: 'Início', pct: 0 }];
-    allDays.forEach(d => { cumPct += Number(d.pnlPct || 0); pts.push({ label: d.date, pct: cumPct }); });
-    const minY = Math.min(-2, ...pts.map(p => p.pct));
-    const maxY = Math.max(2, ...pts.map(p => p.pct));
-    const W = 760, H = 200, pad = 28;
-    const mapX = i => pts.length <= 1 ? pad : pad + (i / (pts.length - 1)) * (W - pad * 2);
-    const mapY = v => H - pad - ((v - minY) / (maxY - minY || 1)) * (H - pad * 2);
-    const polyPts = pts.map((p, i) => `${mapX(i).toFixed(1)},${mapY(p.pct).toFixed(1)}`).join(' ');
-
-    el.innerHTML = `
-      <div class="card">
-        <div class="card-title">
-          <span>Termômetro The5ers High Stakes 2-Step</span>
-          <div style="display:flex; gap:6px;">
-            <button class="chip ${phase === 1 ? 'active' : ''}" data-phase="1">Fase 1 (+8%)</button>
-            <button class="chip ${phase === 2 ? 'active' : ''}" data-phase="2">Fase 2 (+5%)</button>
-            <button class="chip ${phase === 3 ? 'active' : ''}" data-phase="3">Funded</button>
-          </div>
-        </div>
-        <div class="grid-3">
-          <div>
-            <div class="kpi-label">Meta da Fase (${phase === 3 ? 'Referência +10%' : '+' + targetPct + '%'})</div>
-            <div class="kpi-val ${totalPct >= 0 ? 'pos' : 'neg'}">${fmtPct(totalPct)} <span class="muted" style="font-size:13px;">(${fmtUsd(totalUsd)})</span></div>
-            <div class="progress-track"><div class="progress-fill" style="width:${targetProgress.toFixed(1)}%; background:var(--green);"></div></div>
-          </div>
-          <div>
-            <div class="kpi-label">Margem até Drawdown Máximo (-10%)</div>
-            <div class="kpi-val">${(10 + Math.min(0, totalPct)).toFixed(2).replace('.', ',')}% livres</div>
-            <div class="progress-track"><div class="progress-fill" style="width:${ddUsedPct.toFixed(1)}%; background:var(--red);"></div></div>
-          </div>
-          <div>
-            <div class="kpi-label">Dias Lucrativos (&ge; +0,5%)</div>
-            <div class="kpi-val">${profitDays} / ${DATA.meta.minProfitDays || 3} dias</div>
-            <div class="kpi-sub">Total de pregões no Book: ${allDays.length}</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="grid-4" style="margin-top:16px; margin-bottom:16px;">
-        <div class="kpi"><div class="kpi-label">Trades Reais</div><div class="kpi-val">${allTrades.length}</div><div class="kpi-sub">${wins.filter(t => t.status !== 'BE' && t.status !== 'TROCA TF').length}W / ${losses.filter(t => t.status !== 'BE' && t.status !== 'TROCA TF').length}L</div></div>
-        <div class="kpi"><div class="kpi-label">Win Rate</div><div class="kpi-val">${winRate.toFixed(1).replace('.', ',')}%</div><div class="kpi-sub">Média backtest: ~40–45%</div></div>
-        <div class="kpi"><div class="kpi-label">Expectativa</div><div class="kpi-val ${expR >= 0 ? 'pos' : 'neg'}">${fmtR(expR)}</div><div class="kpi-sub">Total acumulado: ${fmtR(totalR)}</div></div>
-        <div class="kpi"><div class="kpi-label">Profit Factor</div><div class="kpi-val">${pf === 99 ? '∞' : pf.toFixed(2).replace('.', ',')}</div><div class="kpi-sub">Bruto: +${grossWin.toFixed(2)} / -${grossLoss.toFixed(2)}</div></div>
-      </div>
-
-      <div class="card" style="margin-bottom:16px;">
-        <div class="card-title">
-          <span>Projeções Mensais &amp; Ritmo para a Meta The5ers</span>
-          ${nDias < 10 ? `<span class="badge badge-amber">Amostra inicial (${nDias} pregões)</span>` : `<span class="badge badge-blue">${nDias} pregões analisados</span>`}
-        </div>
-        <div class="grid-3">
-          <div style="padding:10px; border:1px solid var(--border); border-radius:10px; background:var(--surface-2);">
-            <div class="kpi-label">Ritmo Real Atual (21 pregões)</div>
-            <div class="kpi-val ${realMesPct >= 0 ? 'pos' : 'neg'}" style="font-size:18px;">${fmtPct(realMesPct)}/mês</div>
-            <div class="kpi-sub mono">${fmtUsd(realMesUsd)}/mês · ${diasRestReal ? `~${diasRestReal} pregões p/ meta` : 'amostra insuficiente p/ prazo'}</div>
-          </div>
-          <div style="padding:10px; border:1px solid var(--border); border-radius:10px; background:var(--surface-2);">
-            <div class="kpi-label">Conservador (65% do P3b)</div>
-            <div class="kpi-val pos" style="font-size:18px;">+${consMesPct.toFixed(2).replace('.', ',')}%/mês</div>
-            <div class="kpi-sub mono">${fmtUsd(consMesUsd)}/mês · ~${Math.max(1, Math.ceil(faltaPct / consMesPct))} mes(es) p/ +${targetPct}%</div>
-          </div>
-          <div style="padding:10px; border:1px solid var(--border); border-radius:10px; background:var(--surface-2);">
-            <div class="kpi-label">Base Backtest Cenário D (17 gráficos)</div>
-            <div class="kpi-val pos" style="font-size:18px;">+${baseMesPct.toFixed(2).replace('.', ',')}%/mês</div>
-            <div class="kpi-sub mono">${fmtUsd(baseMesUsd)}/mês · mediana 2-Step ~54d (DD 9,7%)</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-title">Curva de Capital Acumulada (%)</div>
-        <svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; display:block;">
-          <line x1="${pad}" y1="${mapY(0)}" x2="${W - pad}" y2="${mapY(0)}" stroke="var(--border-strong)" stroke-dasharray="4 4" />
-          <polyline fill="none" stroke="var(--accent)" stroke-width="2.5" points="${polyPts}" />
-          ${pts.map((p, i) => `
-            <circle cx="${mapX(i)}" cy="${mapY(p.pct)}" r="4.5" fill="${p.pct >= 0 ? 'var(--green)' : 'var(--red)'}">
-              <title>${p.label}: ${fmtPct(p.pct)}</title>
-            </circle>
-          `).join('')}
-        </svg>
-      </div>
-
-      <div class="card">
-        <div class="card-title">Ranking por Ativo / Timeframe (Trades Reais)</div>
-        ${assetRows.length ? `
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Ativo / TF</th><th>Trades</th><th>Win Rate</th><th>Resultado (R)</th><th>Resultado (US$)</th></tr></thead>
-              <tbody>
-                ${assetRows.map(r => `
-                  <tr>
-                    <td><b>${esc(r.key)}</b></td>
-                    <td class="mono">${r.n}</td>
-                    <td class="mono">${Math.round((r.wins / r.n) * 100)}%</td>
-                    <td class="mono ${r.r >= 0 ? 'pos' : 'neg'}"><b>${fmtR(r.r)}</b></td>
-                    <td class="mono ${r.usd >= 0 ? 'pos' : 'neg'}">${fmtUsd(r.usd)}</td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
-          </div>
-        ` : '<p class="muted">Nenhum trade registrado ainda.</p>'}
-      </div>
-
-      <div class="card">
-        <div class="card-title">Resumo Mensal (Follow-up)</div>
-        ${monthRows.length ? `
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Mês</th><th>Pregões</th><th>Trades</th><th>Win Rate</th><th>Dias &ge; +0,5%</th><th>Bloqueios</th><th>R Total</th><th>Resultado %</th><th>Resultado US$</th></tr></thead>
-              <tbody>
-                ${monthRows.map(m => `
-                  <tr>
-                    <td class="mono"><b>${esc(m.mes)}</b></td>
-                    <td class="mono">${m.dias}</td>
-                    <td class="mono">${m.trades}</td>
-                    <td class="mono">${m.trades ? Math.round((m.wins / m.trades) * 100) : 0}%</td>
-                    <td class="mono">${m.profitDays}</td>
-                    <td class="mono">${m.blocked}</td>
-                    <td class="mono ${m.r >= 0 ? 'pos' : 'neg'}"><b>${fmtR(m.r)}</b></td>
-                    <td class="mono ${m.pct >= 0 ? 'pos' : 'neg'}">${fmtPct(m.pct)}</td>
-                    <td class="mono ${m.usd >= 0 ? 'pos' : 'neg'}">${fmtUsd(m.usd)}</td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
-          </div>
-        ` : '<p class="muted">Nenhum mês fechado ainda.</p>'}
-      </div>
-    `;
-
-    el.querySelectorAll('[data-phase]').forEach(b => {
-      b.addEventListener('click', () => {
-        localStorage.setItem('th_book_phase', b.dataset.phase);
-        renderDesempenho();
-      });
-    });
-  }
-
-  // ==================== ABA 3: GRADE & HORARIOS ====================
-  function minToHHMM(m) {
-    return `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
-  }
-
-  function mergeSymbolWindows(charts) {
-    const wraps = [];
-    const daytime = [];
-    charts.forEach(c => {
-      chartBlocks(c).forEach(([st0, en0]) => {
-        const s = toMin(st0);
-        const e = toMin(en0);
-        if (s >= e) wraps.push({ s, e, wraps: true, charts: [c] });
-        else daytime.push({ s, e, wraps: false, charts: [c] });
-      });
-    });
-
-    const out = [];
-    if (wraps.length) {
-      out.push({
-        s: Math.min(...wraps.map(w => w.s)),
-        e: Math.max(...wraps.map(w => w.e)),
-        wraps: true,
-        charts: wraps.flatMap(w => w.charts)
-      });
-    }
-    daytime.sort((a, b) => a.s - b.s || a.e - b.e);
-    daytime.forEach(w => {
-      const prev = out.find(x => !x.wraps && w.s <= x.e);
-      if (prev) {
-        prev.e = Math.max(prev.e, w.e);
-        prev.charts = prev.charts.concat(w.charts);
-      } else {
-        out.push({ s: w.s, e: w.e, wraps: false, charts: w.charts.slice() });
-      }
-    });
-    return out;
-  }
-
-  function renderGrade() {
-    const el = document.getElementById('tab-grade');
-    const brt = nowBrtState();
-    const minNow = brt.min;
-    const weekend = isWeekendClosed(brt);
-    const nowPct = (minNow / 1440) * 100;
-
-    const tlBySymbol = {};
-    CHARTS.forEach(c => {
-      if (!tlBySymbol[c.symbol]) tlBySymbol[c.symbol] = { symbol: c.symbol, charts: [] };
-      tlBySymbol[c.symbol].charts.push(c);
-    });
-    const timelineRows = Object.keys(tlBySymbol).sort().map(sym => {
-      const charts = tlBySymbol[sym].charts;
-      const tfs = [...new Set(charts.map(c => c.tf))].sort();
-      return { symbol: sym, tfs, charts, windows: mergeSymbolWindows(charts) };
-    });
-
-    function mergedSegHtml(w, isAct) {
-      const cls = `tl-seg ${isAct ? 'active-now' : ''}`;
-      const tip = esc(w.charts.map(c => `${c.tf} ${c.session} ${c.start}–${c.end} (PP: ${c.pp ? 'Sim' : 'Não'}, ${c.parcial}/${c.alvo})`).join(' | '));
-      if (!w.wraps) {
-        return `<div class="${cls}" title="${tip}" style="left:${(w.s / 1440 * 100).toFixed(2)}%; width:${((w.e - w.s) / 1440 * 100).toFixed(2)}%;"></div>`;
-      }
-      return `
-        <div class="${cls}" title="${tip}" style="left:${(w.s / 1440 * 100).toFixed(2)}%; width:${((1440 - w.s) / 1440 * 100).toFixed(2)}%;"></div>
-        <div class="${cls}" title="${tip}" style="left:0%; width:${(w.e / 1440 * 100).toFixed(2)}%;"></div>
-      `;
-    }
-
-    el.innerHTML = `
-      <div class="card">
-        <div class="card-title">
-          <span>Linha do Tempo 24h · ${timelineRows.length} Ativos (Brasília · GMT-3)</span>
-          ${weekend
-            ? `<div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;"><span class="badge badge-amber">Final de semana · Mercado fechado (0 ativos)</span><span class="badge badge-red">Linha vermelha = Agora</span></div>`
-            : `<span class="badge badge-red">Linha vermelha = Agora</span>`}
-        </div>
-        <div class="tl-hours">
-          <div>Ativo / TF</div>
-          <div class="tl-ticks"><span>00h</span><span>03h</span><span>06h</span><span>09h</span><span>12h</span><span>15h</span><span>18h</span><span>21h</span><span>24h</span></div>
-          <div>Janela(s)</div>
-        </div>
-        ${timelineRows.map(row => {
-          const isWinAct = w => !weekend && (w.wraps ? (minNow >= w.s || minNow < w.e) : (minNow >= w.s && minNow < w.e));
-          const segs = row.windows.map(w => mergedSegHtml(w, isWinAct(w))).join('');
-          const winsHtml = row.windows.map(w => {
-            const act = isWinAct(w);
-            return `<span style="${act ? 'color:var(--green); font-weight:700;' : 'color:var(--text-muted);'}">${minToHHMM(w.s)}–${minToHHMM(w.e)}</span>`;
-          }).join('<span style="color:var(--text-soft);"> · </span>');
-          const tfBadges = row.tfs.map(tf => `<span class="badge ${tf === 'M1' ? 'badge-purple' : 'badge-blue'}">${tf}</span>`).join(' ');
-          return `
-            <div class="tl-row">
-              <div><b>${row.symbol}</b> ${tfBadges}</div>
-              <div class="tl-bar-wrap">
-                ${segs}
-                <div class="tl-now-line" style="left:${nowPct.toFixed(2)}%;"></div>
-              </div>
-              <div class="mono tl-win-col">${winsHtml}</div>
-            </div>
-          `;
-        }).join('')}
-      </div>
-    `;
-  }
-
-  // ==================== ABA 4: CALENDARIO & NOTICIAS ====================
-  function renderNoticias() {
-    const el = document.getElementById('tab-noticias');
-    const all = parseNewsBrt();
-    const assetMap = getCurrencyAssetsMap();
-    const myCurrencies = new Set(Object.keys(assetMap));
-
-    const visible = all.filter(n => {
-      if (!showPastNews && n.passed) return false;
-      if (newsFilterMode === 'HIGH' && n.impact !== 'High' && n.impact !== 'Holiday') return false;
-      if (newsMyAssetsOnly && !myCurrencies.has(n.country)) return false;
-      return true;
-    });
-
-    const holidays = visible.filter(n => n.impact === 'Holiday');
-
-    // Semana Seg-Sex a partir da primeira noticia disponivel (ou currentToday)
-    const refIso = (all.length ? all[0].brtDate : currentToday);
-    const refDow = isoDayOfWeek(refIso);
-    const monOffset = refDow === 0 ? 1 : (refDow === 6 ? 2 : 1 - refDow);
-    const monIso = addDaysIso(refIso, monOffset);
-    const weekDates = [0, 1, 2, 3, 4].map(i => addDaysIso(monIso, i));
-    const extraDates = [...new Set(visible.map(n => n.brtDate))].filter(d => !weekDates.includes(d)).sort();
-    const allDates = weekDates.concat(extraDates).sort();
-
-    const ddmm = iso => `${iso.slice(8, 10)}/${iso.slice(5, 7)}`;
-    const dayNamesFull = ['Domingo', 'Segunda-Feira', 'Terça-Feira', 'Quarta-Feira', 'Quinta-Feira', 'Sexta-Feira', 'Sábado'];
-    const todayIso = todayBrtStr();
-
-    el.innerHTML = `
-      <div style="margin-bottom:12px;">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;">
-          <h2 style="margin:0; font-size:17px;">Notícias da semana ${ddmm(weekDates[0])} a ${ddmm(weekDates[4])}</h2>
-          <span class="muted mono" style="font-size:11px;">Fonte Forex Factory (ff_cache.json) · Bloqueio TH_Ordens: ±5 min em High</span>
-        </div>
-        <div class="filter-row" style="margin-top:10px; margin-bottom:0; align-items:center;">
-          <button class="chip ${newsMyAssetsOnly ? 'active' : ''}" id="toggleMyAssets" type="button">
-            ${newsMyAssetsOnly ? 'Mostrando só as moedas dos meus ativos · Ver todas' : 'Mostrando todas as moedas · Só meus ativos'}
-          </button>
-          <button class="chip ${newsFilterMode === 'ALL' ? 'active' : ''}" data-nf="ALL" type="button">High + Medium + Feriados</button>
-          <button class="chip ${newsFilterMode === 'HIGH' ? 'active' : ''}" data-nf="HIGH" type="button">Apenas High + Feriados</button>
-          <label style="display:inline-flex; align-items:center; gap:6px; font-size:12px; color:var(--text-muted); cursor:pointer; margin-left:4px;">
-            <input type="checkbox" id="togglePastNews" ${showPastNews ? 'checked' : ''}>
-            Mostrar já passadas
-          </label>
-        </div>
-      </div>
-
-      ${holidays.length ? `
-        <div class="news-holidays-box">
-          <div class="news-box-label" style="color:var(--accent);">Feriados da Semana · Volume Menor</div>
-          <ul class="clean" style="font-size:12.5px; margin:0;">
-            ${holidays.map(h => {
-              const syms = (assetMap[h.country] || []).join(', ');
-              const dName = dayNamesFull[isoDayOfWeek(h.brtDate)] || h.brtWeekday;
-              return `<li><b>${esc(dName)}, ${ddmm(h.brtDate)}</b> · feriado bancário <b>${esc(h.country)}</b> (${esc(h.title)})${syms ? ` · <span class="muted">${esc(syms)}</span>` : ''}</li>`;
-            }).join('')}
-          </ul>
-        </div>
-      ` : ''}
-
-      <div class="news-week-grid">
-        ${allDates.map(iso => {
-          const items = visible.filter(n => n.brtDate === iso);
-          const highCount = items.filter(n => n.impact === 'High').length;
-          const hasHol = items.some(n => n.impact === 'Holiday');
-          const dName = dayNamesFull[isoDayOfWeek(iso)] || iso;
-          const colCls = `news-day-col${hasHol ? ' has-holiday' : ''}${iso === todayIso ? ' is-today' : ''}`;
-          return `
-            <div class="${colCls}">
-              <div class="news-day-head">
-                <strong>${esc(dName)}, ${ddmm(iso)}</strong>
-                <span class="muted" style="font-size:10.5px; white-space:nowrap;">
-                  ${hasHol ? '<span style="color:var(--accent); font-weight:700;">feriado</span> · ' : ''}${items.length} ${items.length === 1 ? 'notícia' : 'notícias'}${highCount ? ` · ${highCount} alto` : ''}
-                </span>
-              </div>
-              ${items.length ? items.map(n => {
-                const isHol = n.impact === 'Holiday';
-                const isHigh = n.impact === 'High';
-                const sqCls = isHol ? 'sq-hol' : (isHigh ? 'sq-high' : 'sq-med');
-                const impTxt = isHol ? 'Feriado bancário · volume menor' : (isHigh ? 'Alto impacto' : 'Médio impacto');
-                const syms = (assetMap[n.country] || []).join(', ');
-                const projParts = [];
-                if (n.forecast) projParts.push(`proj. ${n.forecast}`);
-                if (n.previous) projParts.push(`ant. ${n.previous}`);
-                const metaLine = [impTxt, syms, projParts.join(' · ')].filter(Boolean).join(' · ');
-                return `
-                  <div class="news-item${n.passed ? ' passed' : ''}">
-                    <div class="news-time-col">
-                      ${isHol
-                        ? `<div style="font-weight:700; font-size:10.5px; color:var(--accent);">feriado</div><div class="muted" style="font-size:9.5px;">bancário</div>`
-                        : `<div style="font-weight:700;">${esc(n.brtTime)}</div><div class="muted" style="font-size:10px;">${esc(n.nyTime)} NY</div>`}
-                    </div>
-                    <div>
-                      <div><span class="news-sq ${sqCls}"></span><b>${esc(n.country)}</b> ${esc(n.title)}</div>
-                      <div class="muted" style="font-size:10.5px; margin-top:2px;">${esc(metaLine)}</div>
-                    </div>
-                  </div>
-                `;
-              }).join('') : `<div class="muted" style="padding:14px 11px; font-size:12px;">Sem notícias para o filtro.</div>`}
-            </div>
-          `;
-        }).join('')}
-      </div>
-    `;
-
-    const myBtn = document.getElementById('toggleMyAssets');
-    if (myBtn) myBtn.addEventListener('click', () => { newsMyAssetsOnly = !newsMyAssetsOnly; renderNoticias(); });
-    el.querySelectorAll('[data-nf]').forEach(b => {
-      b.addEventListener('click', () => { newsFilterMode = b.dataset.nf; renderNoticias(); });
-    });
-    const cb = document.getElementById('togglePastNews');
-    if (cb) cb.addEventListener('change', () => { showPastNews = cb.checked; renderNoticias(); });
-  }
-
-  // Init
-  updateHeaderLive();
-  setInterval(() => { updateHeaderLive(); checkDayRollover(); }, 1000);
-  setInterval(() => {
-    if (!document.getElementById('tab-noticias').classList.contains('hidden')) {
-      renderNoticias();
-    }
-  }, 10000);
-  setInterval(() => {
-    if (pendingRender && !(document.activeElement && document.activeElement.tagName === 'TEXTAREA')) {
-      pendingRender = false;
-      rerenderActive();
-    }
-  }, 3000);
-  window.thReload = reloadBookData;
-  if (getCloudCfg()) syncNotesCloud('pull');
-  setInterval(() => {
-    if (getCloudCfg() && document.visibilityState === 'visible') syncNotesCloud('pull');
-  }, 60000);
-  renderDiario();
-})();
+/* Diário TH: layout de 25/12/2026. Um arquivo só: painel no computador, anéis no celular.
+   O sync_book.ps1 troca só o bloco entre TH_INLINE_DATA_START e TH_INLINE_DATA_END; não mexa nos marcadores. */
+{
+'use strict';
+/* ---------- grade em uso no MT5 (perfil TH_Hibrido). Mudou no robô, muda aqui ---------- */
+const CHARTS = [
+  { id: 1,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 2,  symbol: 'EURUSD', tf: 'M5', start: '10:00', end: '18:15', session: 'NY manhã + NY tarde', pp: false, parcial: '75% (1,5R)', alvo: '5R',  risco: '0,50%' },
+  { id: 3,  symbol: 'EURUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '50%',        alvo: '5R',  risco: '0,50%' },
+  { id: 4,  symbol: 'EURUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: false, parcial: '50%',        alvo: '3R',  risco: '0,50%' },
+  { id: 5,  symbol: 'NZDUSD', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 6,  symbol: 'NZDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '75%',        alvo: '5R',  risco: '0,50%' },
+  { id: 7,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 8,  symbol: 'AUDUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 9,  symbol: 'NAS100', tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
+  { id: 10, symbol: 'NAS100', tf: 'M1', start: '14:00', end: '18:15', session: 'NY tarde',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
+  { id: 11, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 12, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '75%',        alvo: '5R',  risco: '0,50% / 0,35%' },
+  { id: 13, symbol: 'USDJPY', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 14, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '14:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: 'HTF', risco: '0,50%' },
+  { id: 15, symbol: 'SP500',  tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 16, symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '5R',  risco: '0,50% / 0,35%' },
+  { id: 17, symbol: 'UK100',  tf: 'M5', start: '06:00', end: '14:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' },
+  { id: 18, symbol: 'JPN225', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' }
+];
+const ROBO = 'Visual 1.21.3 e Ordens 2.26.5 · 18 gráficos · risco 0,50% (PP 0,35%) · stop do dia 1,5%';
+const RISCO = .5; // risco por operação, em % do saldo
+/* ---------- utilidades ---------- */
+const mi = h => { const p = String(h).split(':').map(Number); return p[0] * 60 + p[1]; };
+const hm = m => { m = (Math.floor(m) % 1440 + 1440) % 1440; return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`; };
+const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const nf = (v, d = 2) => Math.abs(Number(v) || 0).toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
+const sg = v => v > .004 ? '+' : v < -.004 ? '−' : '';
+const usd = v => `${sg(v)}US$ ${nf(v)}`, pct = v => `${sg(v)}${nf(v)}%`, er = v => `${sg(v)}${nf(v)}R`, din = v => `US$ ${nf(v)}`;
+const cor = v => v > .004 ? 'ok' : v < -.004 ? 'ruim' : '';
+const dow = d => new Date(d + 'T12:00:00Z').getUTCDay(), ddmm = d => d.slice(8) + '/' + d.slice(5, 7);
+const maisDias = (d, n) => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+const fuso = (dt, o, tz = 'America/Sao_Paulo') => new Intl.DateTimeFormat(o.y ? 'en-CA' : 'pt-BR', { timeZone: tz, ...(o.y ? { year: 'numeric', month: '2-digit', day: '2-digit' } : { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }) }).format(dt);
+const relogio = () => new Date(window.TH_AGORA || Date.now()); // TH_AGORA só existe nos testes
+const NY = 'America/New_York';
+const nyParaBrt = h => { const n = relogio(), x = tz => mi(fuso(n, {}, tz)); return (mi(h) + x('America/Sao_Paulo') - x(NY) + 2880) % 1440; };
+const durTxt = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)}h${String(m % 60).padStart(2, '0')}`;
+const conta = (n, s, p) => `${n} ${n === 1 ? s : p}`;
+const ls = k => { try { return localStorage.getItem(k); } catch { return null; } };
+const grava = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} };
+const DS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+const MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+const diaTxt = d => `${DS[dow(d)]} ${ddmm(d)}`;
+const app = document.getElementById('app'), raiz = document.documentElement, folha = document.getElementById('folha'), fotoG = document.getElementById('fotoG'), dica = document.getElementById('dica');
+
+const G = CHARTS.map(c => ({ s: c.symbol, tf: c.tf, i: c.start, f: c.end, p: c.parcial, a: c.alvo, pp: c.pp, a0: mi(c.start), a1: mi(c.end) }));
+const PAIS = { USD: ['US30', 'SP500', 'NAS100'], EUR: ['DAX40'], GBP: ['UK100'], JPY: ['JPN225'] };
+const ORDEM = [...new Set([...G].sort((a, b) => (a.a0 >= 1260 ? a.a0 - 1440 : a.a0) - (b.a0 >= 1260 ? b.a0 - 1440 : b.a0)).map(x => x.s))];
+const LIGA = m => ORDEM.filter(s => s.length === 6 && !/\d/.test(s) && s.includes(m) || (PAIS[m] || []).includes(s));
+
+/* ---------- dados ---------- */
+let D = window.TH_BOOK_DATA, dias = [], NOT = [], INI = 2500, META = 2700, PISO = 2250;
+const fase = () => Number(ls('th_book_phase') || D.meta.phase || 1);
+function prepara() {
+  D.days ||= {}; D.preMarket ||= {}; D.calendarNews ||= [];
+  dias = Object.keys(D.days).sort();
+  INI = Number(D.meta.initialBalance) || 2500;
+  META = INI * (1 + ({ 1: D.meta.targetF1Pct || 8, 2: D.meta.targetF2Pct || 5 }[fase()] || 10) / 100);
+  PISO = INI * (1 - (D.meta.maxDdPct || 10) / 100);
+  NOT = D.calendarNews.map(n => { const x = new Date(n.date); return { ...n, d: fuso(x, { y: 1 }), m: mi(fuso(x, {})), ny: fuso(x, {}, NY) }; }).sort((a, b) => a.d.localeCompare(b.d) || a.m - b.m);
+}
+const vivoDe = d => D.liveToday && D.liveToday.date === d ? D.liveToday : null;
+const saldoAtual = () => { const u = dias.at(-1), l = D.liveToday; return l && (!u || l.date > u) && l.balance ? l.balance : u ? D.days[u].balance : INI; };
+// limite do stop do dia: exceção do dia, senão o gravado; de 21 a 24/12/2026 o arquivo dizia 1,6% e o robô usava 1,5%
+const limDe = d => { const x = (D.limiteStopPorDia || {})[d]; if (x) return Number(x.pct); if (d >= '2026-12-21' && d <= '2026-12-24') return 1.5; return Number(D.days[d]?.stopDiaLimitPct) || Number(D.meta.dailyStopPct) || 1.5; };
+const feriados = d => [...new Set(NOT.filter(n => n.d === d && n.impact === 'Holiday').map(n => n.country))];
+const fechadoEm = d => { const f = feriados(d); return [0, 6].includes(dow(d)) || (f.includes('USD') && f.includes('GBP')); };
+const proxPreg = d => { for (let i = 1; i < 9; i++) { const x = maisDias(d, i); if (!fechadoEm(x)) return x; } return maisDias(d, 1); };
+const previsao = d => { for (const k of [...dias].reverse()) { const o = D.days[k].outlookNextDay; if (o && o.targetDate === d) return o; } return null; };
+function agoraBrt() { // de domingo às 21h até meia-noite já conta como o pregão de segunda
+  const n = relogio(), cal = fuso(n, { y: 1 }), m = mi(fuso(n, {})), w = dow(cal), dom = w === 0 && m >= 1260;
+  return { d: dom ? maisDias(cal, 1) : cal, m, dom, sexta: w === 5 && m >= nyParaBrt('16:10') };
+}
+const norm = t => { let o = mi(t.openTime), f = t.closeTime ? mi(t.closeTime) : null; if (f !== null && f < o) f += 1440;
+  const ev = (t.prints || []).map(p => { const q = p.path.match(/\/(\d\d)(\d\d)\d\d_/); let m = q ? q[1] * 60 + +q[2] : o; if (m < o - 5) m += 1440; return { tag: p.tag, m, path: p.path }; });
+  return { ...t, o, f, ev, ab: t.status === 'ABERTA' }; };
+const resu = t => t.pnlUsd > 0 && !['BE', 'TROCA TF'].includes(t.status) ? 'g' : t.pnlUsd < 0 && !['BE', 'TROCA TF'].includes(t.status) ? 'p' : 'z';
+
+/* ---------- estado da tela ---------- */
+const st = { dia: null, mes: null, ativo: null, un: 'saldo', aba: 'hoje', pag: 'hoje', cart: null, per: 'tudo', tf: 'todos', ses: 'todas', gr: null, imp: 'todas', moeda: null, quais: 'meus', sem: null, res: 'todas', mais: null, merc: 'dia', hist: 'conta' };
+const celular = () => { const f = ls('th_book_tela'); if (f === 'pc' || f === 'cel') return f === 'cel';
+  return /iPhone|iPod|Android.*Mobile|Windows Phone/i.test(navigator.userAgent) || (matchMedia('(pointer:coarse)').matches && Math.min(screen.width, screen.height) < 700); };
+
+function ctx() {
+  const c = {}, a = agoraBrt(), ult = dias.at(-1), vazio = { trades: [], filteredSetups: [], pnlUsd: 0, pnlR: 0, pnlPct: 0, manualUsd: 0 };
+  c.hoje = a.d; c.real = !st.dia; c.m = null;
+  if (st.dia) c.d = st.dia;
+  else if (a.sexta || (fechadoEm(a.d) && !(vivoDe(a.d)?.trades || []).length)) { c.fechado = true; c.d = a.sexta && (D.days[a.d] || vivoDe(a.d)) ? a.d : ult || a.d; } // fechado: mostra o último pregão e prepara o próximo
+  else { c.d = a.d; c.vivo = true; c.m = a.m; }
+  c.mn = c.m === null ? null : a.dom ? c.m - 1440 : c.m; // minuto dentro do pregão (negativo no domingo à noite)
+  c.day = D.days[c.d] || vivoDe(c.d) || vazio;
+  const ant = dias.filter(k => k < c.d); c.ini = ant.length ? D.days[ant.at(-1)].balance : INI;
+  c.tr = (c.day.trades || []).map(norm).sort((x, y) => y.o - x.o);
+  c.fe = c.tr.filter(t => !t.ab); c.ab = c.tr.filter(t => t.ab);
+  c.usd = Number(c.day.pnlUsd) || 0; c.r = Number(c.day.pnlR) || 0; c.pct = c.usd / c.ini * 100; c.man = Number(c.day.manualUsd) || 0; c.saldo = c.day.balance || c.ini;
+  c.lp = limDe(c.d); c.lim = c.ini * c.lp / 100; c.folga = Math.max(0, c.lim + c.usd + c.man); c.stops = Math.floor(c.folga / (c.ini * RISCO / 100) + .02);
+  c.g = c.fe.filter(t => resu(t) === 'g').length; c.p = c.fe.filter(t => resu(t) === 'p').length; c.z = c.fe.length - c.g - c.p;
+  c.nl = NOT.filter(n => n.d === c.d); c.fer = feriados(c.d);
+  c.on = x => !!c.vivo && (x.a0 < x.a1 ? c.m >= x.a0 && c.m < x.a1 : c.m >= x.a0 || c.m < x.a1); c.at = G.filter(c.on);
+  if (c.vivo) { const mk = [...new Set(G.flatMap(x => [x.a0, x.a1]))].sort((x, y) => x - y), p = mk.find(x => x > c.m) ?? mk[0]; c.vira = [p, (p - c.m + 1440) % 1440, G.filter(x => x.a0 === p).map(x => x.s), G.filter(x => x.a1 === p).map(x => x.s)]; }
+  const fut = c.vivo ? c.nl.filter(n => n.impact !== 'Holiday' && n.m > c.mn) : []; c.prox = fut.find(n => n.impact === 'High') || fut[0] || null;
+  // preparação: o próprio dia; com o mercado fechado, ou depois das 18h15 com a análise pronta, o próximo pregão
+  const px = proxPreg(c.hoje); c.alvo = c.fechado || (c.vivo && c.mn >= 1095 && D.preMarket[px]) ? px : c.d; c.prep = c.alvo !== c.d;
+  const pv = previsao(c.alvo); c.pm = D.days[c.alvo]?.preMarket || D.preMarket[c.alvo] || (pv ? { holidayAlert: pv.holidayAlert } : null);
+  c.agd = c.prep && !c.prox ? c.alvo : c.d; c.not = NOT.filter(n => n.d === c.agd); c.txt = c.not.some(n => n.impact !== 'Holiday') ? [] : D.days[c.agd]?.newsEvents || previsao(c.agd)?.summary || [];
+  c.fil = c.day.filteredSetups || [];
+  const th = f => { const q = String(f.theoreticalOutcome).match(/\(([+\-−]?[\d,.]+)R\)/); return q ? parseFloat(q[1].replace('−', '-').replace(',', '.')) : 0; };
+  c.evitou = c.fil.filter(f => f.verdict === 'saved').reduce((s, f) => s + th(f), 0); c.perdeu = c.fil.filter(f => f.verdict === 'missed').reduce((s, f) => s + th(f), 0);
+  return c;
+}
+
+/* ---------- peças ---------- */
+const sel = s => st.ativo && st.ativo !== s ? ' apag' : '';
+const sgm = (k, o) => `<div class="sg">${o.map(([v, n]) => `<button data-set="${k}:${v}" aria-pressed="${st[k] === v}">${n}</button>`).join('')}</div>`;
+const pAtivo = () => st.ativo ? `<button class="pil" data-ativo="${st.ativo}">${st.ativo} ×</button>` : '';
+const itens = l => `<ul class="lista">${l.map(x => `<li>${e(x)}</li>`).join('')}</ul>`;
+const dobra = (t, corpo, extra = '') => `<details data-k="${e(t)}"><summary><span>${t}</span>${extra}</summary>${corpo}</details>`;
+function linha(c) {
+  const w = (a, b) => `left:${a / 14.4}%;width:${(Math.min(b, 1440) - a) / 14.4}%`;
+  const jan = x => { const k = `class="jan ${x.tf === 'M1' ? 'm1' : ''} ${c.on(x) ? 'on' : ''}" data-dica="${e(`<b>${x.s} ${x.tf}</b> ${x.i}–${x.f}<br>Parcial ${x.p} · alvo ${x.a}`)}"`; return x.a0 < x.a1 ? `<i ${k} style="${w(x.a0, x.a1)}"></i>` : `<i ${k} style="${w(0, x.a1)}"></i><i ${k} style="${w(x.a0, 1440)}"></i>`; };
+  const tr = t => `<button class="tr ${t.ab ? 'a' : t.pnlUsd < 0 ? 'r' : ''}" style="${w(t.o, Math.max(t.o + 5, t.ab ? c.m ?? 1440 : t.f ?? t.o))}" data-op="${e(t.id)}" data-dop="${c.d}" aria-label="${e(t.symbol + ' ' + t.openTime)}" data-dica="${e(`<b>${e(t.symbol)} ${e(t.tf)} · ${e(t.dir)}</b><br>${t.ab ? 'Aberta desde ' + hm(t.o) : `${hm(t.o)}–${hm(t.f)} · ${er(t.pnlR)}`}`)}"></button>`;
+  const h = [3, 6, 9, 12, 15, 18, 21].filter(x => c.m === null || Math.abs(x * 60 - c.m) > (innerWidth < 700 ? 140 : 85)).map(x => `<span style="left:${x / .24}%">${String(x).padStart(2, '0')}h</span>`).join('');
+  return `<div class="ld"><div></div><div class="eixo">${h}</div>${ORDEM.map(s => { const f = c.fer.some(p => LIGA(p).includes(s));
+    return `<button class="nm${sel(s)} ${f ? 'av' : ''}" data-ativo="${s}" aria-pressed="${st.ativo === s}" ${f ? 'data-dica="Feriado bancário na praça deste ativo"' : ''}>${s}</button><div class="pista${sel(s)}">${G.filter(x => x.s === s).map(jan).join('')}${c.tr.filter(t => t.symbol === s).map(tr).join('')}</div>`; }).join('')}
+   <div class="sob">${c.nl.filter(n => n.impact === 'High' || (n.impact !== 'Holiday' && !c.nl.some(x => x.impact === 'High' && x.m === n.m))).map(n => `<i class="${n.impact === 'High' ? 'hi' : ''}" style="left:${n.m / 14.4}%"></i>`).join('')}${c.m !== null ? `<b data-h="${hm(c.m)}" style="left:${c.m / 14.4}%"></b>` : ''}</div></div>`;
+}
+const legenda = `<div class="lin wrap f13 t2" style="gap:4px 14px;margin-top:8px"><span class="lin"><i style="width:18px;height:9px;border-radius:4px;background:var(--jan2)"></i>janela</span><span class="lin"><i style="width:14px;height:9px;border-radius:4px;background:var(--ok)"></i>ganho</span><span class="lin"><i style="width:14px;height:9px;border-radius:4px;background:var(--ruim)"></i>perda</span><span class="lin"><i style="width:14px;height:9px;border-radius:4px;box-shadow:inset 0 0 0 1.5px var(--ac)"></i>aberta</span><span class="lin"><i style="height:12px;border-left:2px solid var(--ruim)"></i>notícia forte</span><span class="lin"><i style="height:15px;width:2px;background:repeating-linear-gradient(var(--aviso) 0 4px,transparent 4px 7px)"></i>notícia média</span></div>`;
+const passo = t => { const a = t.ev.find(x => x.tag === 'BE'), b = t.ev.find(x => /P1_PARCIAL/.test(x.tag)); return [a && 'BE ' + hm(a.m), b && 'parcial ' + hm(b.m)].filter(Boolean).join(' · '); };
+const temNota = id => getNote(id).trim() ? ' <span class="t2" title="Tem anotação">✎</span>' : '';
+function ops(c, max = 99) {
+  const l = [...c.ab, ...c.fe].filter(t => !st.ativo || t.symbol === st.ativo).slice(0, max);
+  return l.length ? l.map(t => `<button class="op" data-op="${e(t.id)}" data-dop="${c.d}"><span class="t2">${hm(t.o)}</span><span><strong>${e(t.symbol)}</strong> <span class="t2">${e(t.tf)} ${e(t.dir.toLowerCase())}</span>${temNota('trade_' + t.id)}<div class="t2">${t.ab ? (passo(t) || 'sem parcial ainda') : e(t.modelo || t.type)}</div></span>${t.ab ? `<span class="pil" style="color:var(--ac)"><i class="pt"></i>aberta</span>` : `<span style="text-align:right"><b class="${cor(t.pnlR)}">${er(t.pnlR)}</b><div class="t2">${usd(t.pnlUsd)}</div></span>`}</button>`).join('') : `<p class="vazio">${st.ativo ? `Nenhuma operação de ${st.ativo} neste dia.` : c.vivo ? 'Nenhuma operação até agora.' : 'Nenhuma operação neste dia.'}</p>`;
+}
+const manuais = c => (c.day.manualTrades || []).length ? dobra(`Manuais: ${usd(c.man)}, só no saldo`, c.day.manualTrades.map(m => `<div class="ev" style="grid-template-columns:86px 1fr auto"><span>${e(String(m.openTime).slice(0, 5))}–${e(String(m.closeTime).slice(0, 5))}</span><span><b>${e(m.symbol)}</b> <span class="t2">${e(m.dir)}, ${e(m.lots)} lote, ${e(m.entryReal)} → ${e(m.exitReal)}</span></span><b class="${cor(m.pnlUsd)}">${usd(m.pnlUsd)}</b></div>`).join('')) : '';
+function bloqueios(c) { const n = c.fil.length || (c.day.blockedCost || 0) + (c.day.blockedNews || 0); if (!n) return '<p class="t2 f13" style="margin-top:6px">Nenhum bloqueio do robô.</p>';
+  const q = [c.day.blockedCost && `custo ${c.day.blockedCost}`, c.day.blockedNews && `notícia ${c.day.blockedNews}`].filter(Boolean).join(', ');
+  return dobra(conta(n, 'bloqueio', 'bloqueios') + ' do robô', `<p>${[q, c.evitou && `evitou ${er(c.evitou)}`, c.perdeu && `deixou passar ${er(c.perdeu)}`].filter(Boolean).join('; ') || 'Sem resultado calculado.'}</p>` + c.fil.map(f => `<div class="ev" style="grid-template-columns:42px 1fr"><span>${e(f.time)}</span><span><b>${e(f.symbol)} ${e(f.tf || '')}</b> <span class="t2">${e((f.dir || '').toLowerCase())}, ${e(f.reason)}</span><div class="${f.verdict === 'saved' ? 'ok' : 'av'}">${e(f.theoreticalOutcome)}</div></span></div>`).join('')); }
+const evento = (n, ja) => `<div class="ev ${ja ? 'ja' : ''}"><span>${hm(n.m)}</span><b class="${n.impact === 'High' ? 'ruim' : 'av'}">${e(n.country)}</b><span>${e(n.title)}${n.forecast ? ` <span class="t2">previsto ${e(n.forecast.replace('.', ','))}${n.previous ? ', anterior ' + e(n.previous.replace('.', ',')) : ''}</span>` : ''}</span></div>`;
+function agenda(c) { const l = c.not.filter(n => n.impact !== 'Holiday'), f = feriados(c.agd);
+  return (f.length ? `<div class="f13" style="padding:4px 0"><b class="av">Feriado bancário</b> ${f.join(', ')}</div>` : '') + (l.map(n => evento(n, c.agd === c.d && c.mn !== null && n.m < c.mn)).join('') || (c.txt.length ? itens(c.txt) : f.length ? '' : '<p class="vazio">Sem notícia forte ou média para este dia.</p>')); }
+/* dólar, mercados e alerta do pré-pregão */
+const bias = (c, tam = 15) => { const b = c.pm?.dxyAnalysis?.bias; if (!b) return `<p class="t2 f13">${c.pm ? 'Análise do dólar ainda não gravada.' : `Sem pré-pregão guardado${c.prep ? ' para ' + diaTxt(c.alvo) : ''}.`}</p>`; const n = b.split('(')[0].trim(), q = (b.match(/\(([^)]*)\)/) || [])[1]; return `<div style="font-weight:600;font-size:${tam}px">${e(n)}</div>${q ? `<div class="t2 f13">${e(q)}</div>` : ''}`; };
+const alerta = c => c.pm?.holidayAlert && !/^sem feriados[^.]*\.?$/i.test(c.pm.holidayAlert) ? `<button class="f13 av corta" data-abre style="margin-top:8px">${e(c.pm.holidayAlert)}</button>` : '';
+const tend = c => { const d = [].concat(c.pm?.dxyAnalysis?.summary || []); return (d.length ? dobra('Leitura do dólar', itens(d)) : '') + (c.pm?.marketTrends || []).map(x => { const i = x.indexOf('):') > 0 ? x.indexOf('):') + 1 : x.indexOf(':'), h = i > 0 ? x.slice(0, i).replace(/\s*\([^)]*\)/g, '') : 'Mercado'; return dobra(e(h), `<p>${e(i > 0 ? x.slice(i + 1).trim() : x)}</p>`); }).join(''); };
+const pre = c => `${c.prep ? `<div class="pil" style="margin-bottom:8px">para ${diaTxt(c.alvo)}</div>` : ''}${bias(c)}${alerta(c)}<div style="margin-top:8px">${tend(c)}</div>${c.pm?.updatedAt ? `<p class="t2 f13" style="margin-top:6px">${e(c.pm.updatedAt)}</p>` : ''}`;
+/* fechamento do dia, escrito pela rotina das 19h */
+const temPos = c => ['positives', 'negatives', 'macroSummary', 'nextSteps'].some(k => (c.day[k] || []).length) || !!c.day.dxySummary;
+function pos(c) { const d = c.day, o = d.outlookNextDay, b = (t, l, x) => (l = [].concat(l || []).filter(Boolean)).length ? dobra(t, itens(l), x) : '';
+  return b('<span class="ok">Funcionou</span>', d.positives) + b('<span class="ruim">Não funcionou</span>', d.negatives) + b('O pré-pregão acertou?', d.expectationCheck) + b('Dólar (DXY)', d.dxySummary) + b('Mercado e volatilidade', d.macroSummary) + b('Notícias do dia', d.newsEvents) + b('Próximos passos', d.nextSteps) + (o ? b(`Próximo pregão${o.targetDate ? ', ' + diaTxt(o.targetDate) : ''}`, [o.holidayAlert].concat(o.summary || [])) : '') + b('Stop do dia', d.noteStopLimit); }
+const notaDia = c => `<textarea data-note-key="day_${c.d}" placeholder="Como foi o dia: disciplina, contexto, execução…" aria-label="Anotação do dia ${ddmm(c.d)}">${e(getNote('day_' + c.d))}</textarea><div class="lin ent" style="margin-top:8px"><span class="t2 f13" data-nuvem></span><button class="ligar" data-ajustes>Sincronizar e copiar</button></div>`;
+/* cartão com abas: pré-pregão, fechamento e notas */
+const abaCart = c => st.cart === 'nota' ? 'nota' : temPos(c) && (st.cart === 'pos' || (!st.cart && !c.vivo && !c.fechado)) ? 'pos' : 'pre';
+const cartao = (c, cls = '') => { const k = abaCart(c); return `<section class="g cx pre rola cartao ${cls}"><div class="sg" style="align-self:flex-start">${[['pre', 'Pré-pregão'], temPos(c) && ['pos', 'Fechamento'], ['nota', 'Notas']].filter(Boolean).map(([v, n]) => `<button data-set="cart:${v}" aria-pressed="${k === v}">${n}</button>`).join('')}</div><div class="corpo">${{ pre, pos, nota: notaDia }[k](c)}</div></section>`; };
+const prox = c => c.prox ? `${hm(c.prox.m)} ${c.prox.country}` : c.fechado ? 'Mercado fechado' : c.vivo ? 'Nada pela frente' : 'Dia encerrado';
+const cont = c => c.prox ? `em ${durTxt(c.prox.m - c.mn)}` : c.prep && c.agd === c.alvo ? diaTxt(c.alvo) : '';
+const reabre = c => dow(c.alvo) === 1 ? 'abre dom 21h' : 'volta ' + diaTxt(c.alvo);
+const status = c => c.fechado ? telaCel ? reabre(c)[0].toUpperCase() + reabre(c).slice(1) : `Mercado fechado, ${reabre(c)}` : c.vivo ? `${c.at.length} de ${G.length} gráficos ativos` : 'Dia encerrado';
+const pilula = c => `<button class="pil" data-radar aria-label="Ver a grade de gráficos"><i class="pt ${c.at.length ? 'ok' : 't2'}"></i>${status(c)}</button>`;
+const horas = () => `<span class="t2 f13" style="white-space:nowrap" data-horas>${fuso(relogio(), {})} · NY ${fuso(relogio(), {}, NY)}</span>`;
+const viraTxt = c => { if (!c.vira) return ''; const [p, d, a, f] = c.vira, u = l => [...new Set(l)].join(', '); return `${hm(p)}, em ${durTxt(d)}: ${[a.length && 'entra ' + u(a), f.length && 'sai ' + u(f)].filter(Boolean).join('; ')}`; };
+const IC = { ajuste: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M5.6 18.4l2.2-2.2M16.2 7.8l2.2-2.2"/>', grade: '<path d="M4 7h9M9 12h11M6 17h8"/>', hoje: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>', ops: '<path d="M5 19V11M10 19V5M15 19v-6M20 19V8"/>', mercado: '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c3 3 3 13 0 16M12 4c-3 3-3 13 0 16"/>', hist: '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>' };
+const engr = () => `<button class="ico" data-ajustes aria-label="Ajustes" data-dica="Ajustes e anotações"><svg viewBox="0 0 24 24">${IC.ajuste}</svg></button>`;
+const setas = c => `<div class="setas"><button data-passo="-1" aria-label="Dia anterior" ${dias.some(k => k < c.d) ? '' : 'disabled'}>‹</button><button data-hoje style="width:auto;padding:0 6px;font-size:14px;font-weight:600" aria-label="Voltar para hoje">${diaTxt(c.d)}</button><button data-passo="1" aria-label="Próximo dia" ${c.real ? 'disabled' : ''}>›</button></div>`;
+const placar = c => `${conta(c.g, 'ganho', 'ganhos')}, ${c.z} no zero, ${conta(c.p, 'perda', 'perdas')}`;
+const pista = c => !c.vivo ? '<div style="height:8px"></div>' : `<div style="height:8px;border-radius:9px;background:var(--poco);overflow:hidden;margin:10px 0 5px"><div style="height:100%;border-radius:9px;width:${Math.min(100, c.folga / c.lim * 100)}%;background:var(--${c.stops < 1 ? 'ruim' : c.stops < 3 ? 'aviso' : 'ok'})"></div></div>`;
+const folgaTxt = c => c.day.stopDiaHit ? `<b class="ruim">Stop do dia atingido</b> (−${nf(c.lp, 1)}%, ${din(c.lim)})` : !c.vivo ? `Stop do dia (−${nf(c.lp, 1)}%) não atingido` : `${din(c.folga)} até o stop do dia, ${conta(c.stops, 'stop cheio', 'stops cheios')}`;
+const titRes = c => c.fechado ? `Último pregão, ${diaTxt(c.d)}` : c.vivo ? 'Resultado até agora' : 'Resultado do dia';
+const comManual = c => c.man || (c.day.manualTrades || []).length ? `<div class="t2 f13">Manuais ${usd(c.man)}, conta no dia ${usd(c.usd + c.man)}</div>` : '';
+function regua() { const s = saldoAtual(), x = v => Math.max(0, Math.min(100, (v - PISO) / (META - PISO) * 100)); return `<div class="regua"><div class="tl"></div><i class="zz" style="left:${x(INI)}%"></i><i class="mk" style="left:${x(s)}%"></i><span style="left:0">${nf(PISO, 0)}</span><span style="left:${x(INI)}%;transform:translateX(-50%)">${nf(INI, 0)}</span><span style="right:0">${nf(META, 0)}</span></div>`; }
+const falta = () => { const f = META - saldoAtual(); return f > 0 ? `faltam ${din(f)}` : 'meta atingida'; };
+const lucrativos = () => { const n = dias.filter(d => D.days[d].pnlPct >= (D.meta.minProfitDayPct || .5)).length, q = D.meta.minProfitDays || 3; return `${conta(n, 'dia', 'dias')} com +${nf(D.meta.minProfitDayPct || .5, 1)}% ou mais (mínimo ${q})`; };
+function cal(c) { const M = st.mes || c.d.slice(0, 7), [y, m] = M.split('-'), n = new Date(y, m, 0).getDate(), ini = (dias[0] || c.hoje).slice(0, 7), fim = c.hoje.slice(0, 7); let h = ['seg', 'ter', 'qua', 'qui', 'sex'].map(x => `<small>${x}</small>`).join(''), p = 1;
+  for (let i = 1; i <= n; i++) { const d = `${M}-${String(i).padStart(2, '0')}`, w = dow(d); if (w === 0 || w === 6) continue; if (p) { h += '<i></i>'.repeat(w - 1); p = 0; } const r = D.days[d], k = r ? Math.min(62, 16 + Math.abs(r.pnlPct) * 22) : 0, hj = d === c.hoje;
+    h += `<button class="dia" data-dia="${d}" ${r || (hj && !c.fechado) ? '' : 'disabled'} aria-pressed="${d === c.d}" style="${r ? `background:color-mix(in srgb,var(--${r.pnlPct >= 0 ? 'ok' : 'ruim'}) ${k}%,transparent)` : ''}">${i}<span>${r ? sg(r.pnlPct) + nf(r.pnlPct, 1) : hj ? 'hoje' : '·'}</span></button>`; }
+  return `<div class="lin ent mes"><strong>${MES[m - 1]} ${y}</strong><div class="setas"><button data-mes="-1" aria-label="Mês anterior" ${M > ini ? '' : 'disabled'}>‹</button><button data-mes="1" aria-label="Próximo mês" ${M < fim ? '' : 'disabled'}>›</button></div></div><div class="cal">${h}</div>`; }
+
+/* ---------- estatística ---------- */
+const todos = () => { const l = D.liveToday, x = dias.flatMap(d => (D.days[d].trades || []).map(t => ({ ...t, d }))); return (l && !D.days[l.date] ? x.concat((l.trades || []).map(t => ({ ...t, d: l.date }))) : x).filter(t => t.status !== 'ABERTA'); };
+const segunda = d => maisDias(d, -((dow(d) + 6) % 7));
+const cron = l => [...l].sort((a, b) => a.d.localeCompare(b.d) || a.openTime.localeCompare(b.openTime));
+const corte = () => st.per === 'mes' ? (dias.at(-1) || '').slice(0, 7) : st.per === '7' ? dias.at(-7) || dias[0] : st.per === 'sem' ? segunda(dias.at(-1)) : '';
+const base = sem => { const k = dias.length ? corte() : ''; return todos().filter(t => (sem || !st.ativo || t.symbol === st.ativo) && (st.tf === 'todos' || t.tf === st.tf) && t.d >= k); };
+const sess = t => { const m = mi(t.openTime); return m >= 1260 || m < 240 ? 'Ásia' : m < 600 ? 'Londres' : m < 840 ? 'NY manhã' : 'NY tarde'; };
+function agrupa(f, l) { const o = {}; l.forEach(t => { const k = f(t); (o[k] ??= { k, n: 0, r: 0, g: 0 }); o[k].n++; o[k].r += t.pnlR; if (resu(t) === 'g') o[k].g++; }); return Object.values(o); }
+function barras(l, clic) { const mn = Math.min(...l.map(x => x.r), 0), M = Math.max(...l.map(x => x.r), 0), z = -mn / (M - mn || 1) * 100;
+  return l.map(x => { const w = Math.abs(x.r) / (M - mn || 1) * 100, k = e(x.k); return `<button class="bar${clic ? sel(x.k) : ''}" ${clic ? `data-ativo="${k}" aria-pressed="${st.ativo === x.k}"` : 'tabindex="-1"'} style="--z:${z}%" data-dica="${e(`<b>${k}</b><br>${conta(x.n, 'operação', 'operações')}, ${x.g} com ganho`)}"><span>${k}</span><span class="pi"><u></u><i class="${x.r < 0 ? 'r' : ''}" style="left:${x.r < 0 ? z - w : z}%;width:${Math.max(w, .8)}%"></i></span><em class="${cor(x.r)}">${er(x.r)}</em></button>`; }).join('') || '<p class="vazio">Nada com esse filtro.</p>'; }
+const porAtivo = l => barras(agrupa(t => t.symbol, l).sort((a, b) => b.r - a.r), 1);
+const curva = () => `<div class="viz" data-viz="curva" style="flex:1;min-height:120px;height:100%"></div>`;
+const unid = () => sgm('un', [['saldo', 'Saldo'], ['r', 'R somado']]);
+const opT = t => `<button class="op" data-op="${e(t.id)}" data-dop="${t.d}"><span class="t2">${ddmm(t.d)}</span><span><strong>${e(t.symbol)}</strong> <span class="t2">${e(t.tf)} ${e(t.dir.toLowerCase())}, ${t.openTime.slice(0, 5)}</span>${temNota('trade_' + t.id)}<div class="t2">${e(t.modelo || t.type)}</div></span><span style="text-align:right"><b class="${cor(t.pnlR)}">${er(t.pnlR)}</b><div class="t2">${usd(t.pnlUsd)}</div></span></button>`;
+function numeros(l) { const n = l.length, q = k => l.filter(t => resu(t) === k).length, tot = l.reduce((s, t) => s + t.pnlR, 0), pos = l.reduce((s, t) => s + Math.max(0, t.pnlR), 0), neg = l.reduce((s, t) => s + Math.min(0, t.pnlR), 0); let a = 0, pico = 0, q0 = 0; cron(l).forEach(t => { a += t.pnlR; pico = Math.max(pico, a); q0 = Math.min(q0, a - pico); }); const p = k => n ? Math.round(q(k) / n * 100) + '%' : '0%';
+  return `<div class="quad">${[['Resultado', er(tot), cor(tot)], ['Operações', n, ''], ['Ganhos', p('g'), ''], ['No zero', p('z'), ''], ['Perdas', p('p'), ''], ['Fator de lucro', neg ? nf(pos / -neg) : '–', ''], ['Média por operação', n ? er(tot / n) : '–', n ? cor(tot / n) : ''], ['Maior queda', er(q0), cor(q0)]].map(x => `<div>${x[0]}<b class="${x[2]}" style="font-size:19px">${x[1]}</b></div>`).join('')}</div>`; }
+const filtros = () => `<div class="lin wrap">${sgm('per', [['tudo', 'Tudo'], ['mes', 'Mês'], ['7', '7 pregões'], ['sem', 'Semana']])}${sgm('tf', [['todos', 'M1 e M5'], ['M1', 'M1'], ['M5', 'M5']])}${pAtivo()}</div>`;
+const quebra = (tit, f, ordem) => { const a = agrupa(f, base()); return `<section class="g cx"><h2 style="margin-bottom:6px">${tit}</h2>${barras(ordem ? ordem.map(k => a.find(x => x.k === k)).filter(Boolean) : a.sort((x, y) => y.r - x.r))}</section>`; };
+const chart = t => { const m = mi(t.openTime), l = G.map((x, i) => ({ x, i })).filter(q => q.x.s === t.symbol && q.x.tf === t.tf); if (!l.length) return -1; const d = l.find(({ x }) => x.a0 < x.a1 ? m >= x.a0 && m <= x.a1 : m >= x.a0 || m <= x.a1); if (d) return d.i; const dist = x => Math.min(...[x.a0, x.a1].map(a => { const z = Math.abs(a - m); return Math.min(z, 1440 - z); })); return l.sort((a, b) => dist(a.x) - dist(b.x))[0].i; };
+/* ritmo: média por pregão x 21, ao lado das duas referências do teste do robô (já eram do diário anterior) */
+function ritmo() { const n = dias.length; if (!n) return ''; const m = dias.reduce((s, d) => s + D.days[d].pnlPct, 0) / n * 21, f = Math.max(0, (META - saldoAtual()) / INI * 100), pz = v => v > .1 ? `cerca de ${conta(Math.ceil(f / v), 'mês', 'meses')} até a meta` : 'sem prazo nesse ritmo';
+  return `<section class="g cx"><div class="lin ent wrap" style="margin-bottom:8px"><h2>Ritmo até a meta</h2><span class="t2 f13">${n} pregões${n < 40 ? ', amostra pequena' : ''} · ${lucrativos()}</span></div><div class="quad">${[['Ritmo real (21 pregões)', m], ['Conservador (65% do teste)', 1.85], ['Referência do teste', 2.95]].map(([t, v]) => `<div>${t}<b class="${cor(v)}" style="font-size:19px">${pct(v)} ao mês</b>${pz(v)}</div>`).join('')}</div></section>`; }
+
+/* ---------- páginas com filtros ---------- */
+const PAG = {
+  hoje: null,
+  desempenho: () => `${filtros()}<section class="g cx">${numeros(base())}</section><section class="g cx" style="height:270px;display:flex;flex-direction:column"><div class="lin ent wrap"><h2>R somado, operação por operação</h2><span class="t2 f13">clique num ponto para abrir a operação</span></div><div class="viz" data-viz="ops" style="flex:1;min-height:130px"></div></section><div class="tres"><section class="g cx"><h2 style="margin-bottom:6px">Por ativo (clique para filtrar)</h2>${porAtivo(base(1))}</section>${quebra('Por sessão', sess, ['Ásia', 'Londres', 'NY manhã', 'NY tarde'])}${quebra('Por dia da semana', t => DS[dow(t.d)], DS)}${quebra('Por entrada', t => (t.modelo || t.type || 'Outro').split(' · ')[0])}${quebra('Por direção', t => t.dir)}${quebra('Por tempo gráfico', t => t.tf)}</div>${ritmo()}`,
+  grade: c => { const por = G.map(() => []); let fora = 0; todos().forEach(t => { const i = chart(t); i < 0 ? fora++ : por[i].push(t); }); const ses = x => x.a0 >= 1260 ? 'asia' : x.a0 < 600 ? 'lon' : 'ny';
+    const l = G.map((x, i) => ({ x, i })).filter(({ x }) => (st.ses === 'todas' || (st.ses === 'on' ? c.on(x) : ses(x) === st.ses)) && (!st.ativo || x.s === st.ativo));
+    return `<div class="lin wrap">${sgm('ses', [['todas', 'Todos'], ['on', 'Ativos agora'], ['asia', 'Ásia'], ['lon', 'Londres'], ['ny', 'Nova York']])}${pAtivo()}${viraTxt(c) ? `<span class="t2 f13">${viraTxt(c)}</span>` : ''}</div><section class="g cx">${linha(c)}${legenda}</section><section class="g cx"><h2 style="margin-bottom:4px">${conta(l.length, 'gráfico', 'gráficos')} (clique para ver as operações)</h2>${l.map(({ x, i }) => { const o = por[i], r = o.reduce((s, t) => s + t.pnlR, 0), on = c.on(x), ab = st.gr === String(i); return `<button class="gl" data-set="gr:${i}" data-tog aria-expanded="${ab}"><span><b>${x.s}</b> ${x.tf}<div class="t2">parcial ${x.p}, alvo ${x.a}</div></span><span><i class="pt ${on ? 'ok' : 't2'}" style="display:inline-block;margin-right:6px"></i>${x.i}–${x.f}<div class="t2">risco 0,50%${x.pp ? ', PP 0,35%' : ''}</div></span><span class="est t2">${on ? 'ativo até ' + x.f : c.fechado ? 'mercado fechado' : c.vivo ? 'abre às ' + x.i : ''}</span><span style="text-align:right"><b class="${cor(r)}">${o.length ? er(r) : '–'}</b><div class="t2">${conta(o.length, 'operação', 'operações')}</div></span></button>${ab ? `<div class="sub">${cron(o).reverse().map(opT).join('') || '<p class="vazio">Nenhuma operação neste gráfico.</p>'}</div>` : ''}`; }).join('') || `<p class="vazio">${st.ses === 'on' ? 'Nenhum gráfico ativo agora.' : 'Nenhum gráfico com esse filtro.'}</p>`}${fora ? `<p class="t2 f13" style="margin-top:8px">${conta(fora, 'operação', 'operações')} de gráficos que já saíram da grade.</p>` : ''}</section>`; },
+  noticias: c => { const M = [...new Set(NOT.map(n => n.country))].filter(m => st.quais === 'todas' || LIGA(m).length).sort(), l = NOT.filter(n => (st.imp === 'todas' || n.impact === st.imp) && (st.quais === 'todas' || LIGA(n.country).length) && (!st.moeda || n.country === st.moeda)), ds = [...new Set(l.map(n => n.d))], ag = relogio().getTime();
+    return `<div class="lin wrap">${sgm('quais', [['meus', 'Meus ativos'], ['todas', 'Todas as moedas']])}${sgm('imp', [['todas', 'Todas'], ['High', 'Fortes'], ['Medium', 'Médias'], ['Holiday', 'Feriados']])}<div class="sg" style="flex-wrap:wrap">${M.map(m => `<button data-set="moeda:${m}" data-tog aria-pressed="${st.moeda === m}">${m}</button>`).join('')}</div></div><div class="tres">${ds.map(d => `<section class="g cx"><div class="lin ent" style="margin-bottom:4px"><h2>${diaTxt(d)}${d === c.hoje ? ', hoje' : ''}</h2>${D.days[d] ? `<button class="pil" data-dia="${d}">abrir o dia</button>` : ''}</div>${l.filter(n => n.d === d).map(n => `<details class="nt" data-k="${e(n.date + n.title)}"><summary><span class="ev ${new Date(n.date) < ag ? 'ja' : ''}" style="flex:1"><span>${n.impact === 'Holiday' ? 'dia' : hm(n.m)}</span><b class="${n.impact === 'High' ? 'ruim' : 'av'}">${e(n.country)}</b><span>${e(n.title)}</span></span></summary><p>${n.impact === 'Holiday' ? 'Feriado bancário, volume menor. ' : `${n.impact === 'High' ? 'Forte' : 'Média'}, ${n.ny} em Nova York. `}${n.forecast ? `Previsto ${e(n.forecast.replace('.', ','))}. ` : ''}${n.previous ? `Anterior ${e(n.previous.replace('.', ','))}. ` : ''}${LIGA(n.country).length ? 'Seus ativos ligados: ' + LIGA(n.country).join(', ') + '.' : 'Nenhum ativo da sua grade.'}</p></details>`).join('')}</section>`).join('') || '<section class="g cx"><p class="vazio">Nenhuma notícia com esse filtro.</p></section>'}</div><p class="t2 f13">Agenda da semana, do Forex Factory. O robô não abre operação 5 minutos antes e 5 depois das notícias fortes.</p>`; },
+  balanco: () => { const jt = (ch, f) => { const o = {}; ch.forEach(d => (o[f(d)] ||= []).push(d)); return Object.entries(o).map(([k, ds]) => { const t = ds.flatMap(d => D.days[d].trades || []), S = q => ds.reduce((a, d) => a + (Number(D.days[d][q]) || 0), 0); return { k, ds, n: t.length, g: t.filter(x => resu(x) === 'g').length, r: S('pnlR'), u: S('pnlUsd'), p: S('pnlPct'), m: S('manualUsd'), bl: S('blockedCost') + S('blockedNews'), lu: ds.filter(d => D.days[d].pnlPct >= (D.meta.minProfitDayPct || .5)).length, b: D.days[ds.at(-1)].balance }; }).reverse(); };
+    const sm = jt(dias, segunda), ms = jt(dias, d => d.slice(0, 7)), tot = k => ms.reduce((a, x) => a + x[k], 0), vs = st.mais === '2' ? sm : sm.slice(0, 8);
+    const l = cron(todos()).reverse().filter(t => (st.res === 'todas' || resu(t) === st.res) && (!st.ativo || t.symbol === st.ativo)), vis = st.mais === '1' ? l : l.slice(0, 10);
+    return `<section class="g cx"><div class="quad"><div>Robô${dias.length ? ' desde ' + ddmm(dias[0]) : ''}<b class="${cor(tot('u'))}" style="font-size:19px">${usd(tot('u'))}</b>${er(tot('r'))}</div><div>Operações manuais<b class="${cor(tot('m'))}" style="font-size:19px">${usd(tot('m'))}</b>só no saldo</div><div>Saldo atual<b style="font-size:19px">${din(saldoAtual())}</b>${din(saldoAtual() - PISO)} acima da perda máxima</div><div>Falta para a meta<b style="font-size:19px">${din(Math.max(0, META - saldoAtual()))}</b>${lucrativos()}</div></div></section>
+<div class="dupla"><section class="g cx"><h2 style="margin-bottom:4px">Por semana (clique para ver os dias)</h2>${vs.map(x => `<button class="gl tr3" data-set="sem:${x.k}" data-tog aria-expanded="${st.sem === x.k}"><span><b>${ddmm(x.ds[0])} a ${ddmm(x.ds.at(-1))}</b><div class="t2">${conta(x.n, 'operação', 'operações')}</div></span><span>${din(x.b)}<div class="t2">saldo final</div></span><span style="text-align:right"><b class="${cor(x.r)}">${er(x.r)}</b><div class="t2">${usd(x.u)}</div></span></button>${st.sem === x.k ? `<div class="sub">${x.ds.map(d => `<button class="op" data-dia="${d}"><span class="t2">${DS[dow(d)]}</span><span><strong>${ddmm(d)}</strong> <span class="t2">${conta((D.days[d].trades || []).length, 'operação', 'operações')}, abrir o dia</span></span><span style="text-align:right"><b class="${cor(D.days[d].pnlR)}">${er(D.days[d].pnlR)}</b></span></button>`).join('')}</div>` : ''}`).join('')}${sm.length > 8 ? `<button class="pil" style="margin-top:8px" data-set="mais:2" data-tog>${st.mais === '2' ? 'mostrar menos' : 'todas as semanas'}</button>` : ''}
+<h2 style="margin:16px 0 2px">Por mês</h2><div class="reb"><table><thead><tr><th>Mês</th><th>Pregões</th><th>Oper.</th><th>Ganhos</th><th>Dias bons</th><th>Bloqueios</th><th>R</th><th>%</th></tr></thead><tbody>${ms.map(x => `<tr><td>${MES[+x.k.slice(5) - 1].slice(0, 3)}/${x.k.slice(2, 4)}</td><td>${x.ds.length}</td><td>${x.n}</td><td>${x.n ? Math.round(x.g / x.n * 100) : 0}%</td><td>${x.lu}</td><td>${x.bl}</td><td class="${cor(x.r)}">${er(x.r)}</td><td class="${cor(x.p)}">${pct(x.p)}</td></tr>`).join('')}</tbody></table></div><p class="t2 f13" style="margin-top:10px"><a href="balanco.html">Balanço completo por modelo, IDM e POI</a>, com a planilha.</p></section>
+<section class="g cx"><div class="lin ent wrap" style="margin-bottom:4px"><h2>${conta(l.length, 'operação', 'operações')}</h2>${pAtivo()}${sgm('res', [['todas', 'Todas'], ['g', 'Ganhos'], ['z', 'No zero'], ['p', 'Perdas']])}</div><div style="margin:0 -8px">${vis.map(opT).join('') || '<p class="vazio">Nenhuma operação com esse filtro.</p>'}</div>${l.length > 10 ? `<button class="pil" style="margin-top:8px" data-set="mais:1" data-tog>${st.mais === '1' ? 'mostrar menos' : 'mostrar todas'}</button>` : ''}</section></div>`; }
+};
+/* ---------- computador: Painel ---------- */
+const nav = () => `<nav class="nav">${[['hoje', 'Hoje'], ['desempenho', 'Desempenho'], ['grade', 'Grade'], ['noticias', 'Notícias'], ['balanco', 'Balanço']].map(([k, n]) => `<button data-pag="${k}" ${st.pag === k ? 'aria-current="page"' : ''}>${n}</button>`).join('')}</nav>`;
+const topoA = (c, hoje) => `<div class="topo"><h1>Diário TH</h1>${hoje ? setas(c) : ''}${pilula(c)}${horas()}${hoje && viraTxt(c) ? `<span class="t2 f13" style="flex:0 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Próxima troca ${viraTxt(c)}</span>` : ''}<div class="fim lin"><div class="g lente barra" style="border-radius:99px;padding:3px">${nav()}</div>${engr()}</div></div>`;
+const pagina = c => `<div class="P">${topoA(c)}${PAG[st.pag](c)}</div>`;
+const secOps = c => `<section class="g cx ops rola"><div class="lin ent"><h2>Operações</h2><span class="t2 f13">${placar(c)}</span></div><div style="margin:4px -8px 6px">${ops(c)}</div>${manuais(c)}${bloqueios(c)}</section>`;
+const antesDe = c => c.fechado || (c.vivo && !c.tr.length); // sem operação ainda: o pré-pregão vem na frente
+const painel = c => `<div class="A">${topoA(c, 1)}
+<div class="ce"><section class="g cx res"><h2>${titRes(c)}</h2><div class="num ${cor(c.usd)}" style="margin:5px 0 3px">${usd(c.usd)}</div><div class="t2">${pct(c.pct)} · ${er(c.r)} · saldo ${din(c.saldo)}</div>${comManual(c)}${pista(c)}<div class="f13">${folgaTxt(c)}</div></section>
+${antesDe(c) ? cartao(c) : secOps(c)}</div>
+<section class="g cx linha"><div class="lin ent" style="margin-bottom:6px"><h2>Linha do dia (Brasília)</h2>${pAtivo() || '<span class="t2 f13">clique num ativo para filtrar</span>'}</div>${linha(c)}<div style="margin-top:auto">${legenda}</div></section>
+<div class="cd"><section class="g cx agenda rola"><div class="lin ent"><h2>${c.prox ? 'Próxima notícia' : c.prep && c.agd === c.alvo ? 'Próximo pregão' : 'Notícias'}</h2><button class="ligar" data-pag="noticias">semana</button></div><div class="lin ent" style="margin:3px 0 6px"><span class="num" style="font-size:${c.prox ? 25 : 20}px">${prox(c)}</span><span class="${c.prox?.impact === 'High' ? 'ruim' : 't2'}">${cont(c)}</span></div>${agenda(c)}</section>${antesDe(c) ? secOps(c) : cartao(c)}</div>
+<section class="g cx curva"><div class="lin ent"><h2>Evolução da conta</h2>${unid()}</div>${curva()}</section>
+<section class="g cx cald">${cal(c)}</section>
+<section class="g cx lado rola"><h2>Conta The5ers</h2><div class="lin ent"><b>${falta()}</b><span class="t2 f13">${{ 1: 'fase 1', 2: 'fase 2' }[fase()] || 'financiada'}, +${nf((META / INI - 1) * 100, 0)}%</span></div>${regua()}<p class="t2 f13" style="margin-top:12px">${lucrativos()}</p><h2 style="margin:12px 0 4px">Resultado por ativo</h2>${porAtivo(todos())}</section></div>`;
+
+/* ---------- celular: Anéis ---------- */
+function aneis(c) { const s = c.saldo, v = [[c.folga / c.lim, 'var(--ok)', c.vivo ? 'Folga do stop diário' : 'Folga no fim do dia', din(c.folga)], [(s - PISO) / (INI - PISO), 'var(--ac)', 'Folga da perda máxima', din(s - PISO)], [(s - INI) / (META - INI), 'var(--aviso)', 'Meta da fase', META > s ? `faltam ${din(META - s)}` : 'atingida']];
+  if (c.stops < 1) v[0][1] = 'var(--ruim)';
+  return `<section class="g aneis"><h2 style="text-align:center;margin-bottom:8px">${titRes(c)}</h2><svg viewBox="0 0 270 270" role="img" aria-label="Folgas e meta">${v.map((a, i) => { const r = 124 - i * 20, l = 2 * Math.PI * r, k = Math.max(0, Math.min(1, a[0])); return `<circle cx="135" cy="135" r="${r}" fill="none" stroke="${a[1]}" stroke-opacity=".2" stroke-width="15"/>${k > .003 ? `<circle cx="135" cy="135" r="${r}" fill="none" stroke="${a[1]}" stroke-width="15" stroke-linecap="round" stroke-dasharray="${k * l} ${l}" transform="rotate(-90 135 135)"/>` : ''}`; }).join('')}<text x="135" y="126" text-anchor="middle" class="num" style="font-size:27px;fill:var(--${cor(c.usd) || 'tinta'})">${usd(c.usd)}</text><text x="135" y="150" text-anchor="middle" style="font-size:17px">${er(c.r)}</text><text x="135" y="171" text-anchor="middle" style="font-size:16px">${pct(c.pct)}</text></svg><div class="leg">${v.map(a => `<i style="background:${a[1]}"></i><span>${a[2]}</span><b>${a[3]}</b>`).join('')}</div><p class="t2 f13" style="margin-top:12px">${folgaTxt(c)}. Saldo ${din(s)}.</p>${comManual(c)}</section>`; }
+const proxC = c => `<section class="g cx prox"><div class="lin ent"><h2>${c.prox ? 'Próxima notícia' : c.prep && c.agd === c.alvo ? `Próximo pregão, ${diaTxt(c.alvo)}` : 'Notícias'}</h2><button class="ligar" data-aba="mercado">ver agenda</button></div><div class="num" style="margin:8px 0 4px;${c.prox ? '' : 'font-size:24px'}">${c.prox ? hm(c.prox.m) : prox(c)}</div>${c.prox ? `<p><b class="${c.prox.impact === 'High' ? 'ruim' : 'av'}">${e(c.prox.country)}</b> ${e(c.prox.title)}, ${cont(c)}</p>` : feriados(c.agd).length ? `<p class="t2">Feriado bancário: ${feriados(c.agd).join(', ')}</p>` : c.fechado ? `<p class="t2">${reabre(c)}</p>` : ''}</section>`;
+const biasC = c => `<section class="g cx"><div class="lin ent"><h2>Dólar${c.prep ? ', ' + diaTxt(c.alvo) : ''}</h2><button class="ligar" data-aba="mercado">ver pré-pregão</button></div><div style="margin-top:6px">${bias(c, 17)}</div>${alerta(c)}</section>`;
+const ABAS = {
+  hoje: c => { const o = `<section class="g cx"><div class="lin ent"><h2>${c.ab.length ? 'Abertas agora e últimas' : 'Últimas operações'}</h2>${c.tr.length > 4 ? '<button class="ligar" data-aba="ops">ver todas</button>' : ''}</div><div style="margin:4px -8px 0">${ops(c, 4)}</div></section>`, at = c.vivo ? `<section class="g cx"><div class="lin ent"><h2>Gráficos ativos</h2>${horas()}</div><div class="num" style="font-size:24px;margin:4px 0 8px">${c.at.length} de ${G.length}</div><div class="lin wrap" style="gap:5px">${c.at.map(x => `<span class="pil">${x.s} ${x.tf}</span>`).join('')}</div><p class="t2 f13" style="margin-top:8px">Próxima troca ${viraTxt(c)}</p></section>` : '';
+    return (antesDe(c) ? biasC(c) + at + o : o + at) + `<section class="g cx"><div class="lin ent"><h2>Linha do dia</h2>${pAtivo()}</div><div style="margin-top:6px">${linha(c)}</div>${legenda}</section>`; },
+  ops: c => `<section class="g cx"><h2>${titRes(c)}</h2><div class="lin ent" style="margin-top:4px"><span class="num ${cor(c.usd)}" style="font-size:30px">${usd(c.usd)}</span><b class="${cor(c.r)}">${er(c.r)}</b></div>${comManual(c)}<p class="t2 f13" style="margin-top:4px">${folgaTxt(c)}</p></section><section class="g cx"><div class="lin ent"><h2>${pAtivo() || conta(c.tr.length, 'operação', 'operações')}</h2><span class="t2 f13">${placar(c)}</span></div><div style="margin:6px -8px 6px">${ops(c)}</div>${manuais(c)}${bloqueios(c)}</section>${temPos(c) ? `<section class="g cx"><h2 style="margin-bottom:6px">Fechamento de ${diaTxt(c.d)}</h2>${pos(c)}</section>` : ''}<section class="g cx"><h2 style="margin-bottom:8px">Minhas notas de ${diaTxt(c.d)}</h2>${notaDia(c)}</section>`,
+  mercado: c => `<div>${sgm('merc', [['dia', 'Dia'], ['sem', 'Semana']])}</div>` + (st.merc === 'sem' ? PAG.noticias(c) : `<section class="g cx"><h2 style="margin-bottom:6px">Pré-pregão</h2>${pre(c)}</section><section class="g cx"><h2 style="margin-bottom:6px">Agenda de ${diaTxt(c.agd)}</h2>${agenda(c)}</section>`),
+  grade: c => PAG.grade(c),
+  hist: c => `<div>${sgm('hist', [['conta', 'Conta'], ['des', 'Desempenho'], ['bal', 'Balanço']])}</div>` + ({ des: PAG.desempenho, bal: PAG.balanco }[st.hist] || (c => `<section class="g cx" style="height:250px;display:flex;flex-direction:column"><div class="lin ent"><h2>Evolução da conta</h2>${unid()}</div>${curva()}</section><section class="g cx">${cal(c)}</section><section class="g cx"><div class="lin ent"><h2>Conta The5ers</h2><b>${falta()}</b></div>${regua()}<p class="t2 f13" style="margin-top:12px">${lucrativos()}</p></section><section class="g cx"><h2 style="margin-bottom:6px">Resultado por ativo</h2>${porAtivo(todos())}</section>`))(c) };
+const anel = c => `<div class="C" data-aba="${st.aba}"><div class="topo"><h1>Diário TH</h1>${setas(c)}${pilula(c)}${engr()}</div><div class="esq">${aneis(c)}${proxC(c)}</div><div class="conteudo">${ABAS[st.aba](c)}</div></div><nav class="dock g lente">${[['hoje', 'Hoje'], ['ops', 'Operações'], ['mercado', 'Mercado'], ['grade', 'Grade'], ['hist', 'Histórico']].map(([k, n]) => `<button data-aba="${k}" ${st.aba === k ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24">${IC[k]}</svg>${n}</button>`).join('')}</nav>`;
+
+/* ---------- anotações: navegador + nuvem (branch notes do GitHub), mesmo formato do diário anterior ---------- */
+const N = 'th_book_note_';
+const b64e = s => { let b = ''; new TextEncoder().encode(s).forEach(x => b += String.fromCharCode(x)); return btoa(b); };
+const b64d = s => new TextDecoder().decode(Uint8Array.from(atob(String(s || '').replace(/\s+/g, '')), x => x.charCodeAt(0)));
+const lj = (k, p) => { try { return JSON.parse(ls(k) || 'null') || p; } catch { return p; } };
+const getCfg = () => lj('th_book_cloud_cfg', null), setCfg = c => grava('th_book_cloud_cfg', c && JSON.stringify(c));
+const getMeta = () => lj('th_book_notes_meta', {}), setMeta = m => grava('th_book_notes_meta', JSON.stringify(m));
+const getNote = k => ls(N + k) || '';
+const chaves = () => { const r = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(N)) r.push(k); } return r; };
+let nuvem = { s: '', m: '' }, tPush = null;
+function mostraNuvem() { const c = getCfg(), t = !c || !c.token ? 'Só neste aparelho' : nuvem.s === 'indo' ? 'Sincronizando…' : nuvem.m || 'Nuvem ligada';
+  document.querySelectorAll('[data-nuvem]').forEach(x => { x.textContent = t; x.classList.toggle('ruim', nuvem.s === 'erro'); }); }
+function setNote(k, v) { grava(N + k, v); const m = getMeta(); m[k] = Date.now(); setMeta(m); if (getCfg()) { clearTimeout(tPush); tPush = setTimeout(() => sincroniza('push'), 1500); } }
+function aplicaNotas(j) { const m = getMeta(); Object.keys(j).forEach(k => { const r = j[k]; if (!r) return; if (Number(r.updatedAt || 0) >= Number(m[k] || 0)) { const x = r.text || ''; if (x !== getNote(k)) grava(N + k, x); m[k] = Number(r.updatedAt || m[k] || 0);
+    document.querySelectorAll(`textarea[data-note-key="${CSS.escape(k)}"]`).forEach(t => { if (document.activeElement !== t && t.value !== x) t.value = x; }); } }); setMeta(m); }
+async function sincroniza(modo = 'pull', nova = 0) {
+  const c = getCfg(); if (!c || !c.owner || !c.repo || !c.token) { nuvem = { s: '', m: '' }; return mostraNuvem(); }
+  const url = `https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/notes.json`, branch = c.branch || 'notes', cab = { Authorization: `Bearer ${c.token}`, Accept: 'application/vnd.github+json' };
+  nuvem = { s: 'indo', m: '' }; mostraNuvem();
+  try {
+    const r = await fetch(`${url}?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, { headers: cab, cache: 'no-store' }); let sha = null, la = {};
+    if (r.status === 200) { const j = await r.json(); sha = j.sha; la = JSON.parse(b64d(j.content)).notes || {}; } else if (r.status !== 404) throw new Error(`HTTP ${r.status}`);
+    const mt = getMeta(), aqui = {}, junto = {}; chaves().forEach(k => { const q = k.slice(N.length); aqui[q] = { text: ls(k) || '', updatedAt: Number(mt[q] || 0) }; });
+    let sobe = modo === 'push';
+    new Set([...Object.keys(la), ...Object.keys(aqui)]).forEach(k => { const a = la[k], b = aqui[k];
+      if (a && b) { if ((b.updatedAt || 0) > (a.updatedAt || 0) && b.text !== a.text) { junto[k] = b; sobe = true; } else junto[k] = a; } else if (b) { junto[k] = b; if (b.text) sobe = true; } else junto[k] = a; });
+    aplicaNotas(junto);
+    if (sobe) { const p = await fetch(url, { method: 'PUT', headers: { ...cab, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: `Sync notas ${fuso(new Date(), { y: 1 })}`, content: b64e(JSON.stringify({ version: 1, updatedAt: new Date().toISOString(), notes: junto }, null, 2)), branch, ...(sha ? { sha } : {}) }) });
+      if (p.status === 409 && nova < 1) return sincroniza('push', nova + 1); if (!p.ok) throw new Error(`PUT ${p.status}`); }
+    nuvem = { s: 'ok', m: `Sincronizado às ${fuso(new Date(), {})}` };
+  } catch (x) { nuvem = { s: 'erro', m: `Erro ao sincronizar (${x.message || 'rede'})` }; }
+  mostraNuvem();
+}
+(() => { if (!location.hash.startsWith('#pair=')) return; // link de pareamento do celular
+  try { const c = JSON.parse(b64d(location.hash.slice(6))); if (c && c.owner && c.repo && c.token) setCfg({ owner: c.owner, repo: c.repo, branch: c.branch || 'notes', token: c.token }); } catch {}
+  history.replaceState(null, '', location.pathname + location.search); })();
+
+/* ---------- gráfico da conta ---------- */
+function desenhaCurva(el) {
+  const W = el.clientWidth, H = el.clientHeight; if (W < 60 || H < 60) return; const O = el.dataset.viz === 'ops', R = O || st.un === 'r'; let ac = 0; const cd = ctx().d;
+  const p = O ? cron(base()).map(t => ({ d: t.d, y: ac += t.pnlR, on: false, attr: `data-op="${e(t.id)}" data-dop="${t.d}"`, tip: `<b>${e(t.symbol)} ${e(t.tf)}, ${ddmm(t.d)} ${t.openTime.slice(0, 5)}</b><br>${er(t.pnlR)}<br>Somado ${er(ac)}` }))
+    : dias.map(d => { const r = D.days[d]; ac += r.pnlR; const y = R ? ac : r.balance; return { d, y, on: d === cd, attr: `data-dia="${d}"`, tip: `<b>${diaTxt(d)}</b><br>${usd(r.pnlUsd)} · ${er(r.pnlR)}<br>${R ? 'Somado ' + er(y) : 'Saldo ' + din(y)}` }; });
+  if (!p.length) { el.innerHTML = '<p class="vazio">Nenhuma operação com esse filtro.</p>'; return; }
+  const ref = R ? 0 : INI, ys = p.map(x => x.y).concat(ref), lo = Math.min(...ys), hi = Math.max(...ys), eq = 46, dt = 10, X = i => eq + (p.length > 1 ? i / (p.length - 1) : .5) * (W - eq - dt), Y = v => 12 + (hi - v) / (hi - lo || 1) * (H - 42), f = v => R ? (v < 0 ? '−' : '') + nf(v, 1) + 'R' : nf(v, 0);
+  const path = p.map((x, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(x.y).toFixed(1)).join(''), bw = (W - eq) / p.length, longo = new Set(p.map(x => x.d.slice(0, 7))).size > 1; let ux = -99, ud = '';
+  const rot = p.map((x, i) => { if (x.d === ud || X(i) - ux < (longo ? 46 : 34)) return ''; ux = X(i); ud = x.d; return `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${longo ? ddmm(x.d) : x.d.slice(8)}</text>`; }).join('');
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}"><defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--ac)" stop-opacity=".42"/><stop offset="1" stop-color="var(--ac)" stop-opacity="0"/></linearGradient></defs>
+  <line x1="${eq}" x2="${W - dt}" y1="${Y(ref)}" y2="${Y(ref)}" stroke="var(--t2)" stroke-dasharray="3 4"/><text x="${eq - 7}" y="${Y(ref) + 4}" text-anchor="end">${f(ref)}</text>${[hi, lo].filter(v => Math.abs(Y(v) - Y(ref)) > 15).map(v => `<text x="${eq - 7}" y="${Y(v) + 4}" text-anchor="end">${f(v)}</text>`).join('')}
+  <path d="${path}L${X(p.length - 1)} ${H - 24}L${X(0)} ${H - 24}Z" fill="url(#gr)"/><path d="${path}" fill="none" stroke="var(--ac)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>${rot}
+  ${p.map((x, i) => `<circle cx="${X(i)}" cy="${Y(x.y)}" r="${x.on ? 6 : O || p.length > 60 ? 2.6 : 3.4}" fill="${x.on ? 'var(--tinta)' : 'var(--ac)'}"/><rect x="${X(i) - bw / 2}" y="0" width="${bw}" height="${H}" fill="transparent" style="cursor:pointer" ${x.attr} data-dica="${e(x.tip)}"/>`).join('')}</svg>`;
+}
+const ro = new ResizeObserver(l => l.forEach(x => desenhaCurva(x.target)));
+
+/* ---------- folha da operação, print ampliado e ajustes ---------- */
+const rotP = t => /^ABERTA/.test(t) ? 'entrada' : t === 'BE' ? 'BE' : /PARCIAL/.test(t) ? 'parcial' : /TP/.test(t) ? 'alvo final' : /(STOP|SL)/.test(t) ? 'stop' : t.replace(/_/g, ' ').toLowerCase().replace(/saida/, 'saída');
+let fotos = [], fi = 0;
+function abre(id, d) { const c = ctx(), x0 = ((D.days[d] || vivoDe(d) || {}).trades || []).find(x => x.id === id); if (!x0) return; const t = norm(x0);
+  const nomes = { BE: 'BE', SAIDA_P1_PARCIAL: 'Parcial' }; let fim = t.ab ? c.m ?? 1440 : t.f ?? t.o; if (fim < t.o) fim += 1440;
+  const L = Math.max(1, fim - t.o), v = [{ n: 'Entrada', m: t.o }, ...t.ev.filter(x => nomes[x.tag] && x.m < fim).map(x => ({ n: nomes[x.tag], m: x.m })), { n: t.ab ? 'Agora' : 'Saída', m: fim }].filter((x, i, a) => !i || i === a.length - 1 || ((x.m - t.o) / L > .1 && (x.m - t.o) / L < .9 && (x.m - a[i - 1].m) / L > .1));
+  fotos = t.ev.map(p => ({ src: p.path, t: `${t.symbol} ${t.tf} · ${hm(p.m)} ${rotP(p.tag)}` }));
+  folha.innerHTML = `<div class="lin ent"><h1 style="font-size:20px">${e(t.symbol)} ${e(t.tf)} · ${e(t.dir)}</h1><button class="pil" data-fecha>Fechar</button></div><div class="lin wrap" style="margin-top:4px"><span class="num ${t.ab ? '' : cor(t.pnlR)}" style="font-size:30px">${t.ab ? 'Em aberto' : er(t.pnlR)}</span><span class="t2">${t.ab ? 'risco ' + din(t.riskUsd) : `${usd(t.pnlUsd)} · ${e(t.status)}`} · ${e(t.modelo || t.type)}</span></div>
+  <div class="passos">${v.map((x, i) => `<div style="left:${i === v.length - 1 ? 100 : (x.m - t.o) / L * 100}%">${x.n}<br><b>${hm(x.m)}</b></div>`).join('')}</div>
+  <div class="quad"><div>Entrada<b>${e(t.entryReal || t.entryPlan)}</b>desenho ${e(t.entryPlan)}</div><div>${t.ab ? 'Duração' : 'Saída'}<b>${e(t.ab ? durTxt(L) : t.exitReal || '–')}</b>${t.ab ? '' : 'duração ' + e(t.duration)}</div><div>Stop e alvo<b>${e(t.slPlan)}</b>alvo ${e(t.tpPlan)}</div><div>Lote e risco<b>${e(t.lots)} · ${din(t.riskUsd)}</b>${t.slippage ? 'escorregão ' + e(t.slippage) : ''}</div></div>
+  ${t.analysis ? `<p style="margin:14px 0">${e(t.analysis)}</p>` : '<div style="height:14px"></div>'}<div class="fotos">${t.ev.map((p, i) => `<button data-foto="${i}"><img loading="lazy" onerror="this.remove()" src="${e(p.path)}" alt="${e(rotP(p.tag))}"><span>${hm(p.m)} ${e(rotP(p.tag))}</span></button>`).join('') || '<p class="t2 f13">Sem print desta operação.</p>'}</div>
+  <h2 style="margin:16px 0 6px">Minha anotação</h2><textarea data-note-key="trade_${e(t.id)}" placeholder="Entrada, contexto, emoção ou execução…" aria-label="Anotação da operação">${e(getNote('trade_' + t.id))}</textarea><div class="t2 f13" style="margin-top:4px" data-nuvem></div>`;
+  if (!folha.open) folha.showModal(); folha.scrollTop = 0; mostraNuvem(); }
+function foto(i) { fi = (i + fotos.length) % fotos.length; const f = fotos[fi], s = fotos.length > 1 ? `<button data-foto="${fi - 1}" aria-label="Print anterior">‹</button><button data-foto="${fi + 1}" aria-label="Próximo print">›</button>` : '';
+  fotoG.innerHTML = `<div class="lin ent"><b>${e(f.t)}</b><div class="lin"><div class="setas">${s}</div><button class="pil" data-fecha>Fechar</button></div></div><div class="tela"><img src="${e(f.src)}" alt="${e(f.t)}"></div>`; if (!fotoG.open) fotoG.showModal(); }
+function ajustes(msg = '') { const c = getCfg() || { owner: '', repo: 'th-book-diario', token: '' }, op = (k, l, v) => `<div class="sg">${l.map(([a, b]) => `<button data-aj="${k}:${a}" aria-pressed="${a === v}">${b}</button>`).join('')}</div>`;
+  folha.innerHTML = `<div class="lin ent"><h1 style="font-size:20px">Ajustes</h1><button class="pil" data-fecha>Fechar</button></div><div class="aj">
+  <div><h2>Aparência</h2>${op('th_book_theme', [['dark', 'Escuro'], ['light', 'Claro']], raiz.dataset.t)}</div>
+  <div><h2>Tela</h2>${op('th_book_tela', [['auto', 'Automática'], ['pc', 'Computador'], ['cel', 'Celular']], ls('th_book_tela') || 'auto')}<p class="t2 f13" style="margin-top:6px">Na automática, o diário reconhece o aparelho: agora é ${/^(pc|cel)$/.test(ls('th_book_tela') || '') ? 'a tela escolhida por você' : celular() ? 'celular' : 'computador'}.</p></div>
+  <div><h2>Fase da conta</h2>${op('th_book_phase', [['1', `1 (+${D.meta.targetF1Pct || 8}%)`], ['2', `2 (+${D.meta.targetF2Pct || 5}%)`], ['3', 'Financiada']], String(fase()))}</div>
+  <div><h2>Anotações entre computador e celular</h2><p class="f13" style="margin-bottom:8px"><b data-nuvem></b>. Ficam no arquivo notes.json do seu repositório privado no GitHub.</p>
+  <details data-k="cfg" ${c.token ? '' : 'open'}><summary>Dados da conexão</summary><label>Usuário do GitHub<input type="text" id="cfgOwner" value="${e(c.owner)}" autocomplete="off"></label><label>Repositório privado<input type="text" id="cfgRepo" value="${e(c.repo || 'th-book-diario')}" autocomplete="off"></label><label>Token (só leitura e escrita deste repositório)<input type="password" id="cfgToken" value="${e(c.token)}" autocomplete="off"></label><div class="lin wrap" style="margin-bottom:10px"><button class="bt pri" data-cfg="salva">Salvar e sincronizar</button>${c.token ? '<button class="bt" data-cfg="sai">Desconectar</button>' : ''}</div></details>
+  <div class="lin wrap" style="margin-top:8px">${c.token ? '<button class="bt" data-cfg="puxa">Sincronizar agora</button><button class="bt" data-cfg="link">Copiar link para o celular</button>' : ''}<button class="bt" data-cfg="exporta">Exportar anotações</button><label class="bt" style="margin:0">Importar<input type="file" id="cfgArq" accept=".json" hidden></label></div><p class="f13 av" id="cfgMsg" role="status" style="margin-top:8px">${e(msg)}</p></div>
+  <div class="t2 f13">Robô em uso: ${ROBO}.<br>Dados de ${e(String(D.meta.lastUpdated || '').slice(0, 16).replace('T', ' às '))}.</div></div>`;
+  if (!folha.open) folha.showModal(); mostraNuvem(); }
+async function cfgAcao(a) { const $ = i => document.getElementById(i), diz = t => { const m = $('cfgMsg'); if (m) m.textContent = t; };
+  if (a === 'salva') { const owner = $('cfgOwner').value.trim(), repo = $('cfgRepo').value.trim() || 'th-book-diario', token = $('cfgToken').value.trim(); if (!owner || !token) return diz('Preencha usuário e token.'); setCfg({ owner, repo, branch: 'notes', token }); await sincroniza('push'); desenha(); ajustes(nuvem.m); }
+  else if (a === 'sai') { setCfg(null); nuvem = { s: '', m: '' }; ajustes('Desconectado. As anotações continuam neste aparelho.'); }
+  else if (a === 'puxa') { await sincroniza('pull'); desenha(); }
+  else if (a === 'link') { const u = `${location.origin}${location.pathname}#pair=${b64e(JSON.stringify(getCfg()))}`; if (location.protocol === 'file:') return diz('Abra o diário pelo endereço da internet para copiar o link: o deste arquivo não abre no celular.'); try { await navigator.clipboard.writeText(u); diz('Link copiado. Abra uma vez no celular e depois apague a mensagem: ele dá acesso às suas anotações.'); } catch { prompt('Copie o link, abra uma vez no celular e depois apague a mensagem:', u); } }
+  else if (a === 'exporta') { const o = {}; chaves().forEach(k => o[k] = ls(k)); const x = document.createElement('a'); x.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 2)], { type: 'application/json' })); x.download = `th_book_notas_${fuso(new Date(), { y: 1 })}.json`; x.click(); } }
+
+/* ---------- desenho geral ---------- */
+let telaCel = null, pend = false, minuto = '';
+const ocupado = () => folha.open || fotoG.open || /^(TEXTAREA|INPUT)$/.test(document.activeElement?.tagName || '');
+function desenha() {
+  if (!D) return; pend = false; telaCel = celular(); raiz.dataset.o = telaCel ? 'c' : 'a'; raiz.dataset.t = ls('th_book_theme') || 'dark';
+  document.querySelector('meta[name=theme-color]').content = raiz.dataset.t === 'dark' ? (telaCel ? '#101318' : '#08161b') : (telaCel ? '#e9edf2' : '#dfeaec');
+  const c = ctx(), ab = new Set([...app.querySelectorAll('details[open][data-k]')].map(x => x.dataset.k)), rl = [...app.querySelectorAll('.rola')].map(x => x.scrollTop); // guarda o que estava aberto e a rolagem
+  ro.disconnect(); dica.classList.remove('v');
+  app.innerHTML = telaCel ? anel(c) : st.pag === 'hoje' ? painel(c) : pagina(c);
+  app.querySelectorAll('details[data-k]').forEach(x => { if (ab.has(x.dataset.k)) x.open = true; }); app.querySelectorAll('.rola').forEach((x, i) => { if (rl[i]) x.scrollTop = rl[i]; });
+  app.querySelectorAll('[data-viz]').forEach(x => ro.observe(x)); mostraNuvem();
+  history.replaceState(null, '', location.pathname + location.search + '#' + (telaCel ? st.aba : st.pag));
+}
+/* recarrega o data.js sem apertar F5. No arquivo local usa uma tag de script; na internet só baixa se mudou */
+async function recarrega() {
+  let n = null; const antes = D?.meta?.lastUpdated;
+  try {
+    if (location.protocol === 'file:') await new Promise(r => { const s = document.createElement('script'); s.src = './data.js?t=' + Date.now(); s.onload = s.onerror = () => { s.remove(); r(); }; document.head.append(s); }), n = window.TH_BOOK_DATA;
+    else { const t = await (await fetch('./data.js', { cache: 'no-cache' })).text(); n = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); }
+  } catch { return; }
+  if (n && n.meta && n.meta.lastUpdated !== antes) { D = n; prepara(); ocupado() ? pend = true : desenha(); }
+}
+window.thReload = recarrega;
+if (!D) app.innerHTML = '<p style="padding:24px">Não consegui ler os dados do diário (data.js).</p>'; else {
+  prepara(); const h = location.hash.slice(1); if (h in PAG) st.pag = h; if (h in ABAS) st.aba = h; const cel = { desempenho: ["hist", "hist", "des"], balanco: ["hist", "hist", "bal"], noticias: ["mercado", "merc", "sem"] }[h]; if (cel) { st.aba = cel[0]; st[cel[1]] = cel[2]; }
+  const irDia = d => { st.dia = !d || (d === ctx().hoje && !fechadoEm(d)) ? null : d; st.mes = null; if (st.cart !== 'nota') st.cart = null; };
+  document.addEventListener('click', ev => { const tl = ev.target.closest('#fotoG .tela'); if (tl) return void tl.classList.toggle('zoom');
+    const b = ev.target.closest('button,[data-dia],[data-op]'); if (!b || b.disabled) return; const x = b.dataset; dica.classList.remove('v');
+    if (x.fecha !== undefined) return b.closest('dialog').close(); if (x.foto) return foto(+x.foto); if (x.op) return abre(x.op, x.dop); if (x.abre !== undefined) return void b.classList.toggle('corta');
+    if (x.ajustes !== undefined) return ajustes(); if (x.cfg) return void cfgAcao(x.cfg);
+    if (x.aj) { const i = x.aj.indexOf(':'), k = x.aj.slice(0, i), v = x.aj.slice(i + 1); grava(k, v === 'auto' ? null : v); prepara(); desenha(); return ajustes(); }
+    if (x.set) { const i = x.set.indexOf(':'), k = x.set.slice(0, i), v = x.set.slice(i + 1); st[k] = x.tog !== undefined && st[k] === v ? null : v; if (k === 'quais') st.moeda = null; return desenha(); }
+    if (x.pag) { st.pag = x.pag; scrollTo(0, 0); } else if (x.aba) { st.aba = x.aba; scrollTo(0, 0); }
+    else if (x.radar !== undefined) { st.ses = ctx().at.length ? 'on' : 'todas'; st.pag = st.aba = 'grade'; scrollTo(0, 0); }
+    else if (x.hoje !== undefined) irDia(null);
+    else if (x.mes) { const d = (st.mes || ctx().d.slice(0, 7)) + '-15'; st.mes = maisDias(d, x.mes > 0 ? 30 : -30).slice(0, 7); }
+    else if (x.dia) { irDia(x.dia); if (telaCel ? st.aba !== 'ops' : st.pag !== 'hoje') scrollTo(0, 0); st.pag = 'hoje'; st.aba = 'ops'; }
+    else if (x.ativo) st.ativo = st.ativo === x.ativo ? null : x.ativo;
+    else if (x.passo) { const d = ctx().d, n = x.passo > 0 ? dias.find(k => k > d) : dias.filter(k => k < d).at(-1); if (!n && (x.passo < 0 || !st.dia)) return; irDia(n); if (st.dia && x.passo > 0 && !dias.some(k => k > n) && fechadoEm(ctx().hoje)) st.dia = null; }
+    else return; desenha(); });
+  document.addEventListener('keydown', ev => { if (ev.ctrlKey || ev.altKey || !/^Arrow(Left|Right)$/.test(ev.key) || /^(TEXTAREA|INPUT)$/.test(document.activeElement?.tagName || '')) return; const n = ev.key === 'ArrowLeft' ? -1 : 1; if (fotoG.open) return fotos.length > 1 && foto(fi + n); if (!folha.open) app.querySelector(`[data-passo="${n}"]`)?.click(); });
+  document.addEventListener('input', ev => { if (ev.target.dataset.noteKey) setNote(ev.target.dataset.noteKey, ev.target.value); });
+  document.addEventListener('change', ev => { if (ev.target.id !== 'cfgArq' || !ev.target.files[0]) return; ev.target.files[0].text().then(t => { const o = JSON.parse(t); let q = 0; Object.keys(o).forEach(k => { if (k.startsWith(N)) { grava(k, o[k]); q++; } }); desenha(); ajustes(conta(q, 'anotação importada', 'anotações importadas') + '.'); }).catch(() => ajustes('Arquivo de anotações inválido.')); });
+  [folha, fotoG].forEach(x => { x.addEventListener('click', ev => { if (ev.target === x) x.close(); }); x.addEventListener('close', () => { ocupado() ? pend = true : desenha(); }); });
+  document.addEventListener('pointerover', ev => { const b = ev.target.closest('[data-dica]'); if (!b) return dica.classList.remove('v'); dica.innerHTML = b.dataset.dica; dica.classList.add('v'); });
+  document.addEventListener('pointermove', ev => { if (dica.classList.contains('v')) { dica.style.left = Math.max(8, Math.min(ev.clientX + 14, innerWidth - dica.offsetWidth - 8)) + 'px'; dica.style.top = Math.min(ev.clientY + 16, innerHeight - dica.offsetHeight - 8) + 'px'; } });
+  let tr = 0; addEventListener('resize', () => { clearTimeout(tr); tr = setTimeout(() => { if (celular() !== telaCel && !ocupado()) desenha(); }, 200); });
+  // a cada segundo: relógio; na virada do minuto redesenha (a virada do dia vem junto)
+  setInterval(() => { const m = fuso(relogio(), {}); if (m !== minuto) { if (minuto) pend = true; minuto = m; } if (pend && !ocupado() && !document.hidden) desenha(); }, 1000);
+  let ult = Date.now(); const web = location.protocol !== 'file:', busca = () => { if (document.hidden || Date.now() - ult < (web ? 110000 : 50000)) return; ult = Date.now(); recarrega(); if (getCfg()) sincroniza('pull'); };
+  setInterval(busca, 15000); document.addEventListener('visibilitychange', busca);
+  desenha(); if (getCfg()) sincroniza('pull');
+}
+}
 </script>
 </body>
 </html>

@@ -1,9 +1,9 @@
 {
-  "name": "TH_Hibrido · Book de Trade Diário",
-  "short_name": "Book TH",
+  "name": "Diário TH",
+  "short_name": "Diário TH",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0b1120",
-  "theme_color": "#2563eb",
+  "background_color": "#08161b",
+  "theme_color": "#08161b",
   "icons": []
 }
