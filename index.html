@@ -100,9 +100,9 @@ dialog.g{background:linear-gradient(140deg,var(--v1),var(--v2)),color-mix(in srg
 @media(max-width:700px){.P{padding:10px 12px 88px}.gl{grid-template-columns:1fr 1.15fr 82px}.gl .est{display:none}.dock button{padding:7px 9px}.C .quad{grid-template-columns:1fr 1fr}}
 
 /* ---------- app definitivo: A no computador, C no celular ---------- */
-.A{grid-template:"topo topo topo topo" auto "ce linha linha cd" minmax(0,1fr) "curva curva cal lado" 238px / 300px 1fr 268px 304px;min-height:100dvh}
-@media(min-width:1200px){.A{height:max(684px,100dvh)}}
-@media(max-width:1199px){.A{grid-template:"topo topo" auto "res agenda" auto "linha linha" auto "ops pre" auto "curva curva" 210px "cal lado" auto/1fr 1fr;height:auto}.A .topo .fim{margin-left:0}}
+.A{grid-template:"topo topo topo topo" auto "ce linha linha cd" minmax(0,1fr) "curva curva cal cd" 238px / 300px 1fr 268px 304px;min-height:100dvh}
+@media(min-width:1200px){.A{height:max(684px,100dvh)}.A .cd .agenda{flex:0 1 auto;max-height:55%}.A .cd .ops,.A .cd .pre{flex:1 1 0;min-height:42%}}
+@media(max-width:1199px){.A{grid-template:"topo topo" auto "res agenda" auto "linha linha" auto "ops pre" auto "curva cal" minmax(230px,auto)/1fr 1fr;height:auto}.A .topo .fim{margin-left:0}}
 .A .cald{display:flex;flex-direction:column}.A .cald .cal{flex:1}
 .mes{margin:-4px 0 4px}.mes strong{font-size:13px;font-weight:600}.mes .setas button{width:22px;height:20px;font-size:15px;line-height:18px}
 .C .mes{margin:0 0 8px}.C .mes strong{font-size:14px}.C .mes .setas button{width:36px;height:36px;font-size:20px}
@@ -122,6 +122,14 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
 @media(max-width:900px){.C{padding-top:12px;gap:12px}.C .esq,.C .conteudo{gap:12px}.C:not([data-aba=hoje]) .esq{display:none}.C .topo h1{display:none}.C .topo .setas{margin-right:auto}.C .setas button{width:38px;height:38px}.C .topo{gap:6px;flex-wrap:nowrap}.C .topo .pil{overflow:hidden;text-overflow:ellipsis}.C .prox .num{font-size:38px}.C .aneis{padding:16px}.C .aneis svg{width:236px}.C .f13,.C .op .t2{font-size:13px}.dock{width:max-content;max-width:calc(100vw - 12px)}.sg button{padding:7px 12px}.C .pil{padding:5px 11px}.C .sg{max-width:100%;overflow-x:auto}textarea,input[type=text],input[type=password]{font-size:16px}}
 @media(max-width:380px){.dock button{padding:7px 7px;font-size:12px}}
 @media(max-width:700px){dialog{width:100vw;max-width:100vw;max-height:92dvh;margin:auto 0 0;border-radius:22px 22px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}.passos{margin-inline:22px}#fotoG{width:100vw;margin:auto}}
+/* notícias: só hora, moeda e importância; clicar abre o resto */
+.nv summary{display:grid;grid-template-columns:44px 1fr auto 12px;gap:0 8px;padding:4px 0;font-size:13px;font-weight:400;align-items:center}.nv:first-of-type{border-top:0}.nv.ja summary{opacity:.5}
+.nv summary b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nv summary b small{font-weight:400;font-size:12px;color:var(--t2)}.nv summary i{font-style:normal;display:inline-flex;align-items:center;gap:6px}.nv p{padding:0 0 6px 52px}.nv p b{color:var(--tinta);font-weight:600}
+.C .nv summary{padding:10px 0;font-size:14px}
+/* resultado, conta e ativos no mesmo cartão: arraste para o lado */
+.tira{display:flex;margin:0 -16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab;-webkit-user-select:none;user-select:none}.tira::-webkit-scrollbar{display:none}.tira.puxa{scroll-snap-type:none;cursor:grabbing}.tira.puxa *{cursor:grabbing}
+.tira>div{flex:0 0 100%;padding:0 16px;scroll-snap-align:start;scroll-snap-stop:always;position:relative}.tira .rolo{position:absolute;inset:22px 12px 0 16px;overflow-y:auto;padding-right:4px}.tira .regua{margin-top:10px}
+.pontos{display:flex;justify-content:center;margin:4px 0 -8px}.pontos button{width:26px;height:20px;display:grid;place-items:center}.pontos button::before{content:"";width:7px;height:7px;border-radius:9px;background:var(--jan2);transition:width .15s}.pontos button[aria-current=true]::before{width:18px;background:var(--tinta)}
 </style>
 </head>
 <body>
@@ -143,7 +151,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T19:39:35-03:00"
+                 "lastUpdated":  "2026-12-25T20:04:48-03:00"
              },
     "calendarNews":  [
                          {
@@ -5753,7 +5761,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD/AUD/NZD (Holiday): Boxing Day Observado (Londres, Toronto, Sydney e Wellington fechadas)",
                                                                            "Manhã Europa · EUR (Low/Medium): German Prelim CPI m/m",
-                                                                           "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -,7B · ant. -,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
+                                                                           "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -$145,7B · ant. -$149,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
                                                                            "12:30 BRT · USD (Low): Dallas Fed Manufacturing Index (ant. 6,8)",
                                                                            "Noite (~20:00 BRT) · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
                                                                        ]
@@ -6566,7 +6574,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T19:39:35-03:00",
+                      "generatedAt":  "2026-12-25T20:04:48-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6677,7 +6685,7 @@ const norm = t => { let o = mi(t.openTime), f = t.closeTime ? mi(t.closeTime) : 
 const resu = t => t.pnlUsd > 0 && !['BE', 'TROCA TF'].includes(t.status) ? 'g' : t.pnlUsd < 0 && !['BE', 'TROCA TF'].includes(t.status) ? 'p' : 'z';
 
 /* ---------- estado da tela ---------- */
-const st = { dia: null, mes: null, ativo: null, un: 'saldo', aba: 'hoje', pag: 'hoje', cart: null, per: 'tudo', tf: 'todos', ses: 'todas', gr: null, imp: 'todas', moeda: null, quais: 'meus', sem: null, res: 'todas', mais: null, merc: 'dia', hist: 'conta' };
+const st = { dia: null, mes: null, ativo: null, un: 'saldo', aba: 'hoje', pag: 'hoje', cart: null, per: 'tudo', tf: 'todos', ses: 'todas', gr: null, imp: 'todas', moeda: null, quais: 'meus', sem: null, res: 'todas', mais: null, merc: 'dia', hist: 'conta', lam: 0 };
 const celular = () => { const f = ls('th_book_tela'); if (f === 'pc' || f === 'cel') return f === 'cel';
   return /iPhone|iPod|Android.*Mobile|Windows Phone/i.test(navigator.userAgent) || (matchMedia('(pointer:coarse)').matches && Math.min(screen.width, screen.height) < 700); };
 
@@ -6735,9 +6743,17 @@ const manuais = c => (c.day.manualTrades || []).length ? dobra(`Manuais: ${usd(c
 function bloqueios(c) { const n = c.fil.length || (c.day.blockedCost || 0) + (c.day.blockedNews || 0); if (!n) return '<p class="t2 f13" style="margin-top:6px">Nenhum bloqueio do robô.</p>';
   const q = [c.day.blockedCost && `custo ${c.day.blockedCost}`, c.day.blockedNews && `notícia ${c.day.blockedNews}`].filter(Boolean).join(', ');
   return dobra(conta(n, 'bloqueio', 'bloqueios') + ' do robô', `<p>${[q, c.evitou && `evitou ${er(c.evitou)}`, c.perdeu && `deixou passar ${er(c.perdeu)}`].filter(Boolean).join('; ') || 'Sem resultado calculado.'}</p>` + c.fil.map(f => `<div class="ev" style="grid-template-columns:42px 1fr"><span>${e(f.time)}</span><span><b>${e(f.symbol)} ${e(f.tf || '')}</b> <span class="t2">${e((f.dir || '').toLowerCase())}, ${e(f.reason)}</span><div class="${f.verdict === 'saved' ? 'ok' : 'av'}">${e(f.theoreticalOutcome)}</div></span></div>`).join('')); }
-const evento = (n, ja) => `<div class="ev ${ja ? 'ja' : ''}"><span>${hm(n.m)}</span><b class="${n.impact === 'High' ? 'ruim' : 'av'}">${e(n.country)}</b><span>${e(n.title)}${n.forecast ? ` <span class="t2">previsto ${e(n.forecast.replace('.', ','))}${n.previous ? ', anterior ' + e(n.previous.replace('.', ',')) : ''}</span>` : ''}</span></div>`;
-function agenda(c) { const l = c.not.filter(n => n.impact !== 'Holiday'), f = feriados(c.agd);
-  return (f.length ? `<div class="f13" style="padding:4px 0"><b class="av">Feriado bancário</b> ${f.join(', ')}</div>` : '') + (l.map(n => evento(n, c.agd === c.d && c.mn !== null && n.m < c.mn)).join('') || (c.txt.length ? itens(c.txt) : f.length ? '' : '<p class="vazio">Sem notícia forte ou média para este dia.</p>')); }
+/* notícia em uma linha (hora, moeda, importância); o resto abre no clique. Vem do calendário ou, sem ele, do texto da rotina */
+const PESO = ['Low', 'Medium', 'High', 'Holiday'], IMP = { Low: ['Fraca', 't2'], Medium: ['Média', 'av'], High: ['Forte', 'ruim'], Holiday: ['Feriado', 'av'] };
+const linhaNot = ({ h, m, imp, n = 1, ja, corpo }) => { const [r, k] = IMP[imp] || ['', 't2']; return `<details class="nv ${ja ? 'ja' : ''}" data-k="${e('nv' + h + m + imp)}"><summary><span>${e(h)}</span><b>${e(m)}${n > 1 ? ` <small>${n} notícias</small>` : ''}</b><i class="${k}">${r ? '<span class="pt"></span>' + r : ''}</i></summary>${corpo}</details>`; };
+function lerNot(s) { s = String(s); const i = s.indexOf(': '), [q, r] = s.slice(0, Math.max(0, i)).split(' · '), m = (r || '').match(/\b[A-Z]{3}\b/g); if (!m) return null; // sem o formato "hora · MOEDA (impacto): texto", fica como texto
+  const hr = q.match(/~?\d\d:\d\d/), imp = PESO.filter(p => new RegExp(p, 'i').test(r)).at(-1) || '';
+  return { h: hr ? hr[0] : q.split(' ')[0].toLowerCase(), m: [...new Set(m)].join('/'), imp, itens: [s.slice(i + 2)], q: /^\d\d:\d\d( BRT)?$/.test(q) ? '' : q }; }
+function agenda(c) { const f = feriados(c.agd), g = [], solto = [], cruza = n => { const x = g.find(y => y.h === n.h && y.m === n.m && (y.imp === 'Holiday') === (n.imp === 'Holiday')); if (!x) return g.push(n); x.itens.push(...n.itens); if (PESO.indexOf(n.imp) > PESO.indexOf(x.imp)) x.imp = n.imp; };
+  if (f.length) g.push({ h: 'dia', m: f.join('/'), imp: 'Holiday', itens: ['Feriado bancário, volume menor.'] });
+  c.not.filter(n => n.impact !== 'Holiday').forEach(n => cruza({ h: hm(n.m), m: n.country, imp: n.impact, ja: c.agd === c.d && c.mn !== null && n.m < c.mn, itens: [[n.title, [n.forecast && 'previsto ' + n.forecast.replace('.', ','), n.previous && 'anterior ' + n.previous.replace('.', ',')].filter(Boolean).join(', ')]] }));
+  c.txt.forEach(s => { const n = lerNot(s); n ? n.imp === 'Holiday' && f.length ? 0 : cruza(n) : solto.push(s); });
+  return g.map(n => { const at = [...new Set(n.m.split('/').flatMap(LIGA))]; return linhaNot({ ...n, n: n.itens.length, corpo: n.itens.map(x => Array.isArray(x) ? `<p><b>${e(x[0])}</b>${x[1] ? '<br>' + e(x[1]) : ''}</p>` : `<p>${e(x)}</p>`).join('') + `<p>${n.q ? e(n.q) + '. ' : ''}${at.length ? 'Seus ativos: ' + at.join(', ') + '.' : 'Nenhum ativo da sua grade.'}</p>` }); }).join('') + (solto.length ? itens(solto) : '') || '<p class="vazio">Sem notícia forte ou média para este dia.</p>'; }
 /* dólar, mercados e alerta do pré-pregão */
 const bias = (c, tam = 15) => { const b = c.pm?.dxyAnalysis?.bias; if (!b) return `<p class="t2 f13">${c.pm ? 'Análise do dólar ainda não gravada.' : `Sem pré-pregão guardado${c.prep ? ' para ' + diaTxt(c.alvo) : ''}.`}</p>`; const n = b.split('(')[0].trim(), q = (b.match(/\(([^)]*)\)/) || [])[1]; return `<div style="font-weight:600;font-size:${tam}px">${e(n)}</div>${q ? `<div class="t2 f13">${e(q)}</div>` : ''}`; };
 const alerta = c => c.pm?.holidayAlert && !/^sem feriados[^.]*\.?$/i.test(c.pm.holidayAlert) ? `<button class="f13 av corta" data-abre style="margin-top:8px">${e(c.pm.holidayAlert)}</button>` : '';
@@ -6820,14 +6836,17 @@ const topoA = (c, hoje) => `<div class="topo"><h1>Diário TH</h1>${hoje ? setas(
 const pagina = c => `<div class="P">${topoA(c)}${PAG[st.pag](c)}</div>`;
 const secOps = c => `<section class="g cx ops rola"><div class="lin ent"><h2>Operações</h2><span class="t2 f13">${placar(c)}</span></div><div style="margin:4px -8px 6px">${ops(c)}</div>${manuais(c)}${bloqueios(c)}</section>`;
 const antesDe = c => c.fechado || (c.vivo && !c.tr.length); // sem operação ainda: o pré-pregão vem na frente
+const LAM = c => [[titRes(c), `<div class="num ${cor(c.usd)}" style="margin:5px 0 3px">${usd(c.usd)}</div><div class="t2">${pct(c.pct)} · ${er(c.r)} · saldo ${din(c.saldo)}</div>${comManual(c)}${pista(c)}<div class="f13">${folgaTxt(c)}</div>`],
+  ['Conta The5ers', `<div class="lin ent" style="margin-top:4px"><b>${falta()}</b><span class="t2 f13">${{ 1: 'fase 1', 2: 'fase 2' }[fase()] || 'financiada'}, +${nf((META / INI - 1) * 100, 0)}%</span></div>${regua()}<p class="t2 f13" style="margin-top:10px">${lucrativos()}</p>`],
+  ['Resultado por ativo', `<div class="rolo">${porAtivo(todos())}</div>`]];
+const resumo = c => { const l = LAM(c); return `<section class="g cx res"><div class="tira">${l.map(([n, h]) => `<div role="group" aria-label="${n}"><h2>${n}</h2>${h}</div>`).join('')}</div><div class="pontos">${l.map(([n], i) => `<button data-lam="${i}" aria-label="${n}" data-dica="${n}" aria-current="${st.lam === i}"></button>`).join('')}</div></section>`; };
 const painel = c => `<div class="A">${topoA(c, 1)}
-<div class="ce"><section class="g cx res"><h2>${titRes(c)}</h2><div class="num ${cor(c.usd)}" style="margin:5px 0 3px">${usd(c.usd)}</div><div class="t2">${pct(c.pct)} · ${er(c.r)} · saldo ${din(c.saldo)}</div>${comManual(c)}${pista(c)}<div class="f13">${folgaTxt(c)}</div></section>
-${antesDe(c) ? cartao(c) : secOps(c)}</div>
+<div class="ce">${resumo(c)}
+${cartao(c)}</div>
 <section class="g cx linha"><div class="lin ent" style="margin-bottom:6px"><h2>Linha do dia (Brasília)</h2>${pAtivo() || '<span class="t2 f13">clique num ativo para filtrar</span>'}</div>${linha(c)}<div style="margin-top:auto">${legenda}</div></section>
-<div class="cd"><section class="g cx agenda rola"><div class="lin ent"><h2>${c.prox ? 'Próxima notícia' : c.prep && c.agd === c.alvo ? 'Próximo pregão' : 'Notícias'}</h2><button class="ligar" data-pag="noticias">semana</button></div><div class="lin ent" style="margin:3px 0 6px"><span class="num" style="font-size:${c.prox ? 25 : 20}px">${prox(c)}</span><span class="${c.prox?.impact === 'High' ? 'ruim' : 't2'}">${cont(c)}</span></div>${agenda(c)}</section>${antesDe(c) ? secOps(c) : cartao(c)}</div>
+<div class="cd"><section class="g cx agenda rola"><div class="lin ent"><h2>${c.prox ? 'Próxima notícia' : c.prep && c.agd === c.alvo ? 'Próximo pregão' : 'Notícias'}</h2><button class="ligar" data-pag="noticias">semana</button></div><div class="lin ent" style="margin:3px 0 6px"><span class="num" style="font-size:${c.prox ? 25 : 20}px">${prox(c)}</span><span class="${c.prox?.impact === 'High' ? 'ruim' : 't2'}">${cont(c)}</span></div>${agenda(c)}</section>${secOps(c)}</div>
 <section class="g cx curva"><div class="lin ent"><h2>Evolução da conta</h2>${unid()}</div>${curva()}</section>
-<section class="g cx cald">${cal(c)}</section>
-<section class="g cx lado rola"><h2>Conta The5ers</h2><div class="lin ent"><b>${falta()}</b><span class="t2 f13">${{ 1: 'fase 1', 2: 'fase 2' }[fase()] || 'financiada'}, +${nf((META / INI - 1) * 100, 0)}%</span></div>${regua()}<p class="t2 f13" style="margin-top:12px">${lucrativos()}</p><h2 style="margin:12px 0 4px">Resultado por ativo</h2>${porAtivo(todos())}</section></div>`;
+<section class="g cx cald">${cal(c)}</section></div>`;
 
 /* ---------- celular: Anéis ---------- */
 function aneis(c) { const s = c.saldo, v = [[c.folga / c.lim, 'var(--ok)', c.vivo ? 'Folga do stop diário' : 'Folga no fim do dia', din(c.folga)], [(s - PISO) / (INI - PISO), 'var(--ac)', 'Folga da perda máxima', din(s - PISO)], [(s - INI) / (META - INI), 'var(--aviso)', 'Meta da fase', META > s ? `faltam ${din(META - s)}` : 'atingida']];
@@ -6931,14 +6950,15 @@ async function cfgAcao(a) { const $ = i => document.getElementById(i), diz = t =
 
 /* ---------- desenho geral ---------- */
 let telaCel = null, pend = false, minuto = '';
-const ocupado = () => folha.open || fotoG.open || /^(TEXTAREA|INPUT)$/.test(document.activeElement?.tagName || '');
+let arr = null, soltou = 0; // arraste com o mouse no cartão do resultado
+const ocupado = () => arr?.mov || folha.open || fotoG.open || /^(TEXTAREA|INPUT)$/.test(document.activeElement?.tagName || '');
 function desenha() {
   if (!D) return; pend = false; telaCel = celular(); raiz.dataset.o = telaCel ? 'c' : 'a'; raiz.dataset.t = ls('th_book_theme') || 'dark';
   document.querySelector('meta[name=theme-color]').content = raiz.dataset.t === 'dark' ? (telaCel ? '#101318' : '#08161b') : (telaCel ? '#e9edf2' : '#dfeaec');
   const c = ctx(), ab = new Set([...app.querySelectorAll('details[open][data-k]')].map(x => x.dataset.k)), rl = [...app.querySelectorAll('.rola')].map(x => x.scrollTop); // guarda o que estava aberto e a rolagem
   ro.disconnect(); dica.classList.remove('v');
   app.innerHTML = telaCel ? anel(c) : st.pag === 'hoje' ? painel(c) : pagina(c);
-  app.querySelectorAll('details[data-k]').forEach(x => { if (ab.has(x.dataset.k)) x.open = true; }); app.querySelectorAll('.rola').forEach((x, i) => { if (rl[i]) x.scrollTop = rl[i]; });
+  app.querySelectorAll('details[data-k]').forEach(x => { if (ab.has(x.dataset.k)) x.open = true; }); app.querySelectorAll('.rola').forEach((x, i) => { if (rl[i]) x.scrollTop = rl[i]; }); const tira = app.querySelector('.tira'); if (tira && st.lam) tira.scrollLeft = st.lam * tira.clientWidth;
   app.querySelectorAll('[data-viz]').forEach(x => ro.observe(x)); mostraNuvem();
   history.replaceState(null, '', location.pathname + location.search + '#' + (telaCel ? st.aba : st.pag));
 }
@@ -6954,11 +6974,17 @@ async function recarrega() {
 window.thReload = recarrega;
 if (!D) app.innerHTML = '<p style="padding:24px">Não consegui ler os dados do diário (data.js).</p>'; else {
   prepara(); const h = location.hash.slice(1); if (h in PAG) st.pag = h; if (h in ABAS) st.aba = h; const cel = { desempenho: ["hist", "hist", "des"], balanco: ["hist", "hist", "bal"], noticias: ["mercado", "merc", "sem"] }[h]; if (cel) { st.aba = cel[0]; st[cel[1]] = cel[2]; }
-  const irDia = d => { st.dia = !d || (d === ctx().hoje && !fechadoEm(d)) ? null : d; st.mes = null; if (st.cart !== 'nota') st.cart = null; };
-  document.addEventListener('click', ev => { const tl = ev.target.closest('#fotoG .tela'); if (tl) return void tl.classList.toggle('zoom');
+  const irDia = d => { st.dia = !d || (d === ctx().hoje && !fechadoEm(d)) ? null : d; st.mes = null; st.lam = 0; if (st.cart !== 'nota') st.cart = null; };
+  const vaiLam = (t, i) => t.scrollTo({ left: i * t.clientWidth, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  document.addEventListener('scroll', ev => { const t = ev.target; if (!t.classList?.contains('tira') || !t.clientWidth) return; const i = Math.round(t.scrollLeft / t.clientWidth); if (i === st.lam) return; st.lam = i; app.querySelectorAll('[data-lam]').forEach(b => b.setAttribute('aria-current', +b.dataset.lam === i)); }, true);
+  const solta = ev => { const a = arr; arr = null; if (!a?.mov) return; const w = a.t.clientWidth, dx = ev.clientX - a.x; soltou = performance.now(); vaiLam(a.t, Math.max(0, Math.min(a.t.children.length - 1, Math.round(a.s / w) - (Math.abs(dx) > w * .15 ? Math.sign(dx) : 0)))); setTimeout(() => a.t.classList.remove('puxa'), 600); };
+  document.addEventListener('pointerdown', ev => { const t = ev.pointerType === 'mouse' && !ev.button && ev.target.closest('.tira'); arr = t ? { t, x: ev.clientX, s: t.scrollLeft, mov: false } : null; });
+  document.addEventListener('pointermove', ev => { if (!arr) return; if (!ev.buttons) return solta(ev); const dx = ev.clientX - arr.x; if (!arr.mov && Math.abs(dx) > 5) { arr.mov = true; arr.t.classList.add('puxa'); } if (arr.mov) arr.t.scrollLeft = arr.s - dx; });
+  ['pointerup', 'pointercancel'].forEach(k => document.addEventListener(k, solta));
+  document.addEventListener('click', ev => { if (performance.now() - soltou < 80) return; const tl = ev.target.closest('#fotoG .tela'); if (tl) return void tl.classList.toggle('zoom');
     const b = ev.target.closest('button,[data-dia],[data-op]'); if (!b || b.disabled) return; const x = b.dataset; dica.classList.remove('v');
     if (x.fecha !== undefined) return b.closest('dialog').close(); if (x.foto) return foto(+x.foto); if (x.op) return abre(x.op, x.dop); if (x.abre !== undefined) return void b.classList.toggle('corta');
-    if (x.ajustes !== undefined) return ajustes(); if (x.cfg) return void cfgAcao(x.cfg);
+    if (x.lam) return vaiLam(app.querySelector('.tira'), +x.lam); if (x.ajustes !== undefined) return ajustes(); if (x.cfg) return void cfgAcao(x.cfg);
     if (x.aj) { const i = x.aj.indexOf(':'), k = x.aj.slice(0, i), v = x.aj.slice(i + 1); grava(k, v === 'auto' ? null : v); prepara(); desenha(); return ajustes(); }
     if (x.set) { const i = x.set.indexOf(':'), k = x.set.slice(0, i), v = x.set.slice(i + 1); st[k] = x.tog !== undefined && st[k] === v ? null : v; if (k === 'quais') st.moeda = null; return desenha(); }
     if (x.pag) { st.pag = x.pag; scrollTo(0, 0); } else if (x.aba) { st.aba = x.aba; scrollTo(0, 0); }

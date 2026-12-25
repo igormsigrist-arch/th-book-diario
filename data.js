@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-25T19:39:35-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-25T20:04:48-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T19:39:35-03:00"
+                 "lastUpdated":  "2026-12-25T20:04:48-03:00"
              },
     "calendarNews":  [
                          {
@@ -5621,7 +5621,7 @@ window.TH_BOOK_DATA = {
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD/AUD/NZD (Holiday): Boxing Day Observado (Londres, Toronto, Sydney e Wellington fechadas)",
                                                                            "Manhã Europa · EUR (Low/Medium): German Prelim CPI m/m",
-                                                                           "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -,7B · ant. -,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
+                                                                           "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -$145,7B · ant. -$149,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
                                                                            "12:30 BRT · USD (Low): Dallas Fed Manufacturing Index (ant. 6,8)",
                                                                            "Noite (~20:00 BRT) · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
                                                                        ]
@@ -6434,7 +6434,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T19:39:35-03:00",
+                      "generatedAt":  "2026-12-25T20:04:48-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
