@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-25T20:19:34-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-25T20:24:42-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T20:19:34-03:00"
+                 "lastUpdated":  "2026-12-25T20:24:42-03:00"
              },
     "calendarNews":  [
                          {
@@ -146,6 +146,150 @@ window.TH_BOOK_DATA = {
                              "title":  "Bank Holiday",
                              "country":  "USD",
                              "date":  "2026-12-25T08:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "NZD",
+                             "date":  "2026-12-27T15:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "AUD",
+                             "date":  "2026-12-27T16:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "GBP",
+                             "date":  "2026-12-28T03:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "CAD",
+                             "date":  "2026-12-28T08:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "FOMC Meeting Minutes",
+                             "country":  "USD",
+                             "date":  "2026-12-30T14:00:00-05:00",
+                             "impact":  "High",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "JPY",
+                             "date":  "2026-12-30T19:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "German Bank Holiday",
+                             "country":  "EUR",
+                             "date":  "2026-12-31T02:02:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "NZD",
+                             "date":  "2026-12-31T15:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "AUD",
+                             "date":  "2026-12-31T16:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "JPY",
+                             "date":  "2026-12-31T19:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "CNY",
+                             "date":  "2026-12-31T19:01:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "CHF",
+                             "date":  "2027-01-01T02:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "French Bank Holiday",
+                             "country":  "EUR",
+                             "date":  "2027-01-01T02:01:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "German Bank Holiday",
+                             "country":  "EUR",
+                             "date":  "2027-01-01T02:02:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Italian Bank Holiday",
+                             "country":  "EUR",
+                             "date":  "2027-01-01T02:03:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "GBP",
+                             "date":  "2027-01-01T03:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "CAD",
+                             "date":  "2027-01-01T08:00:00-05:00",
+                             "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "Bank Holiday",
+                             "country":  "USD",
+                             "date":  "2027-01-01T08:00:00-05:00",
                              "impact":  "Holiday",
                              "forecast":  "",
                              "previous":  ""
@@ -5183,9 +5327,7 @@ window.TH_BOOK_DATA = {
                                                            "holidayAlert":  "NATAL (25/12) FECHADO GLOBALMENTE · SEGUNDA (28/12): Feriado Bancário de Boxing Day observado em GBP (Reino Unido/UK100) e CAD (Canadá). EUA e Zona do Euro abertos com liquidez reduzida de fim de ano.",
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD (Holiday): Boxing Day Observado (Reino Unido e Canadá fechados)",
-                                                                           "Hora a confirmar · EUR: German Prelim CPI m/m",
-                                                                           "Hora a confirmar · USD: Goods Trade Balance e Prelim Wholesale Inventories m/m",
-                                                                           "Hora a confirmar · JPY: BOJ Core CPI y/y"
+                                                                           "Sem notícia média ou forte no Forex Factory em 28/12. A única da semana é a ata do FOMC (USD, forte), na quarta, 30/12, às 16:00 BRT."
                                                                        ]
                                                        },
                                     "balance":  2458.87,
@@ -5620,10 +5762,7 @@ window.TH_BOOK_DATA = {
                                                            "holidayAlert":  "SEGUNDA (28/12, BOXING DAY OBSERVADO): Feriados bancários em GBP (Reino Unido/UK100), CAD (Canadá), AUD (Austrália) e NZD (Nova Zelândia). EUA e Zona do Euro abertos, porém com liquidez reduzida de fim de ano.",
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD/AUD/NZD (Holiday): Boxing Day Observado (Londres, Toronto, Sydney e Wellington fechadas)",
-                                                                           "Hora a confirmar · EUR (Low/Medium): German Prelim CPI m/m",
-                                                                           "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -$145,7B · ant. -$149,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
-                                                                           "12:30 BRT · USD (Low): Dallas Fed Manufacturing Index (ant. 6,8)",
-                                                                           "Hora a confirmar · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
+                                                                           "Sem notícia média ou forte no Forex Factory em 28/12. A única da semana é a ata do FOMC (USD, forte), na quarta, 30/12, às 16:00 BRT."
                                                                        ]
                                                        },
                                     "balance":  2458.87,
@@ -5967,12 +6106,12 @@ window.TH_BOOK_DATA = {
                                      },
                       "2026-12-28":  {
                                          "date":  "2026-12-28",
-                                         "updatedAt":  "Pré-Pregão · 25/12 às 19:39 BRT",
+                                         "updatedAt":  "Pré-Pregão · 25/12 às 20:24 BRT",
                                          "holidayAlert":  "Boxing Day observado: Londres, Toronto, Sydney e Wellington fechados (GBP, CAD, AUD, NZD). EUA, Zona do Euro, Japão e Suíça abrem, com liquidez de fim de ano.",
                                          "dxyAnalysis":  {
                                                              "bias":  "Neutro, com leve inclinação de alta",
                                                              "summary":  [
-                                                                             "Juros dos EUA acima de 5% seguram o dólar, mas ele falhou na resistência na semana do Natal. Sem evento High conhecido e com pouca liquidez, não espere direção firme."
+                                                                             "Juros dos EUA acima de 5% seguram o dólar, mas ele falhou na resistência na semana do Natal. Sem notícia média ou forte na segunda e com pouca liquidez, não espere direção firme."
                                                                          ]
                                                          },
                                          "marketTrends":  [
@@ -5980,7 +6119,7 @@ window.TH_BOOK_DATA = {
                                                               "UK100: Londres fechada; não contar com ele.",
                                                               "DAX40 e JPN225: sem viés definido; liquidez reduzida.",
                                                               "EURUSD e USDCHF: sem Londres, o movimento tende a ficar para Nova York.",
-                                                              "USDJPY e EURJPY: sem viés definido; atenção a dado do Japão à noite.",
+                                                              "USDJPY e EURJPY: sem viés definido.",
                                                               "AUDUSD e NZDUSD: feriado local; cuidado com spread alargado na abertura de domingo (27/12, 21:00 BRT)."
                                                           ],
                                          "keyEvents":  [
@@ -6434,7 +6573,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T20:19:34-03:00",
+                      "generatedAt":  "2026-12-25T20:24:42-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
