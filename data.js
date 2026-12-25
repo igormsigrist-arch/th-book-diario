@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-25T20:06:49-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-25T20:18:11-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T20:06:49-03:00"
+                 "lastUpdated":  "2026-12-25T20:18:11-03:00"
              },
     "calendarNews":  [
                          {
@@ -5183,9 +5183,9 @@ window.TH_BOOK_DATA = {
                                                            "holidayAlert":  "NATAL (25/12) FECHADO GLOBALMENTE · SEGUNDA (28/12): Feriado Bancário de Boxing Day observado em GBP (Reino Unido/UK100) e CAD (Canadá). EUA e Zona do Euro abertos com liquidez reduzida de fim de ano.",
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD (Holiday): Boxing Day Observado (Reino Unido e Canadá fechados)",
-                                                                           "Manhã Europa · EUR: German Prelim CPI m/m",
-                                                                           "Manhã EUA · USD: Goods Trade Balance e Prelim Wholesale Inventories m/m",
-                                                                           "Noite (~20:00 BRT) · JPY: BOJ Core CPI y/y"
+                                                                           "Hora a confirmar · EUR: German Prelim CPI m/m",
+                                                                           "Hora a confirmar · USD: Goods Trade Balance e Prelim Wholesale Inventories m/m",
+                                                                           "Hora a confirmar · JPY: BOJ Core CPI y/y"
                                                                        ]
                                                        },
                                     "balance":  2458.87,
@@ -5620,10 +5620,10 @@ window.TH_BOOK_DATA = {
                                                            "holidayAlert":  "SEGUNDA (28/12, BOXING DAY OBSERVADO): Feriados bancários em GBP (Reino Unido/UK100), CAD (Canadá), AUD (Austrália) e NZD (Nova Zelândia). EUA e Zona do Euro abertos, porém com liquidez reduzida de fim de ano.",
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD/AUD/NZD (Holiday): Boxing Day Observado (Londres, Toronto, Sydney e Wellington fechadas)",
-                                                                           "Manhã Europa · EUR (Low/Medium): German Prelim CPI m/m",
+                                                                           "Hora a confirmar · EUR (Low/Medium): German Prelim CPI m/m",
                                                                            "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -$145,7B · ant. -$149,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
                                                                            "12:30 BRT · USD (Low): Dallas Fed Manufacturing Index (ant. 6,8)",
-                                                                           "Noite (~20:00 BRT) · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
+                                                                           "Hora a confirmar · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
                                                                        ]
                                                        },
                                     "balance":  2458.87,
@@ -6434,7 +6434,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T20:06:49-03:00",
+                      "generatedAt":  "2026-12-25T20:18:11-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [

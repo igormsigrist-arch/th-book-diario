@@ -151,7 +151,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T20:06:49-03:00"
+                 "lastUpdated":  "2026-12-25T20:18:11-03:00"
              },
     "calendarNews":  [
                          {
@@ -5323,9 +5323,9 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                            "holidayAlert":  "NATAL (25/12) FECHADO GLOBALMENTE · SEGUNDA (28/12): Feriado Bancário de Boxing Day observado em GBP (Reino Unido/UK100) e CAD (Canadá). EUA e Zona do Euro abertos com liquidez reduzida de fim de ano.",
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD (Holiday): Boxing Day Observado (Reino Unido e Canadá fechados)",
-                                                                           "Manhã Europa · EUR: German Prelim CPI m/m",
-                                                                           "Manhã EUA · USD: Goods Trade Balance e Prelim Wholesale Inventories m/m",
-                                                                           "Noite (~20:00 BRT) · JPY: BOJ Core CPI y/y"
+                                                                           "Hora a confirmar · EUR: German Prelim CPI m/m",
+                                                                           "Hora a confirmar · USD: Goods Trade Balance e Prelim Wholesale Inventories m/m",
+                                                                           "Hora a confirmar · JPY: BOJ Core CPI y/y"
                                                                        ]
                                                        },
                                     "balance":  2458.87,
@@ -5760,10 +5760,10 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                            "holidayAlert":  "SEGUNDA (28/12, BOXING DAY OBSERVADO): Feriados bancários em GBP (Reino Unido/UK100), CAD (Canadá), AUD (Austrália) e NZD (Nova Zelândia). EUA e Zona do Euro abertos, porém com liquidez reduzida de fim de ano.",
                                                            "summary":  [
                                                                            "Dia todo · GBP/CAD/AUD/NZD (Holiday): Boxing Day Observado (Londres, Toronto, Sydney e Wellington fechadas)",
-                                                                           "Manhã Europa · EUR (Low/Medium): German Prelim CPI m/m",
+                                                                           "Hora a confirmar · EUR (Low/Medium): German Prelim CPI m/m",
                                                                            "10:30 BRT · USD (Low/Medium): Goods Trade Balance (prev. -$145,7B · ant. -$149,5B) e Prelim Wholesale Inventories m/m (prev. 0,5% · ant. 1,0%)",
                                                                            "12:30 BRT · USD (Low): Dallas Fed Manufacturing Index (ant. 6,8)",
-                                                                           "Noite (~20:00 BRT) · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
+                                                                           "Hora a confirmar · JPY (Low/Medium): BOJ Core CPI y/y (ant. 2,3%)"
                                                                        ]
                                                        },
                                     "balance":  2458.87,
@@ -6574,7 +6574,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                          },
     "liveToday":  {
                       "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T20:06:49-03:00",
+                      "generatedAt":  "2026-12-25T20:18:11-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6664,7 +6664,7 @@ function prepara() {
   INI = Number(D.meta.initialBalance) || 2500;
   META = INI * (1 + ({ 1: D.meta.targetF1Pct || 8, 2: D.meta.targetF2Pct || 5 }[fase()] || 10) / 100);
   PISO = INI * (1 - (D.meta.maxDdPct || 10) / 100);
-  NOT = D.calendarNews.map(n => { const x = new Date(n.date); return { ...n, d: fuso(x, { y: 1 }), m: mi(fuso(x, {})), ny: fuso(x, {}, NY) }; }).sort((a, b) => a.d.localeCompare(b.d) || a.m - b.m);
+  NOT = D.calendarNews.filter(n => n.impact !== 'Low').map(n => { const x = new Date(n.date); return { ...n, d: fuso(x, { y: 1 }), m: mi(fuso(x, {})), ny: fuso(x, {}, NY) }; }).sort((a, b) => a.d.localeCompare(b.d) || a.m - b.m);
   dias = Object.keys(D.days).sort().filter(d => !semPregao(d));
 }
 // feriado gravado sem operação não é pregão. Natal e Ano Novo ficam fixos porque o calendário só guarda a semana atual
@@ -6674,6 +6674,7 @@ const saldoAtual = () => { const u = dias.at(-1), l = D.liveToday; return l && (
 // limite do stop do dia: exceção do dia, senão o gravado; de 21 a 25/12/2026 o arquivo dizia 1,6% e o robô usava 1,5%
 const limDe = d => { const x = (D.limiteStopPorDia || {})[d]; if (x) return Number(x.pct); if (d >= '2026-12-21' && d <= '2026-12-25') return 1.5; return Number(D.days[d]?.stopDiaLimitPct) || Number(D.meta.dailyStopPct) || 1.5; };
 const feriados = d => [...new Set(NOT.filter(n => n.d === d && n.impact === 'Holiday').map(n => n.country))];
+const cobre = d => NOT.some(n => dow(n.d) && segunda(n.d) === segunda(d)); // o calendário do Forex Factory já é o da semana desse dia
 const fechadoEm = d => { const f = feriados(d); return [0, 6].includes(dow(d)) || (f.includes('USD') && f.includes('GBP')); };
 const proxPreg = d => { for (let i = 1; i < 9; i++) { const x = maisDias(d, i); if (!fechadoEm(x)) return x; } return maisDias(d, 1); };
 const previsao = d => { for (const k of Object.keys(D.days).sort().reverse()) { const o = D.days[k].outlookNextDay; if (o && o.targetDate === d) return o; } return null; };
@@ -6712,7 +6713,7 @@ function ctx() {
   // preparação: o próprio dia; com o mercado fechado, ou depois das 18h15 com a análise pronta, o próximo pregão
   const px = proxPreg(c.hoje); c.alvo = c.fechado || (c.vivo && c.mn >= 1095 && D.preMarket[px]) ? px : c.d; c.prep = c.alvo !== c.d;
   const pv = previsao(c.alvo); c.pm = D.days[c.alvo]?.preMarket || D.preMarket[c.alvo] || (pv ? { holidayAlert: pv.holidayAlert } : null);
-  c.agd = c.prep && !c.prox ? c.alvo : c.d; c.not = NOT.filter(n => n.d === c.agd); c.txt = c.not.some(n => n.impact !== 'Holiday') ? [] : D.days[c.agd]?.newsEvents || previsao(c.agd)?.summary || [];
+  c.agd = c.prep && !c.prox ? c.alvo : c.d; c.not = NOT.filter(n => n.d === c.agd); c.txt = cobre(c.agd) ? [] : D.days[c.agd]?.newsEvents || previsao(c.agd)?.summary || [];
   c.fil = c.day.filteredSetups || [];
   const th = f => { const q = String(f.theoreticalOutcome).match(/\(([+\-−]?[\d,.]+)R\)/); return q ? parseFloat(q[1].replace('−', '-').replace(',', '.')) : 0; };
   c.evitou = c.fil.filter(f => f.verdict === 'saved').reduce((s, f) => s + th(f), 0); c.perdeu = c.fil.filter(f => f.verdict === 'missed').reduce((s, f) => s + th(f), 0);
@@ -6749,12 +6750,13 @@ function bloqueios(c) { const n = c.fil.length || (c.day.blockedCost || 0) + (c.
 const PESO = ['Low', 'Medium', 'High', 'Holiday'], IMP = { Low: ['Fraca', 't2'], Medium: ['Média', 'av'], High: ['Forte', 'ruim'], Holiday: ['Feriado', 'av'] };
 const linhaNot = ({ h, m, imp, n = 1, ja, corpo }) => { const [r, k] = IMP[imp] || ['', 't2']; return `<details class="nv ${ja ? 'ja' : ''}" data-k="${e('nv' + h + m + imp)}"><summary><span>${e(h)}</span><b>${e(m)}${n > 1 ? ` <small>${n} notícias</small>` : ''}</b><i class="${k}">${r ? '<span class="pt"></span>' + r : ''}</i></summary>${corpo}</details>`; };
 function lerNot(s) { s = String(s); const i = s.indexOf(': '), [q, r] = s.slice(0, Math.max(0, i)).split(' · '), m = (r || '').match(/\b[A-Z]{3}\b/g); if (!m) return null; // sem o formato "hora · MOEDA (impacto): texto", fica como texto
-  const hr = q.match(/~?\d\d:\d\d/), imp = PESO.filter(p => new RegExp(p, 'i').test(r)).at(-1) || '';
-  return { h: hr ? hr[0] : q.split(' ')[0].toLowerCase(), m: [...new Set(m)].join('/'), imp, itens: [s.slice(i + 2)], q: /^\d\d:\d\d( BRT)?$/.test(q) ? '' : q }; }
+  const hr = /~/.test(q) ? null : q.match(/\d\d:\d\d/), imp = PESO.filter(p => new RegExp(p, 'i').test(r)).at(-1) || '';
+  return { h: hr ? hr[0] : imp === 'Holiday' ? 'dia' : '–', m: [...new Set(m)].join('/'), imp, itens: [s.slice(i + 2)], q: hr ? (/^\d\d:\d\d( BRT)?$/.test(q) ? '' : q) : imp === 'Holiday' ? '' : 'Hora ainda não confirmada no Forex Factory' }; }
+const semFraca = l => [].concat(l || []).filter(s => lerNot(s)?.imp !== 'Low'); // o painel só mostra médias, fortes e feriados
 function agenda(c) { const f = feriados(c.agd), g = [], solto = [], cruza = n => { const x = g.find(y => y.h === n.h && y.m === n.m && (y.imp === 'Holiday') === (n.imp === 'Holiday')); if (!x) return g.push(n); x.itens.push(...n.itens); if (PESO.indexOf(n.imp) > PESO.indexOf(x.imp)) x.imp = n.imp; };
   if (f.length) g.push({ h: 'dia', m: f.join('/'), imp: 'Holiday', itens: ['Feriado bancário, volume menor.'] });
-  c.not.filter(n => n.impact !== 'Holiday').forEach(n => cruza({ h: hm(n.m), m: n.country, imp: n.impact, ja: c.agd === c.d && c.mn !== null && n.m < c.mn, itens: [[n.title, [n.forecast && 'previsto ' + n.forecast.replace('.', ','), n.previous && 'anterior ' + n.previous.replace('.', ',')].filter(Boolean).join(', ')]] }));
-  c.txt.forEach(s => { const n = lerNot(s); n ? n.imp === 'Holiday' && f.length ? 0 : cruza(n) : solto.push(s); });
+  c.not.filter(n => !['Holiday', 'Low'].includes(n.impact)).forEach(n => cruza({ h: hm(n.m), m: n.country, imp: n.impact, ja: c.agd === c.d && c.mn !== null && n.m < c.mn, itens: [[n.title, [n.forecast && 'previsto ' + n.forecast.replace('.', ','), n.previous && 'anterior ' + n.previous.replace('.', ',')].filter(Boolean).join(', ')]] }));
+  semFraca(c.txt).forEach(s => { const n = lerNot(s); n ? n.imp === 'Holiday' && f.length ? 0 : cruza(n) : solto.push(s); });
   return g.map(n => { const at = [...new Set(n.m.split('/').flatMap(LIGA))]; return linhaNot({ ...n, n: n.itens.length, corpo: n.itens.map(x => Array.isArray(x) ? `<p><b>${e(x[0])}</b>${x[1] ? '<br>' + e(x[1]) : ''}</p>` : `<p>${e(x)}</p>`).join('') + `<p>${n.q ? e(n.q) + '. ' : ''}${at.length ? 'Seus ativos: ' + at.join(', ') + '.' : 'Nenhum ativo da sua grade.'}</p>` }); }).join('') + (solto.length ? itens(solto) : '') || '<p class="vazio">Sem notícia forte ou média para este dia.</p>'; }
 /* dólar, mercados e alerta do pré-pregão */
 const bias = (c, tam = 15) => { const b = c.pm?.dxyAnalysis?.bias; if (!b) return `<p class="t2 f13">${c.pm ? 'Análise do dólar ainda não gravada.' : `Sem pré-pregão guardado${c.prep ? ' para ' + diaTxt(c.alvo) : ''}.`}</p>`; const n = b.split('(')[0].trim(), q = (b.match(/\(([^)]*)\)/) || [])[1]; return `<div style="font-weight:600;font-size:${tam}px">${e(n)}</div>${q ? `<div class="t2 f13">${e(q)}</div>` : ''}`; };
@@ -6764,7 +6766,7 @@ const pre = c => `${c.prep ? `<div class="pil" style="margin-bottom:8px">para ${
 /* fechamento do dia, escrito pela rotina das 19h */
 const temPos = c => ['positives', 'negatives', 'macroSummary', 'nextSteps'].some(k => (c.day[k] || []).length) || !!c.day.dxySummary;
 function pos(c) { const d = c.day, o = d.outlookNextDay, b = (t, l, x) => (l = [].concat(l || []).filter(Boolean)).length ? dobra(t, itens(l), x) : '';
-  return b('<span class="ok">Funcionou</span>', d.positives) + b('<span class="ruim">Não funcionou</span>', d.negatives) + b('O pré-pregão acertou?', d.expectationCheck) + b('Dólar (DXY)', d.dxySummary) + b('Mercado e volatilidade', d.macroSummary) + b('Notícias do dia', d.newsEvents) + b('Próximos passos', d.nextSteps) + (o ? b(`Próximo pregão${o.targetDate ? ', ' + diaTxt(o.targetDate) : ''}`, [o.holidayAlert].concat(o.summary || [])) : '') + b('Stop do dia', d.noteStopLimit); }
+  return b('<span class="ok">Funcionou</span>', d.positives) + b('<span class="ruim">Não funcionou</span>', d.negatives) + b('O pré-pregão acertou?', d.expectationCheck) + b('Dólar (DXY)', d.dxySummary) + b('Mercado e volatilidade', d.macroSummary) + b('Notícias do dia', semFraca(d.newsEvents)) + b('Próximos passos', d.nextSteps) + (o ? b(`Próximo pregão${o.targetDate ? ', ' + diaTxt(o.targetDate) : ''}`, [o.holidayAlert].concat(semFraca(o.summary))) : '') + b('Stop do dia', d.noteStopLimit); }
 const notaDia = c => `<textarea data-note-key="day_${c.d}" placeholder="Como foi o dia: disciplina, contexto, execução…" aria-label="Anotação do dia ${ddmm(c.d)}">${e(getNote('day_' + c.d))}</textarea><div class="lin ent" style="margin-top:8px"><span class="t2 f13" data-nuvem></span><button class="ligar" data-ajustes>Sincronizar e copiar</button></div>`;
 /* cartão com abas: pré-pregão, fechamento e notas */
 const abaCart = c => st.cart === 'nota' ? 'nota' : temPos(c) && (st.cart === 'pos' || (!st.cart && !c.vivo && !c.fechado)) ? 'pos' : 'pre';
