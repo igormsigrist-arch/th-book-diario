@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-25T21:51:05-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-27T20:36:48-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,145 +11,9 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-25T21:51:05-03:00"
+                 "lastUpdated":  "2026-12-27T20:36:48-03:00"
              },
     "calendarNews":  [
-                         {
-                             "title":  "CB Consumer Confidence",
-                             "country":  "USD",
-                             "date":  "2026-12-22T10:00:00-05:00",
-                             "impact":  "Medium",
-                             "forecast":  "101.6",
-                             "previous":  "103.3"
-                         },
-                         {
-                             "title":  "GDP m/m",
-                             "country":  "CAD",
-                             "date":  "2026-12-23T08:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "0.2%",
-                             "previous":  "-0.3%"
-                         },
-                         {
-                             "title":  "Core PCE Price Index m/m",
-                             "country":  "USD",
-                             "date":  "2026-12-23T08:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "0.2%",
-                             "previous":  "0.3%"
-                         },
-                         {
-                             "title":  "Final GDP q/q",
-                             "country":  "USD",
-                             "date":  "2026-12-23T08:30:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "4.3%",
-                             "previous":  "4.3%"
-                         },
-                         {
-                             "title":  "Final GDP Price Index q/q",
-                             "country":  "USD",
-                             "date":  "2026-12-23T08:30:00-05:00",
-                             "impact":  "Medium",
-                             "forecast":  "1.9%",
-                             "previous":  "1.9%"
-                         },
-                         {
-                             "title":  "BOJ Gov Ueda Speaks",
-                             "country":  "JPY",
-                             "date":  "2026-12-23T22:44:00-05:00",
-                             "impact":  "High",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "German Bank Holiday",
-                             "country":  "EUR",
-                             "date":  "2026-12-24T02:02:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Bank Holiday",
-                             "country":  "NZD",
-                             "date":  "2026-12-24T15:00:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Bank Holiday",
-                             "country":  "AUD",
-                             "date":  "2026-12-24T16:00:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Tokyo Core CPI y/y",
-                             "country":  "JPY",
-                             "date":  "2026-12-24T18:30:00-05:00",
-                             "impact":  "Medium",
-                             "forecast":  "3.2%",
-                             "previous":  "2.9%"
-                         },
-                         {
-                             "title":  "Bank Holiday",
-                             "country":  "CHF",
-                             "date":  "2026-12-25T02:00:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "French Bank Holiday",
-                             "country":  "EUR",
-                             "date":  "2026-12-25T02:01:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "German Bank Holiday",
-                             "country":  "EUR",
-                             "date":  "2026-12-25T02:02:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Italian Bank Holiday",
-                             "country":  "EUR",
-                             "date":  "2026-12-25T02:03:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Bank Holiday",
-                             "country":  "GBP",
-                             "date":  "2026-12-25T03:00:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Bank Holiday",
-                             "country":  "CAD",
-                             "date":  "2026-12-25T08:00:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
-                         {
-                             "title":  "Bank Holiday",
-                             "country":  "USD",
-                             "date":  "2026-12-25T08:00:00-05:00",
-                             "impact":  "Holiday",
-                             "forecast":  "",
-                             "previous":  ""
-                         },
                          {
                              "title":  "Bank Holiday",
                              "country":  "NZD",
@@ -6572,8 +6436,8 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-25",
-                      "generatedAt":  "2026-12-25T21:51:05-03:00",
+                      "date":  "2026-12-27",
+                      "generatedAt":  "2026-12-27T20:36:48-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
