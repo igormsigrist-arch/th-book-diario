@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-27T20:36:48-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-27T20:38:41-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-27T20:36:48-03:00"
+                 "lastUpdated":  "2026-12-27T20:38:41-03:00"
              },
     "calendarNews":  [
                          {
@@ -4017,7 +4017,7 @@ window.TH_BOOK_DATA = {
                                                        "modelo":  "CHoCH c/ IDM · OB-EXT",
                                                        "modeloFonte":  "robô",
                                                        "comUsd":  -0.4,
-                                                       "spread":  4E-05,
+                                                       "spread":  0.00004,
                                                        "spreadPctStop":  3.5
                                                    },
                                                    {
@@ -4370,7 +4370,7 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "CHoCH c/ IDM · Ásia H",
                                                        "modeloFonte":  "robô",
-                                                       "spread":  4E-05,
+                                                       "spread":  0.00004,
                                                        "spreadPctStop":  5.2,
                                                        "lots":  0.17,
                                                        "pernas":  2,
@@ -4657,7 +4657,7 @@ window.TH_BOOK_DATA = {
                                                        "modelo":  "PP CHoCH s/ IDM · Rev PDH",
                                                        "modeloFonte":  "robô",
                                                        "comUsd":  -0.52,
-                                                       "spread":  1E-05,
+                                                       "spread":  0.00001,
                                                        "spreadPctStop":  1.9
                                                    }
                                                ],
@@ -5470,7 +5470,7 @@ window.TH_BOOK_DATA = {
                                                        "modelo":  "Cont c/ IDM · Ásia H",
                                                        "modeloFonte":  "robô",
                                                        "comUsd":  -0.32,
-                                                       "spread":  4E-05,
+                                                       "spread":  0.00004,
                                                        "spreadPctStop":  3.2
                                                    },
                                                    {
@@ -5970,21 +5970,22 @@ window.TH_BOOK_DATA = {
                                      },
                       "2026-12-28":  {
                                          "date":  "2026-12-28",
-                                         "updatedAt":  "Pré-Pregão · 25/12 às 20:24 BRT",
-                                         "holidayAlert":  "Boxing Day observado: Londres, Toronto, Sydney e Wellington fechados (GBP, CAD, AUD, NZD). EUA, Zona do Euro, Japão e Suíça abrem, com liquidez de fim de ano.",
+                                         "updatedAt":  "Pré-Pregão · 27/12 às 20:38 BRT",
+                                         "holidayAlert":  "Segunda (28/12): Londres, Toronto, Sydney e Wellington fechados (GBP, CAD, AUD, NZD). EUA, Zona do Euro, Japão e Suíça abrem, com liquidez de fim de ano.",
                                          "dxyAnalysis":  {
                                                              "bias":  "Neutro, com leve inclinação de alta",
                                                              "summary":  [
-                                                                             "Juros dos EUA acima de 5% seguram o dólar, mas ele falhou na resistência na semana do Natal. Sem notícia média ou forte na segunda e com pouca liquidez, não espere direção firme."
+                                                                             "Juros altos e a expectativa de nova alta do Fed em janeiro sustentam o dólar, mas ele recuou um pouco na semana do Natal. Sem notícia média ou forte na segunda e com pouca liquidez, não espere direção firme."
                                                                          ]
                                                          },
                                          "marketTrends":  [
-                                                              "Índices EUA (US30, SP500, NAS100): vêm de alta antes do Natal; com o livro raso, o rebalanceamento de fim de ano pode causar movimentos bruscos.",
+                                                              "Índices EUA (US30, SP500, NAS100): fecharam a quinta em alta, com o NAS100 mais fraco; com o livro raso, o ajuste de fim de ano pode causar movimentos bruscos.",
                                                               "UK100: Londres fechada; não contar com ele.",
                                                               "DAX40 e JPN225: sem viés definido; liquidez reduzida.",
-                                                              "EURUSD e USDCHF: sem Londres, o movimento tende a ficar para Nova York.",
-                                                              "USDJPY e EURJPY: sem viés definido.",
-                                                              "AUDUSD e NZDUSD: feriado local; cuidado com spread alargado na abertura de domingo (27/12, 21:00 BRT)."
+                                                              "EURUSD e USDCHF: dólar ainda favorecido, sem convicção; sem Londres, o movimento tende a ficar para Nova York.",
+                                                              "USDJPY e EURJPY: iene muito fraco e risco de intervenção do Japão no mercado raso; cuidado com queda brusca, principalmente em compras.",
+                                                              "AUDUSD e NZDUSD: feriado local; spread pode alargar na abertura da Ásia.",
+                                                              "Cuidados: Conferir o spread na abertura da Ásia (hoje, 21:00 BRT) e ficar atento ao risco de intervenção no iene. A única notícia forte da semana é a ata do FOMC, na quarta, 30/12, às 16:00 BRT."
                                                           ],
                                          "keyEvents":  [
 
@@ -6437,7 +6438,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-27",
-                      "generatedAt":  "2026-12-27T20:36:48-03:00",
+                      "generatedAt":  "2026-12-27T20:38:41-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
