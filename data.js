@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-28T13:46:14-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-28T13:53:13-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-28T13:46:14-03:00"
+                 "lastUpdated":  "2026-12-28T13:53:13-03:00"
              },
     "calendarNews":  [
                          {
@@ -6446,7 +6446,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-28T13:46:14-03:00",
+                      "generatedAt":  "2026-12-28T13:53:13-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6564,7 +6564,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "TP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Venda Ping Pong no AUDUSD M1, ordem limite em 0,64974 enviada às 00:02, com stop em 0,65016 e alvo em 0,64854. O computador suspendeu por bateria às 00:56 e só voltou às 07:39, e não há print de entrada: a entrada e a saída aconteceram com o robô parado, com stop e alvo já na corretora. A hora 07:39 é a de quando o robô voltou, não a da saída; pelo gráfico, o preço passou pelo alvo por volta das 04:10. Como o robô estava parado, o stop não foi movido para o zero a zero: na conta deu +2,64R, enquanto no desenho do indicador a operação terminou no zero.",
                                          "prints":  [
                                                         {
                                                             "tag":  "SAIDA_TP",
@@ -6672,6 +6672,17 @@ window.TH_BOOK_DATA = {
                                                  "modeloFonte":  "robô"
                                              },
                                              {
+                                                 "time":  "13:51",
+                                                 "symbol":  "NAS100",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 14.1% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH → SCOB c/ IDM · OB-IDM",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
                                                  "time":  "21:55",
                                                  "symbol":  "NZDUSD",
                                                  "tf":  "M1",
@@ -6761,7 +6772,7 @@ window.TH_BOOK_DATA = {
                       "pnlR":  -0.5,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  4,
+                      "blockedCost":  5,
                       "blockedNews":  0
                   }
 };
