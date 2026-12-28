@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-28T18:15:02-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-28T19:14:56-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-28T18:15:02-03:00"
+                 "lastUpdated":  "2026-12-28T19:14:56-03:00"
              },
     "calendarNews":  [
                          {
@@ -5658,29 +5658,38 @@ window.TH_BOOK_DATA = {
                  "2026-12-28":  {
                                     "date":  "2026-12-28",
                                     "stopDiaLimitPct":  1.5,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "noteStopLimit":  "Stop diário de 1,5% não atingido (pior momento -0,94%, após as duas compras no AUDUSD). Às 09:00 saiu um aviso falso de stop diário (-100%) na abertura do MT5.",
                                     "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                         "Londres e Toronto fechadas. Ataque dos EUA a alvos em Cuba e novas restrições à exportação de chips para a China pesaram no risco.",
+                                                         "Fechamento em Nova York: Dow 50.481,92 (-0,11%), S\u0026P 500 7.418,97 (-0,16%), Nasdaq 25.090,63 (-0,38%).",
+                                                         "USDJPY chegou a 162,78, máxima desde o fim de julho; ouro perto de 3.595-3.606 (cerca de -1,1%)."
                                                      ],
                                     "newsEvents":  [
                                                        "05:00 BRT · GBP (Holiday): Bank Holiday",
                                                        "10:00 BRT · CAD (Holiday): Bank Holiday",
-                                                       "11:30 BRT · USD (Medium): President Trump Speaks"
+                                                       "11:30 BRT · USD (Medium): President Trump Speaks (conteúdo da fala no horário não encontrado)"
                                                    ],
                                     "positives":  [
-
+                                                      "A venda Ping Pong no AUDUSD M1 foi ao alvo (+US$ 22,04, +2,64R) e recuperou quase todo o prejuízo das duas compras.",
+                                                      "O filtro de custo evitou dois stops no NAS100 (11:27, -1,00R; 13:51, -0,99R)."
                                                   ],
                                     "negatives":  [
-
+                                                      "Duas compras no AUDUSD (M1 e M5) stopadas na mesma queda, na abertura de segunda, contra o viés diário de baixa (-US$ 23,18).",
+                                                      "Operação manual no NAS100 (-US$ 6,24) logo depois de um setup barrado por custo.",
+                                                      "O computador ficou suspenso de madrugada com posição aberta no AUDUSD: o stop não foi para o zero a zero.",
+                                                      "O filtro de custo também barrou dois desenhos que terminaram positivos (NZDUSD M1 +1,29R; SP500 M5 +0,49R)."
                                                   ],
                                     "nextSteps":  [
-
+                                                      "Deixar o notebook na tomada durante a madrugada.",
+                                                      "Conferir, na próxima abertura do MT5 sem conexão, se o aviso falso de stop diário sumiu.",
+                                                      "Separar nas contas as operações enviadas antes e depois de 28/12 13:42 (regra dos 50%)."
                                                   ],
                                     "outlookNextDay":  {
                                                            "targetDate":  "2026-12-29",
                                                            "holidayAlert":  "Sem feriado no calendário de 29/12.",
                                                            "summary":  [
-                                                                           "Sem notícia High/Medium no calendário."
+                                                                           "Sem notícia média ou forte na terça. Dólar neutro, com leve inclinação de alta.",
+                                                                           "Cuidado com a liquidez de fim de ano, o iene e as manchetes sobre Cuba e China; ata do FOMC na quarta, 16:00 BRT."
                                                                        ]
                                                        },
                                     "preMarket":  {
@@ -5706,11 +5715,13 @@ window.TH_BOOK_DATA = {
 
                                                                     ]
                                                   },
-                                    "balance":  2444.18,
+                                    "expectationCheck":  "Parcial: o dólar subiu de leve e o spread apertou na Ásia, como previsto; o ataque dos EUA a Cuba e a queda do ouro e do iene não estavam no pré.",
+                                    "dxySummary":  "DXY 106,42 (+0,28%) no meio do pregão europeu; juro de 10 anos entre 5,02% e 5,04%. Fechamento do DXY não confirmado.",
+                                    "balance":  2437.94,
                                     "pnlUsd":  -14.69,
                                     "pnlPct":  -0.6,
                                     "pnlR":  -0.5,
-                                    "manualUsd":  0,
+                                    "manualUsd":  -6.24,
                                     "stopDiaHit":  false,
                                     "blockedCost":  5,
                                     "blockedNews":  0,
@@ -5760,23 +5771,10 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Cont c/ IDM · OB-IDM",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "11:55:00",
-                                                       "closeTime":  "12:10:55",
-                                                       "duration":  "15m 55s",
-                                                       "lots":  0.27,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.86,
                                                        "entryPlan":  "27765.43",
                                                        "slPlan":  "27809.02",
                                                        "tpPlan":  "27596.19",
-                                                       "entryReal":  "27761.73",
-                                                       "exitReal":  "27811.91",
-                                                       "slippage":  "-3,70 pts",
-                                                       "pnlUsd":  -13.55,
-                                                       "pnlR":  -1.14,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Venda a mercado no NAS100 M1 às 11:54:58 (desenho 27765,43; execução 27762,20 e 27761,29, cerca de 3,7 pontos pior), stop em 27809,02, parcial em 27721,84 e alvo em 27596,19. No print: viés M15 e diário de baixa, queda forte com BoS até perto de 27653, retorno até a região do IDM, abaixo do OB-EXT, e entrada de continuação. O preço ainda recuou para perto de 27735, a cerca de 13 pontos da parcial, sem acionar o zero a zero, e depois subiu através do OB-EXT até o stop. As duas pernas saíram às 12:10:53 (27812,55 e 27811,32). Resultado: -US$ 13,55 (-1,14R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -5793,9 +5791,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · OB-IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  1.98,
-                                                       "spreadPctStop":  3.9
+                                                       "spreadPctStop":  3.9,
+                                                       "lots":  0.27,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.86,
+                                                       "entryReal":  "27761.73",
+                                                       "exitReal":  "27811.91",
+                                                       "slippage":  "-3,70 pts",
+                                                       "pnlUsd":  -13.55,
+                                                       "pnlR":  -1.14,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "12:10:55",
+                                                       "duration":  "15m 55s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    },
                                                    {
                                                        "id":  "2026-12-27-AUDUSD-M1-221200",
@@ -5805,23 +5816,10 @@ window.TH_BOOK_DATA = {
                                                        "type":  "CHoCH c/ IDM · M15 IDM",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "22:12:00",
-                                                       "closeTime":  "22:44:48",
-                                                       "duration":  "32m 48s",
-                                                       "lots":  0.11,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.33,
                                                        "entryPlan":  "0.65083",
                                                        "slPlan":  "0.64984",
                                                        "tpPlan":  "0.65366",
-                                                       "entryReal":  "0.65083",
-                                                       "exitReal":  "0.64984",
-                                                       "slippage":  "0 pts",
-                                                       "pnlUsd":  -11.33,
-                                                       "pnlR":  -1,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Compra no AUDUSD M1 (abertura de segunda, domingo à noite). Ordem limite em 0,65083 enviada às 22:12 e preenchida às 22:15 nas duas pernas (0,05 com alvo parcial em 0,65281 e 0,06 com alvo em 0,65366), stop em 0,64984. No print: viés M15 de alta e diário de baixa, CHoCH com IDM e a entrada na região do OB-EXT, depois do topo da Ásia (BoS). O preço caiu direto do topo, atravessou a entrada sem reação e levou as duas pernas ao stop às 22:44:48. Não chegou perto da parcial, então não houve zero a zero. Resultado: -US$ 11,33 (-1,00R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -5838,9 +5836,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "CHoCH c/ IDM · M15 IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  -0.44,
                                                        "spread":  0,
-                                                       "spreadPctStop":  0
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.11,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.33,
+                                                       "entryReal":  "0.65083",
+                                                       "exitReal":  "0.64984",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  -11.33,
+                                                       "pnlR":  -1,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "22:44:48",
+                                                       "duration":  "32m 48s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  -0.44
                                                    },
                                                    {
                                                        "id":  "2026-12-27-AUDUSD-M5-222000",
@@ -5850,23 +5861,10 @@ window.TH_BOOK_DATA = {
                                                        "type":  "CHoCH c/ IDM · OB-IDM",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "22:20:00",
-                                                       "closeTime":  "22:44:58",
-                                                       "duration":  "24m 58s",
-                                                       "lots":  0.15,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.85,
                                                        "entryPlan":  "0.65056",
                                                        "slPlan":  "0.64981",
                                                        "tpPlan":  "0.65282",
-                                                       "entryReal":  "0.65056",
-                                                       "exitReal":  "0.64981",
-                                                       "slippage":  "0 pts",
-                                                       "pnlUsd":  -11.85,
-                                                       "pnlR":  -1,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Compra no AUDUSD M5, a mesma ideia do M1. Ordem limite em 0,65056 enviada às 22:20 e preenchida às 22:29 (0,07 parcial em 0,65206 e 0,08 com alvo em 0,65282), stop em 0,64981. No print: viés H1 de alta e diário de baixa, CHoCH com IDM e entrada no topo da zona H1 OB-IDM, logo acima da mínima da abertura de segunda. A queda que stopou o M1 continuou e levou as duas pernas ao stop às 22:44:58. Resultado: -US$ 11,85 (-1,00R). Somadas, as duas compras no mesmo ativo custaram US$ 23,18.",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_COMPRA",
@@ -5883,13 +5881,59 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "CHoCH c/ IDM · OB-IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  -0.60000000000000009,
                                                        "spread":  0,
-                                                       "spreadPctStop":  0
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.15,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.85,
+                                                       "entryReal":  "0.65056",
+                                                       "exitReal":  "0.64981",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  -11.85,
+                                                       "pnlR":  -1,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "22:44:58",
+                                                       "duration":  "24m 58s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  -0.60000000000000009
                                                    }
                                                ],
                                     "manualTrades":  [
+                                                         {
+                                                             "id":  "2026-12-28-NAS100-MANUAL-135303",
+                                                             "symbol":  "NAS100",
+                                                             "tf":  "-",
+                                                             "dir":  "Venda",
+                                                             "type":  "Manual",
+                                                             "tzLabel":  "BRT",
+                                                             "openTime":  "13:53:03",
+                                                             "entryPlan":  "27807.19",
+                                                             "slPlan":  "",
+                                                             "tpPlan":  "",
+                                                             "analysis":  "Operação fora do robô, lida no diário do terminal: venda de 0,36 a 27807,19, fechada a 27824,53 às 13:57:46. Resultado calculado pelos preços: -US$ 6,24, sem comissão (índice). Veio 2 minutos depois de o robô não enviar, por custo (14,1%), uma venda no mesmo preço (27808,69, stop 27822,91). Sem print. Só entra no saldo.",
+                                                             "prints":  [
 
+                                                                        ],
+                                                             "modelo":  "Manual",
+                                                             "modeloFonte":  "manual",
+                                                             "spread":  0,
+                                                             "spreadPctStop":  0,
+                                                             "lots":  0.36,
+                                                             "pernas":  1,
+                                                             "riskUsd":  0,
+                                                             "entryReal":  "27807.19",
+                                                             "exitReal":  "27824.53",
+                                                             "slippage":  "",
+                                                             "pnlUsd":  -6.24,
+                                                             "pnlR":  0,
+                                                             "status":  "MANUAL",
+                                                             "closeTime":  "13:57:46",
+                                                             "duration":  "4m",
+                                                             "beHit":  false,
+                                                             "partialHit":  false,
+                                                             "comUsd":  0
+                                                         }
                                                      ],
                                     "filteredSetups":  [
                                                            {
@@ -6321,6 +6365,30 @@ window.TH_BOOK_DATA = {
                                                            "02:00 BRT | JPY | Low — Housing Starts y/y (prev. 0,5% | ant. -10,0%)",
                                                            "04:02 BRT | CNY | Low — Foreign Direct Investment ytd/y (ant. -2,4%)"
                                                        ]
+                                     },
+                      "2026-12-29":  {
+                                         "date":  "2026-12-29",
+                                         "updatedAt":  "Pré-Pregão · 28/12 às 19:40 BRT",
+                                         "holidayAlert":  "Terça (29/12): sem feriado nem fechamento antecipado em USD, EUR, GBP, JPY, AUD, NZD, CHF e CAD no Forex Factory. Londres e Toronto voltam.",
+                                         "dxyAnalysis":  {
+                                                             "bias":  "Neutro, com leve inclinação de alta",
+                                                             "summary":  [
+                                                                             "O dólar subiu um pouco na segunda (perto de 106,4) com o juro de 10 anos ao redor de 5% e o mercado esperando nova alta do Fed em janeiro. Sem notícia média ou forte na terça, não espere rompimento antes da ata do FOMC."
+                                                                         ]
+                                                         },
+                                         "marketTrends":  [
+                                                              "Índices EUA (US30, SP500, NAS100): cautela, com viés levemente vendedor; fecharam em queda leve com o ataque dos EUA a Cuba e as restrições de chips à China, e o NAS100 é o mais exposto.",
+                                                              "DAX40 e UK100: sem viés definido; Londres reabre e o UK100 pode ajustar o que perdeu no feriado.",
+                                                              "JPN225: Ásia caiu na segunda; sem direção firme.",
+                                                              "EURUSD, GBPUSD e USDCHF: dólar levemente favorecido, sem convicção.",
+                                                              "USDJPY e EURJPY: iene na mínima desde o fim de julho; a alta continua, mas o risco de intervenção do Japão pede cuidado em compras.",
+                                                              "AUDUSD e NZDUSD: pressionados pelo dólar e pela aversão a risco.",
+                                                              "XAUUSD: fraco, com queda de cerca de 1% na segunda por juro e dólar altos.",
+                                                              "Cuidados: liquidez de fim de ano, manchetes sobre Cuba e China e spread na abertura da Ásia (hoje, 21:00 BRT). A ata do FOMC é na quarta, 30/12, às 16:00 BRT."
+                                                          ],
+                                         "keyEvents":  [
+
+                                                       ]
                                      }
                   },
     "manual":  {
@@ -6741,6 +6809,42 @@ window.TH_BOOK_DATA = {
                                           "partialHit":  false,
                                           "comUsd":  0
                                       }
+                                  ],
+                   "2026-12-28":  [
+                                      {
+                                          "id":  "2026-12-28-NAS100-MANUAL-135303",
+                                          "symbol":  "NAS100",
+                                          "tf":  "-",
+                                          "dir":  "Venda",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "13:53:03",
+                                          "entryPlan":  "27807.19",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Operação fora do robô, lida no diário do terminal: venda de 0,36 a 27807,19, fechada a 27824,53 às 13:57:46. Resultado calculado pelos preços: -US$ 6,24, sem comissão (índice). Veio 2 minutos depois de o robô não enviar, por custo (14,1%), uma venda no mesmo preço (27808,69, stop 27822,91). Sem print. Só entra no saldo.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  0.36,
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "27807.19",
+                                          "exitReal":  "27824.53",
+                                          "slippage":  "",
+                                          "pnlUsd":  -6.24,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "13:57:46",
+                                          "duration":  "4m",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  0
+                                      }
                                   ]
                },
     "limiteStopPorDia":  {
@@ -6751,7 +6855,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-28T18:15:02-03:00",
+                      "generatedAt":  "2026-12-28T19:14:56-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6779,7 +6883,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Compra no AUDUSD M1 (abertura de segunda, domingo à noite). Ordem limite em 0,65083 enviada às 22:12 e preenchida às 22:15 nas duas pernas (0,05 com alvo parcial em 0,65281 e 0,06 com alvo em 0,65366), stop em 0,64984. No print: viés M15 de alta e diário de baixa, CHoCH com IDM e a entrada na região do OB-EXT, depois do topo da Ásia (BoS). O preço caiu direto do topo, atravessou a entrada sem reação e levou as duas pernas ao stop às 22:44:48. Não chegou perto da parcial, então não houve zero a zero. Resultado: -US$ 11,33 (-1,00R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -6824,7 +6928,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Compra no AUDUSD M5, a mesma ideia do M1. Ordem limite em 0,65056 enviada às 22:20 e preenchida às 22:29 (0,07 parcial em 0,65206 e 0,08 com alvo em 0,65282), stop em 0,64981. No print: viés H1 de alta e diário de baixa, CHoCH com IDM e entrada no topo da zona H1 OB-IDM, logo acima da mínima da abertura de segunda. A queda que stopou o M1 continuou e levou as duas pernas ao stop às 22:44:58. Resultado: -US$ 11,85 (-1,00R). Somadas, as duas compras no mesmo ativo custaram US$ 23,18.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -6906,7 +7010,7 @@ window.TH_BOOK_DATA = {
                                          "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Venda a mercado no NAS100 M1 às 11:54:58 (desenho 27765,43; execução 27762,20 e 27761,29, cerca de 3,7 pontos pior), stop em 27809,02, parcial em 27721,84 e alvo em 27596,19. No print: viés M15 e diário de baixa, queda forte com BoS até perto de 27653, retorno até a região do IDM, abaixo do OB-EXT, e entrada de continuação. O preço ainda recuou para perto de 27735, a cerca de 13 pontos da parcial, sem acionar o zero a zero, e depois subiu através do OB-EXT até o stop. As duas pernas saíram às 12:10:53 (27812,55 e 27811,32). Resultado: -US$ 13,55 (-1,14R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -6929,7 +7033,40 @@ window.TH_BOOK_DATA = {
                                      }
                                  ],
                       "manualTrades":  [
+                                           {
+                                               "id":  "2026-12-28-NAS100-MANUAL-135303",
+                                               "symbol":  "NAS100",
+                                               "tf":  "-",
+                                               "dir":  "Venda",
+                                               "type":  "Manual",
+                                               "tzLabel":  "BRT",
+                                               "openTime":  "13:53:03",
+                                               "entryPlan":  "27807.19",
+                                               "slPlan":  "",
+                                               "tpPlan":  "",
+                                               "analysis":  "Operação fora do robô, lida no diário do terminal: venda de 0,36 a 27807,19, fechada a 27824,53 às 13:57:46. Resultado calculado pelos preços: -US$ 6,24, sem comissão (índice). Veio 2 minutos depois de o robô não enviar, por custo (14,1%), uma venda no mesmo preço (27808,69, stop 27822,91). Sem print. Só entra no saldo.",
+                                               "prints":  [
 
+                                                          ],
+                                               "modelo":  "Manual",
+                                               "modeloFonte":  "manual",
+                                               "spread":  0,
+                                               "spreadPctStop":  0,
+                                               "lots":  0.36,
+                                               "pernas":  1,
+                                               "riskUsd":  0,
+                                               "entryReal":  "27807.19",
+                                               "exitReal":  "27824.53",
+                                               "slippage":  "",
+                                               "pnlUsd":  -6.24,
+                                               "pnlR":  0,
+                                               "status":  "MANUAL",
+                                               "closeTime":  "13:57:46",
+                                               "duration":  "4m",
+                                               "beHit":  false,
+                                               "partialHit":  false,
+                                               "comUsd":  0
+                                           }
                                        ],
                       "filteredSetups":  [
                                              {
@@ -7071,11 +7208,11 @@ window.TH_BOOK_DATA = {
                                          "time":  "12:10:53"
                                      }
                                  ],
-                      "balance":  2444.18,
+                      "balance":  2437.94,
                       "pnlUsd":  -14.69,
                       "pnlPct":  -0.6,
                       "pnlR":  -0.5,
-                      "manualUsd":  0,
+                      "manualUsd":  -6.24,
                       "stopDiaHit":  false,
                       "blockedCost":  5,
                       "blockedNews":  0
