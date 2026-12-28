@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-27T22:45:31-03:00",
+    "geradoEm":  "2026-12-27T22:57:15-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4368,6 +4368,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  0,
                     "motivo":  null,
                     "rTeorico":  -1
+                },
+                {
+                    "id":  "EURJPY|M5|2026.12.28 00:05",
+                    "classe":  "sem ordem",
+                    "data":  "2026-12-28",
+                    "hora":  "22:50",
+                    "horaSaida":  null,
+                    "ativo":  "EURJPY",
+                    "tf":  "M5",
+                    "dir":  "Venda",
+                    "status":  "stop",
+                    "modelo":  "—",
+                    "modeloFonte":  "—",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  173.38,
+                    "stop":  173.516,
+                    "alvo":  172.713,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  null,
+                    "spreadPctStop":  null,
+                    "motivo":  "Sem ordem nem recusa",
+                    "rTeorico":  -0.68
                 }
             ]
 };
