@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-27T22:07:55-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-27T22:12:06-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-27T22:07:55-03:00"
+                 "lastUpdated":  "2026-12-27T22:12:06-03:00"
              },
     "calendarNews":  [
                          {
@@ -6438,11 +6438,44 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-27T22:07:55-03:00",
+                      "generatedAt":  "2026-12-27T22:12:06-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
+                                     {
+                                         "id":  "2026-12-27-AUDUSD-M1-221200",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "dir":  "Compra",
+                                         "type":  "CHoCH c/ IDM · M15 IDM",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "22:12:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.11,
+                                         "pernas":  2,
+                                         "riskUsd":  11.33,
+                                         "entryPlan":  "0.65083",
+                                         "slPlan":  "0.64984",
+                                         "tpPlan":  "0.65366",
+                                         "entryReal":  "0.65083",
+                                         "exitReal":  "-",
+                                         "slippage":  "0 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
 
+                                                    ],
+                                         "modelo":  "CHoCH c/ IDM · M15 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
+                                     }
                                  ],
                       "manualTrades":  [
 
