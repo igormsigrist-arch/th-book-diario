@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-27T22:57:15-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-28T00:02:38-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-27T22:57:15-03:00"
+                 "lastUpdated":  "2026-12-28T00:02:38-03:00"
              },
     "calendarNews":  [
                          {
@@ -6438,7 +6438,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-27T22:57:15-03:00",
+                      "generatedAt":  "2026-12-28T00:02:38-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6531,6 +6531,41 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -0.60000000000000009,
                                          "spread":  0,
                                          "spreadPctStop":  0
+                                     },
+                                     {
+                                         "id":  "2026-12-28-AUDUSD-M1-000200",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "dir":  "Venda",
+                                         "type":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "00:02:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.19,
+                                         "pernas":  1,
+                                         "riskUsd":  8.36,
+                                         "entryPlan":  "0.64974",
+                                         "slPlan":  "0.65014",
+                                         "tpPlan":  "0.64854",
+                                         "entryReal":  "0.64974",
+                                         "exitReal":  "-",
+                                         "slippage":  "0 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Ordem limite posicionada, ainda não executada.",
+                                         "prints":  [
+
+                                                    ],
+                                         "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0,
+                                         "pending":  true
                                      }
                                  ],
                       "manualTrades":  [
