@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-28T07:44:33-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-28T11:55:45-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-28T07:44:33-03:00"
+                 "lastUpdated":  "2026-12-28T11:55:45-03:00"
              },
     "calendarNews":  [
                          {
@@ -43,6 +43,14 @@ window.TH_BOOK_DATA = {
                              "country":  "CAD",
                              "date":  "2026-12-28T08:00:00-05:00",
                              "impact":  "Holiday",
+                             "forecast":  "",
+                             "previous":  ""
+                         },
+                         {
+                             "title":  "President Trump Speaks",
+                             "country":  "USD",
+                             "date":  "2026-12-28T09:30:00-05:00",
+                             "impact":  "Medium",
                              "forecast":  "",
                              "previous":  ""
                          },
@@ -6438,7 +6446,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-28T07:44:33-03:00",
+                      "generatedAt":  "2026-12-28T11:55:45-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6568,12 +6576,93 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -0.76,
                                          "spread":  0,
                                          "spreadPctStop":  0
+                                     },
+                                     {
+                                         "id":  "2026-12-28-NAS100-M1-115500",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "dir":  "Venda",
+                                         "type":  "Cont c/ IDM · OB-IDM",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "11:55:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.27,
+                                         "pernas":  2,
+                                         "riskUsd":  11.86,
+                                         "entryPlan":  "27765.43",
+                                         "slPlan":  "27809.02",
+                                         "tpPlan":  "27596.19",
+                                         "entryReal":  "27761.73",
+                                         "exitReal":  "-",
+                                         "slippage":  "-3,70 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-28/115458_NAS100_M1_ABERTA_VENDA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · OB-IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  1.98,
+                                         "spreadPctStop":  3.9
                                      }
                                  ],
                       "manualTrades":  [
 
                                        ],
                       "filteredSetups":  [
+                                             {
+                                                 "time":  "08:55",
+                                                 "symbol":  "USDCHF",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 13.6% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM int · PDH",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "09:01",
+                                                 "symbol":  "SP500",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "a entrada a mercado já passou (candle fechado há mais de 60 s)",
+                                                 "theoreticalOutcome":  "Stop (-0,91R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "CHoCH → SCOB c/ IDM · Londres L",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "10:35",
+                                                 "symbol":  "SP500",
+                                                 "tf":  "M5",
+                                                 "dir":  "Compra",
+                                                 "reason":  "custo 18.1% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "BE após a parcial (+0,49R)",
+                                                 "verdict":  "missed",
+                                                 "modelo":  "—",
+                                                 "modeloFonte":  "—"
+                                             },
+                                             {
+                                                 "time":  "11:27",
+                                                 "symbol":  "NAS100",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 21.0% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Stop (-1,00R)",
+                                                 "verdict":  "saved",
+                                                 "modelo":  "CHoCH → SCOB c/ IDM · OB-IDM",
+                                                 "modeloFonte":  "robô"
+                                             },
                                              {
                                                  "time":  "21:55",
                                                  "symbol":  "NZDUSD",
@@ -6635,6 +6724,13 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "AUDUSD",
                                          "tf":  "M1",
                                          "time":  "00:56:53"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-28/115458_NAS100_M1_ABERTA_VENDA.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "11:54:58"
                                      }
                                  ],
                       "balance":  2457.73,
@@ -6643,7 +6739,7 @@ window.TH_BOOK_DATA = {
                       "pnlR":  0.64,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  1,
+                      "blockedCost":  4,
                       "blockedNews":  0
                   }
 };
