@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-28T00:02:38-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-28T07:44:33-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-28T00:02:38-03:00"
+                 "lastUpdated":  "2026-12-28T07:44:33-03:00"
              },
     "calendarNews":  [
                          {
@@ -6438,7 +6438,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-28T00:02:38-03:00",
+                      "generatedAt":  "2026-12-28T07:44:33-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6540,8 +6540,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                          "tzLabel":  "BRT",
                                          "openTime":  "00:02:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "07:39:40",
+                                         "duration":  "7h 37m",
                                          "lots":  0.19,
                                          "pernas":  1,
                                          "riskUsd":  8.36,
@@ -6549,23 +6549,25 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "0.65014",
                                          "tpPlan":  "0.64854",
                                          "entryReal":  "0.64974",
-                                         "exitReal":  "-",
+                                         "exitReal":  "0.64854",
                                          "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  22.04,
+                                         "pnlR":  2.64,
+                                         "status":  "TP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Ordem limite posicionada, ainda não executada.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
-
+                                                        {
+                                                            "tag":  "SAIDA_TP",
+                                                            "path":  "prints/2026-12-28/005653_AUDUSD_M1_SAIDA_TP.png"
+                                                        }
                                                     ],
                                          "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.76,
                                          "spread":  0,
-                                         "spreadPctStop":  0,
-                                         "pending":  true
+                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
@@ -6626,12 +6628,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "AUDUSD",
                                          "tf":  "M5",
                                          "time":  "22:44:58"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_TP",
+                                         "path":  "prints/2026-12-28/005653_AUDUSD_M1_SAIDA_TP.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "time":  "00:56:53"
                                      }
                                  ],
-                      "balance":  2435.69,
-                      "pnlUsd":  -23.18,
-                      "pnlPct":  -0.94,
-                      "pnlR":  -2,
+                      "balance":  2457.73,
+                      "pnlUsd":  -1.14,
+                      "pnlPct":  -0.05,
+                      "pnlR":  0.64,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
