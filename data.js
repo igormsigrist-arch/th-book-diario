@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-27T22:12:06-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-27T22:22:23-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-27T22:12:06-03:00"
+                 "lastUpdated":  "2026-12-27T22:22:23-03:00"
              },
     "calendarNews":  [
                          {
@@ -6438,7 +6438,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-27T22:12:06-03:00",
+                      "generatedAt":  "2026-12-27T22:22:23-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6468,9 +6468,46 @@ window.TH_BOOK_DATA = {
                                          "partialHit":  false,
                                          "analysis":  "Operação em andamento.",
                                          "prints":  [
-
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-27/221549_AUDUSD_M1_ABERTA_COMPRA.png"
+                                                        }
                                                     ],
                                          "modelo":  "CHoCH c/ IDM · M15 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
+                                     },
+                                     {
+                                         "id":  "2026-12-27-AUDUSD-M5-222000",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M5",
+                                         "dir":  "Compra",
+                                         "type":  "CHoCH c/ IDM · OB-IDM",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "22:20:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.15,
+                                         "pernas":  2,
+                                         "riskUsd":  11.85,
+                                         "entryPlan":  "0.65056",
+                                         "slPlan":  "0.64981",
+                                         "tpPlan":  "0.65282",
+                                         "entryReal":  "0.65056",
+                                         "exitReal":  "-",
+                                         "slippage":  "0 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+
+                                                    ],
+                                         "modelo":  "CHoCH c/ IDM · OB-IDM",
                                          "modeloFonte":  "robô",
                                          "comUsd":  null,
                                          "spread":  0,
@@ -6487,14 +6524,20 @@ window.TH_BOOK_DATA = {
                                                  "tf":  "M1",
                                                  "dir":  "Venda",
                                                  "reason":  "custo 18.6% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
+                                                 "theoreticalOutcome":  "Alvo (+1,29R)",
+                                                 "verdict":  "missed",
                                                  "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                                  "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
-
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-27/221549_AUDUSD_M1_ABERTA_COMPRA.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "time":  "22:15:49"
+                                     }
                                  ],
                       "balance":  2458.87,
                       "pnlUsd":  0,
