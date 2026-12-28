@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-27T22:27:00-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-27T22:45:31-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-27T22:27:00-03:00"
+                 "lastUpdated":  "2026-12-27T22:45:31-03:00"
              },
     "calendarNews":  [
                          {
@@ -6438,7 +6438,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-28",
-                      "generatedAt":  "2026-12-27T22:27:00-03:00",
+                      "generatedAt":  "2026-12-27T22:45:31-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6450,8 +6450,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "CHoCH c/ IDM · M15 IDM",
                                          "tzLabel":  "BRT",
                                          "openTime":  "22:12:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "22:44:48",
+                                         "duration":  "32m 48s",
                                          "lots":  0.11,
                                          "pernas":  2,
                                          "riskUsd":  11.33,
@@ -6459,23 +6459,31 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "0.64984",
                                          "tpPlan":  "0.65366",
                                          "entryReal":  "0.65083",
-                                         "exitReal":  "-",
+                                         "exitReal":  "0.64984",
                                          "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -11.33,
+                                         "pnlR":  -1,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
                                                             "path":  "prints/2026-12-27/221549_AUDUSD_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-27/224448_AUDUSD_M1_SAIDA_P2_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_STOP",
+                                                            "path":  "prints/2026-12-27/224448_AUDUSD_M1_SAIDA_P1_STOP.png"
                                                         }
                                                     ],
                                          "modelo":  "CHoCH c/ IDM · M15 IDM",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.44,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      },
@@ -6487,8 +6495,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "CHoCH c/ IDM · OB-IDM",
                                          "tzLabel":  "BRT",
                                          "openTime":  "22:20:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "22:44:58",
+                                         "duration":  "24m 58s",
                                          "lots":  0.15,
                                          "pernas":  2,
                                          "riskUsd":  11.85,
@@ -6496,20 +6504,31 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "0.64981",
                                          "tpPlan":  "0.65282",
                                          "entryReal":  "0.65056",
-                                         "exitReal":  "-",
+                                         "exitReal":  "0.64981",
                                          "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -11.85,
+                                         "pnlR":  -1,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
-
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-27/222955_AUDUSD_M5_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-27/224458_AUDUSD_M5_SAIDA_P2_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_STOP",
+                                                            "path":  "prints/2026-12-27/224458_AUDUSD_M5_SAIDA_P1_STOP.png"
+                                                        }
                                                     ],
                                          "modelo":  "CHoCH c/ IDM · OB-IDM",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.60000000000000009,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      }
@@ -6537,12 +6556,47 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "AUDUSD",
                                          "tf":  "M1",
                                          "time":  "22:15:49"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-27/222955_AUDUSD_M5_ABERTA_COMPRA.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M5",
+                                         "time":  "22:29:55"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-27/224448_AUDUSD_M1_SAIDA_P2_STOP.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "time":  "22:44:48"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_STOP",
+                                         "path":  "prints/2026-12-27/224448_AUDUSD_M1_SAIDA_P1_STOP.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "time":  "22:44:48"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-27/224458_AUDUSD_M5_SAIDA_P2_STOP.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M5",
+                                         "time":  "22:44:58"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_STOP",
+                                         "path":  "prints/2026-12-27/224458_AUDUSD_M5_SAIDA_P1_STOP.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M5",
+                                         "time":  "22:44:58"
                                      }
                                  ],
-                      "balance":  2458.87,
-                      "pnlUsd":  0,
-                      "pnlPct":  0,
-                      "pnlR":  0,
+                      "balance":  2435.69,
+                      "pnlUsd":  -23.18,
+                      "pnlPct":  -0.94,
+                      "pnlR":  -2,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  1,

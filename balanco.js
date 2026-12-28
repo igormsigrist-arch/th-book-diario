@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-27T22:27:00-03:00",
+    "geradoEm":  "2026-12-27T22:45:31-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4318,11 +4318,11 @@ window.TH_BALANCO = {
                     "classe":  "trade",
                     "data":  "2026-12-28",
                     "hora":  "22:12",
-                    "horaSaida":  null,
+                    "horaSaida":  "22:44",
                     "ativo":  "AUDUSD",
                     "tf":  "M1",
                     "dir":  "Compra",
-                    "status":  "ABERTA",
+                    "status":  "STOP",
                     "modelo":  "CHoCH c/ IDM · M15 IDM",
                     "modeloFonte":  "robô",
                     "lote":  0.11,
@@ -4332,25 +4332,25 @@ window.TH_BALANCO = {
                     "alvo":  0.65366,
                     "parcial":  0.65281,
                     "entradaReal":  0.65083,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
+                    "saidaReal":  0.64984,
+                    "comUsd":  -0.44,
+                    "liquidoUsd":  -11.33,
+                    "r":  -1,
                     "spread":  0,
                     "spreadPctStop":  0,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -1
                 },
                 {
                     "id":  "AUDUSD|M5|2026.12.28 02:55",
-                    "classe":  "pendente",
+                    "classe":  "trade",
                     "data":  "2026-12-28",
                     "hora":  "22:20",
-                    "horaSaida":  null,
+                    "horaSaida":  "22:44",
                     "ativo":  "AUDUSD",
                     "tf":  "M5",
                     "dir":  "Compra",
-                    "status":  "ABERTA",
+                    "status":  "STOP",
                     "modelo":  "CHoCH c/ IDM · OB-IDM",
                     "modeloFonte":  "robô",
                     "lote":  0.15,
@@ -4360,14 +4360,14 @@ window.TH_BALANCO = {
                     "alvo":  0.65282,
                     "parcial":  0.65206,
                     "entradaReal":  0.65056,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
+                    "saidaReal":  0.64981,
+                    "comUsd":  -0.60000000000000009,
+                    "liquidoUsd":  -11.85,
+                    "r":  -1,
                     "spread":  0,
                     "spreadPctStop":  0,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -1
                 }
             ]
 };
