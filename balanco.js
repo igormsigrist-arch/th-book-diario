@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-27T20:38:41-03:00",
+    "geradoEm":  "2026-12-27T21:59:03-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4284,6 +4284,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  34.3,
                     "motivo":  null,
                     "rTeorico":  -0.97
+                },
+                {
+                    "id":  "NZDUSD|M1|2026.12.28 02:35",
+                    "classe":  "recusada",
+                    "data":  "2026-12-28",
+                    "hora":  "21:55",
+                    "horaSaida":  null,
+                    "ativo":  "NZDUSD",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  null,
+                    "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                    "modeloFonte":  "robô",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  0.53894,
+                    "stop":  0.53942,
+                    "alvo":  0.53832,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  4E-05,
+                    "spreadPctStop":  8.3,
+                    "motivo":  "custo 18.6% \u003e máx 10.0%",
+                    "rTeorico":  null
                 }
             ]
 };

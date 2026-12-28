@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-27T20:38:41-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-27T21:59:03-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-27T20:38:41-03:00"
+                 "lastUpdated":  "2026-12-27T21:59:03-03:00"
              },
     "calendarNews":  [
                          {
@@ -6437,8 +6437,8 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-27",
-                      "generatedAt":  "2026-12-27T20:38:41-03:00",
+                      "date":  "2026-12-28",
+                      "generatedAt":  "2026-12-27T21:59:03-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6448,7 +6448,17 @@ window.TH_BOOK_DATA = {
 
                                        ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "21:55",
+                                                 "symbol":  "NZDUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 18.6% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
 
@@ -6459,7 +6469,7 @@ window.TH_BOOK_DATA = {
                       "pnlR":  0,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  0,
+                      "blockedCost":  1,
                       "blockedNews":  0
                   }
 };

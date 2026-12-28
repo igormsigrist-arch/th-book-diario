@@ -75,7 +75,7 @@ dialog.g{background:linear-gradient(140deg,var(--v1),var(--v2)),color-mix(in srg
 /* ---------- A · Painel ---------- */
 .A{padding:10px 16px 14px;display:grid;gap:10px;grid-template:"topo topo topo topo" auto "ce linha linha cd" minmax(0,1fr) "curva curva cal lado" 232px / 292px 1fr 268px 296px;min-height:calc(100dvh - 46px)}
 .A .topo{grid-area:topo}.A .ce{grid-area:ce}.A .cd{grid-area:cd}.A .ce,.A .cd{display:flex;flex-direction:column;gap:10px;min-height:0}.A .ops,.A .pre{flex:1;min-height:0}.A .res{grid-area:res}.A .linha{grid-area:linha;display:flex;flex-direction:column}.A .agenda{grid-area:agenda}.A .ops{grid-area:ops}.A .pre{grid-area:pre}.A .curva{grid-area:curva;display:flex;flex-direction:column}.A .cald{grid-area:cal}.A .lado{grid-area:lado}
-.A .res .num{font-size:38px}.A .ld{flex:1;min-height:270px;grid-template-rows:18px repeat(12,1fr)}.A .ld .nm,.A .ld .pista{height:auto}.A .ld .nm{display:flex;align-items:center;line-height:1}.A .cal{gap:3px}.A .dia{padding:1px 2px;line-height:1.22}
+.A .res .num{font-size:38px}.A .ld{flex:1;min-height:270px;grid-template-rows:18px;grid-auto-rows:1fr}.A .ld .nm,.A .ld .pista{height:auto}.A .ld .nm{display:flex;align-items:center;line-height:1}.A .cal{gap:3px}.A .dia{padding:1px 2px;line-height:1.22}
 @media(min-width:1200px){.A{height:max(716px,calc(100dvh - 46px))}.A .rola{overflow:auto;scrollbar-width:thin}}
 @media(max-width:1199px){.A .ce,.A .cd{display:contents}.A{grid-template:"topo topo" auto "res agenda" auto "linha linha" auto "ops pre" auto "curva curva" 210px "cal lado" auto/1fr 1fr}}
 @media(max-width:640px){.A{display:flex;flex-direction:column;padding-inline:12px}.A .topo{order:0}.A .res{order:1}.A .agenda{order:2}.A .linha{order:3}.A .ops{order:4}.A .pre{order:5}.A .curva{order:6;height:220px}.A .cald{order:7}.A .lado{order:8}.A .ops,.A .pre{flex:none}.A .linha{min-height:400px}}
@@ -151,7 +151,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-27T20:38:41-03:00"
+                 "lastUpdated":  "2026-12-27T21:59:03-03:00"
              },
     "calendarNews":  [
                          {
@@ -6577,8 +6577,8 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-27",
-                      "generatedAt":  "2026-12-27T20:38:41-03:00",
+                      "date":  "2026-12-28",
+                      "generatedAt":  "2026-12-27T21:59:03-03:00",
                       "startBalance":  2458.87,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6588,7 +6588,17 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
 
                                        ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "21:55",
+                                                 "symbol":  "NZDUSD",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 18.6% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
 
@@ -6599,7 +6609,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                       "pnlR":  0,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  0,
+                      "blockedCost":  1,
                       "blockedNews":  0
                   }
 };/*TH_INLINE_DATA_END*/</script>
@@ -6610,8 +6620,9 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
 {
 'use strict';
 /* ---------- grade em uso no MT5 (perfil TH_Hibrido). Mudou no robô, muda aqui ---------- */
+const JAN_NOVA = '2026-12-28'; // pregão em que as janelas com "antes" passaram a valer (27/12, 21:51). antes: janela anterior; vazio: gráfico novo
 const CHARTS = [
-  { id: 1,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 1,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '18:15', session: 'Londres + NY',        pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%', antes: '06:00-12:00' },
   { id: 2,  symbol: 'EURUSD', tf: 'M5', start: '10:00', end: '18:15', session: 'NY manhã + NY tarde', pp: false, parcial: '75% (1,5R)', alvo: '5R',  risco: '0,50%' },
   { id: 3,  symbol: 'EURUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '50%',        alvo: '5R',  risco: '0,50%' },
   { id: 4,  symbol: 'EURUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: false, parcial: '50%',        alvo: '3R',  risco: '0,50%' },
@@ -6619,18 +6630,20 @@ const CHARTS = [
   { id: 6,  symbol: 'NZDUSD', tf: 'M1', start: '04:00', end: '10:00', session: 'Londres',             pp: false, parcial: '75%',        alvo: '5R',  risco: '0,50%' },
   { id: 7,  symbol: 'AUDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
   { id: 8,  symbol: 'AUDUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-  { id: 9,  symbol: 'NAS100', tf: 'M1', start: '10:00', end: '12:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
+  { id: 9,  symbol: 'NAS100', tf: 'M1', start: '10:00', end: '14:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%', antes: '10:00-12:00' },
   { id: 10, symbol: 'NAS100', tf: 'M1', start: '14:00', end: '18:15', session: 'NY tarde',            pp: false, parcial: '50% (1R)',   alvo: '5R',  risco: '0,50%' },
-  { id: 11, symbol: 'EURJPY', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-  { id: 12, symbol: 'USDCHF', tf: 'M5', start: '10:00', end: '13:00', session: 'NY manhã',            pp: true,  parcial: '75%',        alvo: '5R',  risco: '0,50% / 0,35%' },
-  { id: 13, symbol: 'USDJPY', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%' },
-  { id: 14, symbol: 'DAX40',  tf: 'M1', start: '10:00', end: '14:00', session: 'NY manhã',            pp: false, parcial: '50% (1R)',   alvo: 'HTF', risco: '0,50%' },
-  { id: 15, symbol: 'SP500',  tf: 'M5', start: '06:00', end: '12:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%' },
+  { id: 11, symbol: 'EURJPY', tf: 'M5', start: '21:00', end: '13:00', session: 'Ásia a NY manhã',     pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%', antes: '10:00-13:00' },
+  { id: 12, symbol: 'USDCHF', tf: 'M5', start: '04:00', end: '18:15', session: 'Londres + NY',        pp: true,  parcial: '75%',        alvo: '5R',  risco: '0,50% / 0,35%', antes: '10:00-13:00' },
+  { id: 13, symbol: 'USDJPY', tf: 'M5', start: '21:00', end: '10:00', session: 'Ásia + Londres',      pp: true,  parcial: '50%',        alvo: '3R',  risco: '0,50% / 0,35%', antes: '04:00-10:00' },
+  { id: 14, symbol: 'DAX40',  tf: 'M1', start: '04:00', end: '18:15', session: 'Londres + NY',        pp: false, parcial: '50% (1R)',   alvo: 'HTF', risco: '0,50%', antes: '10:00-14:00' },
+  { id: 15, symbol: 'SP500',  tf: 'M5', start: '06:00', end: '18:15', session: 'Londres + NY',        pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%', antes: '06:00-12:00' },
   { id: 16, symbol: 'NZDUSD', tf: 'M1', start: '21:00', end: '03:00', session: 'Ásia',                pp: true,  parcial: '50%',        alvo: '5R',  risco: '0,50% / 0,35%' },
   { id: 17, symbol: 'UK100',  tf: 'M5', start: '06:00', end: '14:00', session: 'Londres + NY manhã',  pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' },
-  { id: 18, symbol: 'JPN225', tf: 'M5', start: '04:00', end: '10:00', session: 'Londres',             pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%' }
+  { id: 18, symbol: 'JPN225', tf: 'M5', start: '21:00', end: '10:00', session: 'Ásia + Londres',      pp: true,  parcial: '50% (1R)',   alvo: '5R',  risco: '0,50% / 0,35%', antes: '04:00-10:00' },
+  { id: 19, symbol: 'GBPUSD', tf: 'M5', start: '10:00', end: '18:15', session: 'NY',                  pp: false, parcial: '75% (1,5R)', alvo: '5R',  risco: '0,50%', antes: '' },
+  { id: 20, symbol: 'GBPUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: false, parcial: '50%',        alvo: '3R',  risco: '0,50%', antes: '' }
 ];
-const ROBO = 'Visual 1.21.3 e Ordens 2.26.6 · 18 gráficos · risco 0,50% (PP 0,35%) · stop do dia 1,5%';
+const ROBO = 'Visual 1.21.3 e Ordens 2.26.6 · 20 gráficos · risco 0,50% (PP 0,35%) · stop do dia 1,5%';
 const RISCO = .5; // risco por operação, em % do saldo
 /* ---------- utilidades ---------- */
 const mi = h => { const p = String(h).split(':').map(Number); return p[0] * 60 + p[1]; };
@@ -6655,7 +6668,7 @@ const MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho'
 const diaTxt = d => `${DS[dow(d)]} ${ddmm(d)}`;
 const app = document.getElementById('app'), raiz = document.documentElement, folha = document.getElementById('folha'), fotoG = document.getElementById('fotoG'), dica = document.getElementById('dica');
 
-const G = CHARTS.map(c => ({ s: c.symbol, tf: c.tf, i: c.start, f: c.end, p: c.parcial, a: c.alvo, pp: c.pp, a0: mi(c.start), a1: mi(c.end) }));
+const G = CHARTS.map(c => ({ s: c.symbol, tf: c.tf, i: c.start, f: c.end, p: c.parcial, a: c.alvo, pp: c.pp, a0: mi(c.start), a1: mi(c.end), an: c.antes }));
 const PAIS = { USD: ['US30', 'SP500', 'NAS100'], EUR: ['DAX40'], GBP: ['UK100'], JPY: ['JPN225'] };
 const ORDEM = [...new Set([...G].sort((a, b) => (a.a0 >= 1260 ? a.a0 - 1440 : a.a0) - (b.a0 >= 1260 ? b.a0 - 1440 : b.a0)).map(x => x.s))];
 const LIGA = m => ORDEM.filter(s => s.length === 6 && !/\d/.test(s) && s.includes(m) || (PAIS[m] || []).includes(s));
@@ -6712,7 +6725,7 @@ function ctx() {
   c.g = c.fe.filter(t => resu(t) === 'g').length; c.p = c.fe.filter(t => resu(t) === 'p').length; c.z = c.fe.length - c.g - c.p;
   c.nl = NOT.filter(n => n.d === c.d); c.fer = feriados(c.d);
   c.on = x => !!c.vivo && (x.a0 < x.a1 ? c.m >= x.a0 && c.m < x.a1 : c.m >= x.a0 || c.m < x.a1); c.at = G.filter(c.on);
-  if (c.vivo) { const mk = [...new Set(G.flatMap(x => [x.a0, x.a1]))].sort((x, y) => x - y), p = mk.find(x => x > c.m) ?? mk[0]; c.vira = [p, (p - c.m + 1440) % 1440, G.filter(x => x.a0 === p).map(x => x.s), G.filter(x => x.a1 === p).map(x => x.s)]; }
+  if (c.vivo) { const mk = [...new Set(G.flatMap(x => [x.a0, x.a1]))].sort((x, y) => x - y), p = mk.find(x => x > c.m) ?? mk[0]; c.vira = [p, (p - c.m + 1440) % 1440, ...[['a0', 'a1'], ['a1', 'a0']].map(([u, v]) => G.filter(x => x[u] === p && !G.some(z => z.s === x.s && z.tf === x.tf && z[v] === p)).map(x => x.s))]; }
   const fut = c.vivo ? c.nl.filter(n => n.impact !== 'Holiday' && n.m > c.mn) : []; c.prox = fut.find(n => n.impact === 'High') || fut[0] || null;
   // preparação: o próprio dia; com o mercado fechado, ou depois das 18h15 com a análise pronta, o próximo pregão
   const px = proxPreg(c.hoje); c.alvo = c.fechado || (c.vivo && c.mn >= 1095 && D.preMarket[px]) ? px : c.d; c.prep = c.alvo !== c.d;
@@ -6744,7 +6757,7 @@ const passo = t => { const a = t.ev.find(x => x.tag === 'BE'), b = t.ev.find(x =
 const temNota = id => getNote(id).trim() ? ' <span class="t2" title="Tem anotação">✎</span>' : '';
 function ops(c, max = 99) {
   const l = [...c.ab, ...c.fe].filter(t => !st.ativo || t.symbol === st.ativo).slice(0, max);
-  return l.length ? l.map(t => `<button class="op" data-op="${e(t.id)}" data-dop="${c.d}"><span class="t2">${hm(t.o)}</span><span><strong>${e(t.symbol)}</strong> <span class="t2">${e(t.tf)} ${e(t.dir.toLowerCase())}</span>${temNota('trade_' + t.id)}<div class="t2">${t.ab ? (passo(t) || 'sem parcial ainda') : e(t.modelo || t.type)}</div></span>${t.ab ? `<span class="pil" style="color:var(--ac)"><i class="pt"></i>aberta</span>` : `<span style="text-align:right"><b class="${cor(t.pnlR)}">${er(t.pnlR)}</b><div class="t2">${usd(t.pnlUsd)}</div></span>`}</button>`).join('') : `<p class="vazio">${st.ativo ? `Nenhuma operação de ${st.ativo} neste dia.` : c.vivo ? 'Nenhuma operação até agora.' : 'Nenhuma operação neste dia.'}</p>`;
+  return l.length ? l.map(t => `<button class="op" data-op="${e(t.id)}" data-dop="${c.d}"><span class="t2">${hm(t.o)}</span><span><strong>${e(t.symbol)}</strong> <span class="t2">${e(t.tf)} ${e(t.dir.toLowerCase())}</span>${temNota('trade_' + t.id)}<div class="t2">${t.ab ? (passo(t) || 'sem parcial ainda') : e(t.modelo || t.type)}${marcaN(t, c.d)}</div></span>${t.ab ? `<span class="pil" style="color:var(--ac)"><i class="pt"></i>aberta</span>` : `<span style="text-align:right"><b class="${cor(t.pnlR)}">${er(t.pnlR)}</b><div class="t2">${usd(t.pnlUsd)}</div></span>`}</button>`).join('') : `<p class="vazio">${st.ativo ? `Nenhuma operação de ${st.ativo} neste dia.` : c.vivo ? 'Nenhuma operação até agora.' : 'Nenhuma operação neste dia.'}</p>`;
 }
 const manuais = c => (c.day.manualTrades || []).length ? dobra(`Manuais: ${usd(c.man)}, só no saldo`, c.day.manualTrades.map(m => `<div class="ev" style="grid-template-columns:86px 1fr auto"><span>${e(String(m.openTime).slice(0, 5))}–${e(String(m.closeTime).slice(0, 5))}</span><span><b>${e(m.symbol)}</b> <span class="t2">${e(m.dir)}, ${e(m.lots)} lote, ${e(m.entryReal)} → ${e(m.exitReal)}</span></span><b class="${cor(m.pnlUsd)}">${usd(m.pnlUsd)}</b></div>`).join('')) : '';
 function bloqueios(c) { const n = c.fil.length || (c.day.blockedCost || 0) + (c.day.blockedNews || 0); if (!n) return '<p class="t2 f13" style="margin-top:6px">Nenhum bloqueio do robô.</p>';
@@ -6810,12 +6823,15 @@ function barras(l, clic) { const mn = Math.min(...l.map(x => x.r), 0), M = Math.
 const porAtivo = l => barras(agrupa(t => t.symbol, l).sort((a, b) => b.r - a.r), 1);
 const curva = () => `<div class="viz" data-viz="curva" style="flex:1;min-height:120px;height:100%"></div>`;
 const unid = () => sgm('un', [['saldo', 'Saldo'], ['r', 'R somado']]);
-const opT = t => `<button class="op" data-op="${e(t.id)}" data-dop="${t.d}"><span class="t2">${ddmm(t.d)}</span><span><strong>${e(t.symbol)}</strong> <span class="t2">${e(t.tf)} ${e(t.dir.toLowerCase())}, ${t.openTime.slice(0, 5)}</span>${temNota('trade_' + t.id)}<div class="t2">${e(t.modelo || t.type)}</div></span><span style="text-align:right"><b class="${cor(t.pnlR)}">${er(t.pnlR)}</b><div class="t2">${usd(t.pnlUsd)}</div></span></button>`;
+const opT = t => `<button class="op" data-op="${e(t.id)}" data-dop="${t.d}"><span class="t2">${ddmm(t.d)}</span><span><strong>${e(t.symbol)}</strong> <span class="t2">${e(t.tf)} ${e(t.dir.toLowerCase())}, ${t.openTime.slice(0, 5)}</span>${temNota('trade_' + t.id)}<div class="t2">${e(t.modelo || t.type)}${marcaN(t)}</div></span><span style="text-align:right"><b class="${cor(t.pnlR)}">${er(t.pnlR)}</b><div class="t2">${usd(t.pnlUsd)}</div></span></button>`;
 function numeros(l) { const n = l.length, q = k => l.filter(t => resu(t) === k).length, tot = l.reduce((s, t) => s + t.pnlR, 0), pos = l.reduce((s, t) => s + Math.max(0, t.pnlR), 0), neg = l.reduce((s, t) => s + Math.min(0, t.pnlR), 0); let a = 0, pico = 0, q0 = 0; cron(l).forEach(t => { a += t.pnlR; pico = Math.max(pico, a); q0 = Math.min(q0, a - pico); }); const p = k => n ? Math.round(q(k) / n * 100) + '%' : '0%';
   return `<div class="quad">${[['Resultado', er(tot), cor(tot)], ['Operações', n, ''], ['Ganhos', p('g'), ''], ['No zero', p('z'), ''], ['Perdas', p('p'), ''], ['Fator de lucro', neg ? nf(pos / -neg) : '–', ''], ['Média por operação', n ? er(tot / n) : '–', n ? cor(tot / n) : ''], ['Maior queda', er(q0), cor(q0)]].map(x => `<div>${x[0]}<b class="${x[2]}" style="font-size:19px">${x[1]}</b></div>`).join('')}</div>`; }
 const filtros = () => `<div class="lin wrap">${sgm('per', [['tudo', 'Tudo'], ['mes', 'Mês'], ['7', '7 pregões'], ['sem', 'Semana']])}${sgm('tf', [['todos', 'M1 e M5'], ['M1', 'M1'], ['M5', 'M5']])}${pAtivo()}</div>`;
 const quebra = (tit, f, ordem) => { const a = agrupa(f, base()); return `<section class="g cx"><h2 style="margin-bottom:6px">${tit}</h2>${barras(ordem ? ordem.map(k => a.find(x => x.k === k)).filter(Boolean) : a.sort((x, y) => y.r - x.r))}</section>`; };
-const chart = t => { const m = mi(t.openTime), l = G.map((x, i) => ({ x, i })).filter(q => q.x.s === t.symbol && q.x.tf === t.tf); if (!l.length) return -1; const d = l.find(({ x }) => x.a0 < x.a1 ? m >= x.a0 && m <= x.a1 : m >= x.a0 || m <= x.a1); if (d) return d.i; const dist = x => Math.min(...[x.a0, x.a1].map(a => { const z = Math.abs(a - m); return Math.min(z, 1440 - z); })); return l.sort((a, b) => dist(a.x) - dist(b.x))[0].i; };
+const chart = t => { const m = mi(t.openTime), l = G.map((x, i) => ({ x, i })).filter(q => q.x.s === t.symbol && q.x.tf === t.tf); if (!l.length) return -1; const d = l.find(({ x }) => x.a0 < x.a1 ? m >= x.a0 && m < x.a1 : m >= x.a0 || m < x.a1); if (d) return d.i; const dist = x => Math.min(...[x.a0, x.a1].map(a => { const z = Math.abs(a - m); return Math.min(z, 1440 - z); })); return l.sort((a, b) => dist(a.x) - dist(b.x))[0].i; };
+// a operação caiu nas horas que entraram em 27/12?
+const nova = (t, d = t.d) => { if (!(d >= JAN_NOVA)) return false; const x = G[chart(t)]; if (!x || x.an === undefined) return false; if (!x.an) return true; const [a, b] = x.an.split('-').map(mi), m = mi(t.openTime); return m < a || m >= b; };
+const marcaN = (t, d) => nova(t, d) ? ' · <span style="color:var(--ac)">janela nova</span>' : '';
 /* ritmo: média por pregão x 21, ao lado das duas referências do teste do robô (já eram do diário anterior) */
 function ritmo() { const n = dias.length; if (!n) return ''; const m = dias.reduce((s, d) => s + D.days[d].pnlPct, 0) / n * 21, f = Math.max(0, (META - saldoAtual()) / INI * 100), pz = v => v > .1 ? `cerca de ${conta(Math.ceil(f / v), 'mês', 'meses')} até a meta` : 'sem prazo nesse ritmo';
   return `<section class="g cx"><div class="lin ent wrap" style="margin-bottom:8px"><h2>Ritmo até a meta</h2><span class="t2 f13">${n} pregões${n < 40 ? ', amostra pequena' : ''} · ${lucrativos()}</span></div><div class="quad">${[['Ritmo real (21 pregões)', m], ['Conservador (65% do teste)', 1.85], ['Referência do teste', 2.95]].map(([t, v]) => `<div>${t}<b class="${cor(v)}" style="font-size:19px">${pct(v)} ao mês</b>${pz(v)}</div>`).join('')}</div></section>`; }
@@ -6823,10 +6839,10 @@ function ritmo() { const n = dias.length; if (!n) return ''; const m = dias.redu
 /* ---------- páginas com filtros ---------- */
 const PAG = {
   hoje: null,
-  desempenho: () => `${filtros()}<section class="g cx">${numeros(base())}</section><section class="g cx" style="height:270px;display:flex;flex-direction:column"><div class="lin ent wrap"><h2>R somado, operação por operação</h2><span class="t2 f13">clique num ponto para abrir a operação</span></div><div class="viz" data-viz="ops" style="flex:1;min-height:130px"></div></section><div class="tres"><section class="g cx"><h2 style="margin-bottom:6px">Por ativo (clique para filtrar)</h2>${porAtivo(base(1))}</section>${quebra('Por sessão', sess, ['Ásia', 'Londres', 'NY manhã', 'NY tarde'])}${quebra('Por dia da semana', t => DS[dow(t.d)], DS)}${quebra('Por entrada', t => (t.modelo || t.type || 'Outro').split(' · ')[0])}${quebra('Por direção', t => t.dir)}${quebra('Por tempo gráfico', t => t.tf)}</div>${ritmo()}`,
-  grade: c => { const por = G.map(() => []); let fora = 0; todos().forEach(t => { const i = chart(t); i < 0 ? fora++ : por[i].push(t); }); const ses = x => x.a0 >= 1260 ? 'asia' : x.a0 < 600 ? 'lon' : 'ny';
-    const l = G.map((x, i) => ({ x, i })).filter(({ x }) => (st.ses === 'todas' || (st.ses === 'on' ? c.on(x) : ses(x) === st.ses)) && (!st.ativo || x.s === st.ativo));
-    return `<div class="lin wrap">${sgm('ses', [['todas', 'Todos'], ['on', 'Ativos agora'], ['asia', 'Ásia'], ['lon', 'Londres'], ['ny', 'Nova York']])}${pAtivo()}${viraTxt(c) ? `<span class="t2 f13">${viraTxt(c)}</span>` : ''}</div><section class="g cx">${linha(c)}${legenda}</section><section class="g cx"><h2 style="margin-bottom:4px">${conta(l.length, 'gráfico', 'gráficos')} (clique para ver as operações)</h2>${l.map(({ x, i }) => { const o = por[i], r = o.reduce((s, t) => s + t.pnlR, 0), on = c.on(x), ab = st.gr === String(i); return `<button class="gl" data-set="gr:${i}" data-tog aria-expanded="${ab}"><span><b>${x.s}</b> ${x.tf}<div class="t2">parcial ${x.p}, alvo ${x.a}</div></span><span><i class="pt ${on ? 'ok' : 't2'}" style="display:inline-block;margin-right:6px"></i>${x.i}–${x.f}<div class="t2">risco 0,50%${x.pp ? ', PP 0,35%' : ''}</div></span><span class="est t2">${on ? 'ativo até ' + x.f : c.fechado ? 'mercado fechado' : c.vivo ? 'abre às ' + x.i : ''}</span><span style="text-align:right"><b class="${cor(r)}">${o.length ? er(r) : '–'}</b><div class="t2">${conta(o.length, 'operação', 'operações')}</div></span></button>${ab ? `<div class="sub">${cron(o).reverse().map(opT).join('') || '<p class="vazio">Nenhuma operação neste gráfico.</p>'}</div>` : ''}`; }).join('') || `<p class="vazio">${st.ses === 'on' ? 'Nenhum gráfico ativo agora.' : 'Nenhum gráfico com esse filtro.'}</p>`}${fora ? `<p class="t2 f13" style="margin-top:8px">${conta(fora, 'operação', 'operações')} de gráficos que já saíram da grade.</p>` : ''}</section>`; },
+  desempenho: () => `${filtros()}<section class="g cx">${numeros(base())}</section><section class="g cx" style="height:270px;display:flex;flex-direction:column"><div class="lin ent wrap"><h2>R somado, operação por operação</h2><span class="t2 f13">clique num ponto para abrir a operação</span></div><div class="viz" data-viz="ops" style="flex:1;min-height:130px"></div></section><div class="tres"><section class="g cx"><h2 style="margin-bottom:6px">Por ativo (clique para filtrar)</h2>${porAtivo(base(1))}</section>${quebra('Por sessão', sess, ['Ásia', 'Londres', 'NY manhã', 'NY tarde'])}${quebra('Por dia da semana', t => DS[dow(t.d)], DS)}${quebra('Por entrada', t => (t.modelo || t.type || 'Outro').split(' · ')[0])}${quebra('Por direção', t => t.dir)}${quebra('Por tempo gráfico', t => t.tf)}${quebra('Por janela (nova desde 28/12)', t => nova(t) ? 'Nova' : 'Antiga', ['Antiga', 'Nova'])}</div>${ritmo()}`,
+  grade: c => { const por = G.map(() => []); let fora = 0; todos().forEach(t => { const i = chart(t); i < 0 ? fora++ : por[i].push(t); }); const SES = { asia: [-180, 180], lon: [240, 600], ny: [600, 1095] }, ses = (x, k) => (x.a0 >= x.a1 ? x.a0 - 1440 : x.a0) < SES[k][1] && x.a1 > SES[k][0];
+    const l = G.map((x, i) => ({ x, i })).filter(({ x }) => (st.ses === 'todas' || (st.ses === 'on' ? c.on(x) : ses(x, st.ses))) && (!st.ativo || x.s === st.ativo));
+    return `<div class="lin wrap">${sgm('ses', [['todas', 'Todos'], ['on', 'Ativos agora'], ['asia', 'Ásia'], ['lon', 'Londres'], ['ny', 'Nova York']])}${pAtivo()}${viraTxt(c) ? `<span class="t2 f13">${viraTxt(c)}</span>` : ''}</div><section class="g cx">${linha(c)}${legenda}</section><section class="g cx"><h2 style="margin-bottom:4px">${conta(l.length, 'gráfico', 'gráficos')} (clique para ver as operações)</h2>${l.map(({ x, i }) => { const o = por[i], r = o.reduce((s, t) => s + t.pnlR, 0), on = c.on(x), ab = st.gr === String(i); return `<button class="gl" data-set="gr:${i}" data-tog aria-expanded="${ab}"><span><b>${x.s}</b> ${x.tf}<div class="t2">parcial ${x.p}, alvo ${x.a}</div></span><span><i class="pt ${on ? 'ok' : 't2'}" style="display:inline-block;margin-right:6px"></i>${x.i}–${x.f}<div class="t2">risco 0,50%${x.pp ? ', PP 0,35%' : ''}</div>${x.an === undefined ? '' : `<div class="t2">${x.an ? 'antes ' + x.an.replace('-', '–') : 'gráfico novo'}${(q => q.length ? `, horas novas: ${conta(q.length, 'operação', 'operações')}, ${er(q.reduce((s, t) => s + t.pnlR, 0))}` : '')(x.an ? o.filter(t => nova(t)) : [])}</div>`}</span><span class="est t2">${on ? 'ativo até ' + x.f : c.fechado ? 'mercado fechado' : c.vivo ? 'abre às ' + x.i : ''}</span><span style="text-align:right"><b class="${cor(r)}">${o.length ? er(r) : '–'}</b><div class="t2">${conta(o.length, 'operação', 'operações')}</div></span></button>${ab ? `<div class="sub">${cron(o).reverse().map(opT).join('') || '<p class="vazio">Nenhuma operação neste gráfico.</p>'}</div>` : ''}`; }).join('') || `<p class="vazio">${st.ses === 'on' ? 'Nenhum gráfico ativo agora.' : 'Nenhum gráfico com esse filtro.'}</p>`}${fora ? `<p class="t2 f13" style="margin-top:8px">${conta(fora, 'operação', 'operações')} de gráficos que já saíram da grade.</p>` : ''}</section>`; },
   noticias: c => { const M = [...new Set(NOT.map(n => n.country))].filter(m => st.quais === 'todas' || LIGA(m).length).sort(), l = NOT.filter(n => (st.imp === 'todas' ? n.impact !== 'Holiday' : n.impact === st.imp) && (st.quais === 'todas' || LIGA(n.country).length) && (!st.moeda || n.country === st.moeda)), ds = [...new Set(l.map(n => n.d))], ag = relogio().getTime();
     return `<div class="lin wrap">${sgm('quais', [['meus', 'Meus ativos'], ['todas', 'Todas as moedas']])}${sgm('imp', [['todas', 'Todas'], ['High', 'Fortes'], ['Medium', 'Médias'], ['Holiday', 'Feriados']])}<div class="sg" style="flex-wrap:wrap">${M.map(m => `<button data-set="moeda:${m}" data-tog aria-pressed="${st.moeda === m}">${m}</button>`).join('')}</div></div><div class="tres">${ds.map(d => `<section class="g cx"><div class="lin ent" style="margin-bottom:4px"><h2>${diaTxt(d)}${d === c.hoje ? ', hoje' : ''}</h2>${D.days[d] ? `<button class="pil" data-dia="${d}">abrir o dia</button>` : ''}</div>${l.filter(n => n.d === d).map(n => `<details class="nt" data-k="${e(n.date + n.title)}"><summary><span class="ev ${new Date(n.date) < ag ? 'ja' : ''}" style="flex:1"><span>${n.impact === 'Holiday' ? 'dia' : hm(n.m)}</span><b class="${n.impact === 'High' ? 'ruim' : 'av'}">${e(n.country)}</b><span>${e(n.title)}</span></span></summary><p>${n.impact === 'Holiday' ? 'Feriado bancário, volume menor. ' : `${n.impact === 'High' ? 'Forte' : 'Média'}, ${n.ny} em Nova York. `}${n.forecast ? `Previsto ${e(n.forecast.replace('.', ','))}. ` : ''}${n.previous ? `Anterior ${e(n.previous.replace('.', ','))}. ` : ''}${LIGA(n.country).length ? 'Seus ativos ligados: ' + LIGA(n.country).join(', ') + '.' : 'Nenhum ativo da sua grade.'}</p></details>`).join('')}</section>`).join('') || '<section class="g cx"><p class="vazio">Nenhuma notícia com esse filtro.</p></section>'}</div><p class="t2 f13">Agenda da semana, do Forex Factory. O robô não abre operação 5 minutos antes e 5 depois das notícias fortes.</p>`; },
   balanco: () => { const jt = (ch, f) => { const o = {}; ch.forEach(d => (o[f(d)] ||= []).push(d)); return Object.entries(o).map(([k, ds]) => { const t = ds.flatMap(d => D.days[d].trades || []), S = q => ds.reduce((a, d) => a + (Number(D.days[d][q]) || 0), 0); return { k, ds, n: t.length, g: t.filter(x => resu(x) === 'g').length, r: S('pnlR'), u: S('pnlUsd'), p: S('pnlPct'), m: S('manualUsd'), bl: S('blockedCost') + S('blockedNews'), lu: ds.filter(d => D.days[d].pnlPct >= (D.meta.minProfitDayPct || .5)).length, b: D.days[ds.at(-1)].balance }; }).reverse(); };
@@ -6930,7 +6946,7 @@ function abre(id, d) { const c = ctx(), x0 = ((D.days[d] || vivoDe(d) || {}).tra
   const nomes = { BE: 'BE', SAIDA_P1_PARCIAL: 'Parcial' }; let fim = t.ab ? c.m ?? 1440 : t.f ?? t.o; if (fim < t.o) fim += 1440;
   const L = Math.max(1, fim - t.o), v = [{ n: 'Entrada', m: t.o }, ...t.ev.filter(x => nomes[x.tag] && x.m < fim).map(x => ({ n: nomes[x.tag], m: x.m })), { n: t.ab ? 'Agora' : 'Saída', m: fim }].filter((x, i, a) => !i || i === a.length - 1 || ((x.m - t.o) / L > .1 && (x.m - t.o) / L < .9 && (x.m - a[i - 1].m) / L > .1));
   fotos = t.ev.map(p => ({ src: p.path, t: `${t.symbol} ${t.tf} · ${hm(p.m)} ${rotP(p.tag)}` }));
-  folha.innerHTML = `<div class="lin ent"><h1 style="font-size:20px">${e(t.symbol)} ${e(t.tf)} · ${e(t.dir)}</h1><button class="pil" data-fecha>Fechar</button></div><div class="lin wrap" style="margin-top:4px"><span class="num ${t.ab ? '' : cor(t.pnlR)}" style="font-size:30px">${t.ab ? 'Em aberto' : er(t.pnlR)}</span><span class="t2">${t.ab ? 'risco ' + din(t.riskUsd) : `${usd(t.pnlUsd)} · ${e(t.status)}`} · ${e(t.modelo || t.type)}</span></div>
+  folha.innerHTML = `<div class="lin ent"><h1 style="font-size:20px">${e(t.symbol)} ${e(t.tf)} · ${e(t.dir)}</h1><button class="pil" data-fecha>Fechar</button></div><div class="lin wrap" style="margin-top:4px"><span class="num ${t.ab ? '' : cor(t.pnlR)}" style="font-size:30px">${t.ab ? 'Em aberto' : er(t.pnlR)}</span><span class="t2">${t.ab ? 'risco ' + din(t.riskUsd) : `${usd(t.pnlUsd)} · ${e(t.status)}`} · ${e(t.modelo || t.type)}${marcaN(t, d)}</span></div>
   <div class="passos">${v.map((x, i) => `<div style="left:${i === v.length - 1 ? 100 : (x.m - t.o) / L * 100}%">${x.n}<br><b>${hm(x.m)}</b></div>`).join('')}</div>
   <div class="quad"><div>Entrada<b>${e(t.entryReal || t.entryPlan)}</b>desenho ${e(t.entryPlan)}</div><div>${t.ab ? 'Duração' : 'Saída'}<b>${e(t.ab ? durTxt(L) : t.exitReal || '–')}</b>${t.ab ? '' : 'duração ' + e(t.duration)}</div><div>Stop e alvo<b>${e(t.slPlan)}</b>alvo ${e(t.tpPlan)}</div><div>Lote e risco<b>${e(t.lots)} · ${din(t.riskUsd)}</b>${t.slippage ? 'escorregão ' + e(t.slippage) : ''}</div></div>
   ${t.analysis ? `<p style="margin:14px 0">${e(t.analysis)}</p>` : '<div style="height:14px"></div>'}<div class="fotos">${t.ev.map((p, i) => `<button data-foto="${i}"><img loading="lazy" onerror="this.remove()" src="${e(p.path)}" alt="${e(rotP(p.tag))}"><span>${hm(p.m)} ${e(rotP(p.tag))}</span></button>`).join('') || '<p class="t2 f13">Sem print desta operação.</p>'}</div>
