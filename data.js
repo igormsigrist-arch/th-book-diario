@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-29T14:10:43-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-29T14:33:50-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-29T14:10:43-03:00"
+                 "lastUpdated":  "2026-12-29T14:33:50-03:00"
              },
     "calendarNews":  [
                          {
@@ -6855,7 +6855,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-29",
-                      "generatedAt":  "2026-12-29T14:10:43-03:00",
+                      "generatedAt":  "2026-12-29T14:33:50-03:00",
                       "startBalance":  2437.94,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6886,12 +6886,19 @@ window.TH_BOOK_DATA = {
                                          "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P2_STOP.png"
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-29/071011_UK100_M5_ABERTA_COMPRA.png",
+                                                            "hora":  "07:15:00"
                                                         },
                                                         {
                                                             "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P1_STOP.png"
+                                                            "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P1_STOP.png",
+                                                            "hora":  "07:33:45"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P2_STOP.png",
+                                                            "hora":  "07:33:45"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · SCOB",
@@ -6926,7 +6933,26 @@ window.TH_BOOK_DATA = {
                                          "partialHit":  false,
                                          "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
-
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-29/124111_NAS100_M1_ABERTA_VENDA.png",
+                                                            "hora":  "12:46:00"
+                                                        },
+                                                        {
+                                                            "tag":  "BE",
+                                                            "path":  "prints/2026-12-29/124211_NAS100_M1_BE.png",
+                                                            "hora":  "12:47:00"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_BE",
+                                                            "path":  "prints/2026-12-29/124241_NAS100_M1_SAIDA_P2_BE.png",
+                                                            "hora":  "12:47:29"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_BE",
+                                                            "path":  "prints/2026-12-29/124240_NAS100_M1_SAIDA_P1_BE.png",
+                                                            "hora":  "12:47:29"
+                                                        }
                                                     ],
                                          "modelo":  "Cont c/ IDM · SCOB",
                                          "modeloFonte":  "robô",
@@ -6960,7 +6986,11 @@ window.TH_BOOK_DATA = {
                                          "partialHit":  false,
                                          "analysis":  "Operação em andamento.",
                                          "prints":  [
-
+                                                        {
+                                                            "tag":  "ABERTA_COMPRA",
+                                                            "path":  "prints/2026-12-29/141011_SP500_M5_ABERTA_COMPRA.png",
+                                                            "hora":  "14:15:00"
+                                                        }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Londres L",
                                          "modeloFonte":  "robô",
@@ -7035,56 +7065,56 @@ window.TH_BOOK_DATA = {
                                          "path":  "prints/2026-12-29/071011_UK100_M5_ABERTA_COMPRA.png",
                                          "symbol":  "UK100",
                                          "tf":  "M5",
-                                         "time":  "07:10:11"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P2_STOP.png",
-                                         "symbol":  "UK100",
-                                         "tf":  "M5",
-                                         "time":  "07:28:56"
+                                         "time":  "07:15:00"
                                      },
                                      {
                                          "tag":  "SAIDA_P1_STOP",
                                          "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P1_STOP.png",
                                          "symbol":  "UK100",
                                          "tf":  "M5",
-                                         "time":  "07:28:56"
+                                         "time":  "07:33:45"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P2_STOP.png",
+                                         "symbol":  "UK100",
+                                         "tf":  "M5",
+                                         "time":  "07:33:45"
                                      },
                                      {
                                          "tag":  "ABERTA_VENDA",
                                          "path":  "prints/2026-12-29/124111_NAS100_M1_ABERTA_VENDA.png",
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
-                                         "time":  "12:41:11"
+                                         "time":  "12:46:00"
                                      },
                                      {
                                          "tag":  "BE",
                                          "path":  "prints/2026-12-29/124211_NAS100_M1_BE.png",
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
-                                         "time":  "12:42:11"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_BE",
-                                         "path":  "prints/2026-12-29/124240_NAS100_M1_SAIDA_P1_BE.png",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "time":  "12:42:40"
+                                         "time":  "12:47:00"
                                      },
                                      {
                                          "tag":  "SAIDA_P2_BE",
                                          "path":  "prints/2026-12-29/124241_NAS100_M1_SAIDA_P2_BE.png",
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
-                                         "time":  "12:42:41"
+                                         "time":  "12:47:29"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_BE",
+                                         "path":  "prints/2026-12-29/124240_NAS100_M1_SAIDA_P1_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "12:47:29"
                                      },
                                      {
                                          "tag":  "ABERTA_COMPRA",
                                          "path":  "prints/2026-12-29/141011_SP500_M5_ABERTA_COMPRA.png",
                                          "symbol":  "SP500",
                                          "tf":  "M5",
-                                         "time":  "14:10:11"
+                                         "time":  "14:15:00"
                                      }
                                  ],
                       "balance":  2426.18,
