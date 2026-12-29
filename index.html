@@ -151,7 +151,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-29T13:16:18-03:00"
+                 "lastUpdated":  "2026-12-29T13:41:10-03:00"
              },
     "calendarNews":  [
                          {
@@ -6995,7 +6995,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                          },
     "liveToday":  {
                       "date":  "2026-12-29",
-                      "generatedAt":  "2026-12-29T13:16:18-03:00",
+                      "generatedAt":  "2026-12-29T13:41:10-03:00",
                       "startBalance":  2437.94,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7202,7 +7202,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
    O sync_book.ps1 troca só o bloco entre TH_INLINE_DATA_START e TH_INLINE_DATA_END; não mexa nos marcadores. */
 {
 'use strict';
-/* ---------- grade em uso no MT5 (perfil TH_Hibrido). Mudou no robô, muda aqui ---------- */
+/* ---------- grade em uso no MT5 (perfil Teste TH2). Mudou no robô, muda aqui ---------- */
 const JAN_NOVA = '2026-12-28'; // pregão em que as janelas com "antes" passaram a valer (27/12, 21:51). antes: janela anterior; vazio: gráfico novo
 const CHARTS = [
   { id: 1,  symbol: 'US30',   tf: 'M5', start: '06:00', end: '18:15', session: 'Londres + NY',        pp: true,  parcial: '50% em 3R', alvo: '5R ou BoS do HTF', risco: '0,50% / 0,35%', antes: '06:00-12:00' },
@@ -7227,7 +7227,7 @@ const CHARTS = [
   { id: 20, symbol: 'GBPUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: false, parcial: '50% em 3R', alvo: '5R ou BoS do HTF', risco: '0,50%', antes: '' },
   { id: 21, symbol: 'XAUUSD', tf: 'M5', start: '04:00', end: '18:15', session: 'Londres + NY',        pp: true,  parcial: '50% em 3R', alvo: '5R ou BoS do HTF', risco: '0,50% / 0,35%', antes: '' }
 ];
-const ROBO = 'Visual 1.27.0 e Ordens 2.26.8 · 21 gráficos · risco 0,50% (PP 0,35%) · stop do dia 1,5%';
+const ROBO = 'Teste TH2 (Visual 1.27.0 e Ordens 2.26.8) · 21 gráficos · risco 0,50% (PP 0,35%) · stop do dia 1,5%';
 const RISCO = .5; // risco por operação, em % do saldo
 /* ---------- utilidades ---------- */
 const mi = h => { const p = String(h).split(':').map(Number); return p[0] * 60 + p[1]; };
