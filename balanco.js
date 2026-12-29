@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-29T13:41:10-03:00",
+    "geradoEm":  "2026-12-29T14:10:43-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4926,6 +4926,34 @@ window.TH_BALANCO = {
                     "r":  0.04,
                     "spread":  1.97,
                     "spreadPctStop":  5.7,
+                    "motivo":  null,
+                    "rTeorico":  null
+                },
+                {
+                    "id":  "SP500|M5|2026.12.29 19:10",
+                    "classe":  "trade",
+                    "data":  "2026-12-29",
+                    "hora":  "14:15",
+                    "horaSaida":  null,
+                    "ativo":  "SP500",
+                    "tf":  "M5",
+                    "dir":  "Compra",
+                    "status":  "ABERTA",
+                    "modelo":  "Cont c/ IDM · Londres L",
+                    "modeloFonte":  "robô",
+                    "lote":  0.86,
+                    "riscoUsd":  12,
+                    "entrada":  7391.49,
+                    "stop":  7378.14,
+                    "alvo":  7435.46,
+                    "parcial":  7431.54,
+                    "entradaReal":  7392.1,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  0.61,
+                    "spreadPctStop":  4.4,
                     "motivo":  null,
                     "rTeorico":  null
                 }

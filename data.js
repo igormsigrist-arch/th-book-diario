@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-29T13:41:10-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-29T14:10:43-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-29T13:41:10-03:00"
+                 "lastUpdated":  "2026-12-29T14:10:43-03:00"
              },
     "calendarNews":  [
                          {
@@ -6855,7 +6855,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-29",
-                      "generatedAt":  "2026-12-29T13:41:10-03:00",
+                      "generatedAt":  "2026-12-29T14:10:43-03:00",
                       "startBalance":  2437.94,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6933,6 +6933,40 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  0,
                                          "spread":  1.97,
                                          "spreadPctStop":  5.7
+                                     },
+                                     {
+                                         "id":  "2026-12-29-SP500-M5-141500",
+                                         "symbol":  "SP500",
+                                         "tf":  "M5",
+                                         "dir":  "Compra",
+                                         "type":  "Cont c/ IDM · Londres L",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "14:15:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.86,
+                                         "pernas":  2,
+                                         "riskUsd":  12,
+                                         "entryPlan":  "7391.49",
+                                         "slPlan":  "7378.14",
+                                         "tpPlan":  "7435.46",
+                                         "entryReal":  "7392.10",
+                                         "exitReal":  "-",
+                                         "slippage":  "+0,61 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · Londres L",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0.61,
+                                         "spreadPctStop":  4.4
                                      }
                                  ],
                       "manualTrades":  [
@@ -7044,6 +7078,13 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "12:42:41"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_COMPRA",
+                                         "path":  "prints/2026-12-29/141011_SP500_M5_ABERTA_COMPRA.png",
+                                         "symbol":  "SP500",
+                                         "tf":  "M5",
+                                         "time":  "14:10:11"
                                      }
                                  ],
                       "balance":  2426.18,
