@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-29T18:15:03-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-29T19:11:39-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-29T18:15:03-03:00"
+                 "lastUpdated":  "2026-12-29T19:11:39-03:00"
              },
     "calendarNews":  [
                          {
@@ -6071,22 +6071,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Cont c/ IDM · SCOB",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "07:15:00",
-                                                       "closeTime":  "07:33:45",
-                                                       "duration":  "18m 45s",
-                                                       "lots":  1.07,
-                                                       "pernas":  2,
-                                                       "riskUsd":  12.07,
                                                        "entryPlan":  "10940.56",
                                                        "slPlan":  "10933.16",
                                                        "tpPlan":  "10977.55",
-                                                       "entryReal":  "10942.02",
-                                                       "exitReal":  "10933.10",
-                                                       "slippage":  "+1,46 pts",
-                                                       "pnlUsd":  -12.21,
-                                                       "pnlR":  -1.01,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -6107,9 +6094,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · SCOB",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  0.85,
-                                                       "spreadPctStop":  9.7
+                                                       "spreadPctStop":  9.7,
+                                                       "lots":  1.07,
+                                                       "pernas":  2,
+                                                       "riskUsd":  12.07,
+                                                       "entryReal":  "10942.02",
+                                                       "exitReal":  "10933.10",
+                                                       "slippage":  "+1,46 pts",
+                                                       "pnlUsd":  -12.21,
+                                                       "pnlR":  -1.01,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "07:33:45",
+                                                       "duration":  "18m 45s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    },
                                                    {
                                                        "id":  "2026-12-29-NAS100-M1-124600",
@@ -6119,22 +6119,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Cont c/ IDM · SCOB",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "12:46:00",
-                                                       "closeTime":  "12:47:29",
-                                                       "duration":  "1m 29s",
-                                                       "lots":  0.39,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.78,
                                                        "entryPlan":  "27921.91",
                                                        "slPlan":  "27952.34",
                                                        "tpPlan":  "27769.74",
-                                                       "entryReal":  "27921.55",
-                                                       "exitReal":  "27920.39",
-                                                       "slippage":  "-0,36 pts",
-                                                       "pnlUsd":  0.45,
-                                                       "pnlR":  0.04,
-                                                       "status":  "BE",
-                                                       "beHit":  true,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -6160,9 +6147,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · SCOB",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  1.97,
-                                                       "spreadPctStop":  5.7
+                                                       "spreadPctStop":  5.7,
+                                                       "lots":  0.39,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.78,
+                                                       "entryReal":  "27921.55",
+                                                       "exitReal":  "27920.39",
+                                                       "slippage":  "-0,36 pts",
+                                                       "pnlUsd":  0.45,
+                                                       "pnlR":  0.04,
+                                                       "status":  "BE",
+                                                       "closeTime":  "12:47:29",
+                                                       "duration":  "1m 29s",
+                                                       "beHit":  true,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    },
                                                    {
                                                        "id":  "2026-12-29-SP500-M5-141500",
@@ -6172,22 +6172,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Cont c/ IDM · Londres L",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "14:15:00",
-                                                       "closeTime":  "15:36:05",
-                                                       "duration":  "1h 21m",
-                                                       "lots":  0.86,
-                                                       "pernas":  2,
-                                                       "riskUsd":  12,
                                                        "entryPlan":  "7391.49",
                                                        "slPlan":  "7378.14",
                                                        "tpPlan":  "7435.46",
-                                                       "entryReal":  "7392.10",
-                                                       "exitReal":  "7378.11",
-                                                       "slippage":  "+0,61 pts",
-                                                       "pnlUsd":  -12.04,
-                                                       "pnlR":  -1,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -6206,9 +6193,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · Londres L",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  0.61,
-                                                       "spreadPctStop":  4.4
+                                                       "spreadPctStop":  4.4,
+                                                       "lots":  0.86,
+                                                       "pernas":  2,
+                                                       "riskUsd":  12,
+                                                       "entryReal":  "7392.10",
+                                                       "exitReal":  "7378.11",
+                                                       "slippage":  "+0,61 pts",
+                                                       "pnlUsd":  -12.04,
+                                                       "pnlR":  -1,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "15:36:05",
+                                                       "duration":  "1h 21m",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    }
                                                ],
                                     "manualTrades":  [
@@ -7145,7 +7145,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-29",
-                      "generatedAt":  "2026-12-29T18:15:03-03:00",
+                      "generatedAt":  "2026-12-29T19:11:39-03:00",
                       "startBalance":  2437.94,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
