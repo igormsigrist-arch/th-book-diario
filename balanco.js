@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-29T15:36:41-03:00",
+    "geradoEm":  "2026-12-29T18:15:03-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4955,7 +4955,7 @@ window.TH_BALANCO = {
                     "spread":  0.61,
                     "spreadPctStop":  4.4,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -1
                 },
                 {
                     "id":  "DAX40|M1|2026.12.29 20:14",
@@ -4966,7 +4966,7 @@ window.TH_BALANCO = {
                     "ativo":  "DAX40",
                     "tf":  "M1",
                     "dir":  "Venda",
-                    "status":  null,
+                    "status":  "BE após a parcial",
                     "modelo":  "Cont c/ IDM · Londres H",
                     "modeloFonte":  "robô",
                     "lote":  null,
@@ -4983,7 +4983,35 @@ window.TH_BALANCO = {
                     "spread":  1.63,
                     "spreadPctStop":  17.3,
                     "motivo":  "custo 18.4% \u003e máx 10.0%",
-                    "rTeorico":  null
+                    "rTeorico":  0.32
+                },
+                {
+                    "id":  "DAX40|M1|2026.12.29 22:42",
+                    "classe":  "recusada",
+                    "data":  "2026-12-29",
+                    "hora":  "17:43",
+                    "horaSaida":  null,
+                    "ativo":  "DAX40",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  "stop",
+                    "modelo":  "Cont c/ IDM · Londres H",
+                    "modeloFonte":  "robô",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  26491.09,
+                    "stop":  26497.62,
+                    "alvo":  26458.43,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  1.62,
+                    "spreadPctStop":  24.8,
+                    "motivo":  "custo 21.8% \u003e máx 10.0%",
+                    "rTeorico":  -1.14
                 }
             ]
 };
