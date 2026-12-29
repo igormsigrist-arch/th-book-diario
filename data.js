@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-29T12:41:41-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-29T12:43:12-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-29T12:41:41-03:00"
+                 "lastUpdated":  "2026-12-29T12:43:12-03:00"
              },
     "calendarNews":  [
                          {
@@ -6855,7 +6855,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-29",
-                      "generatedAt":  "2026-12-29T12:41:41-03:00",
+                      "generatedAt":  "2026-12-29T12:43:12-03:00",
                       "startBalance":  2437.94,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6908,8 +6908,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · SCOB",
                                          "tzLabel":  "BRT",
                                          "openTime":  "12:46:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "12:47:29",
+                                         "duration":  "1m 29s",
                                          "lots":  0.39,
                                          "pernas":  2,
                                          "riskUsd":  11.78,
@@ -6917,20 +6917,20 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "27952.34",
                                          "tpPlan":  "27769.74",
                                          "entryReal":  "27921.55",
-                                         "exitReal":  "-",
+                                         "exitReal":  "27920.39",
                                          "slippage":  "-0,36 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
-                                         "beHit":  false,
+                                         "pnlUsd":  0.45,
+                                         "pnlR":  0.04,
+                                         "status":  "BE",
+                                         "beHit":  true,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
 
                                                     ],
                                          "modelo":  "Cont c/ IDM · SCOB",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  0,
                                          "spread":  1.97,
                                          "spreadPctStop":  5.7
                                      }
@@ -7023,12 +7023,33 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "NAS100",
                                          "tf":  "M1",
                                          "time":  "12:41:11"
+                                     },
+                                     {
+                                         "tag":  "BE",
+                                         "path":  "prints/2026-12-29/124211_NAS100_M1_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "12:42:11"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_BE",
+                                         "path":  "prints/2026-12-29/124240_NAS100_M1_SAIDA_P1_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "12:42:40"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_BE",
+                                         "path":  "prints/2026-12-29/124241_NAS100_M1_SAIDA_P2_BE.png",
+                                         "symbol":  "NAS100",
+                                         "tf":  "M1",
+                                         "time":  "12:42:41"
                                      }
                                  ],
-                      "balance":  2425.73,
-                      "pnlUsd":  -12.21,
-                      "pnlPct":  -0.5,
-                      "pnlR":  -1.01,
+                      "balance":  2426.18,
+                      "pnlUsd":  -11.76,
+                      "pnlPct":  -0.48,
+                      "pnlR":  -0.97,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  5,
