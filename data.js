@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-29T14:33:50-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-29T15:36:41-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-29T14:33:50-03:00"
+                 "lastUpdated":  "2026-12-29T15:36:41-03:00"
              },
     "calendarNews":  [
                          {
@@ -6855,7 +6855,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-29",
-                      "generatedAt":  "2026-12-29T14:33:50-03:00",
+                      "generatedAt":  "2026-12-29T15:36:41-03:00",
                       "startBalance":  2437.94,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -6968,8 +6968,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · Londres L",
                                          "tzLabel":  "BRT",
                                          "openTime":  "14:15:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "15:36:05",
+                                         "duration":  "1h 21m",
                                          "lots":  0.86,
                                          "pernas":  2,
                                          "riskUsd":  12,
@@ -6977,24 +6977,32 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "7378.14",
                                          "tpPlan":  "7435.46",
                                          "entryReal":  "7392.10",
-                                         "exitReal":  "-",
+                                         "exitReal":  "7378.11",
                                          "slippage":  "+0,61 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -12.04,
+                                         "pnlR":  -1,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
                                                             "path":  "prints/2026-12-29/141011_SP500_M5_ABERTA_COMPRA.png",
                                                             "hora":  "14:15:00"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_STOP",
+                                                            "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P1_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P2_STOP.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · Londres L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  0,
                                          "spread":  0.61,
                                          "spreadPctStop":  4.4
                                      }
@@ -7057,6 +7065,17 @@ window.TH_BOOK_DATA = {
                                                  "verdict":  "missed",
                                                  "modelo":  "Cont c/ IDM · OB-EXT",
                                                  "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "15:15",
+                                                 "symbol":  "DAX40",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 18.4% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "Cont c/ IDM · Londres H",
+                                                 "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
@@ -7115,15 +7134,29 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "SP500",
                                          "tf":  "M5",
                                          "time":  "14:15:00"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_STOP",
+                                         "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P1_STOP.png",
+                                         "symbol":  "SP500",
+                                         "tf":  "M5",
+                                         "time":  "15:36:05"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P2_STOP.png",
+                                         "symbol":  "SP500",
+                                         "tf":  "M5",
+                                         "time":  "15:36:05"
                                      }
                                  ],
-                      "balance":  2426.18,
-                      "pnlUsd":  -11.76,
-                      "pnlPct":  -0.48,
-                      "pnlR":  -0.97,
+                      "balance":  2414.14,
+                      "pnlUsd":  -23.8,
+                      "pnlPct":  -0.98,
+                      "pnlR":  -1.97,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  5,
+                      "blockedCost":  6,
                       "blockedNews":  0
                   }
 };

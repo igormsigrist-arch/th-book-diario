@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-29T14:33:50-03:00",
+    "geradoEm":  "2026-12-29T15:36:41-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -4927,18 +4927,18 @@ window.TH_BALANCO = {
                     "spread":  1.97,
                     "spreadPctStop":  5.7,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  3.49
                 },
                 {
                     "id":  "SP500|M5|2026.12.29 19:10",
                     "classe":  "trade",
                     "data":  "2026-12-29",
                     "hora":  "14:15",
-                    "horaSaida":  null,
+                    "horaSaida":  "15:36",
                     "ativo":  "SP500",
                     "tf":  "M5",
                     "dir":  "Compra",
-                    "status":  "ABERTA",
+                    "status":  "STOP",
                     "modelo":  "Cont c/ IDM · Londres L",
                     "modeloFonte":  "robô",
                     "lote":  0.86,
@@ -4948,13 +4948,41 @@ window.TH_BALANCO = {
                     "alvo":  7435.46,
                     "parcial":  7431.54,
                     "entradaReal":  7392.1,
+                    "saidaReal":  7378.11,
+                    "comUsd":  0,
+                    "liquidoUsd":  -12.04,
+                    "r":  -1,
+                    "spread":  0.61,
+                    "spreadPctStop":  4.4,
+                    "motivo":  null,
+                    "rTeorico":  null
+                },
+                {
+                    "id":  "DAX40|M1|2026.12.29 20:14",
+                    "classe":  "recusada",
+                    "data":  "2026-12-29",
+                    "hora":  "15:15",
+                    "horaSaida":  null,
+                    "ativo":  "DAX40",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  null,
+                    "modelo":  "Cont c/ IDM · Londres H",
+                    "modeloFonte":  "robô",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  26488.28,
+                    "stop":  26497.69,
+                    "alvo":  26441.23,
+                    "parcial":  0,
+                    "entradaReal":  null,
                     "saidaReal":  null,
                     "comUsd":  null,
                     "liquidoUsd":  null,
                     "r":  null,
-                    "spread":  0.61,
-                    "spreadPctStop":  4.4,
-                    "motivo":  null,
+                    "spread":  1.63,
+                    "spreadPctStop":  17.3,
+                    "motivo":  "custo 18.4% \u003e máx 10.0%",
                     "rTeorico":  null
                 }
             ]
