@@ -151,7 +151,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-30T13:39:59-03:00"
+                 "lastUpdated":  "2026-12-30T14:37:13-03:00"
              },
     "calendarNews":  [
                          {
@@ -7342,7 +7342,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                          },
     "liveToday":  {
                       "date":  "2026-12-30",
-                      "generatedAt":  "2026-12-30T13:39:59-03:00",
+                      "generatedAt":  "2026-12-30T14:37:13-03:00",
                       "startBalance":  2414.14,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7488,6 +7488,28 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                  "verdict":  "pending",
                                                  "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                                  "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "14:23",
+                                                 "symbol":  "USDCHF",
+                                                 "tf":  "M1",
+                                                 "dir":  "Venda",
+                                                 "reason":  "TF errado (está M1 · use M5)",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · OB-EXT",
+                                                 "modeloFonte":  "robô"
+                                             },
+                                             {
+                                                 "time":  "14:25",
+                                                 "symbol":  "EURUSD",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "stop diário atingido (-1.69% / -1.5%)",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "CHoCH c/ IDM · H1 IDM",
+                                                 "modeloFonte":  "robô"
                                              }
                                          ],
                       "prints":  [
@@ -7582,7 +7604,7 @@ const CHARTS = [
   { id: 20, symbol: 'GBPUSD', tf: 'M5', start: '21:00', end: '03:00', session: 'Ásia',                pp: false, parcial: '50%',        alvo: '3R',  risco: '0,50%', antes: '' },
   { id: 21, symbol: 'XAUUSD', tf: 'M5', start: '04:00', end: '18:15', session: 'Londres + NY',        pp: true,  parcial: '50% (1R)',   alvo: '3R',  risco: '0,50% / 0,35%', antes: '' }
 ];
-const ROBO = 'Teste TH3 (Visual 1.21.3 e Ordens 2.39.0) · 21 gráficos · risco 0,50% (PP 0,35%) · stop do dia 1,5%';
+const ROBO = 'Teste TH3 (Visual 1.21.3 e Ordens 2.39.1) · 21 gráficos · risco 0,50% (PP 0,35%) · stop do dia 1,5%';
 const RISCO = .5; // risco por operação, em % do saldo
 /* ---------- utilidades ---------- */
 const mi = h => { const p = String(h).split(':').map(Number); return p[0] * 60 + p[1]; };
