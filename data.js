@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-30T11:53:23-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-30T12:30:39-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-30T11:53:23-03:00"
+                 "lastUpdated":  "2026-12-30T12:30:39-03:00"
              },
     "calendarNews":  [
                          {
@@ -7202,7 +7202,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-30",
-                      "generatedAt":  "2026-12-30T11:53:23-03:00",
+                      "generatedAt":  "2026-12-30T12:30:39-03:00",
                       "startBalance":  2414.14,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7287,6 +7287,43 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  null,
                                          "spread":  0.01,
                                          "spreadPctStop":  8.1
+                                     },
+                                     {
+                                         "id":  "2026-12-30-GBPUSD-M5-123000",
+                                         "symbol":  "GBPUSD",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "CHoCH c/ IDM · H1 IDM",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "12:30:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.27,
+                                         "pernas":  2,
+                                         "riskUsd":  11.61,
+                                         "entryPlan":  "1.27194",
+                                         "slPlan":  "1.27291",
+                                         "tpPlan":  "1.26971",
+                                         "entryReal":  "1.27252",
+                                         "exitReal":  "-",
+                                         "slippage":  "+0,00058 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-30/123000_GBPUSD_M5_ABERTA_VENDA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "CHoCH c/ IDM · H1 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
@@ -7323,6 +7360,13 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "EURJPY",
                                          "tf":  "M5",
                                          "time":  "11:52:45"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-30/123000_GBPUSD_M5_ABERTA_VENDA.png",
+                                         "symbol":  "GBPUSD",
+                                         "tf":  "M5",
+                                         "time":  "12:30:00"
                                      }
                                  ],
                       "balance":  2403.34,
