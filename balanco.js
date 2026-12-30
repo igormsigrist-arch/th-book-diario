@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-30T11:40:46-03:00",
+    "geradoEm":  "2026-12-30T11:53:23-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -5099,7 +5099,7 @@ window.TH_BALANCO = {
                 },
                 {
                     "id":  "EURJPY|M5|2026.12.30 16:00",
-                    "classe":  "pendente",
+                    "classe":  "trade",
                     "data":  "2026-12-30",
                     "hora":  "11:40",
                     "horaSaida":  null,
