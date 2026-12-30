@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-30T12:37:14-03:00",
+    "geradoEm":  "2026-12-30T13:25:49-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -5102,11 +5102,11 @@ window.TH_BALANCO = {
                     "classe":  "trade",
                     "data":  "2026-12-30",
                     "hora":  "11:40",
-                    "horaSaida":  null,
+                    "horaSaida":  "13:10",
                     "ativo":  "EURJPY",
                     "tf":  "M5",
                     "dir":  "Compra",
-                    "status":  "ABERTA",
+                    "status":  "STOP",
                     "modelo":  "CHoCH c/ IDM · Ásia L",
                     "modeloFonte":  "robô",
                     "lote":  0.14,
@@ -5116,14 +5116,14 @@ window.TH_BALANCO = {
                     "alvo":  172.678,
                     "parcial":  172.555,
                     "entradaReal":  172.31,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
+                    "saidaReal":  172.187,
+                    "comUsd":  -0.56,
+                    "liquidoUsd":  -11.16,
+                    "r":  -1,
                     "spread":  0.01,
                     "spreadPctStop":  8.1,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  -1
                 },
                 {
                     "id":  "GBPUSD|M5|2026.12.30 17:20",
@@ -5151,6 +5151,34 @@ window.TH_BALANCO = {
                     "spread":  0,
                     "spreadPctStop":  0,
                     "motivo":  null,
+                    "rTeorico":  -0.4
+                },
+                {
+                    "id":  "USDCHF|M5|2026.12.30 17:55",
+                    "classe":  "recusada",
+                    "data":  "2026-12-30",
+                    "hora":  "13:10",
+                    "horaSaida":  null,
+                    "ativo":  "USDCHF",
+                    "tf":  "M5",
+                    "dir":  "Venda",
+                    "status":  null,
+                    "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                    "modeloFonte":  "robô",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  0.86836,
+                    "stop":  0.86926,
+                    "alvo":  0.86385,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  4E-05,
+                    "spreadPctStop":  4.4,
+                    "motivo":  "stop diário atingido (-1.66% / -1.5%)",
                     "rTeorico":  null
                 }
             ]

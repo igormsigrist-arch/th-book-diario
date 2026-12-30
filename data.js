@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-30T12:37:14-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-30T13:25:49-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-30T12:37:14-03:00"
+                 "lastUpdated":  "2026-12-30T13:25:49-03:00"
              },
     "calendarNews":  [
                          {
@@ -7202,7 +7202,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-30",
-                      "generatedAt":  "2026-12-30T12:37:14-03:00",
+                      "generatedAt":  "2026-12-30T13:25:49-03:00",
                       "startBalance":  2414.14,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7259,8 +7259,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "CHoCH c/ IDM · Ásia L",
                                          "tzLabel":  "BRT",
                                          "openTime":  "11:40:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "13:10:11",
+                                         "duration":  "1h 30m",
                                          "lots":  0.14,
                                          "pernas":  2,
                                          "riskUsd":  11.18,
@@ -7268,14 +7268,14 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "172.187",
                                          "tpPlan":  "172.678",
                                          "entryReal":  "172.310",
-                                         "exitReal":  "-",
+                                         "exitReal":  "172.187",
                                          "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -11.16,
+                                         "pnlR":  -1,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
@@ -7284,7 +7284,7 @@ window.TH_BOOK_DATA = {
                                                     ],
                                          "modelo":  "CHoCH c/ IDM · Ásia L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.56,
                                          "spread":  0.01,
                                          "spreadPctStop":  8.1
                                      },
@@ -7338,7 +7338,17 @@ window.TH_BOOK_DATA = {
 
                                        ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "13:10",
+                                                 "symbol":  "USDCHF",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "stop diário atingido (-1.66% / -1.5%)",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
                                      {
@@ -7391,10 +7401,10 @@ window.TH_BOOK_DATA = {
                                          "time":  "12:36:33"
                                      }
                                  ],
-                      "balance":  2390.92,
-                      "pnlUsd":  -23.22,
-                      "pnlPct":  -0.96,
-                      "pnlR":  -1.99,
+                      "balance":  2379.76,
+                      "pnlUsd":  -34.38,
+                      "pnlPct":  -1.42,
+                      "pnlR":  -2.99,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  0,
