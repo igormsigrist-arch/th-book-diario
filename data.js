@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-30T14:37:13-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-30T15:45:36-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-30T14:37:13-03:00"
+                 "lastUpdated":  "2026-12-30T15:45:36-03:00"
              },
     "calendarNews":  [
                          {
@@ -7202,7 +7202,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-30",
-                      "generatedAt":  "2026-12-30T14:37:13-03:00",
+                      "generatedAt":  "2026-12-30T15:45:36-03:00",
                       "startBalance":  2414.14,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7365,7 +7365,7 @@ window.TH_BOOK_DATA = {
                                                  "symbol":  "EURUSD",
                                                  "tf":  "M5",
                                                  "dir":  "Venda",
-                                                 "reason":  "stop diário atingido (-1.69% / -1.5%)",
+                                                 "reason":  "stop diário atingido (-1.43% / -1.5%)",
                                                  "theoreticalOutcome":  "Em andamento",
                                                  "verdict":  "pending",
                                                  "modelo":  "CHoCH c/ IDM · H1 IDM",
