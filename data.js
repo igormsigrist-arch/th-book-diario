@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-30T00:44:47-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-30T01:30:49-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-30T00:44:47-03:00"
+                 "lastUpdated":  "2026-12-30T01:30:49-03:00"
              },
     "calendarNews":  [
                          {
@@ -6308,8 +6308,8 @@ window.TH_BOOK_DATA = {
                                                                "tf":  "M5",
                                                                "dir":  "Compra",
                                                                "reason":  "custo 13.6% \u003e máx 10.0%",
-                                                               "theoreticalOutcome":  "Em andamento",
-                                                               "verdict":  "pending",
+                                                               "theoreticalOutcome":  "Stop (-1,00R)",
+                                                               "verdict":  "saved",
                                                                "modelo":  "CHoCH c/ IDM · NY L",
                                                                "modeloFonte":  "robô"
                                                            },
@@ -7202,7 +7202,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-30",
-                      "generatedAt":  "2026-12-30T00:44:47-03:00",
+                      "generatedAt":  "2026-12-30T01:30:49-03:00",
                       "startBalance":  2414.14,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7214,32 +7214,40 @@ window.TH_BOOK_DATA = {
                                          "type":  "Cont c/ IDM · NY L",
                                          "tzLabel":  "BRT",
                                          "openTime":  "00:44:07",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "01:30:08",
+                                         "duration":  "46m 01s",
                                          "lots":  0.24,
                                          "pernas":  2,
                                          "riskUsd":  11.76,
                                          "entryPlan":  "0.64953",
                                          "slPlan":  "0.64912",
                                          "tpPlan":  "0.65075",
-                                         "entryReal":  "0.64957",
-                                         "exitReal":  "-",
-                                         "slippage":  "+0,00004 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "entryReal":  "0.64953",
+                                         "exitReal":  "0.64912",
+                                         "slippage":  "0 pts",
+                                         "pnlUsd":  -10.8,
+                                         "pnlR":  -0.92,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
                                                             "path":  "prints/2026-12-30/004408_AUDUSD_M1_ABERTA_COMPRA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P1_STOP",
+                                                            "path":  "prints/2026-12-30/013008_AUDUSD_M1_SAIDA_P1_STOP.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_P2_STOP",
+                                                            "path":  "prints/2026-12-30/013009_AUDUSD_M1_SAIDA_P2_STOP.png"
                                                         }
                                                     ],
                                          "modelo":  "Cont c/ IDM · NY L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.96,
                                          "spread":  0,
                                          "spreadPctStop":  0
                                      }
@@ -7257,12 +7265,26 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "AUDUSD",
                                          "tf":  "M1",
                                          "time":  "00:44:08"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P1_STOP",
+                                         "path":  "prints/2026-12-30/013008_AUDUSD_M1_SAIDA_P1_STOP.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "time":  "01:30:08"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_P2_STOP",
+                                         "path":  "prints/2026-12-30/013009_AUDUSD_M1_SAIDA_P2_STOP.png",
+                                         "symbol":  "AUDUSD",
+                                         "tf":  "M1",
+                                         "time":  "01:30:09"
                                      }
                                  ],
-                      "balance":  2414.14,
-                      "pnlUsd":  0,
-                      "pnlPct":  0,
-                      "pnlR":  0,
+                      "balance":  2403.34,
+                      "pnlUsd":  -10.8,
+                      "pnlPct":  -0.45,
+                      "pnlR":  -0.92,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
                       "blockedCost":  0,
