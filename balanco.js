@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-30T01:30:49-03:00",
+    "geradoEm":  "2026-12-30T11:40:46-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -5094,6 +5094,34 @@ window.TH_BALANCO = {
                     "r":  -0.92,
                     "spread":  0,
                     "spreadPctStop":  0,
+                    "motivo":  null,
+                    "rTeorico":  -1.1
+                },
+                {
+                    "id":  "EURJPY|M5|2026.12.30 16:00",
+                    "classe":  "pendente",
+                    "data":  "2026-12-30",
+                    "hora":  "11:40",
+                    "horaSaida":  null,
+                    "ativo":  "EURJPY",
+                    "tf":  "M5",
+                    "dir":  "Compra",
+                    "status":  "ABERTA",
+                    "modelo":  "CHoCH c/ IDM · Ásia L",
+                    "modeloFonte":  "robô",
+                    "lote":  0.14,
+                    "riscoUsd":  11.18,
+                    "entrada":  172.31,
+                    "stop":  172.187,
+                    "alvo":  172.678,
+                    "parcial":  172.555,
+                    "entradaReal":  172.31,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  0.01,
+                    "spreadPctStop":  8.1,
                     "motivo":  null,
                     "rTeorico":  null
                 }
