@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-29T22:58:51-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-30T00:44:47-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-29T22:58:51-03:00"
+                 "lastUpdated":  "2026-12-30T00:44:47-03:00"
              },
     "calendarNews":  [
                          {
@@ -6070,7 +6070,7 @@ window.TH_BOOK_DATA = {
                                     "pnlR":  -1.97,
                                     "manualUsd":  0,
                                     "stopDiaHit":  false,
-                                    "blockedCost":  8,
+                                    "blockedCost":  9,
                                     "blockedNews":  0,
                                     "trades":  [
                                                    {
@@ -6311,6 +6311,17 @@ window.TH_BOOK_DATA = {
                                                                "theoreticalOutcome":  "Em andamento",
                                                                "verdict":  "pending",
                                                                "modelo":  "CHoCH c/ IDM · NY L",
+                                                               "modeloFonte":  "robô"
+                                                           },
+                                                           {
+                                                               "time":  "23:13",
+                                                               "symbol":  "NZDUSD",
+                                                               "tf":  "M1",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 57.1% \u003e máx 15.0%",
+                                                               "theoreticalOutcome":  "Stop (-0,75R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "CHoCH c/ IDM · OB-IDM",
                                                                "modeloFonte":  "robô"
                                                            }
                                                        ]
@@ -7190,331 +7201,71 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-29",
-                      "generatedAt":  "2026-12-29T22:58:51-03:00",
-                      "startBalance":  2437.94,
+                      "date":  "2026-12-30",
+                      "generatedAt":  "2026-12-30T00:44:47-03:00",
+                      "startBalance":  2414.14,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
                                      {
-                                         "id":  "2026-12-29-UK100-M5-071500",
-                                         "symbol":  "UK100",
-                                         "tf":  "M5",
-                                         "dir":  "Compra",
-                                         "type":  "Cont c/ IDM · SCOB",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "07:15:00",
-                                         "closeTime":  "07:33:45",
-                                         "duration":  "18m 45s",
-                                         "lots":  1.07,
-                                         "pernas":  2,
-                                         "riskUsd":  12.07,
-                                         "entryPlan":  "10940.56",
-                                         "slPlan":  "10933.16",
-                                         "tpPlan":  "10977.55",
-                                         "entryReal":  "10942.02",
-                                         "exitReal":  "10933.10",
-                                         "slippage":  "+1,46 pts",
-                                         "pnlUsd":  -12.21,
-                                         "pnlR":  -1.01,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Compra a mercado no UK100 M5 (Londres reaberta), continuação com IDM e SCOB. Enviada às 07:15 a 10941,91 e 10942,13 (desenho 10940,56), stop em 10933,16, parcial em 10947,96 e alvo em 10977,55 (saída TH1). No print: viés H1 de alta e diário de baixa, queda forte desde o topo da faixa de Londres, com dois ChoCh de baixa antes da entrada, feita no fundo da zona. O preço reagiu só até perto de 10944,5, sem chegar à parcial, e caiu direto ao stop às 07:33:45. Resultado: -US$ 12,21 (-1,01R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-29/071011_UK100_M5_ABERTA_COMPRA.png",
-                                                            "hora":  "07:15:00"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P1_STOP.png",
-                                                            "hora":  "07:33:45"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P2_STOP.png",
-                                                            "hora":  "07:33:45"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · SCOB",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  0.85,
-                                         "spreadPctStop":  9.7
-                                     },
-                                     {
-                                         "id":  "2026-12-29-NAS100-M1-124600",
-                                         "symbol":  "NAS100",
+                                         "id":  "2026-12-30-AUDUSD-M1-004407",
+                                         "symbol":  "AUDUSD",
                                          "tf":  "M1",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · SCOB",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "12:46:00",
-                                         "closeTime":  "12:47:29",
-                                         "duration":  "1m 29s",
-                                         "lots":  0.39,
-                                         "pernas":  2,
-                                         "riskUsd":  11.78,
-                                         "entryPlan":  "27921.91",
-                                         "slPlan":  "27952.34",
-                                         "tpPlan":  "27769.74",
-                                         "entryReal":  "27921.55",
-                                         "exitReal":  "27920.39",
-                                         "slippage":  "-0,36 pts",
-                                         "pnlUsd":  0.45,
-                                         "pnlR":  0.04,
-                                         "status":  "BE",
-                                         "beHit":  true,
-                                         "partialHit":  false,
-                                         "analysis":  "Venda a mercado no NAS100 M1, continuação com IDM e SCOB, às 12:46 a 27921,71 e 27921,40, stop em 27952,34, parcial em 27891,48 e alvo em 27769,74 (saída TH1). No print: viés M15 e diário de baixa, retorno ao OB-EXT depois do BoS, com a entrada logo abaixo da zona. O preço caiu até perto de 27906, o stop foi para o zero a zero às 12:47 e a volta tirou as duas pernas a 27920,39 às 12:47:29. Resultado: +US$ 0,45 (+0,04R). No registro do desenho, a mesma ideia aparece depois como alvo (+3,49R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-29/124111_NAS100_M1_ABERTA_VENDA.png",
-                                                            "hora":  "12:46:00"
-                                                        },
-                                                        {
-                                                            "tag":  "BE",
-                                                            "path":  "prints/2026-12-29/124211_NAS100_M1_BE.png",
-                                                            "hora":  "12:47:00"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_BE",
-                                                            "path":  "prints/2026-12-29/124241_NAS100_M1_SAIDA_P2_BE.png",
-                                                            "hora":  "12:47:29"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_BE",
-                                                            "path":  "prints/2026-12-29/124240_NAS100_M1_SAIDA_P1_BE.png",
-                                                            "hora":  "12:47:29"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · SCOB",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  1.97,
-                                         "spreadPctStop":  5.7
-                                     },
-                                     {
-                                         "id":  "2026-12-29-SP500-M5-141500",
-                                         "symbol":  "SP500",
-                                         "tf":  "M5",
                                          "dir":  "Compra",
-                                         "type":  "Cont c/ IDM · Londres L",
+                                         "type":  "Cont c/ IDM · NY L",
                                          "tzLabel":  "BRT",
-                                         "openTime":  "14:15:00",
-                                         "closeTime":  "15:36:05",
-                                         "duration":  "1h 21m",
-                                         "lots":  0.86,
+                                         "openTime":  "00:44:07",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.24,
                                          "pernas":  2,
-                                         "riskUsd":  12,
-                                         "entryPlan":  "7391.49",
-                                         "slPlan":  "7378.14",
-                                         "tpPlan":  "7435.46",
-                                         "entryReal":  "7392.10",
-                                         "exitReal":  "7378.11",
-                                         "slippage":  "+0,61 pts",
-                                         "pnlUsd":  -12.04,
-                                         "pnlR":  -1,
-                                         "status":  "STOP",
+                                         "riskUsd":  11.76,
+                                         "entryPlan":  "0.64953",
+                                         "slPlan":  "0.64912",
+                                         "tpPlan":  "0.65075",
+                                         "entryReal":  "0.64957",
+                                         "exitReal":  "-",
+                                         "slippage":  "+0,00004 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Compra a mercado no SP500 M5, continuação com IDM na mínima de Londres, às 14:15 a 7392,10 nas duas pernas, stop em 7378,14, parcial em 7431,54 e alvo em 7435,46 (janela da saída TH2 em duas ordens). No print: viés H1 de alta e diário de baixa, queda desde a resistência perto de 7419 e entrada depois da varredura da mínima. A reação parou perto de 7395, o preço andou de lado e caiu até o stop às 15:36:05. No print de saída o painel avisava \"sem o Visual atualizado: só stop e alvo da corretora\" (depois da troca de versão das 14:26). Resultado: -US$ 12,04 (-1,00R).",
+                                         "analysis":  "Operação em andamento.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-29/141011_SP500_M5_ABERTA_COMPRA.png",
-                                                            "hora":  "14:15:00"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P1_STOP.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P2_STOP.png"
+                                                            "path":  "prints/2026-12-30/004408_AUDUSD_M1_ABERTA_COMPRA.png"
                                                         }
                                                     ],
-                                         "modelo":  "Cont c/ IDM · Londres L",
+                                         "modelo":  "Cont c/ IDM · NY L",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  0.61,
-                                         "spreadPctStop":  4.4
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
 
                                        ],
                       "filteredSetups":  [
-                                             {
-                                                 "time":  "00:42",
-                                                 "symbol":  "NZDUSD",
-                                                 "tf":  "M1",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 10.3% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "BE (0,00R)",
-                                                 "verdict":  "saved",
-                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "01:00",
-                                                 "symbol":  "AUDUSD",
-                                                 "tf":  "M5",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 15.4% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "PP CHoCH s/ IDM · Rev Ásia H",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "04:42",
-                                                 "symbol":  "EURUSD",
-                                                 "tf":  "M1",
-                                                 "dir":  "Compra",
-                                                 "reason":  "custo 13.3% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "CHoCH c/ IDM · Ásia L",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "04:57",
-                                                 "symbol":  "DAX40",
-                                                 "tf":  "M1",
-                                                 "dir":  "Compra",
-                                                 "reason":  "custo 15.6% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Stop (-1,00R)",
-                                                 "verdict":  "saved",
-                                                 "modelo":  "Cont c/ IDM · OB-EXT",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "06:26",
-                                                 "symbol":  "EURUSD",
-                                                 "tf":  "M1",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 21.1% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Alvo (+3,45R)",
-                                                 "verdict":  "missed",
-                                                 "modelo":  "Cont c/ IDM · OB-EXT",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "15:15",
-                                                 "symbol":  "DAX40",
-                                                 "tf":  "M1",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 18.4% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "BE após a parcial (+0,32R)",
-                                                 "verdict":  "missed",
-                                                 "modelo":  "Cont c/ IDM · Londres H",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "17:43",
-                                                 "symbol":  "DAX40",
-                                                 "tf":  "M1",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 21.8% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Stop (-1,14R)",
-                                                 "verdict":  "saved",
-                                                 "modelo":  "Cont c/ IDM · Londres H",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "22:05",
-                                                 "symbol":  "EURJPY",
-                                                 "tf":  "M5",
-                                                 "dir":  "Compra",
-                                                 "reason":  "custo 13.6% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "CHoCH c/ IDM · NY L",
-                                                 "modeloFonte":  "robô"
-                                             }
+
                                          ],
                       "prints":  [
                                      {
                                          "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-29/071011_UK100_M5_ABERTA_COMPRA.png",
-                                         "symbol":  "UK100",
-                                         "tf":  "M5",
-                                         "time":  "07:15:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P1_STOP.png",
-                                         "symbol":  "UK100",
-                                         "tf":  "M5",
-                                         "time":  "07:33:45"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-29/072856_UK100_M5_SAIDA_P2_STOP.png",
-                                         "symbol":  "UK100",
-                                         "tf":  "M5",
-                                         "time":  "07:33:45"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-29/124111_NAS100_M1_ABERTA_VENDA.png",
-                                         "symbol":  "NAS100",
+                                         "path":  "prints/2026-12-30/004408_AUDUSD_M1_ABERTA_COMPRA.png",
+                                         "symbol":  "AUDUSD",
                                          "tf":  "M1",
-                                         "time":  "12:46:00"
-                                     },
-                                     {
-                                         "tag":  "BE",
-                                         "path":  "prints/2026-12-29/124211_NAS100_M1_BE.png",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "time":  "12:47:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_BE",
-                                         "path":  "prints/2026-12-29/124241_NAS100_M1_SAIDA_P2_BE.png",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "time":  "12:47:29"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_BE",
-                                         "path":  "prints/2026-12-29/124240_NAS100_M1_SAIDA_P1_BE.png",
-                                         "symbol":  "NAS100",
-                                         "tf":  "M1",
-                                         "time":  "12:47:29"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-29/141011_SP500_M5_ABERTA_COMPRA.png",
-                                         "symbol":  "SP500",
-                                         "tf":  "M5",
-                                         "time":  "14:15:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P1_STOP.png",
-                                         "symbol":  "SP500",
-                                         "tf":  "M5",
-                                         "time":  "15:36:05"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-29/153605_SP500_M5_SAIDA_P2_STOP.png",
-                                         "symbol":  "SP500",
-                                         "tf":  "M5",
-                                         "time":  "15:36:05"
+                                         "time":  "00:44:08"
                                      }
                                  ],
                       "balance":  2414.14,
-                      "pnlUsd":  -23.8,
-                      "pnlPct":  -0.98,
-                      "pnlR":  -1.97,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
                       "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  8,
+                      "blockedCost":  0,
                       "blockedNews":  0
                   }
 };
