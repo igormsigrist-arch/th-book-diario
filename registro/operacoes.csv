@@ -188,8 +188,8 @@ USDCHF|M1|2026.12.30 19:13;recusada;2026-12-30;14:23;;USDCHF;M1;Venda;;CHoCH c/ 
 EURUSD|M5|2026.12.30 18:10;recusada;2026-12-30;14:25;;EURUSD;M5;Venda;;CHoCH c/ IDM · H1 IDM;robô;;;1,06126;1,06246;1,05961;0;;;;;;0;0;stop diário atingido (-1.43% / -1.5%);
 USDCHF|M1|2026.12.30 17:08;sem ordem;2026-12-30;14:43;;USDCHF;M1;Compra;BE;—;—;;;0,86672;0,86635;0,86783;0;;;;;;;;Sem ordem nem recusa;0
 USDCHF|M1|2026.12.30 19:57;sem ordem;2026-12-30;15:12;;USDCHF;M1;Venda;stop;—;—;;;0,86829;0,86845;0,86776;0;;;;;;;;Sem ordem nem recusa;-0,94
-USDCHF|M1|2026.12.30 20:05;sem ordem;2026-12-30;16:30;;USDCHF;M1;Venda;stop;—;—;;;0,86868;0,86882;0,86827;0;;;;;;;;Sem ordem nem recusa;-1
 USDCHF|M1|2026.12.23 04:54;sem ordem;2026-12-30;16:30;;USDCHF;M1;Venda;stop;—;—;;;0,86537;0,86556;0,86428;0;;;;;;;;Sem ordem nem recusa;-0,91
+USDCHF|M1|2026.12.30 20:05;sem ordem;2026-12-30;16:30;;USDCHF;M1;Venda;stop;—;—;;;0,86868;0,86882;0,86827;0;;;;;;;;Sem ordem nem recusa;-1
 AUDUSD|M1|2026.12.31 03:10;sem ordem;2026-12-30;23:47;;AUDUSD;M1;Compra;alvo;—;—;;;0,64741;0,64653;0,64887;0;;;;;;;;Sem ordem nem recusa;1,61
 US30|M5|2026.12.31 11:30;sem ordem;2026-12-31;06:55;;US30;M5;Venda;stop;—;—;;;49743,29;49775,4;49645,19;0;;;;;;;;Sem ordem nem recusa;-0,99
 EURUSD|M1|2026.12.31 12:44;sem ordem;2026-12-31;09:37;;EURUSD;M1;Venda;alvo;—;—;;;1,05979;1,06011;1,05817;0;;;;;;;;Sem ordem nem recusa;3,5
@@ -197,6 +197,6 @@ EURJPY|M1|2026.12.31 14:34;sem ordem;2026-12-31;09:58;;EURJPY;M1;Venda;stop;—;
 SP500|M5|2026.12.31 15:15;recusada;2026-12-31;10:20;;SP500;M5;Venda;stop;PP SCOB s/ IDM · Rev Ásia H;robô;;;7294,97;7303,72;7276,65;0;;;;;;1,2;13,7;custo 13.5% > máx 10.0%;-1,01
 USDCHF|M5|2026.12.31 15:00;trade;2026-12-31;10:25;;USDCHF;M5;Venda;ABERTA;PP CHoCH s/ IDM · PP Extremo HTF;robô;0,05;8,12;0,8716;0,87298;0,86889;0;0,8716;;;;;0,00005;3,4;;
 XAUUSD|M5|2026.12.31 11:10;sem ordem;2026-12-31;10:50;;XAUUSD;M5;Venda;BE após a parcial;—;—;;;3567,35;3574,52;3545,41;0;;;;;;;;Sem ordem nem recusa;0,51
-XAUUSD|M1|2026.12.24 16:50;sem ordem;2026-12-31;11:02;;XAUUSD;M1;Venda;stop;—;—;;;3636,12;3639,33;3626,46;0;;;;;;;;Sem ordem nem recusa;-1
-XAUUSD|M1|2026.12.31 03:50;sem ordem;2026-12-31;11:06;;XAUUSD;M1;Venda;stop;—;—;;;3535,22;3537,75;3522,56;0;;;;;;;;Sem ordem nem recusa;-1
-EURUSD|M5|2026.12.31 16:10;trade;2026-12-31;11:15;;EURUSD;M5;Venda;ABERTA;Cont c/ IDM · H1 IDM;robô;0,11;11;1,05815;1,05911;1,05544;1,0567;1,05815;;;;;0;0;;
+EURUSD|M5|2026.12.31 16:10;trade;2026-12-31;11:15;;EURUSD;M5;Venda;ABERTA;Cont c/ IDM · H1 IDM;robô;0,11;11;1,05815;1,05911;1,05544;1,0567;1,05815;;-0,32;;;0;0;;
+XAUUSD|M1|2026.12.24 16:50;sem ordem;2026-12-31;11:20;;XAUUSD;M1;Venda;stop;—;—;;;3636,12;3639,33;3626,46;0;;;;;;;;Sem ordem nem recusa;-1
+XAUUSD|M1|2026.12.31 03:50;sem ordem;2026-12-31;11:22;;XAUUSD;M1;Venda;stop;—;—;;;3535,22;3537,75;3522,56;0;;;;;;;;Sem ordem nem recusa;-1
