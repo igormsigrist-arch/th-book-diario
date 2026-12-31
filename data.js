@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-31T10:25:40-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-31T10:53:30-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T10:25:40-03:00"
+                 "lastUpdated":  "2026-12-31T10:53:30-03:00"
              },
     "calendarNews":  [
                          {
@@ -7916,7 +7916,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T10:25:40-03:00",
+                      "generatedAt":  "2026-12-31T10:53:30-03:00",
                       "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7944,16 +7944,18 @@ window.TH_BOOK_DATA = {
                                          "status":  "ABERTA",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Ordem limite posicionada, ainda não executada.",
+                                         "analysis":  "Operação em andamento.",
                                          "prints":  [
-
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-31/105236_USDCHF_M5_ABERTA_VENDA.png"
+                                                        }
                                                     ],
                                          "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                          "modeloFonte":  "robô",
                                          "comUsd":  null,
                                          "spread":  5E-05,
-                                         "spreadPctStop":  3.4,
-                                         "pending":  true
+                                         "spreadPctStop":  3.4
                                      }
                                  ],
                       "manualTrades":  [
@@ -8006,7 +8008,13 @@ window.TH_BOOK_DATA = {
                                              }
                                          ],
                       "prints":  [
-
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-31/105236_USDCHF_M5_ABERTA_VENDA.png",
+                                         "symbol":  "USDCHF",
+                                         "tf":  "M5",
+                                         "time":  "10:52:36"
+                                     }
                                  ],
                       "balance":  2351.07,
                       "pnlUsd":  0,
