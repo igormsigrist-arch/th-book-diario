@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-31T12:05:25-03:00",
+    "geradoEm":  "2026-12-31T12:25:12-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -5294,34 +5294,6 @@ window.TH_BALANCO = {
                     "rTeorico":  -0.94
                 },
                 {
-                    "id":  "USDCHF|M1|2026.12.23 04:54",
-                    "classe":  "sem ordem",
-                    "data":  "2026-12-30",
-                    "hora":  "16:30",
-                    "horaSaida":  null,
-                    "ativo":  "USDCHF",
-                    "tf":  "M1",
-                    "dir":  "Venda",
-                    "status":  "stop",
-                    "modelo":  "—",
-                    "modeloFonte":  "—",
-                    "lote":  null,
-                    "riscoUsd":  null,
-                    "entrada":  0.86537,
-                    "stop":  0.86556,
-                    "alvo":  0.86428,
-                    "parcial":  0,
-                    "entradaReal":  null,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
-                    "spread":  null,
-                    "spreadPctStop":  null,
-                    "motivo":  "Sem ordem nem recusa",
-                    "rTeorico":  -0.91
-                },
-                {
                     "id":  "USDCHF|M1|2026.12.30 20:05",
                     "classe":  "sem ordem",
                     "data":  "2026-12-30",
@@ -5348,6 +5320,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  null,
                     "motivo":  "Sem ordem nem recusa",
                     "rTeorico":  -1
+                },
+                {
+                    "id":  "USDCHF|M1|2026.12.23 04:54",
+                    "classe":  "sem ordem",
+                    "data":  "2026-12-30",
+                    "hora":  "16:30",
+                    "horaSaida":  null,
+                    "ativo":  "USDCHF",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  "stop",
+                    "modelo":  "—",
+                    "modeloFonte":  "—",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  0.86537,
+                    "stop":  0.86556,
+                    "alvo":  0.86428,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  null,
+                    "spreadPctStop":  null,
+                    "motivo":  "Sem ordem nem recusa",
+                    "rTeorico":  -0.91
                 },
                 {
                     "id":  "AUDUSD|M1|2026.12.31 03:10",
@@ -5571,7 +5571,7 @@ window.TH_BALANCO = {
                     "spread":  0,
                     "spreadPctStop":  0,
                     "motivo":  null,
-                    "rTeorico":  null
+                    "rTeorico":  1.13
                 },
                 {
                     "id":  "XAUUSD|M1|2026.12.24 16:50",
@@ -5649,7 +5649,7 @@ window.TH_BALANCO = {
                     "parcial":  49590.45,
                     "entradaReal":  49711.75,
                     "saidaReal":  null,
-                    "comUsd":  null,
+                    "comUsd":  0,
                     "liquidoUsd":  null,
                     "r":  null,
                     "spread":  2.99,
