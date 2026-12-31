@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-31T16:55:33-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-31T18:15:07-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T16:55:33-03:00"
+                 "lastUpdated":  "2026-12-31T18:15:07-03:00"
              },
     "calendarNews":  [
                          {
@@ -6764,6 +6764,297 @@ window.TH_BOOK_DATA = {
                                                                "modeloFonte":  "robô"
                                                            }
                                                        ]
+                                },
+                 "2026-12-31":  {
+                                    "date":  "2026-12-31",
+                                    "stopDiaLimitPct":  1.5,
+                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
+                                    "macroSummary":  [
+                                                         "Sem análise escrita neste dia (fechamento automático)."
+                                                     ],
+                                    "newsEvents":  [
+                                                       "04:02 BRT · EUR (Holiday): German Bank Holiday",
+                                                       "17:00 BRT · NZD (Holiday): Bank Holiday",
+                                                       "18:00 BRT · AUD (Holiday): Bank Holiday",
+                                                       "21:00 BRT · JPY (Holiday): Bank Holiday",
+                                                       "21:01 BRT · CNY (Holiday): Bank Holiday"
+                                                   ],
+                                    "positives":  [
+
+                                                  ],
+                                    "negatives":  [
+
+                                                  ],
+                                    "nextSteps":  [
+
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2027-01-01",
+                                                           "holidayAlert":  "Feriado: CHF Bank Holiday; EUR French Bank Holiday; EUR German Bank Holiday; EUR Italian Bank Holiday; GBP Bank Holiday; USD Bank Holiday; CAD Bank Holiday",
+                                                           "summary":  [
+                                                                           "Sem notícia High/Medium no calendário."
+                                                                       ]
+                                                       },
+                                    "preMarket":  {
+                                                      "date":  "2026-12-31",
+                                                      "updatedAt":  "Pré-Pregão · 30/12 às 21:50 BRT",
+                                                      "holidayAlert":  "Quinta (31/12): feriado no Japão (desde 21:00 BRT de quarta) e na Alemanha. Nova Zelândia e Austrália entram em feriado às 17:00 e 18:00 BRT. Sexta (01/01) não há pregão.",
+                                                      "dxyAnalysis":  {
+                                                                          "bias":  "Neutro a levemente de alta",
+                                                                          "summary":  [
+                                                                                          "A ata confirmou a chance de novas altas do Fed, mas juros e dólar reagiram pouco: boa parte já estava no preço. Sem notícia relevante e com o último dia do ano, o mais provável é mercado parado perto da máxima, com movimentos soltos de ajuste."
+                                                                                      ]
+                                                                      },
+                                                      "marketTrends":  [
+                                                                           "Índices EUA (US30, SP500, NAS100): viés vendedor depois da queda com a ata; volume baixo pede cautela.",
+                                                                           "DAX40: Alemanha fechada, evitar. UK100: Londres com meio pregão (não confirmado), sem viés.",
+                                                                           "JPN225: Japão fechado, evitar.",
+                                                                           "EURUSD e GBPUSD: perto das mínimas do ano, viés de baixa, com risco de repique de fim de ano.",
+                                                                           "USDCHF: viés de alta com o dólar, sem força.",
+                                                                           "USDJPY e EURJPY: liquidez muito baixa com o Japão fechado; risco de salto e de intervenção.",
+                                                                           "AUDUSD e NZDUSD: leve viés de baixa.",
+                                                                           "XAUUSD: sem viés claro; juro alto pesa.",
+                                                                           "Cuidados: spread alto, stop curto é o mais exposto, e nenhuma notícia High ou Medium no dia."
+                                                                       ],
+                                                      "keyEvents":  [
+
+                                                                    ]
+                                                  },
+                                    "balance":  2364.64,
+                                    "pnlUsd":  13.57,
+                                    "pnlPct":  0.58,
+                                    "pnlR":  0.95,
+                                    "manualUsd":  -5.13,
+                                    "stopDiaHit":  false,
+                                    "blockedCost":  1,
+                                    "blockedNews":  0,
+                                    "trades":  [
+                                                   {
+                                                       "id":  "2026-12-31-USDCHF-M5-102500",
+                                                       "symbol":  "USDCHF",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "10:25:00",
+                                                       "closeTime":  "13:06:35",
+                                                       "duration":  "2h 41m",
+                                                       "lots":  0.05,
+                                                       "pernas":  1,
+                                                       "riskUsd":  8.12,
+                                                       "entryPlan":  "0.87160",
+                                                       "slPlan":  "0.87298",
+                                                       "tpPlan":  "0.86889",
+                                                       "entryReal":  "0.87160",
+                                                       "exitReal":  "0.87308",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  -8.68,
+                                                       "pnlR":  -1.07,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-31/105236_USDCHF_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_STOP",
+                                                                          "path":  "prints/2026-12-31/130635_USDCHF_M5_SAIDA_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  -0.2,
+                                                       "spread":  5E-05,
+                                                       "spreadPctStop":  3.4
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-31-EURUSD-M5-111500",
+                                                       "symbol":  "EURUSD",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Cont c/ IDM · H1 IDM",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:15:00",
+                                                       "closeTime":  "12:04:54",
+                                                       "duration":  "49m 54s",
+                                                       "lots":  0.11,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11,
+                                                       "entryPlan":  "1.05815",
+                                                       "slPlan":  "1.05911",
+                                                       "tpPlan":  "1.05544",
+                                                       "entryReal":  "1.05815",
+                                                       "exitReal":  "1.05707",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  11.45,
+                                                       "pnlR":  1.04,
+                                                       "status":  "TP",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-31/111500_EURUSD_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_PARCIAL",
+                                                                          "path":  "prints/2026-12-31/113118_EURUSD_M5_SAIDA_P1_PARCIAL.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_BE",
+                                                                          "path":  "prints/2026-12-31/120454_EURUSD_M5_SAIDA_P2_BE.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · H1 IDM",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  -0.44,
+                                                       "spread":  0,
+                                                       "spreadPctStop":  0
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-31-US30-M5-113500",
+                                                       "symbol":  "US30",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Cont c/ IDM · PDH",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "11:35:00",
+                                                       "closeTime":  "14:14:57",
+                                                       "duration":  "2h 39m",
+                                                       "lots":  0.09,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.39,
+                                                       "entryPlan":  "49716.94",
+                                                       "slPlan":  "49843.43",
+                                                       "tpPlan":  "49337.46",
+                                                       "entryReal":  "49711.75",
+                                                       "exitReal":  "49453.03",
+                                                       "slippage":  "-5,19 pts",
+                                                       "pnlUsd":  23.29,
+                                                       "pnlR":  2.04,
+                                                       "status":  "TP",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-31/113500_US30_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_PARCIAL",
+                                                                          "path":  "prints/2026-12-31/122430_US30_M5_SAIDA_P1_PARCIAL.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_TP",
+                                                                          "path":  "prints/2026-12-31/141457_US30_M5_SAIDA_P2_TP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · PDH",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  2.99,
+                                                       "spreadPctStop":  2.2
+                                                   },
+                                                   {
+                                                       "id":  "2026-12-31-US30-M5-154739",
+                                                       "symbol":  "US30",
+                                                       "tf":  "M5",
+                                                       "dir":  "Venda",
+                                                       "type":  "Cont c/ IDM · PDH",
+                                                       "tzLabel":  "BRT",
+                                                       "openTime":  "15:47:39",
+                                                       "closeTime":  "16:54:39",
+                                                       "duration":  "1h 07m",
+                                                       "lots":  0.17,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.77,
+                                                       "entryPlan":  "49363.23",
+                                                       "slPlan":  "49431.17",
+                                                       "tpPlan":  "49159.41",
+                                                       "entryReal":  "49361.34",
+                                                       "exitReal":  "49434.77",
+                                                       "slippage":  "-1,89 pts",
+                                                       "pnlUsd":  -12.49,
+                                                       "pnlR":  -1.06,
+                                                       "status":  "STOP",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "prints":  [
+                                                                      {
+                                                                          "tag":  "ABERTA_VENDA",
+                                                                          "path":  "prints/2026-12-31/154739_US30_M5_ABERTA_VENDA.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P1_STOP",
+                                                                          "path":  "prints/2026-12-31/165439_US30_M5_SAIDA_P1_STOP.png"
+                                                                      },
+                                                                      {
+                                                                          "tag":  "SAIDA_P2_STOP",
+                                                                          "path":  "prints/2026-12-31/165439_US30_M5_SAIDA_P2_STOP.png"
+                                                                      }
+                                                                  ],
+                                                       "modelo":  "Cont c/ IDM · PDH",
+                                                       "modeloFonte":  "robô",
+                                                       "comUsd":  0,
+                                                       "spread":  2.86,
+                                                       "spreadPctStop":  3.8
+                                                   }
+                                               ],
+                                    "manualTrades":  [
+                                                         {
+                                                             "id":  "2026-12-31-XAUUSD-MANUAL-010143",
+                                                             "symbol":  "XAUUSD",
+                                                             "tf":  "-",
+                                                             "dir":  "Venda",
+                                                             "type":  "Manual",
+                                                             "tzLabel":  "BRT",
+                                                             "openTime":  "01:01:43",
+                                                             "entryPlan":  "3572.76",
+                                                             "slPlan":  "",
+                                                             "tpPlan":  "",
+                                                             "analysis":  "Venda feita fora do robô, recomprada em seguida: -US$ 5,05 e -US$ 0,08 de comissão (a mesma das outras de ouro). Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                                             "prints":  [
+
+                                                                        ],
+                                                             "modelo":  "Manual",
+                                                             "modeloFonte":  "manual",
+                                                             "spread":  0,
+                                                             "spreadPctStop":  0,
+                                                             "lots":  0.01,
+                                                             "pernas":  1,
+                                                             "riskUsd":  0,
+                                                             "entryReal":  "3572.76",
+                                                             "exitReal":  "3577.81",
+                                                             "slippage":  "",
+                                                             "pnlUsd":  -5.13,
+                                                             "pnlR":  0,
+                                                             "status":  "MANUAL",
+                                                             "closeTime":  "01:03:20",
+                                                             "duration":  "2m",
+                                                             "beHit":  false,
+                                                             "partialHit":  false,
+                                                             "comUsd":  -0.08
+                                                         }
+                                                     ],
+                                    "filteredSetups":  [
+                                                           {
+                                                               "time":  "10:20",
+                                                               "symbol":  "SP500",
+                                                               "tf":  "M5",
+                                                               "dir":  "Venda",
+                                                               "reason":  "custo 13.5% \u003e máx 10.0%",
+                                                               "theoreticalOutcome":  "Stop (-1,01R)",
+                                                               "verdict":  "saved",
+                                                               "modelo":  "PP SCOB s/ IDM · Rev Ásia H",
+                                                               "modeloFonte":  "robô"
+                                                           }
+                                                       ]
                                 }
              },
     "preMarket":  {
@@ -7916,7 +8207,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T16:55:33-03:00",
+                      "generatedAt":  "2026-12-31T18:15:07-03:00",
                       "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
