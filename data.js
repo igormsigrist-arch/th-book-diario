@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-31T12:25:12-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-31T13:07:05-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T12:25:12-03:00"
+                 "lastUpdated":  "2026-12-31T13:07:05-03:00"
              },
     "calendarNews":  [
                          {
@@ -7916,7 +7916,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T12:25:12-03:00",
+                      "generatedAt":  "2026-12-31T13:07:05-03:00",
                       "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7928,8 +7928,8 @@ window.TH_BOOK_DATA = {
                                          "type":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                          "tzLabel":  "BRT",
                                          "openTime":  "10:25:00",
-                                         "closeTime":  "-",
-                                         "duration":  "em aberto",
+                                         "closeTime":  "13:06:35",
+                                         "duration":  "2h 41m",
                                          "lots":  0.05,
                                          "pernas":  1,
                                          "riskUsd":  8.12,
@@ -7937,23 +7937,27 @@ window.TH_BOOK_DATA = {
                                          "slPlan":  "0.87298",
                                          "tpPlan":  "0.86889",
                                          "entryReal":  "0.87160",
-                                         "exitReal":  "-",
+                                         "exitReal":  "0.87308",
                                          "slippage":  "0 pts",
-                                         "pnlUsd":  0,
-                                         "pnlR":  0,
-                                         "status":  "ABERTA",
+                                         "pnlUsd":  -8.68,
+                                         "pnlR":  -1.07,
+                                         "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Operação em andamento.",
+                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
                                                             "path":  "prints/2026-12-31/105236_USDCHF_M5_ABERTA_VENDA.png"
+                                                        },
+                                                        {
+                                                            "tag":  "SAIDA_STOP",
+                                                            "path":  "prints/2026-12-31/130635_USDCHF_M5_SAIDA_STOP.png"
                                                         }
                                                     ],
                                          "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
                                          "modeloFonte":  "robô",
-                                         "comUsd":  null,
+                                         "comUsd":  -0.2,
                                          "spread":  5E-05,
                                          "spreadPctStop":  3.4
                                      },
@@ -8135,12 +8139,19 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "US30",
                                          "tf":  "M5",
                                          "time":  "12:24:30"
+                                     },
+                                     {
+                                         "tag":  "SAIDA_STOP",
+                                         "path":  "prints/2026-12-31/130635_USDCHF_M5_SAIDA_STOP.png",
+                                         "symbol":  "USDCHF",
+                                         "tf":  "M5",
+                                         "time":  "13:06:35"
                                      }
                                  ],
-                      "balance":  2367.35,
-                      "pnlUsd":  16.28,
-                      "pnlPct":  0.69,
-                      "pnlR":  1.46,
+                      "balance":  2358.67,
+                      "pnlUsd":  7.6,
+                      "pnlPct":  0.32,
+                      "pnlR":  0.39,
                       "manualUsd":  -5.13,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
