@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-31T11:32:02-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-31T11:35:37-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T11:32:02-03:00"
+                 "lastUpdated":  "2026-12-31T11:35:37-03:00"
              },
     "calendarNews":  [
                          {
@@ -7916,7 +7916,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T11:32:02-03:00",
+                      "generatedAt":  "2026-12-31T11:35:37-03:00",
                       "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7997,6 +7997,43 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  -0.32,
                                          "spread":  0,
                                          "spreadPctStop":  0
+                                     },
+                                     {
+                                         "id":  "2026-12-31-US30-M5-113500",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Cont c/ IDM · PDH",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "11:35:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.09,
+                                         "pernas":  2,
+                                         "riskUsd":  11.39,
+                                         "entryPlan":  "49716.94",
+                                         "slPlan":  "49843.43",
+                                         "tpPlan":  "49337.46",
+                                         "entryReal":  "49711.75",
+                                         "exitReal":  "-",
+                                         "slippage":  "-5,19 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-31/113500_US30_M5_ABERTA_VENDA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · PDH",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  2.99,
+                                         "spreadPctStop":  2.2
                                      }
                                  ],
                       "manualTrades":  [
@@ -8069,6 +8106,13 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "EURUSD",
                                          "tf":  "M5",
                                          "time":  "11:31:18"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-31/113500_US30_M5_ABERTA_VENDA.png",
+                                         "symbol":  "US30",
+                                         "tf":  "M5",
+                                         "time":  "11:35:00"
                                      }
                                  ],
                       "balance":  2362.43,
