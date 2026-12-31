@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-31T00:11:34-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-31T10:20:36-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T00:11:34-03:00"
+                 "lastUpdated":  "2026-12-31T10:20:36-03:00"
              },
     "calendarNews":  [
                          {
@@ -7870,6 +7870,42 @@ window.TH_BOOK_DATA = {
                                           "partialHit":  false,
                                           "comUsd":  0
                                       }
+                                  ],
+                   "2026-12-31":  [
+                                      {
+                                          "id":  "2026-12-31-XAUUSD-MANUAL-010143",
+                                          "symbol":  "XAUUSD",
+                                          "tf":  "-",
+                                          "dir":  "Venda",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "01:01:43",
+                                          "entryPlan":  "3572.76",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Venda feita fora do robô, recomprada em seguida: -US$ 5,05 e -US$ 0,08 de comissão (a mesma das outras de ouro). Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  0.01,
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "3572.76",
+                                          "exitReal":  "3577.81",
+                                          "slippage":  "",
+                                          "pnlUsd":  -5.13,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "01:03:20",
+                                          "duration":  "2m",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  -0.08
+                                      }
                                   ]
                },
     "limiteStopPorDia":  {
@@ -7880,28 +7916,71 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T00:11:34-03:00",
+                      "generatedAt":  "2026-12-31T10:20:36-03:00",
                       "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
 
                                  ],
                       "manualTrades":  [
+                                           {
+                                               "id":  "2026-12-31-XAUUSD-MANUAL-010143",
+                                               "symbol":  "XAUUSD",
+                                               "tf":  "-",
+                                               "dir":  "Venda",
+                                               "type":  "Manual",
+                                               "tzLabel":  "BRT",
+                                               "openTime":  "01:01:43",
+                                               "entryPlan":  "3572.76",
+                                               "slPlan":  "",
+                                               "tpPlan":  "",
+                                               "analysis":  "Venda feita fora do robô, recomprada em seguida: -US$ 5,05 e -US$ 0,08 de comissão (a mesma das outras de ouro). Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                               "prints":  [
 
+                                                          ],
+                                               "modelo":  "Manual",
+                                               "modeloFonte":  "manual",
+                                               "spread":  0,
+                                               "spreadPctStop":  0,
+                                               "lots":  0.01,
+                                               "pernas":  1,
+                                               "riskUsd":  0,
+                                               "entryReal":  "3572.76",
+                                               "exitReal":  "3577.81",
+                                               "slippage":  "",
+                                               "pnlUsd":  -5.13,
+                                               "pnlR":  0,
+                                               "status":  "MANUAL",
+                                               "closeTime":  "01:03:20",
+                                               "duration":  "2m",
+                                               "beHit":  false,
+                                               "partialHit":  false,
+                                               "comUsd":  -0.08
+                                           }
                                        ],
                       "filteredSetups":  [
-
+                                             {
+                                                 "time":  "10:20",
+                                                 "symbol":  "SP500",
+                                                 "tf":  "M5",
+                                                 "dir":  "Venda",
+                                                 "reason":  "custo 13.5% \u003e máx 10.0%",
+                                                 "theoreticalOutcome":  "Em andamento",
+                                                 "verdict":  "pending",
+                                                 "modelo":  "PP SCOB s/ IDM · Rev Ásia H",
+                                                 "modeloFonte":  "robô"
+                                             }
                                          ],
                       "prints":  [
 
                                  ],
-                      "balance":  2356.2,
+                      "balance":  2351.07,
                       "pnlUsd":  0,
                       "pnlPct":  0,
                       "pnlR":  0,
-                      "manualUsd":  0,
+                      "manualUsd":  -5.13,
                       "stopDiaHit":  false,
-                      "blockedCost":  0,
+                      "blockedCost":  1,
                       "blockedNews":  0
                   }
 };
