@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-30T21:31:42-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-31T00:11:34-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-30T21:31:42-03:00"
+                 "lastUpdated":  "2026-12-31T00:11:34-03:00"
              },
     "calendarNews":  [
                          {
@@ -2930,11 +2930,11 @@ window.TH_BOOK_DATA = {
                                                   },
                                     "expectationCheck":  "Ásia: Nikkei subiu +1,94% (58.683,56), contrariando o viés negativo da abertura. Europa: mista (DAX +0,17% em 25.358,32; FTSE -0,31% em 10.757,71). NY: aderência total ao viés de baixa — S\u0026P 500 -1,2% (~6.921), Dow -1,0% e Nasdaq 100 -1,37% (25.951,63), validando as duas vendas do robô no US30. DXY: retomou alta (+0,4% a +0,5%, faixa 105,21–105,49) com US 10Y em 4,86%.",
                                     "dxySummary":  "DXY avançou +0,4% a +0,5% (faixa 105,21–105,49) e US 10Y fechou em 4,86%, retomando a tendência altista após a pausa de sexta e pressionando pares europeus e ouro (US$ 3.709–3.710).",
-                                    "balance":  2457.14,
+                                    "balance":  2456.34,
                                     "pnlUsd":  1.9,
                                     "pnlPct":  0.08,
                                     "pnlR":  0.06,
-                                    "manualUsd":  -11.63,
+                                    "manualUsd":  -12.43,
                                     "stopDiaHit":  false,
                                     "blockedCost":  4,
                                     "blockedNews":  0,
@@ -3095,7 +3095,7 @@ window.TH_BOOK_DATA = {
                                                              "entryPlan":  "1.07556",
                                                              "slPlan":  "",
                                                              "tpPlan":  "",
-                                                             "analysis":  "Operação fora do robô: compra de 0,2 a 1,07556, fechada a 1,07528 às 08:43:42. Resultado calculado pela diferença de preço: -US$ 5,60, sem comissão (não confirmada). Lançada em 14/12 a partir do diário do terminal; sem print. Não entra na estatística em R do robô.",
+                                                             "analysis":  "Operação fora do robô: compra de 0,2 a 1,07556, fechada a 1,07528 às 08:43:42. Resultado calculado pela diferença de preço: -US$ 5,60, mais US$ 0,80 de comissão (confirmada em 31/12 pelo saldo da conta). Lançada em 14/12 a partir do diário do terminal; sem print. Não entra na estatística em R do robô.",
                                                              "prints":  [
 
                                                                         ],
@@ -3109,14 +3109,14 @@ window.TH_BOOK_DATA = {
                                                              "entryReal":  "1.07556",
                                                              "exitReal":  "1.07528",
                                                              "slippage":  "",
-                                                             "pnlUsd":  -5.6,
+                                                             "pnlUsd":  -6.4,
                                                              "pnlR":  0,
                                                              "status":  "MANUAL",
                                                              "closeTime":  "08:43:42",
                                                              "duration":  "25m",
                                                              "beHit":  false,
                                                              "partialHit":  false,
-                                                             "comUsd":  0
+                                                             "comUsd":  -0.8
                                                          },
                                                          {
                                                              "id":  "2026-12-14-NAS100-MANUAL-082958",
@@ -3278,7 +3278,7 @@ window.TH_BOOK_DATA = {
                                                       "Avaliar coexistência de EURUSD M1 e EURUSD M5 no mesmo símbolo para evitar fechamentos cruzados.",
                                                       "Atenção redobrada amanhã (16/12) no GBP CPI (04:00 BRT), PMIs Europa/UK (05:15–06:30 BRT) e Vendas no Varejo EUA (10:30 BRT)."
                                                   ],
-                                    "balance":  2430.47,
+                                    "balance":  2429.67,
                                     "pnlUsd":  -26.67,
                                     "pnlPct":  -1.09,
                                     "pnlR":  -1.86,
@@ -3526,11 +3526,11 @@ window.TH_BOOK_DATA = {
                                                   },
                                     "expectationCheck":  "Alta aderência ao Pré-Pregão: Varejo dos EUA (10:30 BRT) confirmou o papel de catalisador, DXY rompeu 106,00 e o NAS100 entregou excelente volatilidade na sessão da tarde (5 dos 6 trades do dia, revertendo o resultado para positivo).",
                                     "dxySummary":  "DXY fechou em forte alta na região de 106,56–106,57 (+0,80%), rompendo a resistência de 106,00, acompanhado pelo avanço do US 10Y para ~4,89%.",
-                                    "balance":  2447.1,
+                                    "balance":  2439.73,
                                     "pnlUsd":  16.63,
                                     "pnlPct":  0.68,
                                     "pnlR":  1.26,
-                                    "manualUsd":  0,
+                                    "manualUsd":  -6.57,
                                     "stopDiaHit":  false,
                                     "blockedCost":  6,
                                     "blockedNews":  0,
@@ -3827,7 +3827,40 @@ window.TH_BOOK_DATA = {
                                                    }
                                                ],
                                     "manualTrades":  [
+                                                         {
+                                                             "id":  "2026-12-16-NAS100-MANUAL-172333",
+                                                             "symbol":  "NAS100",
+                                                             "tf":  "-",
+                                                             "dir":  "Venda",
+                                                             "type":  "Manual",
+                                                             "tzLabel":  "BRT",
+                                                             "openTime":  "17:23:33",
+                                                             "entryPlan":  "26333.02",
+                                                             "slPlan":  "",
+                                                             "tpPlan":  "",
+                                                             "analysis":  "Venda feita fora do robô. Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                                             "prints":  [
 
+                                                                        ],
+                                                             "modelo":  "Manual",
+                                                             "modeloFonte":  "manual",
+                                                             "spread":  0,
+                                                             "spreadPctStop":  0,
+                                                             "lots":  0.36,
+                                                             "pernas":  1,
+                                                             "riskUsd":  0,
+                                                             "entryReal":  "26333.02",
+                                                             "exitReal":  "26351.28",
+                                                             "slippage":  "",
+                                                             "pnlUsd":  -6.57,
+                                                             "pnlR":  0,
+                                                             "status":  "MANUAL",
+                                                             "closeTime":  "17:27:56",
+                                                             "duration":  "4m",
+                                                             "beHit":  false,
+                                                             "partialHit":  false,
+                                                             "comUsd":  0
+                                                         }
                                                      ],
                                     "filteredSetups":  [
                                                            {
@@ -3978,7 +4011,7 @@ window.TH_BOOK_DATA = {
                                                   },
                                     "expectationCheck":  "Alta aderência ao Pré-Pregão: a Super Quinta confirmou alta de 25 bps do BCE (2,90%) e provocou a realização técnica prevista no DXY em direção a 106,00 (-0,52%, fechando em ~106,06). Isso pressionou os dois trades comprados em dólar (USDCHF e EURUSD, ambos stop), enquanto o forte rali nas bolsas favoreceu o DAX40 M1 (1 BE e 1 TP).",
                                     "dxySummary":  "DXY recuou -0,52% para ~106,06 (US 10Y firme em ~4,90%), realizando parte dos ganhos da véspera após o BCE elevar juros para 2,90% e o Philly Fed vir bem abaixo do esperado (2,3 vs 12,3).",
-                                    "balance":  2433.92,
+                                    "balance":  2426.55,
                                     "pnlUsd":  -13.18,
                                     "pnlPct":  -0.54,
                                     "pnlR":  -0.95,
@@ -4341,9 +4374,9 @@ window.TH_BOOK_DATA = {
                                                                            "Agenda limpa sem eventos High/Medium relevantes em 21/12; foco no fluxo pós-BoJ e posicionamento pré-Natal."
                                                                        ]
                                                        },
-                                    "balance":  2405.35,
+                                    "balance":  2397.98,
                                     "pnlUsd":  -28.57,
-                                    "pnlPct":  -1.17,
+                                    "pnlPct":  -1.18,
                                     "pnlR":  -2.02,
                                     "manualUsd":  0,
                                     "stopDiaHit":  false,
@@ -4618,11 +4651,11 @@ window.TH_BOOK_DATA = {
                                                                        ]
                                                        },
                                     "dxySummary":  "US 10Y voltou acima de 5% (fechou em 5,02%, +4 bps) enquanto o DXY consolidou em 105,90-106,18 em liquidez pré-feriado; EURUSD fechou perto de 1,0700.",
-                                    "balance":  2398.46,
+                                    "balance":  2391.26,
                                     "pnlUsd":  -6.89,
                                     "pnlPct":  -0.29,
                                     "pnlR":  -0.96,
-                                    "manualUsd":  0,
+                                    "manualUsd":  0.17,
                                     "stopDiaHit":  false,
                                     "blockedCost":  2,
                                     "blockedNews":  0,
@@ -4670,7 +4703,40 @@ window.TH_BOOK_DATA = {
                                                    }
                                                ],
                                     "manualTrades":  [
+                                                         {
+                                                             "id":  "2026-12-21-EURUSD-MANUAL-102917",
+                                                             "symbol":  "EURUSD",
+                                                             "tf":  "-",
+                                                             "dir":  "Venda",
+                                                             "type":  "Manual",
+                                                             "tzLabel":  "BRT",
+                                                             "openTime":  "10:29:17",
+                                                             "entryPlan":  "1.07052",
+                                                             "slPlan":  "",
+                                                             "tpPlan":  "",
+                                                             "analysis":  "Venda feita fora do robô, com o stop levado para perto da entrada: +US$ 0,85 menos US$ 0,68 de comissão. Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                                             "prints":  [
 
+                                                                        ],
+                                                             "modelo":  "Manual",
+                                                             "modeloFonte":  "manual",
+                                                             "spread":  0,
+                                                             "spreadPctStop":  0,
+                                                             "lots":  0.17,
+                                                             "pernas":  1,
+                                                             "riskUsd":  0,
+                                                             "entryReal":  "1.07052",
+                                                             "exitReal":  "1.07047",
+                                                             "slippage":  "",
+                                                             "pnlUsd":  0.17,
+                                                             "pnlR":  0,
+                                                             "status":  "MANUAL",
+                                                             "closeTime":  "10:51:13",
+                                                             "duration":  "22m",
+                                                             "beHit":  false,
+                                                             "partialHit":  false,
+                                                             "comUsd":  -0.68
+                                                         }
                                                      ],
                                     "filteredSetups":  [
                                                            {
@@ -4795,11 +4861,11 @@ window.TH_BOOK_DATA = {
                                                   },
                                     "expectationCheck":  "Parcial a alta: liquidez reduzida pré-Natal e US 10Y firme acima de 5% (~5,01%) mantiveram o DXY elevado (~106,30), conforme previsto. O CB Consumer Confidence veio bem abaixo do esperado (92,2 vs 101,6), e as bolsas dos EUA recuaram puxadas por tecnologia (restrições de chips de IA à China).",
                                     "dxySummary":  "DXY firme próximo às máximas em ~106,30 e US 10Y sustentado em ~5,01% (acima do piso psicológico de 5,00%), mantendo pressão sobre EURUSD (~1,0700) e ouro (~.610–.617) mesmo após o tropeço da confiança do consumidor.",
-                                    "balance":  2387.26,
+                                    "balance":  2374.53,
                                     "pnlUsd":  -11.2,
                                     "pnlPct":  -0.47,
                                     "pnlR":  -0.94,
-                                    "manualUsd":  0,
+                                    "manualUsd":  -5.53,
                                     "stopDiaHit":  false,
                                     "blockedCost":  3,
                                     "blockedNews":  0,
@@ -4851,7 +4917,40 @@ window.TH_BOOK_DATA = {
                                                    }
                                                ],
                                     "manualTrades":  [
+                                                         {
+                                                             "id":  "2026-12-22-SP500-MANUAL-070443",
+                                                             "symbol":  "SP500",
+                                                             "tf":  "-",
+                                                             "dir":  "Compra",
+                                                             "type":  "Manual",
+                                                             "tzLabel":  "BRT",
+                                                             "openTime":  "07:04:43",
+                                                             "entryPlan":  "7322.85",
+                                                             "slPlan":  "",
+                                                             "tpPlan":  "",
+                                                             "analysis":  "Compra feita fora do robô. Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                                             "prints":  [
 
+                                                                        ],
+                                                             "modelo":  "Manual",
+                                                             "modeloFonte":  "manual",
+                                                             "spread":  0,
+                                                             "spreadPctStop":  0,
+                                                             "lots":  0.71,
+                                                             "pernas":  1,
+                                                             "riskUsd":  0,
+                                                             "entryReal":  "7322.85",
+                                                             "exitReal":  "7315.06",
+                                                             "slippage":  "",
+                                                             "pnlUsd":  -5.53,
+                                                             "pnlR":  0,
+                                                             "status":  "MANUAL",
+                                                             "closeTime":  "07:19:44",
+                                                             "duration":  "15m",
+                                                             "beHit":  false,
+                                                             "partialHit":  false,
+                                                             "comUsd":  0
+                                                         }
                                                      ],
                                     "filteredSetups":  [
                                                            {
@@ -4956,7 +5055,7 @@ window.TH_BOOK_DATA = {
                                                   },
                                     "expectationCheck":  "Alta aderência: bloco High das 10:30 BRT (Core PCE 0,2% m/m / 3,4% a/a e Final GDP 4,3%) manteve DXY firme (~106,35) e US 10Y acima de 5% (5,02%), enquanto Wall Street embalou rali pré-Natal liderado por tech (Dow rompeu 50.000).",
                                     "dxySummary":  "DXY encerrou firme em ~106,35 e US 10Y em 5,02% após Core PCE anual subir para 3,4% e PIB Q3 confirmar 4,3%, mantendo elevadas (~85%) as apostas de alta de juros do Fed em janeiro.",
-                                    "balance":  2415.82,
+                                    "balance":  2403.09,
                                     "pnlUsd":  28.56,
                                     "pnlPct":  1.2,
                                     "pnlR":  2.41,
@@ -5202,11 +5301,11 @@ window.TH_BOOK_DATA = {
                                                                            "Sem notícia média ou forte no Forex Factory em 28/12. A única da semana é a ata do FOMC (USD, forte), na quarta, 30/12, às 16:00 BRT."
                                                                        ]
                                                        },
-                                    "balance":  2458.87,
+                                    "balance":  2446.15,
                                     "pnlUsd":  43.05,
-                                    "pnlPct":  1.78,
+                                    "pnlPct":  1.79,
                                     "pnlR":  3.88,
-                                    "manualUsd":  0,
+                                    "manualUsd":  0.01,
                                     "stopDiaHit":  false,
                                     "blockedCost":  4,
                                     "blockedNews":  0,
@@ -5528,7 +5627,40 @@ window.TH_BOOK_DATA = {
                                                    }
                                                ],
                                     "manualTrades":  [
+                                                         {
+                                                             "id":  "2026-12-24-US30-MANUAL-104808",
+                                                             "symbol":  "US30",
+                                                             "tf":  "-",
+                                                             "dir":  "Compra",
+                                                             "type":  "Manual",
+                                                             "tzLabel":  "BRT",
+                                                             "openTime":  "10:48:08",
+                                                             "entryPlan":  "50280.79",
+                                                             "slPlan":  "",
+                                                             "tpPlan":  "",
+                                                             "analysis":  "Duas compras de 0,01 feitas fora do robô (preços médios). Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                                             "prints":  [
 
+                                                                        ],
+                                                             "modelo":  "Manual",
+                                                             "modeloFonte":  "manual",
+                                                             "spread":  0,
+                                                             "spreadPctStop":  0,
+                                                             "lots":  0.02,
+                                                             "pernas":  1,
+                                                             "riskUsd":  0,
+                                                             "entryReal":  "50280.79",
+                                                             "exitReal":  "50281.28",
+                                                             "slippage":  "",
+                                                             "pnlUsd":  0.01,
+                                                             "pnlR":  0,
+                                                             "status":  "MANUAL",
+                                                             "closeTime":  "10:52:15",
+                                                             "duration":  "4m",
+                                                             "beHit":  false,
+                                                             "partialHit":  false,
+                                                             "comUsd":  0
+                                                         }
                                                      ],
                                     "filteredSetups":  [
                                                            {
@@ -5637,7 +5769,7 @@ window.TH_BOOK_DATA = {
                                                                            "Sem notícia média ou forte no Forex Factory em 28/12. A única da semana é a ata do FOMC (USD, forte), na quarta, 30/12, às 16:00 BRT."
                                                                        ]
                                                        },
-                                    "balance":  2458.87,
+                                    "balance":  2446.15,
                                     "pnlUsd":  0,
                                     "pnlPct":  0,
                                     "pnlR":  0,
@@ -5717,7 +5849,7 @@ window.TH_BOOK_DATA = {
                                                   },
                                     "expectationCheck":  "Parcial: o dólar subiu de leve e o spread apertou na Ásia, como previsto; o ataque dos EUA a Cuba e a queda do ouro e do iene não estavam no pré.",
                                     "dxySummary":  "DXY 106,42 (+0,28%) no meio do pregão europeu; juro de 10 anos entre 5,02% e 5,04%. Fechamento do DXY não confirmado.",
-                                    "balance":  2437.94,
+                                    "balance":  2425.22,
                                     "pnlUsd":  -14.69,
                                     "pnlPct":  -0.6,
                                     "pnlR":  -0.5,
@@ -6064,7 +6196,7 @@ window.TH_BOOK_DATA = {
                                                   },
                                     "expectationCheck":  "Parcial: índices em queda, ouro fraco e AUD/NZD pressionados, como previsto; o dólar subiu mais que o esperado e fez máxima nova antes da ata.",
                                     "dxySummary":  "DXY 106,80 (+0,36%), máxima desde março de 2025; juro de 10 anos em 5,06%.",
-                                    "balance":  2414.14,
+                                    "balance":  2401.42,
                                     "pnlUsd":  -23.8,
                                     "pnlPct":  -0.98,
                                     "pnlR":  -1.97,
@@ -6390,9 +6522,9 @@ window.TH_BOOK_DATA = {
                                                        "DXY perto de 106,98 (+0,20%); juro de 10 anos em 5,06%.",
                                                        "A ata mostrou quase todos a favor de novas altas, com pouca reação em juros."
                                                    ],
-                                    "balance":  2368.92,
+                                    "balance":  2356.2,
                                     "pnlUsd":  -34.38,
-                                    "pnlPct":  -1.42,
+                                    "pnlPct":  -1.43,
                                     "pnlR":  -2.99,
                                     "manualUsd":  -10.84,
                                     "stopDiaHit":  true,
@@ -7431,7 +7563,7 @@ window.TH_BOOK_DATA = {
                                           "entryPlan":  "1.07556",
                                           "slPlan":  "",
                                           "tpPlan":  "",
-                                          "analysis":  "Operação fora do robô: compra de 0,2 a 1,07556, fechada a 1,07528 às 08:43:42. Resultado calculado pela diferença de preço: -US$ 5,60, sem comissão (não confirmada). Lançada em 14/12 a partir do diário do terminal; sem print. Não entra na estatística em R do robô.",
+                                          "analysis":  "Operação fora do robô: compra de 0,2 a 1,07556, fechada a 1,07528 às 08:43:42. Resultado calculado pela diferença de preço: -US$ 5,60, mais US$ 0,80 de comissão (confirmada em 31/12 pelo saldo da conta). Lançada em 14/12 a partir do diário do terminal; sem print. Não entra na estatística em R do robô.",
                                           "prints":  [
 
                                                      ],
@@ -7445,14 +7577,14 @@ window.TH_BOOK_DATA = {
                                           "entryReal":  "1.07556",
                                           "exitReal":  "1.07528",
                                           "slippage":  "",
-                                          "pnlUsd":  -5.6,
+                                          "pnlUsd":  -6.4,
                                           "pnlR":  0,
                                           "status":  "MANUAL",
                                           "closeTime":  "08:43:42",
                                           "duration":  "25m",
                                           "beHit":  false,
                                           "partialHit":  false,
-                                          "comUsd":  0
+                                          "comUsd":  -0.8
                                       },
                                       {
                                           "id":  "2026-12-14-NAS100-MANUAL-082958",
@@ -7594,6 +7726,150 @@ window.TH_BOOK_DATA = {
                                           "partialHit":  false,
                                           "comUsd":  -0.8
                                       }
+                                  ],
+                   "2026-12-16":  [
+                                      {
+                                          "id":  "2026-12-16-NAS100-MANUAL-172333",
+                                          "symbol":  "NAS100",
+                                          "tf":  "-",
+                                          "dir":  "Venda",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "17:23:33",
+                                          "entryPlan":  "26333.02",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Venda feita fora do robô. Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  0.36,
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "26333.02",
+                                          "exitReal":  "26351.28",
+                                          "slippage":  "",
+                                          "pnlUsd":  -6.57,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "17:27:56",
+                                          "duration":  "4m",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  0
+                                      }
+                                  ],
+                   "2026-12-21":  [
+                                      {
+                                          "id":  "2026-12-21-EURUSD-MANUAL-102917",
+                                          "symbol":  "EURUSD",
+                                          "tf":  "-",
+                                          "dir":  "Venda",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "10:29:17",
+                                          "entryPlan":  "1.07052",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Venda feita fora do robô, com o stop levado para perto da entrada: +US$ 0,85 menos US$ 0,68 de comissão. Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  0.17,
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "1.07052",
+                                          "exitReal":  "1.07047",
+                                          "slippage":  "",
+                                          "pnlUsd":  0.17,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "10:51:13",
+                                          "duration":  "22m",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  -0.68
+                                      }
+                                  ],
+                   "2026-12-22":  [
+                                      {
+                                          "id":  "2026-12-22-SP500-MANUAL-070443",
+                                          "symbol":  "SP500",
+                                          "tf":  "-",
+                                          "dir":  "Compra",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "07:04:43",
+                                          "entryPlan":  "7322.85",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Compra feita fora do robô. Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  0.71,
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "7322.85",
+                                          "exitReal":  "7315.06",
+                                          "slippage":  "",
+                                          "pnlUsd":  -5.53,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "07:19:44",
+                                          "duration":  "15m",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  0
+                                      }
+                                  ],
+                   "2026-12-24":  [
+                                      {
+                                          "id":  "2026-12-24-US30-MANUAL-104808",
+                                          "symbol":  "US30",
+                                          "tf":  "-",
+                                          "dir":  "Compra",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "10:48:08",
+                                          "entryPlan":  "50280.79",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Duas compras de 0,01 feitas fora do robô (preços médios). Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  0.02,
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "50280.79",
+                                          "exitReal":  "50281.28",
+                                          "slippage":  "",
+                                          "pnlUsd":  0.01,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "10:52:15",
+                                          "duration":  "4m",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  0
+                                      }
                                   ]
                },
     "limiteStopPorDia":  {
@@ -7603,301 +7879,28 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-30",
-                      "generatedAt":  "2026-12-30T21:31:42-03:00",
-                      "startBalance":  2414.14,
+                      "date":  "2026-12-31",
+                      "generatedAt":  "2026-12-31T00:11:34-03:00",
+                      "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
-                                     {
-                                         "id":  "2026-12-30-AUDUSD-M1-004407",
-                                         "symbol":  "AUDUSD",
-                                         "tf":  "M1",
-                                         "dir":  "Compra",
-                                         "type":  "Cont c/ IDM · NY L",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "00:44:07",
-                                         "closeTime":  "01:30:08",
-                                         "duration":  "46m 01s",
-                                         "lots":  0.24,
-                                         "pernas":  2,
-                                         "riskUsd":  11.76,
-                                         "entryPlan":  "0.64953",
-                                         "slPlan":  "0.64912",
-                                         "tpPlan":  "0.65075",
-                                         "entryReal":  "0.64953",
-                                         "exitReal":  "0.64912",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  -10.8,
-                                         "pnlR":  -0.92,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Compra a mercado em 0,64953 às 00:44 (continuação com IDM, mínima de NY), M15 de alta e D de baixa. O preço tinha voltado à região do OB-EXT, varrido o fundo perto de 0,64913 e subido sobre o i-IDM; o stop (0,64912) ficou logo abaixo desse fundo, a 4 pips. Não passou dos topos iguais em 0,6496, voltou a cair e levou as duas partes no stop às 01:30, sem parcial nem BE. -US$ 10,80 (-0,92R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-30/004408_AUDUSD_M1_ABERTA_COMPRA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-30/013008_AUDUSD_M1_SAIDA_P1_STOP.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-30/013009_AUDUSD_M1_SAIDA_P2_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · NY L",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -0.96,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
-                                     },
-                                     {
-                                         "id":  "2026-12-30-EURJPY-M5-114000",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "dir":  "Compra",
-                                         "type":  "CHoCH c/ IDM · Ásia L",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "11:40:00",
-                                         "closeTime":  "13:10:11",
-                                         "duration":  "1h 30m",
-                                         "lots":  0.14,
-                                         "pernas":  2,
-                                         "riskUsd":  11.18,
-                                         "entryPlan":  "172.310",
-                                         "slPlan":  "172.187",
-                                         "tpPlan":  "172.678",
-                                         "entryReal":  "172.310",
-                                         "exitReal":  "172.187",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  -11.16,
-                                         "pnlR":  -1,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Compra limite em 172,310 (CHoCH com IDM, mínima da Ásia), enviada às 11:40 e executada às 11:52, H1 de alta e D de baixa. Depois do ChoCh e do IDM, o preço voltou ao topo da zona do extremo (sem OB). Stop 172,187, parcial 172,555, alvo 172,678 dentro do OB-IDM. A alta não veio e o stop foi pego às 13:10, com o robô desligado para teste (stop já estava na corretora). -US$ 11,16 (-1,00R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_COMPRA",
-                                                            "path":  "prints/2026-12-30/115245_EURJPY_M5_ABERTA_COMPRA.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "CHoCH c/ IDM · Ásia L",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -0.56,
-                                         "spread":  0.01,
-                                         "spreadPctStop":  8.1
-                                     },
-                                     {
-                                         "id":  "2026-12-30-GBPUSD-M5-123000",
-                                         "symbol":  "GBPUSD",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "CHoCH c/ IDM · H1 IDM",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "12:30:00",
-                                         "closeTime":  "12:36:33",
-                                         "duration":  "6m 33s",
-                                         "lots":  0.27,
-                                         "pernas":  2,
-                                         "riskUsd":  11.61,
-                                         "entryPlan":  "1.27194",
-                                         "slPlan":  "1.27291",
-                                         "tpPlan":  "1.26971",
-                                         "entryReal":  "1.27252",
-                                         "exitReal":  "1.27294",
-                                         "slippage":  "+0,00058 pts",
-                                         "pnlUsd":  -12.42,
-                                         "pnlR":  -1.07,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Venda às 12:30 (CHoCH com IDM, IDM do H1), H1 e D de baixa. O preço já tinha passado da entrada do desenho (1,27194) e o robô vendeu a mercado em 1,27252, com stop a só 3,9 pips (1,27291) e lote maior (0,27). A alta continuou sem recuo e varreu o topo do ChoCh: stop nas duas partes em 6 min 33 s. -US$ 12,42 (-1,07R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-30/123000_GBPUSD_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-30/123633_GBPUSD_M5_SAIDA_P1_STOP.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-30/123633_GBPUSD_M5_SAIDA_P2_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "CHoCH c/ IDM · H1 IDM",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -1.08,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
-                                     }
+
                                  ],
                       "manualTrades":  [
-                                           {
-                                               "id":  "2026-12-30-EURJPY-MANUAL-224243",
-                                               "symbol":  "EURJPY",
-                                               "tf":  "-",
-                                               "dir":  "Compra",
-                                               "type":  "Manual",
-                                               "tzLabel":  "BRT",
-                                               "openTime":  "22:42:43",
-                                               "entryPlan":  "172.898",
-                                               "slPlan":  "",
-                                               "tpPlan":  "",
-                                               "analysis":  "Aberta em 29/12 às 22:42, sem registro de envio do robô. Saiu a 172,778 em 30/12. Resultado calculado pela diferença entre os avisos de stop do dia. Sem print. Só entra no saldo.",
-                                               "prints":  [
 
-                                                          ],
-                                               "modelo":  "Manual",
-                                               "modeloFonte":  "manual",
-                                               "spread":  0,
-                                               "spreadPctStop":  0,
-                                               "lots":  0.07,
-                                               "pernas":  1,
-                                               "riskUsd":  0,
-                                               "entryReal":  "172.898",
-                                               "exitReal":  "172.778",
-                                               "slippage":  "",
-                                               "pnlUsd":  -5.44,
-                                               "pnlR":  0,
-                                               "status":  "MANUAL",
-                                               "closeTime":  "01:19:36",
-                                               "duration":  "2h 37m",
-                                               "beHit":  false,
-                                               "partialHit":  false,
-                                               "comUsd":  -0.28
-                                           },
-                                           {
-                                               "id":  "2026-12-30-USDCHF-MANUAL-141916",
-                                               "symbol":  "USDCHF",
-                                               "tf":  "-",
-                                               "dir":  "Venda",
-                                               "type":  "Manual",
-                                               "tzLabel":  "BRT",
-                                               "openTime":  "14:19:16",
-                                               "entryPlan":  "0.86873",
-                                               "slPlan":  "",
-                                               "tpPlan":  "",
-                                               "analysis":  "Venda feita fora do robô e do painel; saiu no stop. Sem print. Só entra no saldo.",
-                                               "prints":  [
-
-                                                          ],
-                                               "modelo":  "Manual",
-                                               "modeloFonte":  "manual",
-                                               "spread":  0,
-                                               "spreadPctStop":  0,
-                                               "lots":  0.2,
-                                               "pernas":  1,
-                                               "riskUsd":  0,
-                                               "entryReal":  "0.86873",
-                                               "exitReal":  "0.86893",
-                                               "slippage":  "",
-                                               "pnlUsd":  -5.4,
-                                               "pnlR":  0,
-                                               "status":  "MANUAL",
-                                               "closeTime":  "15:26:30",
-                                               "duration":  "1h 07m",
-                                               "beHit":  false,
-                                               "partialHit":  false,
-                                               "comUsd":  -0.8
-                                           }
                                        ],
                       "filteredSetups":  [
-                                             {
-                                                 "time":  "13:10",
-                                                 "symbol":  "USDCHF",
-                                                 "tf":  "M5",
-                                                 "dir":  "Venda",
-                                                 "reason":  "stop diário atingido (-1.66% / -1.5%)",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "14:23",
-                                                 "symbol":  "USDCHF",
-                                                 "tf":  "M1",
-                                                 "dir":  "Venda",
-                                                 "reason":  "TF errado (está M1 · use M5)",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "CHoCH c/ IDM · OB-EXT",
-                                                 "modeloFonte":  "robô"
-                                             },
-                                             {
-                                                 "time":  "14:25",
-                                                 "symbol":  "EURUSD",
-                                                 "tf":  "M5",
-                                                 "dir":  "Venda",
-                                                 "reason":  "stop diário atingido (-1.43% / -1.5%)",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
-                                                 "modelo":  "CHoCH c/ IDM · H1 IDM",
-                                                 "modeloFonte":  "robô"
-                                             }
+
                                          ],
                       "prints":  [
-                                     {
-                                         "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-30/004408_AUDUSD_M1_ABERTA_COMPRA.png",
-                                         "symbol":  "AUDUSD",
-                                         "tf":  "M1",
-                                         "time":  "00:44:08"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-30/013008_AUDUSD_M1_SAIDA_P1_STOP.png",
-                                         "symbol":  "AUDUSD",
-                                         "tf":  "M1",
-                                         "time":  "01:30:08"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-30/013009_AUDUSD_M1_SAIDA_P2_STOP.png",
-                                         "symbol":  "AUDUSD",
-                                         "tf":  "M1",
-                                         "time":  "01:30:09"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_COMPRA",
-                                         "path":  "prints/2026-12-30/115245_EURJPY_M5_ABERTA_COMPRA.png",
-                                         "symbol":  "EURJPY",
-                                         "tf":  "M5",
-                                         "time":  "11:52:45"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-30/123000_GBPUSD_M5_ABERTA_VENDA.png",
-                                         "symbol":  "GBPUSD",
-                                         "tf":  "M5",
-                                         "time":  "12:30:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-30/123633_GBPUSD_M5_SAIDA_P1_STOP.png",
-                                         "symbol":  "GBPUSD",
-                                         "tf":  "M5",
-                                         "time":  "12:36:33"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-30/123633_GBPUSD_M5_SAIDA_P2_STOP.png",
-                                         "symbol":  "GBPUSD",
-                                         "tf":  "M5",
-                                         "time":  "12:36:33"
-                                     }
+
                                  ],
-                      "balance":  2368.92,
-                      "pnlUsd":  -34.38,
-                      "pnlPct":  -1.42,
-                      "pnlR":  -2.99,
-                      "manualUsd":  -10.84,
-                      "stopDiaHit":  true,
+                      "balance":  2356.2,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
+                      "manualUsd":  0,
+                      "stopDiaHit":  false,
                       "blockedCost":  0,
                       "blockedNews":  0
                   }
