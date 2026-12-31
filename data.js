@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-31T10:53:30-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-31T11:15:40-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T10:53:30-03:00"
+                 "lastUpdated":  "2026-12-31T11:15:40-03:00"
              },
     "calendarNews":  [
                          {
@@ -7916,7 +7916,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T10:53:30-03:00",
+                      "generatedAt":  "2026-12-31T11:15:40-03:00",
                       "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -7956,6 +7956,43 @@ window.TH_BOOK_DATA = {
                                          "comUsd":  null,
                                          "spread":  5E-05,
                                          "spreadPctStop":  3.4
+                                     },
+                                     {
+                                         "id":  "2026-12-31-EURUSD-M5-111500",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "dir":  "Venda",
+                                         "type":  "Cont c/ IDM · H1 IDM",
+                                         "tzLabel":  "BRT",
+                                         "openTime":  "11:15:00",
+                                         "closeTime":  "-",
+                                         "duration":  "em aberto",
+                                         "lots":  0.11,
+                                         "pernas":  2,
+                                         "riskUsd":  11,
+                                         "entryPlan":  "1.05815",
+                                         "slPlan":  "1.05911",
+                                         "tpPlan":  "1.05544",
+                                         "entryReal":  "1.05815",
+                                         "exitReal":  "-",
+                                         "slippage":  "0 pts",
+                                         "pnlUsd":  0,
+                                         "pnlR":  0,
+                                         "status":  "ABERTA",
+                                         "beHit":  false,
+                                         "partialHit":  false,
+                                         "analysis":  "Operação em andamento.",
+                                         "prints":  [
+                                                        {
+                                                            "tag":  "ABERTA_VENDA",
+                                                            "path":  "prints/2026-12-31/111500_EURUSD_M5_ABERTA_VENDA.png"
+                                                        }
+                                                    ],
+                                         "modelo":  "Cont c/ IDM · H1 IDM",
+                                         "modeloFonte":  "robô",
+                                         "comUsd":  null,
+                                         "spread":  0,
+                                         "spreadPctStop":  0
                                      }
                                  ],
                       "manualTrades":  [
@@ -8001,8 +8038,8 @@ window.TH_BOOK_DATA = {
                                                  "tf":  "M5",
                                                  "dir":  "Venda",
                                                  "reason":  "custo 13.5% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Em andamento",
-                                                 "verdict":  "pending",
+                                                 "theoreticalOutcome":  "Stop (-1,01R)",
+                                                 "verdict":  "saved",
                                                  "modelo":  "PP SCOB s/ IDM · Rev Ásia H",
                                                  "modeloFonte":  "robô"
                                              }
@@ -8014,6 +8051,13 @@ window.TH_BOOK_DATA = {
                                          "symbol":  "USDCHF",
                                          "tf":  "M5",
                                          "time":  "10:52:36"
+                                     },
+                                     {
+                                         "tag":  "ABERTA_VENDA",
+                                         "path":  "prints/2026-12-31/111500_EURUSD_M5_ABERTA_VENDA.png",
+                                         "symbol":  "EURUSD",
+                                         "tf":  "M5",
+                                         "time":  "11:15:00"
                                      }
                                  ],
                       "balance":  2351.07,
