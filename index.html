@@ -151,7 +151,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T18:15:07-03:00"
+                 "lastUpdated":  "2026-12-31T19:14:27-03:00"
              },
     "calendarNews":  [
                          {
@@ -6908,10 +6908,6 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                  "2026-12-31":  {
                                     "date":  "2026-12-31",
                                     "stopDiaLimitPct":  1.5,
-                                    "noteStopLimit":  "Dia fechado automaticamente: números e prints tirados dos registros do TH_Ordens, sem análise escrita.",
-                                    "macroSummary":  [
-                                                         "Sem análise escrita neste dia (fechamento automático)."
-                                                     ],
                                     "newsEvents":  [
                                                        "04:02 BRT · EUR (Holiday): German Bank Holiday",
                                                        "17:00 BRT · NZD (Holiday): Bank Holiday",
@@ -6919,22 +6915,6 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                        "21:00 BRT · JPY (Holiday): Bank Holiday",
                                                        "21:01 BRT · CNY (Holiday): Bank Holiday"
                                                    ],
-                                    "positives":  [
-
-                                                  ],
-                                    "negatives":  [
-
-                                                  ],
-                                    "nextSteps":  [
-
-                                                  ],
-                                    "outlookNextDay":  {
-                                                           "targetDate":  "2027-01-01",
-                                                           "holidayAlert":  "Feriado: CHF Bank Holiday; EUR French Bank Holiday; EUR German Bank Holiday; EUR Italian Bank Holiday; GBP Bank Holiday; USD Bank Holiday; CAD Bank Holiday",
-                                                           "summary":  [
-                                                                           "Sem notícia High/Medium no calendário."
-                                                                       ]
-                                                       },
                                     "preMarket":  {
                                                       "date":  "2026-12-31",
                                                       "updatedAt":  "Pré-Pregão · 30/12 às 21:50 BRT",
@@ -6960,11 +6940,41 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
 
                                                                     ]
                                                   },
-                                    "balance":  2364.64,
+                                    "noteStopLimit":  "Dia definitivo, sem stop diário. Robô: +US$ 13,57. Manuais: XAUUSD -US$ 5,13 e AUDUSD -US$ 7,26; a conta fechou o dia em +US$ 1,18.",
+                                    "expectationCheck":  "Dólar: alta confirmada, mas o dia não ficou parado (máxima de 22 meses). Índices EUA vendedores: confirmado (S\u0026P cerca de -0,9%). USDCHF de alta: confirmado pelo gráfico. XAUUSD sem viés: subiu cerca de 1,5%. AUDUSD de baixa: não confirmado. O pré não fez projeção por sessão.",
+                                    "dxySummary":  [
+                                                       "DXY perto de 107,4 à tarde, máxima de 22 meses (107,00 pela manhã).",
+                                                       "Juro de 10 anos: fontes divergem entre 5,06% e 5,21% (não confirmado)."
+                                                   ],
+                                    "macroSummary":  [
+                                                         "Bolsas dos EUA caíram no último pregão do ano: S\u0026P, Dow e Nasdaq entre -0,9% e -1%.",
+                                                         "Petróleo em forte alta com o risco de ação dos EUA contra o Irã e anúncio de tarifa sobre o cobre.",
+                                                         "Ouro subiu cerca de 1,5%; FTSE fechou estável (10.954,15, +0,05%) em meio pregão."
+                                                     ],
+                                    "positives":  [
+                                                      "US30 da manhã chegou ao alvo (+2,04R) e o EURUSD garantiu a parcial.",
+                                                      "O filtro de custo recusou a venda do SP500, que no desenho terminou em stop."
+                                                  ],
+                                    "negatives":  [
+                                                      "Duas manuais perdedoras (-US$ 12,39) levaram quase todo o ganho do robô.",
+                                                      "USDCHF vendido contra H1 e D de alta, andou cerca de 1,3R a favor e terminou em stop."
+                                                  ],
+                                    "nextSteps":  [
+                                                      "Acompanhar o resultado das entradas PP contra o viés (só observação).",
+                                                      "Conferir o saldo do MT5: o calculado é US$ 2.357,38."
+                                                  ],
+                                    "outlookNextDay":  {
+                                                           "targetDate":  "2027-01-04",
+                                                           "holidayAlert":  "Sexta (01/01) não há pregão.",
+                                                           "summary":  [
+                                                                           "O pré sai no domingo, antes da abertura da Ásia."
+                                                                       ]
+                                                       },
+                                    "balance":  2357.38,
                                     "pnlUsd":  13.57,
                                     "pnlPct":  0.58,
                                     "pnlR":  0.95,
-                                    "manualUsd":  -5.13,
+                                    "manualUsd":  -12.39,
                                     "stopDiaHit":  false,
                                     "blockedCost":  1,
                                     "blockedNews":  0,
@@ -6993,7 +7003,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                        "status":  "STOP",
                                                        "beHit":  false,
                                                        "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Venda limite no OB-EXT (PP CHoCH sem IDM, extremo do HTF), enviada às 10:25 e executada às 10:52 em 0,87160, contra o viés de alta de H1 e D. O preço reagiu na zona e desceu até perto de 0,8698 (cerca de 1,3R), sem parcial nesse modelo, voltou, varreu a máxima de Londres e bateu o stop às 13:06 em 0,87308. No mesmo segundo o robô tentou fechar a posição já encerrada pela corretora, sem efeito. -US$ 8,68 (-1,07R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -7018,23 +7028,10 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                        "type":  "Cont c/ IDM · H1 IDM",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "11:15:00",
-                                                       "closeTime":  "12:04:54",
-                                                       "duration":  "49m 54s",
-                                                       "lots":  0.11,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11,
                                                        "entryPlan":  "1.05815",
                                                        "slPlan":  "1.05911",
                                                        "tpPlan":  "1.05544",
-                                                       "entryReal":  "1.05815",
-                                                       "exitReal":  "1.05707",
-                                                       "slippage":  "0 pts",
-                                                       "pnlUsd":  11.45,
-                                                       "pnlR":  1.04,
-                                                       "status":  "TP",
-                                                       "beHit":  true,
-                                                       "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Continuação com IDM (IDM do H1) a favor de H1 e D de baixa: depois de BoS seguidos, o preço voltou ao OB-EXT abaixo do ChoCh e o robô vendeu a mercado em 1,05815 às 11:15, com stop em 1,05911. A parcial saiu em 1,05670 às 11:31 e o stop foi para o BE no toque. O preço não chegou ao alvo 1,05544 e voltou: o resto saiu no BE às 12:04, em 1,05808. +US$ 11,45 (+1,04R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -7051,9 +7048,22 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · H1 IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  -0.44,
                                                        "spread":  0,
-                                                       "spreadPctStop":  0
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.11,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11,
+                                                       "entryReal":  "1.05815",
+                                                       "exitReal":  "1.05707",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  11.45,
+                                                       "pnlR":  1.04,
+                                                       "status":  "TP",
+                                                       "closeTime":  "12:04:54",
+                                                       "duration":  "49m 54s",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "comUsd":  -0.44
                                                    },
                                                    {
                                                        "id":  "2026-12-31-US30-M5-113500",
@@ -7063,23 +7073,10 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                        "type":  "Cont c/ IDM · PDH",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "11:35:00",
-                                                       "closeTime":  "14:14:57",
-                                                       "duration":  "2h 39m",
-                                                       "lots":  0.09,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.39,
                                                        "entryPlan":  "49716.94",
                                                        "slPlan":  "49843.43",
                                                        "tpPlan":  "49337.46",
-                                                       "entryReal":  "49711.75",
-                                                       "exitReal":  "49453.03",
-                                                       "slippage":  "-5,19 pts",
-                                                       "pnlUsd":  23.29,
-                                                       "pnlR":  2.04,
-                                                       "status":  "TP",
-                                                       "beHit":  true,
-                                                       "partialHit":  true,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Continuação com IDM (máxima da véspera) a favor de H1 e D de baixa: um candle forte caiu do OB-IDM, perto de 49.833, e o robô vendeu a mercado às 11:35 (49.713,01 e 49.710,74), stop 49.843,43. O preço repicou, depois a parcial saiu em 49.592,30 às 12:24 com o BE pelo preço médio, e a queda seguiu até o alvo em 49.341,62 às 14:14. +US$ 23,29 (+2,04R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -7096,9 +7093,22 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · PDH",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  2.99,
-                                                       "spreadPctStop":  2.2
+                                                       "spreadPctStop":  2.2,
+                                                       "lots":  0.09,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.39,
+                                                       "entryReal":  "49711.75",
+                                                       "exitReal":  "49453.03",
+                                                       "slippage":  "-5,19 pts",
+                                                       "pnlUsd":  23.29,
+                                                       "pnlR":  2.04,
+                                                       "status":  "TP",
+                                                       "closeTime":  "14:14:57",
+                                                       "duration":  "2h 39m",
+                                                       "beHit":  true,
+                                                       "partialHit":  true,
+                                                       "comUsd":  0
                                                    },
                                                    {
                                                        "id":  "2026-12-31-US30-M5-154739",
@@ -7108,23 +7118,10 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                        "type":  "Cont c/ IDM · PDH",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "15:47:39",
-                                                       "closeTime":  "16:54:39",
-                                                       "duration":  "1h 07m",
-                                                       "lots":  0.17,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.77,
                                                        "entryPlan":  "49363.23",
                                                        "slPlan":  "49431.17",
                                                        "tpPlan":  "49159.41",
-                                                       "entryReal":  "49361.34",
-                                                       "exitReal":  "49434.77",
-                                                       "slippage":  "-1,89 pts",
-                                                       "pnlUsd":  -12.49,
-                                                       "pnlR":  -1.06,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
-                                                       "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                                       "analysis":  "Segunda continuação com IDM no mesmo movimento, depois do BoS em nova mínima e do retorno ao OB-EXT: venda a mercado às 15:47 (49.361,81 e 49.360,92), stop 49.431,17. O preço caiu só até perto de 49.335, sem chegar à parcial (49.295,29), subiu e levou as duas partes no stop às 16:54. -US$ 12,49 (-1,06R).",
                                                        "prints":  [
                                                                       {
                                                                           "tag":  "ABERTA_VENDA",
@@ -7141,9 +7138,22 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · PDH",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  0,
                                                        "spread":  2.86,
-                                                       "spreadPctStop":  3.8
+                                                       "spreadPctStop":  3.8,
+                                                       "lots":  0.17,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.77,
+                                                       "entryReal":  "49361.34",
+                                                       "exitReal":  "49434.77",
+                                                       "slippage":  "-1,89 pts",
+                                                       "pnlUsd":  -12.49,
+                                                       "pnlR":  -1.06,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "16:54:39",
+                                                       "duration":  "1h 07m",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  0
                                                    }
                                                ],
                                     "manualTrades":  [
@@ -7180,6 +7190,40 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                              "beHit":  false,
                                                              "partialHit":  false,
                                                              "comUsd":  -0.08
+                                                         },
+                                                         {
+                                                             "id":  "2026-12-31-AUDUSD-MANUAL-102634",
+                                                             "symbol":  "AUDUSD",
+                                                             "tf":  "-",
+                                                             "dir":  "Venda",
+                                                             "type":  "Manual",
+                                                             "tzLabel":  "BRT",
+                                                             "openTime":  "10:26:34",
+                                                             "entryPlan":  "0.64806",
+                                                             "slPlan":  "",
+                                                             "tpPlan":  "",
+                                                             "analysis":  "Venda feita fora do robô e do painel, recomprada às 10:56: -US$ 6,38 e -US$ 0,88 de comissão (calculada a US$ 4 por lote). Lançada a partir do log do terminal; sem print. Só entra no saldo.",
+                                                             "prints":  [
+
+                                                                        ],
+                                                             "modelo":  "Manual",
+                                                             "modeloFonte":  "manual",
+                                                             "spread":  0,
+                                                             "spreadPctStop":  0,
+                                                             "lots":  0.22,
+                                                             "pernas":  1,
+                                                             "riskUsd":  0,
+                                                             "entryReal":  "0.64806",
+                                                             "exitReal":  "0.64835",
+                                                             "slippage":  "",
+                                                             "pnlUsd":  -7.26,
+                                                             "pnlR":  0,
+                                                             "status":  "MANUAL",
+                                                             "closeTime":  "10:56:04",
+                                                             "duration":  "29m",
+                                                             "beHit":  false,
+                                                             "partialHit":  false,
+                                                             "comUsd":  -0.88
                                                          }
                                                      ],
                                     "filteredSetups":  [
@@ -8336,6 +8380,40 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                           "beHit":  false,
                                           "partialHit":  false,
                                           "comUsd":  -0.08
+                                      },
+                                      {
+                                          "id":  "2026-12-31-AUDUSD-MANUAL-102634",
+                                          "symbol":  "AUDUSD",
+                                          "tf":  "-",
+                                          "dir":  "Venda",
+                                          "type":  "Manual",
+                                          "tzLabel":  "BRT",
+                                          "openTime":  "10:26:34",
+                                          "entryPlan":  "0.64806",
+                                          "slPlan":  "",
+                                          "tpPlan":  "",
+                                          "analysis":  "Venda feita fora do robô e do painel, recomprada às 10:56: -US$ 6,38 e -US$ 0,88 de comissão (calculada a US$ 4 por lote). Lançada a partir do log do terminal; sem print. Só entra no saldo.",
+                                          "prints":  [
+
+                                                     ],
+                                          "modelo":  "Manual",
+                                          "modeloFonte":  "manual",
+                                          "spread":  0,
+                                          "spreadPctStop":  0,
+                                          "lots":  0.22,
+                                          "pernas":  1,
+                                          "riskUsd":  0,
+                                          "entryReal":  "0.64806",
+                                          "exitReal":  "0.64835",
+                                          "slippage":  "",
+                                          "pnlUsd":  -7.26,
+                                          "pnlR":  0,
+                                          "status":  "MANUAL",
+                                          "closeTime":  "10:56:04",
+                                          "duration":  "29m",
+                                          "beHit":  false,
+                                          "partialHit":  false,
+                                          "comUsd":  -0.88
                                       }
                                   ]
                },
@@ -8347,7 +8425,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                          },
     "liveToday":  {
                       "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T18:15:07-03:00",
+                      "generatedAt":  "2026-12-31T19:14:27-03:00",
                       "startBalance":  2356.2,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
@@ -8375,7 +8453,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                          "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Venda limite no OB-EXT (PP CHoCH sem IDM, extremo do HTF), enviada às 10:25 e executada às 10:52 em 0,87160, contra o viés de alta de H1 e D. O preço reagiu na zona e desceu até perto de 0,8698 (cerca de 1,3R), sem parcial nesse modelo, voltou, varreu a máxima de Londres e bateu o stop às 13:06 em 0,87308. No mesmo segundo o robô tentou fechar a posição já encerrada pela corretora, sem efeito. -US$ 8,68 (-1,07R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -8416,7 +8494,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                          "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Continuação com IDM (IDM do H1) a favor de H1 e D de baixa: depois de BoS seguidos, o preço voltou ao OB-EXT abaixo do ChoCh e o robô vendeu a mercado em 1,05815 às 11:15, com stop em 1,05911. A parcial saiu em 1,05670 às 11:31 e o stop foi para o BE no toque. O preço não chegou ao alvo 1,05544 e voltou: o resto saiu no BE às 12:04, em 1,05808. +US$ 11,45 (+1,04R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -8461,7 +8539,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                          "status":  "TP",
                                          "beHit":  true,
                                          "partialHit":  true,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Continuação com IDM (máxima da véspera) a favor de H1 e D de baixa: um candle forte caiu do OB-IDM, perto de 49.833, e o robô vendeu a mercado às 11:35 (49.713,01 e 49.710,74), stop 49.843,43. O preço repicou, depois a parcial saiu em 49.592,30 às 12:24 com o BE pelo preço médio, e a queda seguiu até o alvo em 49.341,62 às 14:14. +US$ 23,29 (+2,04R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -8506,7 +8584,7 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                          "status":  "STOP",
                                          "beHit":  false,
                                          "partialHit":  false,
-                                         "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
+                                         "analysis":  "Segunda continuação com IDM no mesmo movimento, depois do BoS em nova mínima e do retorno ao OB-EXT: venda a mercado às 15:47 (49.361,81 e 49.360,92), stop 49.431,17. O preço caiu só até perto de 49.335, sem chegar à parcial (49.295,29), subiu e levou as duas partes no stop às 16:54. -US$ 12,49 (-1,06R).",
                                          "prints":  [
                                                         {
                                                             "tag":  "ABERTA_VENDA",
@@ -8562,6 +8640,40 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                                "beHit":  false,
                                                "partialHit":  false,
                                                "comUsd":  -0.08
+                                           },
+                                           {
+                                               "id":  "2026-12-31-AUDUSD-MANUAL-102634",
+                                               "symbol":  "AUDUSD",
+                                               "tf":  "-",
+                                               "dir":  "Venda",
+                                               "type":  "Manual",
+                                               "tzLabel":  "BRT",
+                                               "openTime":  "10:26:34",
+                                               "entryPlan":  "0.64806",
+                                               "slPlan":  "",
+                                               "tpPlan":  "",
+                                               "analysis":  "Venda feita fora do robô e do painel, recomprada às 10:56: -US$ 6,38 e -US$ 0,88 de comissão (calculada a US$ 4 por lote). Lançada a partir do log do terminal; sem print. Só entra no saldo.",
+                                               "prints":  [
+
+                                                          ],
+                                               "modelo":  "Manual",
+                                               "modeloFonte":  "manual",
+                                               "spread":  0,
+                                               "spreadPctStop":  0,
+                                               "lots":  0.22,
+                                               "pernas":  1,
+                                               "riskUsd":  0,
+                                               "entryReal":  "0.64806",
+                                               "exitReal":  "0.64835",
+                                               "slippage":  "",
+                                               "pnlUsd":  -7.26,
+                                               "pnlR":  0,
+                                               "status":  "MANUAL",
+                                               "closeTime":  "10:56:04",
+                                               "duration":  "29m",
+                                               "beHit":  false,
+                                               "partialHit":  false,
+                                               "comUsd":  -0.88
                                            }
                                        ],
                       "filteredSetups":  [
@@ -8656,11 +8768,11 @@ textarea{resize:vertical;min-height:92px;line-height:1.45}textarea::placeholder,
                                          "time":  "16:54:39"
                                      }
                                  ],
-                      "balance":  2364.64,
+                      "balance":  2357.38,
                       "pnlUsd":  13.57,
                       "pnlPct":  0.58,
                       "pnlR":  0.95,
-                      "manualUsd":  -5.13,
+                      "manualUsd":  -12.39,
                       "stopDiaHit":  false,
                       "blockedCost":  1,
                       "blockedNews":  0
