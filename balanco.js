@@ -1,5 +1,5 @@
 window.TH_BALANCO = {
-    "geradoEm":  "2026-12-30T15:45:36-03:00",
+    "geradoEm":  "2026-12-30T21:23:25-03:00",
     "ops":  [
                 {
                     "id":  "NZDUSD|M1|2026.12.02 13:31",
@@ -5294,38 +5294,10 @@ window.TH_BALANCO = {
                     "rTeorico":  -0.94
                 },
                 {
-                    "id":  "USDCHF|M1|2026.12.30 20:05",
-                    "classe":  "sem ordem",
-                    "data":  "2026-12-30",
-                    "hora":  "15:26",
-                    "horaSaida":  null,
-                    "ativo":  "USDCHF",
-                    "tf":  "M1",
-                    "dir":  "Venda",
-                    "status":  "stop",
-                    "modelo":  "—",
-                    "modeloFonte":  "—",
-                    "lote":  null,
-                    "riscoUsd":  null,
-                    "entrada":  0.86868,
-                    "stop":  0.86882,
-                    "alvo":  0.86827,
-                    "parcial":  0,
-                    "entradaReal":  null,
-                    "saidaReal":  null,
-                    "comUsd":  null,
-                    "liquidoUsd":  null,
-                    "r":  null,
-                    "spread":  null,
-                    "spreadPctStop":  null,
-                    "motivo":  "Sem ordem nem recusa",
-                    "rTeorico":  -1
-                },
-                {
                     "id":  "USDCHF|M1|2026.12.23 04:54",
                     "classe":  "sem ordem",
                     "data":  "2026-12-30",
-                    "hora":  "15:38",
+                    "hora":  "16:30",
                     "horaSaida":  null,
                     "ativo":  "USDCHF",
                     "tf":  "M1",
@@ -5348,6 +5320,34 @@ window.TH_BALANCO = {
                     "spreadPctStop":  null,
                     "motivo":  "Sem ordem nem recusa",
                     "rTeorico":  -0.91
+                },
+                {
+                    "id":  "USDCHF|M1|2026.12.30 20:05",
+                    "classe":  "sem ordem",
+                    "data":  "2026-12-30",
+                    "hora":  "16:30",
+                    "horaSaida":  null,
+                    "ativo":  "USDCHF",
+                    "tf":  "M1",
+                    "dir":  "Venda",
+                    "status":  "stop",
+                    "modelo":  "—",
+                    "modeloFonte":  "—",
+                    "lote":  null,
+                    "riscoUsd":  null,
+                    "entrada":  0.86868,
+                    "stop":  0.86882,
+                    "alvo":  0.86827,
+                    "parcial":  0,
+                    "entradaReal":  null,
+                    "saidaReal":  null,
+                    "comUsd":  null,
+                    "liquidoUsd":  null,
+                    "r":  null,
+                    "spread":  null,
+                    "spreadPctStop":  null,
+                    "motivo":  "Sem ordem nem recusa",
+                    "rTeorico":  -1
                 }
             ]
 };
