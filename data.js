@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-30T21:23:25-03:00
+// Gerado automaticamente por sync_book.ps1 em 2026-12-30T21:28:02-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-30T21:23:25-03:00"
+                 "lastUpdated":  "2026-12-30T21:28:02-03:00"
              },
     "calendarNews":  [
                          {
@@ -6395,22 +6395,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "Cont c/ IDM · NY L",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "00:44:07",
-                                                       "closeTime":  "01:30:08",
-                                                       "duration":  "46m 01s",
-                                                       "lots":  0.24,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.76,
                                                        "entryPlan":  "0.64953",
                                                        "slPlan":  "0.64912",
                                                        "tpPlan":  "0.65075",
-                                                       "entryReal":  "0.64953",
-                                                       "exitReal":  "0.64912",
-                                                       "slippage":  "0 pts",
-                                                       "pnlUsd":  -10.8,
-                                                       "pnlR":  -0.92,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -6428,9 +6415,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "Cont c/ IDM · NY L",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  -0.96,
                                                        "spread":  0,
-                                                       "spreadPctStop":  0
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.24,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.76,
+                                                       "entryReal":  "0.64953",
+                                                       "exitReal":  "0.64912",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  -10.8,
+                                                       "pnlR":  -0.92,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "01:30:08",
+                                                       "duration":  "46m 01s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  -0.96
                                                    },
                                                    {
                                                        "id":  "2026-12-30-EURJPY-M5-114000",
@@ -6440,22 +6440,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "CHoCH c/ IDM · Ásia L",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "11:40:00",
-                                                       "closeTime":  "13:10:11",
-                                                       "duration":  "1h 30m",
-                                                       "lots":  0.14,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.18,
                                                        "entryPlan":  "172.310",
                                                        "slPlan":  "172.187",
                                                        "tpPlan":  "172.678",
-                                                       "entryReal":  "172.310",
-                                                       "exitReal":  "172.187",
-                                                       "slippage":  "0 pts",
-                                                       "pnlUsd":  -11.16,
-                                                       "pnlR":  -1,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -6465,9 +6452,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "CHoCH c/ IDM · Ásia L",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  -0.56,
                                                        "spread":  0.01,
-                                                       "spreadPctStop":  8.1
+                                                       "spreadPctStop":  8.1,
+                                                       "lots":  0.14,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.18,
+                                                       "entryReal":  "172.310",
+                                                       "exitReal":  "172.187",
+                                                       "slippage":  "0 pts",
+                                                       "pnlUsd":  -11.16,
+                                                       "pnlR":  -1,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "13:10:11",
+                                                       "duration":  "1h 30m",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  -0.56
                                                    },
                                                    {
                                                        "id":  "2026-12-30-GBPUSD-M5-123000",
@@ -6477,22 +6477,9 @@ window.TH_BOOK_DATA = {
                                                        "type":  "CHoCH c/ IDM · H1 IDM",
                                                        "tzLabel":  "BRT",
                                                        "openTime":  "12:30:00",
-                                                       "closeTime":  "12:36:33",
-                                                       "duration":  "6m 33s",
-                                                       "lots":  0.27,
-                                                       "pernas":  2,
-                                                       "riskUsd":  11.61,
                                                        "entryPlan":  "1.27194",
                                                        "slPlan":  "1.27291",
                                                        "tpPlan":  "1.26971",
-                                                       "entryReal":  "1.27252",
-                                                       "exitReal":  "1.27294",
-                                                       "slippage":  "+0,00058 pts",
-                                                       "pnlUsd":  -12.42,
-                                                       "pnlR":  -1.07,
-                                                       "status":  "STOP",
-                                                       "beHit":  false,
-                                                       "partialHit":  false,
                                                        "analysis":  "Registro automático do TH_Ordens, sem análise escrita.",
                                                        "prints":  [
                                                                       {
@@ -6510,9 +6497,22 @@ window.TH_BOOK_DATA = {
                                                                   ],
                                                        "modelo":  "CHoCH c/ IDM · H1 IDM",
                                                        "modeloFonte":  "robô",
-                                                       "comUsd":  -1.08,
                                                        "spread":  0,
-                                                       "spreadPctStop":  0
+                                                       "spreadPctStop":  0,
+                                                       "lots":  0.27,
+                                                       "pernas":  2,
+                                                       "riskUsd":  11.61,
+                                                       "entryReal":  "1.27252",
+                                                       "exitReal":  "1.27294",
+                                                       "slippage":  "+0,00058 pts",
+                                                       "pnlUsd":  -12.42,
+                                                       "pnlR":  -1.07,
+                                                       "status":  "STOP",
+                                                       "closeTime":  "12:36:33",
+                                                       "duration":  "6m 33s",
+                                                       "beHit":  false,
+                                                       "partialHit":  false,
+                                                       "comUsd":  -1.08
                                                    }
                                                ],
                                     "manualTrades":  [
@@ -7430,7 +7430,7 @@ window.TH_BOOK_DATA = {
                          },
     "liveToday":  {
                       "date":  "2026-12-30",
-                      "generatedAt":  "2026-12-30T21:23:25-03:00",
+                      "generatedAt":  "2026-12-30T21:28:02-03:00",
                       "startBalance":  2414.14,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
