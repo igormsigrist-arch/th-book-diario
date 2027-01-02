@@ -1,4 +1,4 @@
-// Gerado automaticamente por sync_book.ps1 em 2026-12-31T19:14:27-03:00
+// Gerado automaticamente por sync_book.ps1 em 2027-01-01T22:20:32-03:00
 window.TH_BOOK_DATA = {
     "meta":  {
                  "accountName":  "The5ers High Stakes 2-Step",
@@ -11,7 +11,7 @@ window.TH_BOOK_DATA = {
                  "mesaDailyDdPct":  5,
                  "minProfitDays":  3,
                  "minProfitDayPct":  0.5,
-                 "lastUpdated":  "2026-12-31T19:14:27-03:00"
+                 "lastUpdated":  "2027-01-01T22:20:32-03:00"
              },
     "calendarNews":  [
                          {
@@ -8284,357 +8284,29 @@ window.TH_BOOK_DATA = {
                                             }
                          },
     "liveToday":  {
-                      "date":  "2026-12-31",
-                      "generatedAt":  "2026-12-31T19:14:27-03:00",
-                      "startBalance":  2356.2,
+                      "date":  "2027-01-01",
+                      "generatedAt":  "2027-01-01T22:20:32-03:00",
+                      "startBalance":  2357.38,
                       "stopDiaLimitPct":  1.5,
                       "trades":  [
-                                     {
-                                         "id":  "2026-12-31-USDCHF-M5-102500",
-                                         "symbol":  "USDCHF",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "10:25:00",
-                                         "closeTime":  "13:06:35",
-                                         "duration":  "2h 41m",
-                                         "lots":  0.05,
-                                         "pernas":  1,
-                                         "riskUsd":  8.12,
-                                         "entryPlan":  "0.87160",
-                                         "slPlan":  "0.87298",
-                                         "tpPlan":  "0.86889",
-                                         "entryReal":  "0.87160",
-                                         "exitReal":  "0.87308",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  -8.68,
-                                         "pnlR":  -1.07,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Venda limite no OB-EXT (PP CHoCH sem IDM, extremo do HTF), enviada às 10:25 e executada às 10:52 em 0,87160, contra o viés de alta de H1 e D. O preço reagiu na zona e desceu até perto de 0,8698 (cerca de 1,3R), sem parcial nesse modelo, voltou, varreu a máxima de Londres e bateu o stop às 13:06 em 0,87308. No mesmo segundo o robô tentou fechar a posição já encerrada pela corretora, sem efeito. -US$ 8,68 (-1,07R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-31/105236_USDCHF_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_STOP",
-                                                            "path":  "prints/2026-12-31/130635_USDCHF_M5_SAIDA_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "PP CHoCH s/ IDM · PP Extremo HTF",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -0.2,
-                                         "spread":  5E-05,
-                                         "spreadPctStop":  3.4
-                                     },
-                                     {
-                                         "id":  "2026-12-31-EURUSD-M5-111500",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · H1 IDM",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "11:15:00",
-                                         "closeTime":  "12:04:54",
-                                         "duration":  "49m 54s",
-                                         "lots":  0.11,
-                                         "pernas":  2,
-                                         "riskUsd":  11,
-                                         "entryPlan":  "1.05815",
-                                         "slPlan":  "1.05911",
-                                         "tpPlan":  "1.05544",
-                                         "entryReal":  "1.05815",
-                                         "exitReal":  "1.05707",
-                                         "slippage":  "0 pts",
-                                         "pnlUsd":  11.45,
-                                         "pnlR":  1.04,
-                                         "status":  "TP",
-                                         "beHit":  true,
-                                         "partialHit":  true,
-                                         "analysis":  "Continuação com IDM (IDM do H1) a favor de H1 e D de baixa: depois de BoS seguidos, o preço voltou ao OB-EXT abaixo do ChoCh e o robô vendeu a mercado em 1,05815 às 11:15, com stop em 1,05911. A parcial saiu em 1,05670 às 11:31 e o stop foi para o BE no toque. O preço não chegou ao alvo 1,05544 e voltou: o resto saiu no BE às 12:04, em 1,05808. +US$ 11,45 (+1,04R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-31/111500_EURUSD_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_PARCIAL",
-                                                            "path":  "prints/2026-12-31/113118_EURUSD_M5_SAIDA_P1_PARCIAL.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_BE",
-                                                            "path":  "prints/2026-12-31/120454_EURUSD_M5_SAIDA_P2_BE.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · H1 IDM",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  -0.44,
-                                         "spread":  0,
-                                         "spreadPctStop":  0
-                                     },
-                                     {
-                                         "id":  "2026-12-31-US30-M5-113500",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · PDH",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "11:35:00",
-                                         "closeTime":  "14:14:57",
-                                         "duration":  "2h 39m",
-                                         "lots":  0.09,
-                                         "pernas":  2,
-                                         "riskUsd":  11.39,
-                                         "entryPlan":  "49716.94",
-                                         "slPlan":  "49843.43",
-                                         "tpPlan":  "49337.46",
-                                         "entryReal":  "49711.75",
-                                         "exitReal":  "49453.03",
-                                         "slippage":  "-5,19 pts",
-                                         "pnlUsd":  23.29,
-                                         "pnlR":  2.04,
-                                         "status":  "TP",
-                                         "beHit":  true,
-                                         "partialHit":  true,
-                                         "analysis":  "Continuação com IDM (máxima da véspera) a favor de H1 e D de baixa: um candle forte caiu do OB-IDM, perto de 49.833, e o robô vendeu a mercado às 11:35 (49.713,01 e 49.710,74), stop 49.843,43. O preço repicou, depois a parcial saiu em 49.592,30 às 12:24 com o BE pelo preço médio, e a queda seguiu até o alvo em 49.341,62 às 14:14. +US$ 23,29 (+2,04R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-31/113500_US30_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_PARCIAL",
-                                                            "path":  "prints/2026-12-31/122430_US30_M5_SAIDA_P1_PARCIAL.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_TP",
-                                                            "path":  "prints/2026-12-31/141457_US30_M5_SAIDA_P2_TP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · PDH",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  2.99,
-                                         "spreadPctStop":  2.2
-                                     },
-                                     {
-                                         "id":  "2026-12-31-US30-M5-154739",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "dir":  "Venda",
-                                         "type":  "Cont c/ IDM · PDH",
-                                         "tzLabel":  "BRT",
-                                         "openTime":  "15:47:39",
-                                         "closeTime":  "16:54:39",
-                                         "duration":  "1h 07m",
-                                         "lots":  0.17,
-                                         "pernas":  2,
-                                         "riskUsd":  11.77,
-                                         "entryPlan":  "49363.23",
-                                         "slPlan":  "49431.17",
-                                         "tpPlan":  "49159.41",
-                                         "entryReal":  "49361.34",
-                                         "exitReal":  "49434.77",
-                                         "slippage":  "-1,89 pts",
-                                         "pnlUsd":  -12.49,
-                                         "pnlR":  -1.06,
-                                         "status":  "STOP",
-                                         "beHit":  false,
-                                         "partialHit":  false,
-                                         "analysis":  "Segunda continuação com IDM no mesmo movimento, depois do BoS em nova mínima e do retorno ao OB-EXT: venda a mercado às 15:47 (49.361,81 e 49.360,92), stop 49.431,17. O preço caiu só até perto de 49.335, sem chegar à parcial (49.295,29), subiu e levou as duas partes no stop às 16:54. -US$ 12,49 (-1,06R).",
-                                         "prints":  [
-                                                        {
-                                                            "tag":  "ABERTA_VENDA",
-                                                            "path":  "prints/2026-12-31/154739_US30_M5_ABERTA_VENDA.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P1_STOP",
-                                                            "path":  "prints/2026-12-31/165439_US30_M5_SAIDA_P1_STOP.png"
-                                                        },
-                                                        {
-                                                            "tag":  "SAIDA_P2_STOP",
-                                                            "path":  "prints/2026-12-31/165439_US30_M5_SAIDA_P2_STOP.png"
-                                                        }
-                                                    ],
-                                         "modelo":  "Cont c/ IDM · PDH",
-                                         "modeloFonte":  "robô",
-                                         "comUsd":  0,
-                                         "spread":  2.86,
-                                         "spreadPctStop":  3.8
-                                     }
+
                                  ],
                       "manualTrades":  [
-                                           {
-                                               "id":  "2026-12-31-XAUUSD-MANUAL-010143",
-                                               "symbol":  "XAUUSD",
-                                               "tf":  "-",
-                                               "dir":  "Venda",
-                                               "type":  "Manual",
-                                               "tzLabel":  "BRT",
-                                               "openTime":  "01:01:43",
-                                               "entryPlan":  "3572.76",
-                                               "slPlan":  "",
-                                               "tpPlan":  "",
-                                               "analysis":  "Venda feita fora do robô, recomprada em seguida: -US$ 5,05 e -US$ 0,08 de comissão (a mesma das outras de ouro). Lançada em 31/12 a partir do log do terminal; sem print. Só entra no saldo.",
-                                               "prints":  [
 
-                                                          ],
-                                               "modelo":  "Manual",
-                                               "modeloFonte":  "manual",
-                                               "spread":  0,
-                                               "spreadPctStop":  0,
-                                               "lots":  0.01,
-                                               "pernas":  1,
-                                               "riskUsd":  0,
-                                               "entryReal":  "3572.76",
-                                               "exitReal":  "3577.81",
-                                               "slippage":  "",
-                                               "pnlUsd":  -5.13,
-                                               "pnlR":  0,
-                                               "status":  "MANUAL",
-                                               "closeTime":  "01:03:20",
-                                               "duration":  "2m",
-                                               "beHit":  false,
-                                               "partialHit":  false,
-                                               "comUsd":  -0.08
-                                           },
-                                           {
-                                               "id":  "2026-12-31-AUDUSD-MANUAL-102634",
-                                               "symbol":  "AUDUSD",
-                                               "tf":  "-",
-                                               "dir":  "Venda",
-                                               "type":  "Manual",
-                                               "tzLabel":  "BRT",
-                                               "openTime":  "10:26:34",
-                                               "entryPlan":  "0.64806",
-                                               "slPlan":  "",
-                                               "tpPlan":  "",
-                                               "analysis":  "Venda feita fora do robô e do painel, recomprada às 10:56: -US$ 6,38 e -US$ 0,88 de comissão (calculada a US$ 4 por lote). Lançada a partir do log do terminal; sem print. Só entra no saldo.",
-                                               "prints":  [
-
-                                                          ],
-                                               "modelo":  "Manual",
-                                               "modeloFonte":  "manual",
-                                               "spread":  0,
-                                               "spreadPctStop":  0,
-                                               "lots":  0.22,
-                                               "pernas":  1,
-                                               "riskUsd":  0,
-                                               "entryReal":  "0.64806",
-                                               "exitReal":  "0.64835",
-                                               "slippage":  "",
-                                               "pnlUsd":  -7.26,
-                                               "pnlR":  0,
-                                               "status":  "MANUAL",
-                                               "closeTime":  "10:56:04",
-                                               "duration":  "29m",
-                                               "beHit":  false,
-                                               "partialHit":  false,
-                                               "comUsd":  -0.88
-                                           }
                                        ],
                       "filteredSetups":  [
-                                             {
-                                                 "time":  "10:20",
-                                                 "symbol":  "SP500",
-                                                 "tf":  "M5",
-                                                 "dir":  "Venda",
-                                                 "reason":  "custo 13.5% \u003e máx 10.0%",
-                                                 "theoreticalOutcome":  "Stop (-1,01R)",
-                                                 "verdict":  "saved",
-                                                 "modelo":  "PP SCOB s/ IDM · Rev Ásia H",
-                                                 "modeloFonte":  "robô"
-                                             }
+
                                          ],
                       "prints":  [
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-31/105236_USDCHF_M5_ABERTA_VENDA.png",
-                                         "symbol":  "USDCHF",
-                                         "tf":  "M5",
-                                         "time":  "10:52:36"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-31/111500_EURUSD_M5_ABERTA_VENDA.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "11:15:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_PARCIAL",
-                                         "path":  "prints/2026-12-31/113118_EURUSD_M5_SAIDA_P1_PARCIAL.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "11:31:18"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-31/113500_US30_M5_ABERTA_VENDA.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "11:35:00"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_BE",
-                                         "path":  "prints/2026-12-31/120454_EURUSD_M5_SAIDA_P2_BE.png",
-                                         "symbol":  "EURUSD",
-                                         "tf":  "M5",
-                                         "time":  "12:04:54"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_PARCIAL",
-                                         "path":  "prints/2026-12-31/122430_US30_M5_SAIDA_P1_PARCIAL.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "12:24:30"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_STOP",
-                                         "path":  "prints/2026-12-31/130635_USDCHF_M5_SAIDA_STOP.png",
-                                         "symbol":  "USDCHF",
-                                         "tf":  "M5",
-                                         "time":  "13:06:35"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_TP",
-                                         "path":  "prints/2026-12-31/141457_US30_M5_SAIDA_P2_TP.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "14:14:57"
-                                     },
-                                     {
-                                         "tag":  "ABERTA_VENDA",
-                                         "path":  "prints/2026-12-31/154739_US30_M5_ABERTA_VENDA.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "15:47:39"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P1_STOP",
-                                         "path":  "prints/2026-12-31/165439_US30_M5_SAIDA_P1_STOP.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "16:54:39"
-                                     },
-                                     {
-                                         "tag":  "SAIDA_P2_STOP",
-                                         "path":  "prints/2026-12-31/165439_US30_M5_SAIDA_P2_STOP.png",
-                                         "symbol":  "US30",
-                                         "tf":  "M5",
-                                         "time":  "16:54:39"
-                                     }
+
                                  ],
                       "balance":  2357.38,
-                      "pnlUsd":  13.57,
-                      "pnlPct":  0.58,
-                      "pnlR":  0.95,
-                      "manualUsd":  -12.39,
+                      "pnlUsd":  0,
+                      "pnlPct":  0,
+                      "pnlR":  0,
+                      "manualUsd":  0,
                       "stopDiaHit":  false,
-                      "blockedCost":  1,
+                      "blockedCost":  0,
                       "blockedNews":  0
                   }
 };
